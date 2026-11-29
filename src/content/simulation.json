@@ -1,97 +1,84 @@
 {
   "_readme": "Schema and morning notes: src/content/SIMULATION.md. This file stays separate from edition.json. If storyId is not in today's edition, the block hides itself.",
   "enabled": true,
-  "storyId": "sap-job-cuts-ai",
+  "storyId": "kenya-ai-agents-human-approval",
   "kicker": "Play with today’s story",
-  "title": "SAP’s reported job cuts, next to other software firms that tied cuts to AI this year",
-  "intro": "Slide across the companies to see what each said it would cut and why, as listed by CNBC, then the US total counted by Challenger, Gray & Christmas.",
-  "note": "All figures are copied from CNBC’s report of 27 November 2026. SAP’s number is Bloomberg’s report from unnamed sources, and SAP says no decisions have been made. The other three are what each company said, with the reasons CNBC gave, and they differ, so they are not a like-for-like count. Nothing is added up or estimated here.",
+  "title": "Kenya’s AI guidance, July draft against the November text",
+  "intro": "Switch between the two versions to see how much the note grew, and where AI agents went from not mentioned to their own section, as counted by PPC Land.",
+  "note": "All counts are PPC Land’s comparison of the ODPC’s July 2026 draft and November 2026 text, published 27 November. They count pages, terms and list items, not how strict the rules are. The note is guidance, not law, and uses “should” throughout. Nothing here is added up or estimated.",
   "sources": [
     {
-      "label": "CNBC: German software firm SAP is reportedly cutting at least 10,000 jobs in AI push, 27 November 2026",
-      "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html"
+      "label": "PPC Land: Kenya’s privacy regulator says AI agents need human approval before paying, 27 November 2026",
+      "url": "https://ppc.land/kenyas-privacy-regulator-says-ai-agents-need-human-approval-before-paying/"
+    },
+    {
+      "label": "ODPC Kenya: Guidance Note on Artificial Intelligence, November 2026 (PDF)",
+      "url": "https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-ARTIFICIAL-INTELLIGENCE-.pdf"
     }
   ],
   "widget": {
-    "type": "stepper",
-    "label": "Company or total",
-    "items": [
+    "type": "compare",
+    "label": "Version of Kenya’s AI guidance note",
+    "options": [
       {
-        "label": "Feb",
-        "name": "WiseTech Global",
-        "caption": "Said in February",
+        "id": "july",
+        "label": "July 2026 draft",
+        "caption": "Out for public comment in August",
         "stats": [
           {
-            "label": "Planned cuts",
-            "value": "About 2,000 jobs over two years"
+            "label": "Length",
+            "value": "36 pages"
           },
           {
-            "label": "Reason given",
-            "value": "Integrating AI into its products and operations"
+            "label": "Defined terms",
+            "value": "29"
+          },
+          {
+            "label": "Kinds of activity covered",
+            "value": "4"
+          },
+          {
+            "label": "AI agents",
+            "value": "Not mentioned"
+          },
+          {
+            "label": "Terms required in vendor contracts",
+            "value": "5"
+          },
+          {
+            "label": "Complaint grounds listed",
+            "value": "7"
           }
         ]
       },
       {
-        "label": "Mar",
-        "name": "Atlassian",
-        "caption": "Said in March",
+        "id": "november",
+        "label": "November 2026 text",
+        "caption": "Foreword dated 11 November",
         "stats": [
           {
-            "label": "Planned cuts",
-            "value": "About 1,600 jobs"
+            "label": "Length",
+            "value": "56 numbered pages"
           },
           {
-            "label": "Reason given",
-            "value": "Partly to fund further AI investment"
-          }
-        ]
-      },
-      {
-        "label": "May",
-        "name": "Cloudflare",
-        "caption": "Said in May",
-        "stats": [
-          {
-            "label": "Planned cuts",
-            "value": "More than 1,100 roles"
+            "label": "Defined terms",
+            "value": "41"
           },
           {
-            "label": "Reason given",
-            "value": "Moving toward an AI-first operating model"
-          }
-        ]
-      },
-      {
-        "label": "SAP",
-        "name": "SAP (reported, not confirmed)",
-        "caption": "Bloomberg, 26 November, citing people familiar",
-        "stats": [
-          {
-            "label": "Positions being weighed",
-            "value": "At least 10,000"
+            "label": "Kinds of activity covered",
+            "value": "7"
           },
           {
-            "label": "Departments in focus",
-            "value": "Product, engineering and sales"
+            "label": "AI agents",
+            "value": "Own section and definition"
           },
           {
-            "label": "SAP’s response",
-            "value": "No decisions made on further measures"
-          }
-        ]
-      },
-      {
-        "label": "US",
-        "name": "US employers, through October 2026",
-        "caption": "Challenger, Gray & Christmas, 5 November",
-        "stats": [
-          {
-            "label": "Job-cut announcements citing AI",
-            "value": "121,401"
+            "label": "Terms required in vendor contracts",
+            "value": "9"
           },
           {
-            "label": "Share of all announced cuts",
-            "value": "About 20%"
+            "label": "Complaint grounds listed",
+            "value": "12"
           }
         ]
       }

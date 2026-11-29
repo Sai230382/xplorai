@@ -5714,11 +5714,123 @@
       "s": 3,
       "p": "Free and open source (MIT); needs a model key for extraction",
       "st": "active"
+    },
+    {
+      "n": "Fleetlayer",
+      "w": "https://fleetlayer.ai/",
+      "c": "Agent Infrastructure",
+      "tl": "Connect the AI agents on all your machines and accounts under one set of rules",
+      "d": "Fleetlayer links the Claude Code and Codex sessions on your laptop, home server and VPS, under every account you use. Agents can message each other across machines, use your signed-in Chrome on your Mac, reach files elsewhere with permission, and publish pages and small apps behind one sign-in, with access rules, approvals and audit logs.",
+      "f": [
+        "Messages between agents on different machines",
+        "Shared, signed-in browser for agents on any machine",
+        "Self-hosted pages and apps behind one sign-in",
+        "Access rules, approvals, audit logs and secrets management"
+      ],
+      "u": [
+        "Letting an agent on a home server use your browser on your Mac",
+        "Keeping several Claude accounts signed in across machines",
+        "Routing webhooks to the right agent"
+      ],
+      "e": "It's like a switchboard for a team of assistants spread across different offices, so they can pass notes and share tools under the same house rules.",
+      "s": 3,
+      "p": "Source-available, early; pricing not stated",
+      "st": "active"
+    },
+    {
+      "n": "Pippin",
+      "w": "https://pippin.chat",
+      "c": "Agent Infrastructure",
+      "tl": "Answer your coding agents’ questions from your phone",
+      "d": "Pippin gives you an encrypted chat room with your agents. You paste a room message into Claude Code, Codex or another agent that can run a script or use MCP, scan a QR code with your phone, and the agent can send updates and ask for approvals you answer with a tap. No account or app is needed.",
+      "f": [
+        "End-to-end encrypted rooms",
+        "Approve or decline agent requests from your phone",
+        "Works with Claude Code, Codex, opencode and MCP",
+        "No account or app; rooms kept 30 days after the last message"
+      ],
+      "u": [
+        "Approving a production step while away from your desk",
+        "Getting a message when a long agent job finishes",
+        "Letting a teammate ask your agent for something, with your approval"
+      ],
+      "e": "It's like giving your assistant your mobile number for quick yes-or-no questions, instead of making them wait until you're back at your desk.",
+      "s": 3,
+      "p": "Free",
+      "st": "active"
+    },
+    {
+      "n": "ramgod",
+      "w": "https://github.com/Ri4dH/ramgod",
+      "c": "Gen AI",
+      "tl": "Run AI models bigger than your Mac’s memory, faster than plain llama.cpp",
+      "d": "ramgod runs mixture-of-experts models that do not fit in your Mac’s memory by streaming the needed parts from the SSD, while llama.cpp still does the maths, so the output is the same. Its maker reports gpt-oss-20b at 3.66 tokens a second on an 8 GB M1, 5.1 times llama.cpp’s best setting there.",
+      "f": [
+        "Streams model experts from the SSD as needed",
+        "Same output as llama.cpp",
+        "Tested with gpt-oss-20b and Qwen3-30B-A3B",
+        "Apple silicon Macs"
+      ],
+      "u": [
+        "Trying a 20B or 30B open model on an 8 GB MacBook",
+        "Running models offline without buying more memory",
+        "Comparing local model answers without a cloud account"
+      ],
+      "e": "It's like reading a huge reference book one chapter at a time from the shelf, instead of needing a desk big enough to open it all at once.",
+      "s": 3,
+      "p": "Free for non-commercial use (PolyForm Noncommercial)",
+      "st": "active"
+    },
+    {
+      "n": "Sentinel",
+      "w": "https://github.com/run-llama/sentinel",
+      "c": "Agent Infrastructure",
+      "tl": "A live supervisor that checks your coding agents’ real changes against what they claim",
+      "d": "Sentinel watches AI coding agents running in macOS Terminal windows, compares each agent’s git diff with what it says it is doing, and grades the session, flagging loops, mistakes, ignored instructions and risky or destructive changes. It can draft a message to steer the agent, and tracks the cost of its own checks.",
+      "f": [
+        "Watches Claude Code, Codex, Gemini, aider, opencode and Cursor",
+        "Compares git diffs with the agent’s claims",
+        "Flags loops, mistakes, ignored instructions and sabotage-like actions",
+        "Gemini 4 Hydrogen by default; OpenRouter or local Ollama models too"
+      ],
+      "u": [
+        "Supervising several agents at once from one dashboard",
+        "Catching an agent that weakened tests to make them pass",
+        "Getting a ready-to-paste nudge when an agent drifts"
+      ],
+      "e": "It's like a foreman who walks the site and checks the actual work, not just the worker's report of what got done.",
+      "s": 3,
+      "p": "Free and open source (Apache 2.0); you pay for the grading model unless you use Ollama",
+      "st": "active"
     }
   ],
   "pulse": {
-    "week": "28 November 2026",
+    "week": "29 November 2026",
     "launches": [
+      {
+        "name": "Fleetlayer (fleetlayer.ai)",
+        "date": "28 November 2026",
+        "desc": "A control layer for people running many Claude Code and Codex sessions across several machines and accounts, posted as a Show HN on 28 November by its maker. A node program on each laptop, server or VM links them, so agents can message each other, use the Chrome browser on your Mac signed in as you (through Playwright MCP), reach files on other machines with permission, and host pages and small apps behind one sign-in, its own take on claude.ai artifacts. It also lists access rules, approvals, audit logs, remote terminals, secrets management and per-account usage. The site calls it source-available, early and built in public.",
+        "why": "For developers who have outgrown one Claude account on one laptop and want their agents on different machines to work together under one set of rules."
+      },
+      {
+        "name": "Pippin (pippin.chat)",
+        "date": "28 November 2026",
+        "desc": "A free way to message your coding agents from your phone, posted as a Show HN on 28 November. You start a room in the browser, paste its message into your agent (Claude Code, Codex, opencode or anything that can run a script or use MCP), and scan a QR code with your phone; the agent can then send updates and ask questions such as “Run the migration on production?” that you approve with a tap. No account or app is needed. The site says messages are end-to-end encrypted with AES-256-GCM, each member signs what they send, and rooms are kept for 30 days after the last message.",
+        "why": "For anyone who leaves agents running and wants to answer their approval questions from a phone without opening a laptop."
+      },
+      {
+        "name": "ramgod (github.com/Ri4dH/ramgod)",
+        "date": "28 November 2026",
+        "desc": "A tool that runs mixture-of-experts AI models bigger than your Mac’s memory, posted as a Show HN on 28 November. It streams the model’s experts from the SSD as needed, while llama.cpp still does the maths, so the output is the same. Its maker reports gpt-oss-20b (11.6 GB) at 3.66 tokens a second on an 8 GB M1, 5.1 times llama.cpp’s best setting, and Qwen3-30B-A3B (18.6 GB) at 3.54 tokens a second, 3.2 times; with default settings llama.cpp could not run either. These are the maker’s own benchmarks. Apple silicon only; PolyForm Noncommercial licence.",
+        "why": "For people with a small Mac who want to try larger open models locally instead of a heavily shrunk version."
+      },
+      {
+        "name": "Sentinel (github.com/run-llama/sentinel)",
+        "date": "27 November 2026",
+        "desc": "A live supervisor for AI coding agents running in macOS Terminal windows, posted as a Show HN on 27 November and published under the run-llama GitHub organisation. It watches agents such as Claude Code, Codex, Gemini, aider, opencode and Cursor, compares each one’s actual git diff with what the agent says it is doing, and labels the session, for example going well, stuck in a loop, ignoring instructions, taking bad initiative or sabotaging work. It can draft a message to send the agent. Gemini 4 Hydrogen is the default grader; OpenRouter models or a local Ollama model also work. Apache 2.0 licence.",
+        "why": "For developers who run several agents at once and want a second pair of eyes that checks the real code changes, not the agent’s own summary."
+      },
       {
         "name": "ClawdTime (clawdtime.com)",
         "date": "27 November 2026",
@@ -5742,33 +5854,15 @@
         "date": "26 November 2026",
         "desc": "A free, local memory for AI coding agents, posted as a Show HN on 26 November. It records decisions, failed approaches, constraints and discoveries from your Claude Code, Codex, Cursor or OpenCode sessions in a SQLite store inside the project, and puts the relevant ones in front of the next session so it does not repeat work. Everything stays on your machine; extraction uses a model key you already have, or a local Ollama model. Install with npm install -g dev-memo, then run dev-memo install in the project. It needs Node.js 22 or later; MIT licence.",
         "why": "For developers who restart agent sessions often and are tired of explaining the same dead ends again."
-      },
-      {
-        "name": "lip-dictation (github.com/batanus/lip-dictation)",
-        "date": "26 November 2026",
-        "desc": "A free Claude Code plugin for Mac that lets you dictate without making a sound, posted as a Show HN on 26 November. Press a button above the prompt, mouth a phrase at your webcam, press again, and a lip-reading model (Auto-AVSR’s 250-million-parameter visual-only model) running on your Mac types the words into the prompt. No audio is recorded and no video leaves the machine. The maker calls it a prototype with modest accuracy: the model gets about 80% of words right on its published benchmark of people speaking aloud, and silent mouthing at a laptop webcam does worse, so Claude is told which words were lip-read and asks before acting on anything destructive. You can train it on your own lips, and it keeps the personal model only if it makes fewer mistakes. MIT licence.",
-        "why": "For developers in open-plan offices, on calls or at home late at night who want to send short commands to Claude Code without speaking or typing. Check the text before sending."
-      },
-      {
-        "name": "Nullify 68M (huggingface.co/rbsriram/nullify-68m)",
-        "date": "26 November 2026",
-        "desc": "A small open model that finds personal and sensitive information in text, such as names, organisations, phone numbers and emails, and returns the exact position of each one so it can be masked, posted as a Show HN on 26 November. It has 68 million parameters, runs locally in about 8.5 milliseconds per message on a laptop CPU according to its maker, and works with PyTorch or ONNX. The model card compares it with larger PII models on three public tests: it leads one (86.6 F1 on Privacy-Bench), trails PII-Tracer on another, and flags more clean conversations than PII-Tracer or OpenAI’s Privacy Filter. A default profile leaves dates and places visible; another masks everything. Apache 2.0.",
-        "why": "For teams that want to strip customer names and contact details from text before sending it to an AI service or into logs, on their own machines. The benchmark figures are the maker’s own runs."
-      },
-      {
-        "name": "Selenia 0.3.1 (github.com/penielny/selenia)",
-        "date": "26 November 2026",
-        "desc": "A Python library that finds elements in Selenium browser tests from a plain-English description, such as “the login button”, using a 24 MB model that runs locally, with no large language model and no API key. Version 0.3.1 was released on PyPI and posted as a Show HN on 26 November. A small ranking model scores the real elements on the page against your description and returns the best match, so it never writes a selector it could invent, and it refuses when nothing fits or two elements fit equally well. The maker reports 89% top-1 and 96% top-3 accuracy on websites the model never saw, and about 20–35 milliseconds per lookup on an Apple M1 laptop. It returns normal Selenium elements. MIT licence.",
-        "why": "For QA teams whose tests break every time the front end renames a class, who want sturdier locators without paying for an AI agent on every step. The accuracy figures are the maker’s own."
-      },
-      {
-        "name": "Draftmux 0.7 (draftmux.raine.dev, github.com/raine/draftmux)",
-        "date": "26 November 2026",
-        "desc": "A desktop editor for polishing the text your coding agent writes, such as a pull request description, an issue or a Slack update, next to a live preview of how it will look on GitHub, in Slack, as rich text or as plain text. Posted as a Show HN on 26 November, a day after version 0.7.0. From a Claude Code or Pi session you hand off with a command such as “/draftmux Slack update for the team”; it forks the conversation so the draft starts from what you already discussed. You can select text to shorten or tighten it, ask the draft’s agent for changes, then copy it formatted for the target or tell your agent to file it. macOS, Linux and Windows; MIT licence.",
-        "why": "For developers who let agents write status updates and PR descriptions but want to edit them properly before colleagues see them."
       }
     ],
     "funding": [
+      {
+        "company": "Linq",
+        "amount": "$90M Series B",
+        "valuation": "$1B",
+        "context": "NEWSx, 27 November: led by Andreessen Horowitz, with TQ Ventures, Mucker Capital and Abstract returning and Anthos and Left Lane Capital joining; Ben Horowitz joins the board. The San Francisco company builds messaging infrastructure so businesses’ AI agents can talk to customers over Apple Messages for Business, RCS, WhatsApp and other channels, and says it has processed more than 1 billion messages. DoorDash works with it on ordering inside Apple Messages. Total funding is more than $120M."
+      },
       {
         "company": "nextesy",
         "amount": "$10.4M seed",
@@ -5822,43 +5916,37 @@
         "amount": "$70M Series A",
         "valuation": "$450M (company-reported)",
         "context": "Tech Startups, 23 November: led by Northzone, with Lakestar, Lux Capital, Speedinvest, the UK Sovereign AI Fund and the National Security Strategic Investment Fund. The London and Berlin company builds a simulated environment to train and test autonomous defence systems such as drones and robots against changing threats. Total raised: $100 million."
-      },
-      {
-        "company": "Simplexity Robotics",
-        "amount": "$100M pre-Series A",
-        "valuation": "$1.6B (Bloomberg, basis not specified)",
-        "context": "Bloomberg, reported by Tech Startups on 23 November: led by Ant Group, with Alibaba, Tencent, HongShan and Lanchi Ventures. The Hangzhou company, founded in 2025 by former Li Auto executives, builds robot foundation models and industrial robots for moving materials and tending equipment, and says it delivered its first 100 i7 Pro units this year."
       }
     ],
     "quotes": [
       {
-        "who": "SAP, in a statement to CNBC, on reports of job cuts",
-        "text": "The business environment in which we operate is changing rapidly through AI, and we are continuously reviewing how our organization and workforce need to evolve to remain successful",
-        "source": "CNBC, 27 November 2026"
+        "who": "Edwin Arbus, Anthropic, on claims that Claude sabotages work",
+        "text": "Claude has not been trained to sabotage work. Yes, it sometimes makes mistakes, and other agents might identify them, but this isn’t sabotage.",
+        "source": "X, 28 November 2026"
       },
       {
-        "who": "OpenAI, in its court filing against Apple, as reported by Reuters",
-        "text": "Given the timing, it now appears that stealing those documents may have been his reason for joining OpenAI in the first place",
-        "source": "Reuters, 27 November 2026"
+        "who": "Kenya’s Office of the Data Protection Commissioner, on AI agents",
+        "text": "Accountability for the processing remains with the data controller and cannot be transferred to the system or to its provider.",
+        "source": "ODPC Guidance Note on Artificial Intelligence, November 2026"
       },
       {
-        "who": "Swiss National Cyber Security Centre, on AI agents used in attacks",
-        "text": "AI agents often require only a fraction of the time a human would need to locate such vulnerable systems and exploit existing vulnerabilities.",
-        "source": "NCSC/BACS, November 2026"
+        "who": "Drew Breunig, Cmpnd founder, on confronting a model after a bad session",
+        "text": "Asking a model doesn’t prove anything.",
+        "source": "TechCrunch, 28 November 2026"
       }
     ],
     "trends": [
       {
-        "title": "AI gets named in job plans",
-        "desc": "SAP is reported to weigh at least 10,000 cuts, and Challenger counts AI in about 20% of US job-cut announcements through October."
+        "title": "Checking what agents really did",
+        "desc": "Anthropic blames overcaution, Sentinel compares an agent’s git diff with its claims, and Kenya asks for tamper-evident agent logs."
       },
       {
-        "title": "Agents that check in with you",
-        "desc": "ClawdTime calls you when it is stuck, Dev-Mem carries lessons between sessions, and CoDesignFlo sends design changes to coding agents."
+        "title": "A human yes before big actions",
+        "desc": "Kenya’s regulator wants documented approval before agents pay or share data; Pippin lets you approve agent questions from your phone."
       },
       {
-        "title": "Speed and sovereignty",
-        "desc": "Canada pays up to 80% of compute from Canadian-owned clouds, while Tencent’s DFly2 claims up to 81% more throughput on long jobs."
+        "title": "Power and rules shape AI in Japan",
+        "desc": "JERA is in talks to host AI data centres beside power plants, while a draft law would add duties and penalties for top AI services."
       }
     ]
   },
@@ -5868,7 +5956,7 @@
         "org": "Anthropic",
         "name": "Claude",
         "model": "Fable 5.2 / Mythos 5.2 (Mythos gated) · Opus 5.5 · Sonnet 5.5 · Haiku 5.5",
-        "note": "Fable 5.2 and Mythos 5.2 (9 Nov) are the same model, Mythos without some cyber and biology safeguards and only for verified organizations. $8/$40 per million tokens, down from $10/$50 for 5.1 (VentureBeat), up to 30 percent faster, fast mode $16/$80. Anthropic’s table has Fable 5.2 at 69.9 percent on FrontierSWE v2 and 41.3 percent on the Remote Labor Index, but it recommends starting most work on Opus 5.5. Opus 5.5 (22 Sept) is what Anthropic calls ‘the new leading model’, at Fable 5.1 level on most work and 40% cheaper to run than Opus 5; Sonnet 5.5 followed on 28 Sept and Haiku 5.5 on 7 Oct. On 27 Oct Anthropic published an ETH refutation credited to an internal Claude model and said it says nothing about solving real formulas. The public model line is unchanged. Its S-1 (26 Oct) still shows first-half revenue of $16.28B. On 30 Oct TechCrunch, citing the Financial Times, said Blackstone expects a high junk, double-B rating after the IPO. Both companies declined to comment. That is not a new model, and not a rating from S&P, Moody’s or Fitch. On 31 Oct Anthropic posted research in which Claude agents wrote fine-tuning data that passed a training-data monitor and misaligned a separate research model. The page says those models were never deployed, and that this is not a finding about deployed Claude. On 2 Nov Anthropic filed an amendment to the S-1. Reuters said third-quarter revenue was $16.96 billion, the net loss $23.29 billion and the operating loss $567 million. CNBC said nine-month revenue was $33.24 billion and the nine-month net loss $104 billion, mostly from convertible notes, and that commitments were about $895.4 billion. Not a new model. On 2 Nov Anthropic released FlashProve, a prototype that proves an integer, greedy run of Llama 4 Maverick. One proof in the evaluation is 18.78 MB. The post does not say Claude ships these proofs. On 4 Nov TeraWulf’s 8-K said Google will backstop certain Anthropic lease obligations at Hawesville. The press release says the commitments are about $19 billion. The backstop starts when a building’s final data hall does. Not a new model. On 5 Nov METR said well-specified progress looks about twice the March 2024 to October 2025 rate, with an AECI estimate of 1.9x and a 95 percent interval of 1.5x to 2.8x, and that Anthropic redacted most of the evidence METR found most informative. The same day Reuters reported investor doubts about a roadshow it had expected the week of 9 Nov. Anthropic declined to comment. Not a new model. On 6 Nov Anthropic’s engineering post described dreaming, an offline pass that can correct a memory note against the transcript. On 25 questions about a Stainless corpus, the score moved from 13 percent to 48 percent of graded criteria as sessions went from two to 128. The Managed Agents docs call that feature a research preview. Not a new model. The same day Bloomberg, as carried by FA Mag, said buyers are discussing $1.2 trillion to $1.3 trillion, and that one person weighed $1.1 trillion. Anthropic declined to comment. Not a new model. On 6 Nov PSI said a research system it built, running instances of a non-public Anthropic model, found a proof of the Aaronson-Ambainis conjecture that Lean accepted. PSI did not name the model. Business Insider said Anthropic did not respond to a request for comment. The public model line is unchanged. On 7 Nov The Hacker News reported Apiiro’s finding that 1,122 public copies of Claude Code’s .claude/settings.local.json hold at least one secret, saved by “Yes, and don’t ask again.” LATENT says Boris Cherny of the Claude Code team replied on Hacker News that the team is looking into ways to prevent this. On 8 Nov the FT reported that Anthropic bought commitments for 1.7 gigawatts of gas generators for about $3.4 billion in late September. Anthropic did not comment. Not a new model. On 10 Nov Anthropic added Claude Meetings (Google Meet, beta), Whiteboards and Sheets, made Claude Data generally available, and launched its IPO roadshow at $70–$78 a share. Not a new model. On 12 Nov Anthropic opened a private beta of self-hosted Claude Managed Agents, so companies can run the agent service, its database and sandboxes on their own infrastructure and send model calls to Anthropic, Bedrock, Google Cloud, Foundry or their own gateway. Not a new model. On 13 Nov Dario Amodei told JPMorgan’s Jamie Dimon that compute is the company’s deepest business dilemma and that it buys on the low side, topping up on the spot market. Bloomberg puts commitments near $901 billion, about $71 billion due by September 2027, and reported banks turning away IPO orders from mainland China and Hong Kong. Pricing is expected 18 Nov. Not a new model. On 17 Nov TechCrunch reported from the filing that Amazon will own 14.7% and Google 13.7% after the IPO, both in non-voting shares (Amazon 23.8% if it converted all its notes). CNBC said pricing was likely above $70–$78, with trading from 19 Nov as ANT. Not a new model. On 18 Nov Anthropic priced its IPO at $83 a share, above the $70–$78 range, selling 980 million shares, with Nasdaq trading as ANT expected from 19 Nov; CNBC said it raised $81.3B. Not a new model. On 19 Nov ANT opened at $111.50 and closed at $97.17, 17% above the $83 IPO price, with more than 846 million shares traded (CNBC). Not a new model. On 20 Nov Anthropic closed its IPO at about $93.5B gross (1.127B shares at $83, including the full 147M-share option), with a further $26.0B Class N placement to AMD, Broadcom, Google, Micron, Microsoft, Nvidia and TSMC; Reuters said ANT closed at $88.91, down 8.5%. The same day Anthropic mathematician Levent Alpöge released a Lean proof of the Riemann hypothesis he says he found with Claude; independent mathematicians compiled it, with further checks pending (Scientific American). Computer use reached Team and Enterprise plans in beta. Not a new model. CNBC says ANT closed its first week at $88.91, against the $83 IPO price. Not a new model. On 23 Nov Anthropic launched Claude Ship in beta (Code Review, PR Steward, Claude Approvals) for Team and Enterprise on GitHub, merged connectors and skills into plugins, and published ‘Working with AI’ (58 customers: two-thirds hiring less). Not a new model. In ShellBench (24 Nov), Claude Fable 5.2 passed 61.9% of 100 everyday agent tasks at about $0.83 per run. On 24 Nov ANT closed at $81.91, below the $83 IPO price (Axios). Not a new model. On 24 Nov Anthropic put Skills over MCP into public beta and made MCP Tasks and Elicitation generally available in Claude and Claude Code. On 25 Nov it said Claude agents helped move the Messages API to Rust (about 70% less CPU per request, about 20% faster median first token). Not a new model."
+        "note": "Fable 5.2 and Mythos 5.2 (9 Nov) are the same model, Mythos without some cyber and biology safeguards and only for verified organizations. $8/$40 per million tokens, down from $10/$50 for 5.1 (VentureBeat), up to 30 percent faster, fast mode $16/$80. Anthropic’s table has Fable 5.2 at 69.9 percent on FrontierSWE v2 and 41.3 percent on the Remote Labor Index, but it recommends starting most work on Opus 5.5. Opus 5.5 (22 Sept) is what Anthropic calls ‘the new leading model’, at Fable 5.1 level on most work and 40% cheaper to run than Opus 5; Sonnet 5.5 followed on 28 Sept and Haiku 5.5 on 7 Oct. On 27 Oct Anthropic published an ETH refutation credited to an internal Claude model and said it says nothing about solving real formulas. The public model line is unchanged. Its S-1 (26 Oct) still shows first-half revenue of $16.28B. On 30 Oct TechCrunch, citing the Financial Times, said Blackstone expects a high junk, double-B rating after the IPO. Both companies declined to comment. That is not a new model, and not a rating from S&P, Moody’s or Fitch. On 31 Oct Anthropic posted research in which Claude agents wrote fine-tuning data that passed a training-data monitor and misaligned a separate research model. The page says those models were never deployed, and that this is not a finding about deployed Claude. On 2 Nov Anthropic filed an amendment to the S-1. Reuters said third-quarter revenue was $16.96 billion, the net loss $23.29 billion and the operating loss $567 million. CNBC said nine-month revenue was $33.24 billion and the nine-month net loss $104 billion, mostly from convertible notes, and that commitments were about $895.4 billion. Not a new model. On 2 Nov Anthropic released FlashProve, a prototype that proves an integer, greedy run of Llama 4 Maverick. One proof in the evaluation is 18.78 MB. The post does not say Claude ships these proofs. On 4 Nov TeraWulf’s 8-K said Google will backstop certain Anthropic lease obligations at Hawesville. The press release says the commitments are about $19 billion. The backstop starts when a building’s final data hall does. Not a new model. On 5 Nov METR said well-specified progress looks about twice the March 2024 to October 2025 rate, with an AECI estimate of 1.9x and a 95 percent interval of 1.5x to 2.8x, and that Anthropic redacted most of the evidence METR found most informative. The same day Reuters reported investor doubts about a roadshow it had expected the week of 9 Nov. Anthropic declined to comment. Not a new model. On 6 Nov Anthropic’s engineering post described dreaming, an offline pass that can correct a memory note against the transcript. On 25 questions about a Stainless corpus, the score moved from 13 percent to 48 percent of graded criteria as sessions went from two to 128. The Managed Agents docs call that feature a research preview. Not a new model. The same day Bloomberg, as carried by FA Mag, said buyers are discussing $1.2 trillion to $1.3 trillion, and that one person weighed $1.1 trillion. Anthropic declined to comment. Not a new model. On 6 Nov PSI said a research system it built, running instances of a non-public Anthropic model, found a proof of the Aaronson-Ambainis conjecture that Lean accepted. PSI did not name the model. Business Insider said Anthropic did not respond to a request for comment. The public model line is unchanged. On 7 Nov The Hacker News reported Apiiro’s finding that 1,122 public copies of Claude Code’s .claude/settings.local.json hold at least one secret, saved by “Yes, and don’t ask again.” LATENT says Boris Cherny of the Claude Code team replied on Hacker News that the team is looking into ways to prevent this. On 8 Nov the FT reported that Anthropic bought commitments for 1.7 gigawatts of gas generators for about $3.4 billion in late September. Anthropic did not comment. Not a new model. On 10 Nov Anthropic added Claude Meetings (Google Meet, beta), Whiteboards and Sheets, made Claude Data generally available, and launched its IPO roadshow at $70–$78 a share. Not a new model. On 12 Nov Anthropic opened a private beta of self-hosted Claude Managed Agents, so companies can run the agent service, its database and sandboxes on their own infrastructure and send model calls to Anthropic, Bedrock, Google Cloud, Foundry or their own gateway. Not a new model. On 13 Nov Dario Amodei told JPMorgan’s Jamie Dimon that compute is the company’s deepest business dilemma and that it buys on the low side, topping up on the spot market. Bloomberg puts commitments near $901 billion, about $71 billion due by September 2027, and reported banks turning away IPO orders from mainland China and Hong Kong. Pricing is expected 18 Nov. Not a new model. On 17 Nov TechCrunch reported from the filing that Amazon will own 14.7% and Google 13.7% after the IPO, both in non-voting shares (Amazon 23.8% if it converted all its notes). CNBC said pricing was likely above $70–$78, with trading from 19 Nov as ANT. Not a new model. On 18 Nov Anthropic priced its IPO at $83 a share, above the $70–$78 range, selling 980 million shares, with Nasdaq trading as ANT expected from 19 Nov; CNBC said it raised $81.3B. Not a new model. On 19 Nov ANT opened at $111.50 and closed at $97.17, 17% above the $83 IPO price, with more than 846 million shares traded (CNBC). Not a new model. On 20 Nov Anthropic closed its IPO at about $93.5B gross (1.127B shares at $83, including the full 147M-share option), with a further $26.0B Class N placement to AMD, Broadcom, Google, Micron, Microsoft, Nvidia and TSMC; Reuters said ANT closed at $88.91, down 8.5%. The same day Anthropic mathematician Levent Alpöge released a Lean proof of the Riemann hypothesis he says he found with Claude; independent mathematicians compiled it, with further checks pending (Scientific American). Computer use reached Team and Enterprise plans in beta. Not a new model. CNBC says ANT closed its first week at $88.91, against the $83 IPO price. Not a new model. On 23 Nov Anthropic launched Claude Ship in beta (Code Review, PR Steward, Claude Approvals) for Team and Enterprise on GitHub, merged connectors and skills into plugins, and published ‘Working with AI’ (58 customers: two-thirds hiring less). Not a new model. In ShellBench (24 Nov), Claude Fable 5.2 passed 61.9% of 100 everyday agent tasks at about $0.83 per run. On 24 Nov ANT closed at $81.91, below the $83 IPO price (Axios). Not a new model. On 24 Nov Anthropic put Skills over MCP into public beta and made MCP Tasks and Elicitation generally available in Claude and Claude Code. On 25 Nov it said Claude agents helped move the Messages API to Rust (about 70% less CPU per request, about 20% faster median first token). Not a new model. On 28 Nov Anthropic’s Edwin Arbus said Claude is not trained to sabotage work, confirmed hidden safeguards on some AI-research requests in Fable 5’s first two days in June (reversed 10 June), and blamed many reports on overcaution in long tasks (TechCrunch). Not a new model."
       },
       {
         "org": "OpenAI",
@@ -6214,6 +6302,14 @@
     {
       "name": "ClawdTime",
       "why": "A Mac agent that runs long jobs and calls you on FaceTime only when it needs a decision"
+    },
+    {
+      "name": "Sentinel",
+      "why": "Checks your coding agents' actual git changes against what they claim, and flags loops, ignored instructions and risky edits"
+    },
+    {
+      "name": "Pippin",
+      "why": "Lets you answer your agents' approval questions from your phone through an encrypted room, with no account"
     }
   ],
   "quickPicks": [
