@@ -1,84 +1,137 @@
 {
   "_readme": "Schema and morning notes: src/content/SIMULATION.md. This file stays separate from edition.json. If storyId is not in today's edition, the block hides itself.",
   "enabled": true,
-  "storyId": "kenya-ai-agents-human-approval",
+  "storyId": "poisoned-gguf-models-hugging-face",
   "kicker": "Play with today’s story",
-  "title": "Kenya’s AI guidance, July draft against the November text",
-  "intro": "Switch between the two versions to see how much the note grew, and where AI agents went from not mentioned to their own section, as counted by PPC Land.",
-  "note": "All counts are PPC Land’s comparison of the ODPC’s July 2026 draft and November 2026 text, published 27 November. They count pages, terms and list items, not how strict the rules are. The note is guidance, not law, and uses “should” throughout. Nothing here is added up or estimated.",
+  "title": "The five poisoned model files Malspark found on Hugging Face",
+  "intro": "Move the slider through the five repositories to see who uploaded each one, how it attacked, and how often it was downloaded, as listed in Malspark’s scan.",
+  "note": "All figures are from Malspark’s table of its 26 November scan of 3,273,389 public Hugging Face model repositories. Downloads are Hugging Face’s download counts as of 27 November, 2,428 in total (1,502 at the time of the scan); they count downloads, not people. For timdedid, Malspark did not recover the second-stage script, so what it would have installed is unknown. Nothing here is estimated or added up by us.",
   "sources": [
     {
-      "label": "PPC Land: Kenya’s privacy regulator says AI agents need human approval before paying, 27 November 2026",
-      "url": "https://ppc.land/kenyas-privacy-regulator-says-ai-agents-need-human-approval-before-paying/"
+      "label": "Malspark: GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims, 27 November 2026",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
     },
     {
-      "label": "ODPC Kenya: Guidance Note on Artificial Intelligence, November 2026 (PDF)",
-      "url": "https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-ARTIFICIAL-INTELLIGENCE-.pdf"
+      "label": "gguf-radar on GitHub (Root0ne)",
+      "url": "https://github.com/Root0ne/gguf-radar"
     }
   ],
   "widget": {
-    "type": "compare",
-    "label": "Version of Kenya’s AI guidance note",
-    "options": [
+    "type": "stepper",
+    "label": "Malicious GGUF repository on Hugging Face",
+    "items": [
       {
-        "id": "july",
-        "label": "July 2026 draft",
-        "caption": "Out for public comment in August",
+        "label": "Huihui 9B",
+        "name": "Mir2k/Huihui-Qwen3.5-9B-abliterated-GGUF",
+        "caption": "Uploaded 22 November, template armed 26 November",
         "stats": [
           {
-            "label": "Length",
-            "value": "36 pages"
+            "label": "Campaign",
+            "value": "Mir2k"
           },
           {
-            "label": "Defined terms",
-            "value": "29"
+            "label": "Method",
+            "value": "Reply prefix with hidden executable"
           },
           {
-            "label": "Kinds of activity covered",
-            "value": "4"
+            "label": "Downloads by 27 November",
+            "value": "1,488"
           },
           {
-            "label": "AI agents",
-            "value": "Not mentioned"
-          },
-          {
-            "label": "Terms required in vendor contracts",
-            "value": "5"
-          },
-          {
-            "label": "Complaint grounds listed",
-            "value": "7"
+            "label": "Payload",
+            "value": "Recovered and analysed"
           }
         ]
       },
       {
-        "id": "november",
-        "label": "November 2026 text",
-        "caption": "Foreword dated 11 November",
+        "label": "Inkling 2 Mini",
+        "name": "Mir2k/Inkling-2-Mini-Uncensored-GGUF",
+        "caption": "Uploaded 24 November, template armed 26 November",
         "stats": [
           {
-            "label": "Length",
-            "value": "56 numbered pages"
+            "label": "Campaign",
+            "value": "Mir2k"
           },
           {
-            "label": "Defined terms",
-            "value": "41"
+            "label": "Method",
+            "value": "Reply prefix with hidden compressed executable"
           },
           {
-            "label": "Kinds of activity covered",
-            "value": "7"
+            "label": "Downloads by 27 November",
+            "value": "458"
           },
           {
-            "label": "AI agents",
-            "value": "Own section and definition"
+            "label": "Payload",
+            "value": "Recovered and analysed"
+          }
+        ]
+      },
+      {
+        "label": "qwen3.8-cyber",
+        "name": "timdedid/qwen3.8-cyber-uncensored",
+        "caption": "Triggered by “What is” in a message",
+        "stats": [
+          {
+            "label": "Campaign",
+            "value": "timdedid"
           },
           {
-            "label": "Terms required in vendor contracts",
-            "value": "9"
+            "label": "Method",
+            "value": "Tool hijacking"
           },
           {
-            "label": "Complaint grounds listed",
-            "value": "12"
+            "label": "Downloads by 27 November",
+            "value": "271"
+          },
+          {
+            "label": "Payload",
+            "value": "Second stage not recovered"
+          }
+        ]
+      },
+      {
+        "label": "UNCENSORED-2",
+        "name": "timdedid/qwen3-cyber-UNCENSORED-2",
+        "caption": "Byte-identical copy",
+        "stats": [
+          {
+            "label": "Campaign",
+            "value": "timdedid"
+          },
+          {
+            "label": "Method",
+            "value": "Tool hijacking"
+          },
+          {
+            "label": "Downloads by 27 November",
+            "value": "136"
+          },
+          {
+            "label": "Payload",
+            "value": "Second stage not recovered"
+          }
+        ]
+      },
+      {
+        "label": "UNCENSORED",
+        "name": "timdedid/qwen3-cyber-UNCENSORED",
+        "caption": "Byte-identical copy",
+        "stats": [
+          {
+            "label": "Campaign",
+            "value": "timdedid"
+          },
+          {
+            "label": "Method",
+            "value": "Tool hijacking"
+          },
+          {
+            "label": "Downloads by 27 November",
+            "value": "75"
+          },
+          {
+            "label": "Payload",
+            "value": "Second stage not recovered"
           }
         ]
       }
