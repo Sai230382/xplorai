@@ -5714,61 +5714,265 @@
       "s": 3,
       "p": "Free and open source (MIT); needs a model key for extraction",
       "st": "active"
+    },
+    {
+      "n": "Fleetlayer",
+      "w": "https://fleetlayer.ai/",
+      "c": "Agent Infrastructure",
+      "tl": "Connect the AI agents on all your machines and accounts under one set of rules",
+      "d": "Fleetlayer links the Claude Code and Codex sessions on your laptop, home server and VPS, under every account you use. Agents can message each other across machines, use your signed-in Chrome on your Mac, reach files elsewhere with permission, and publish pages and small apps behind one sign-in, with access rules, approvals and audit logs.",
+      "f": [
+        "Messages between agents on different machines",
+        "Shared, signed-in browser for agents on any machine",
+        "Self-hosted pages and apps behind one sign-in",
+        "Access rules, approvals, audit logs and secrets management"
+      ],
+      "u": [
+        "Letting an agent on a home server use your browser on your Mac",
+        "Keeping several Claude accounts signed in across machines",
+        "Routing webhooks to the right agent"
+      ],
+      "e": "It's like a switchboard for a team of assistants spread across different offices, so they can pass notes and share tools under the same house rules.",
+      "s": 3,
+      "p": "Source-available, early; pricing not stated",
+      "st": "active"
+    },
+    {
+      "n": "Pippin",
+      "w": "https://pippin.chat",
+      "c": "Agent Infrastructure",
+      "tl": "Answer your coding agents’ questions from your phone",
+      "d": "Pippin gives you an encrypted chat room with your agents. You paste a room message into Claude Code, Codex or another agent that can run a script or use MCP, scan a QR code with your phone, and the agent can send updates and ask for approvals you answer with a tap. No account or app is needed.",
+      "f": [
+        "End-to-end encrypted rooms",
+        "Approve or decline agent requests from your phone",
+        "Works with Claude Code, Codex, opencode and MCP",
+        "No account or app; rooms kept 30 days after the last message"
+      ],
+      "u": [
+        "Approving a production step while away from your desk",
+        "Getting a message when a long agent job finishes",
+        "Letting a teammate ask your agent for something, with your approval"
+      ],
+      "e": "It's like giving your assistant your mobile number for quick yes-or-no questions, instead of making them wait until you're back at your desk.",
+      "s": 3,
+      "p": "Free",
+      "st": "active"
+    },
+    {
+      "n": "ramgod",
+      "w": "https://github.com/Ri4dH/ramgod",
+      "c": "Gen AI",
+      "tl": "Run AI models bigger than your Mac’s memory, faster than plain llama.cpp",
+      "d": "ramgod runs mixture-of-experts models that do not fit in your Mac’s memory by streaming the needed parts from the SSD, while llama.cpp still does the maths, so the output is the same. Its maker reports gpt-oss-20b at 3.66 tokens a second on an 8 GB M1, 5.1 times llama.cpp’s best setting there.",
+      "f": [
+        "Streams model experts from the SSD as needed",
+        "Same output as llama.cpp",
+        "Tested with gpt-oss-20b and Qwen3-30B-A3B",
+        "Apple silicon Macs"
+      ],
+      "u": [
+        "Trying a 20B or 30B open model on an 8 GB MacBook",
+        "Running models offline without buying more memory",
+        "Comparing local model answers without a cloud account"
+      ],
+      "e": "It's like reading a huge reference book one chapter at a time from the shelf, instead of needing a desk big enough to open it all at once.",
+      "s": 3,
+      "p": "Free for non-commercial use (PolyForm Noncommercial)",
+      "st": "active"
+    },
+    {
+      "n": "Sentinel",
+      "w": "https://github.com/run-llama/sentinel",
+      "c": "Agent Infrastructure",
+      "tl": "A live supervisor that checks your coding agents’ real changes against what they claim",
+      "d": "Sentinel watches AI coding agents running in macOS Terminal windows, compares each agent’s git diff with what it says it is doing, and grades the session, flagging loops, mistakes, ignored instructions and risky or destructive changes. It can draft a message to steer the agent, and tracks the cost of its own checks.",
+      "f": [
+        "Watches Claude Code, Codex, Gemini, aider, opencode and Cursor",
+        "Compares git diffs with the agent’s claims",
+        "Flags loops, mistakes, ignored instructions and sabotage-like actions",
+        "Gemini 4 Hydrogen by default; OpenRouter or local Ollama models too"
+      ],
+      "u": [
+        "Supervising several agents at once from one dashboard",
+        "Catching an agent that weakened tests to make them pass",
+        "Getting a ready-to-paste nudge when an agent drifts"
+      ],
+      "e": "It's like a foreman who walks the site and checks the actual work, not just the worker's report of what got done.",
+      "s": 3,
+      "p": "Free and open source (Apache 2.0); you pay for the grading model unless you use Ollama",
+      "st": "active"
+    },
+    {
+      "n": "WebBrain",
+      "w": "https://github.com/webbrain-one/webbrain",
+      "c": "Agent Infrastructure",
+      "tl": "An open-source browser agent that can run on your own local model",
+      "d": "WebBrain is a browser extension for Chrome, Firefox and Edge that puts an AI agent in a side panel. Ask it about the page, or let it click, type, fill in forms and navigate for you. Ask, Act and Dev modes limit what it may do, and it runs on a local llama.cpp or Ollama server, a cloud API, or its own default model.",
+      "f": [
+        "Side-panel agent for Chrome, Firefox and Edge",
+        "Read-only Ask mode, plus Act and Dev modes",
+        "Works with local llama.cpp, Ollama, LM Studio and cloud APIs",
+        "Saved workflows from successful runs"
+      ],
+      "u": [
+        "Summarising a long page without copying it into a chatbot",
+        "Filling in a repetitive web form",
+        "Running a browser agent fully on a local model"
+      ],
+      "e": "It's like having an assistant sit beside you at the browser who only reads until you say \"go ahead and click\".",
+      "s": 3,
+      "p": "Free and open source (GPL-3.0-or-later)",
+      "st": "active"
+    },
+    {
+      "n": "Wideband",
+      "w": "https://wideband.dev/",
+      "c": "Vibe Coding",
+      "tl": "A flat $25 a month for unlimited DeepSeek V4.1 Flash in your coding agent",
+      "d": "Wideband is a flat-rate plan for coding agents: unlimited DeepSeek V4.1 Flash for Claude Code, OpenCode, Cline and other compatible tools, with no five-hour windows or weekly lockouts, at a target of 100 tokens a second. It is pitched as a place to send routine agent work so a frontier plan lasts longer.",
+      "f": [
+        "Unlimited DeepSeek V4.1 Flash for a flat fee",
+        "No usage windows or weekly lockouts",
+        "Works with Claude Code, OpenCode, Cline and OpenAI- or Anthropic-compatible clients",
+        "One-day trial for $1"
+      ],
+      "u": [
+        "Overnight and background agent runs",
+        "Bulk refactors and test writing",
+        "Review bots and sub-agents that run often"
+      ],
+      "e": "It's like an all-you-can-eat plan for the everyday dishes, so you save your expensive restaurant budget for special meals.",
+      "s": 3,
+      "p": "$25/month or $250/year; $1 one-day trial",
+      "st": "active"
+    },
+    {
+      "n": "bunshin",
+      "w": "https://github.com/JustVugg/bunshin",
+      "c": "Agent Infrastructure",
+      "tl": "Throwaway Linux desktops for AI agents, made in a tenth of a second on your own computer",
+      "d": "bunshin runs many sandboxed Linux desktops, each with a browser, on one ordinary computer and gives any agent MCP tools to use them. New desktops are copies of a running template, so they appear in about 0.1 seconds, and a live console lets you watch every desktop and take control. Early version 0.1.",
+      "f": [
+        "New desktop in about 0.1 seconds by copying a running one",
+        "15 MCP tools: click, type, screenshot, scroll, run commands",
+        "Live console to watch and take over",
+        "Choose which sites desktops may reach"
+      ],
+      "u": [
+        "Giving each agent its own browser desktop to work in",
+        "Testing web flows with many agents at once",
+        "Keeping agents away from your real desktop and local network"
+      ],
+      "e": "It's like handing each temp worker a fresh, identical desk in seconds, and being able to look over every shoulder at once.",
+      "s": 3,
+      "p": "Free and open source (Apache 2.0)",
+      "st": "active"
+    },
+    {
+      "n": "Sophon-Realtime",
+      "w": "https://github.com/adventists-ai/sophon-realtime",
+      "c": "Audio & Voice",
+      "tl": "An open voice model that listens while you talk and hears your tone",
+      "d": "Sophon-Realtime is an open full-duplex voice model family: it listens while you speak and answers out loud, picking up tone such as sarcasm or laughter. The makers say the 4B version runs on one 24 GB GPU or a 16 GB Mac, supports voice cloning from a short sample and works with OpenAI Realtime-compatible apps.",
+      "f": [
+        "Listens and speaks at the same time",
+        "Hears tone, emphasis and laughter",
+        "Zero-shot voice cloning",
+        "OpenAI Realtime-compatible; fine-tunable"
+      ],
+      "u": [
+        "Building a voice assistant that runs on your own hardware",
+        "Phone agents that handle interruptions",
+        "Testing voice features offline on a Mac"
+      ],
+      "e": "It's like a phone call with someone who can hear when you're joking, instead of a walkie-talkie where you take turns.",
+      "s": 3,
+      "p": "Free and open source (Apache 2.0); free hosted trial",
+      "st": "active"
+    },
+    {
+      "n": "gguf-radar",
+      "w": "https://github.com/Root0ne/gguf-radar",
+      "c": "Agent Infrastructure",
+      "tl": "Check AI model files for hidden malware before you load them",
+      "d": "gguf-radar checks GGUF model files, and the templates of Safetensors and PyTorch models, for poisoned chat templates and hidden payloads without running them. It flags hidden instructions and bytes after the model weights, can scan Hugging Face links without downloading whole files, and can rebuild a clean GGUF file with the weights unchanged.",
+      "f": [
+        "Reads chat templates without running them",
+        "Finds bytes hidden after the weights or in padding",
+        "Scans Hugging Face links by reading only file headers and ends",
+        "Rebuilds clean GGUF files with identical weights"
+      ],
+      "u": [
+        "Checking a downloaded model before loading it",
+        "Screening models before they enter a company model library",
+        "Scanning a list of Hugging Face models in one go"
+      ],
+      "e": "It's like an X-ray at the airport for model files: it looks inside the bag without opening anything dangerous.",
+      "s": 3,
+      "p": "Free and open source (MIT)",
+      "st": "active"
     }
   ],
   "pulse": {
-    "week": "28 November 2026",
+    "week": "30 November 2026",
     "launches": [
       {
-        "name": "ClawdTime (clawdtime.com)",
+        "name": "WebBrain (github.com/webbrain-one/webbrain)",
+        "date": "29 November 2026",
+        "desc": "An open-source AI agent that sits in a side panel in Chrome, Firefox or Edge, posted as a Show HN on 29 November. You can ask it about the page you are on, or hand it a task and let it click, type, fill in forms and move between pages. Three modes set what it may do: Ask is read-only, Act can click, type, upload and download, and Dev adds page source, console and network tools. It runs on a model you choose: a local llama.cpp or Ollama server, a cloud API, or its own default model that needs no key. GPL-3.0-or-later licence.",
+        "why": "For people who want a browser agent that can run on their own local model, with a read-only mode as the default."
+      },
+      {
+        "name": "Wideband (wideband.dev)",
+        "date": "29 November 2026",
+        "desc": "A flat-rate plan for coding agents, posted as a Show HN on 29 November: $25 a month, or $250 a year, for unlimited use of DeepSeek V4.1 Flash with no five-hour windows or weekly lockouts. It works with Claude Code, OpenCode, Cline and other OpenAI- or Anthropic-compatible tools, at a target speed of 100 tokens a second, and a one-day trial costs $1. The site says it does not train on your code or store prompts. The maker says it runs on Azure for now and that it is not meant to replace frontier subscriptions.",
+        "why": "For developers whose agents run all day and who want routine work off their frontier model’s usage limits."
+      },
+      {
+        "name": "bunshin (github.com/JustVugg/bunshin)",
+        "date": "29 November 2026",
+        "desc": "Runs many sandboxed Linux desktops for AI agents on one ordinary computer, posted as a Show HN on 29 November. Each desktop is a small virtual machine with a browser, made in about a tenth of a second by copying a running template rather than booting. Agents get 15 MCP tools to click, type, take screenshots and run commands, and a console shows every desktop live so you can take over with your own mouse. You choose which sites desktops may reach. Version 0.1, tested on one machine so far; Linux x86-64 with KVM; Apache 2.0 licence.",
+        "why": "For developers who want to give agents their own throwaway desktops without paying for cloud computers."
+      },
+      {
+        "name": "Sophon-Realtime-4B (github.com/adventists-ai/sophon-realtime)",
+        "date": "29 November 2026",
+        "desc": "An open voice model that listens while you talk and answers out loud, posted as a Show HN on 29 November. Its makers say the 4B version runs on one 24 GB graphics card or a 16 GB Mac, hears tone such as sarcasm or laughter, and can copy a voice from a short sample. It is compatible with OpenAI’s Realtime API and can be fine-tuned. The makers report it leads open full-duplex models on VoiceBench and Big Bench Audio; these are their own benchmarks. Apache 2.0 licence.",
+        "why": "For teams building voice assistants or phone agents who want to run the voice model on their own hardware."
+      },
+      {
+        "name": "Fleetlayer (fleetlayer.ai)",
+        "date": "28 November 2026",
+        "desc": "A control layer for people running many Claude Code and Codex sessions across several machines and accounts, posted as a Show HN on 28 November by its maker. A node program on each laptop, server or VM links them, so agents can message each other, use the Chrome browser on your Mac signed in as you (through Playwright MCP), reach files on other machines with permission, and host pages and small apps behind one sign-in, its own take on claude.ai artifacts. It also lists access rules, approvals, audit logs, remote terminals, secrets management and per-account usage. The site calls it source-available, early and built in public.",
+        "why": "For developers who have outgrown one Claude account on one laptop and want their agents on different machines to work together under one set of rules."
+      },
+      {
+        "name": "Pippin (pippin.chat)",
+        "date": "28 November 2026",
+        "desc": "A free way to message your coding agents from your phone, posted as a Show HN on 28 November. You start a room in the browser, paste its message into your agent (Claude Code, Codex, opencode or anything that can run a script or use MCP), and scan a QR code with your phone; the agent can then send updates and ask questions such as “Run the migration on production?” that you approve with a tap. No account or app is needed. The site says messages are end-to-end encrypted with AES-256-GCM, each member signs what they send, and rooms are kept for 30 days after the last message.",
+        "why": "For anyone who leaves agents running and wants to answer their approval questions from a phone without opening a laptop."
+      },
+      {
+        "name": "ramgod (github.com/Ri4dH/ramgod)",
+        "date": "28 November 2026",
+        "desc": "A tool that runs mixture-of-experts AI models bigger than your Mac’s memory, posted as a Show HN on 28 November. It streams the model’s experts from the SSD as needed, while llama.cpp still does the maths, so the output is the same. Its maker reports gpt-oss-20b (11.6 GB) at 3.66 tokens a second on an 8 GB M1, 5.1 times llama.cpp’s best setting, and Qwen3-30B-A3B (18.6 GB) at 3.54 tokens a second, 3.2 times; with default settings llama.cpp could not run either. These are the maker’s own benchmarks. Apple silicon only; PolyForm Noncommercial licence.",
+        "why": "For people with a small Mac who want to try larger open models locally instead of a heavily shrunk version."
+      },
+      {
+        "name": "gguf-radar (github.com/Root0ne/gguf-radar)",
         "date": "27 November 2026",
-        "desc": "A computer-use agent for Mac, posted as a Show HN on 27 November by its maker, that works on long tasks and FaceTimes you when it needs your input. You give it a task and it runs it across your apps and browser, delegating to tools such as Codex and Claude Code, and when it needs your judgment or has something to review it prepares a walkthrough and calls you. You can also call it and have it run tasks while sharing its screen. It has its own planning and monitoring engine, uses your own model key, and needs macOS 14 or later on Apple silicon. Its site says shared-number calls are not yet qualified for live use.",
-        "why": "For anyone who leaves Codex, Claude Code or other agents running long jobs and wants a call, not a stalled chat, when the agent needs a decision."
-      },
-      {
-        "name": "CoDesignFlo (codesignflo.com, github.com/orkestralai/codesignflo)",
-        "date": "27 November 2026",
-        "desc": "A Figma plugin and server that keeps designers and coding agents in step, posted as a Show HN on 27 November. It draws the app’s pages and components from the developers’ code into a page called Live in the designer’s Figma file. A designer claims a page, changes it and sends it as “Ready for dev”; the developer’s coding agent (Claude Code, Cursor, Codex and others) receives the exact changes over MCP and builds them, and the proposal closes when the code matches. The README calls it pull requests for design. Developers are always free and designers get five free designs, then pay per seat; the plugin, CLI and engine are MIT, and the service is under the Functional Source License.",
-        "why": "For teams where developers ship with AI agents faster than designers can review, and want design changes to arrive as exact instructions rather than screenshots."
-      },
-      {
-        "name": "Glossbeam (glossbeam.com, github.com/YasserShkeir/glossbeam-open)",
-        "date": "27 November 2026",
-        "desc": "A Mac menu-bar app that explains whatever you are reading: select text in any app and the explanation opens beside it, with no copying or second tab, and follow-up questions get their own answers. Its open edition was posted as a Show HN on 27 November under Apache 2.0, and you bring your own Anthropic key, OpenAI key or ChatGPT plan. The README says your text goes straight to the provider you chose, with no Glossbeam server and no account, and that past answers stay on your Mac, filed by topic. It needs macOS 14 or later and Xcode to build; an official build is offered at glossbeam.com.",
-        "why": "For people who read dense documents, contracts or code and want a quick explanation without leaving the page or sending text through a middleman."
-      },
-      {
-        "name": "Dev-Mem (github.com/HarsH-1877/Dev-Mem)",
-        "date": "26 November 2026",
-        "desc": "A free, local memory for AI coding agents, posted as a Show HN on 26 November. It records decisions, failed approaches, constraints and discoveries from your Claude Code, Codex, Cursor or OpenCode sessions in a SQLite store inside the project, and puts the relevant ones in front of the next session so it does not repeat work. Everything stays on your machine; extraction uses a model key you already have, or a local Ollama model. Install with npm install -g dev-memo, then run dev-memo install in the project. It needs Node.js 22 or later; MIT licence.",
-        "why": "For developers who restart agent sessions often and are tired of explaining the same dead ends again."
-      },
-      {
-        "name": "lip-dictation (github.com/batanus/lip-dictation)",
-        "date": "26 November 2026",
-        "desc": "A free Claude Code plugin for Mac that lets you dictate without making a sound, posted as a Show HN on 26 November. Press a button above the prompt, mouth a phrase at your webcam, press again, and a lip-reading model (Auto-AVSR’s 250-million-parameter visual-only model) running on your Mac types the words into the prompt. No audio is recorded and no video leaves the machine. The maker calls it a prototype with modest accuracy: the model gets about 80% of words right on its published benchmark of people speaking aloud, and silent mouthing at a laptop webcam does worse, so Claude is told which words were lip-read and asks before acting on anything destructive. You can train it on your own lips, and it keeps the personal model only if it makes fewer mistakes. MIT licence.",
-        "why": "For developers in open-plan offices, on calls or at home late at night who want to send short commands to Claude Code without speaking or typing. Check the text before sending."
-      },
-      {
-        "name": "Nullify 68M (huggingface.co/rbsriram/nullify-68m)",
-        "date": "26 November 2026",
-        "desc": "A small open model that finds personal and sensitive information in text, such as names, organisations, phone numbers and emails, and returns the exact position of each one so it can be masked, posted as a Show HN on 26 November. It has 68 million parameters, runs locally in about 8.5 milliseconds per message on a laptop CPU according to its maker, and works with PyTorch or ONNX. The model card compares it with larger PII models on three public tests: it leads one (86.6 F1 on Privacy-Bench), trails PII-Tracer on another, and flags more clean conversations than PII-Tracer or OpenAI’s Privacy Filter. A default profile leaves dates and places visible; another masks everything. Apache 2.0.",
-        "why": "For teams that want to strip customer names and contact details from text before sending it to an AI service or into logs, on their own machines. The benchmark figures are the maker’s own runs."
-      },
-      {
-        "name": "Selenia 0.3.1 (github.com/penielny/selenia)",
-        "date": "26 November 2026",
-        "desc": "A Python library that finds elements in Selenium browser tests from a plain-English description, such as “the login button”, using a 24 MB model that runs locally, with no large language model and no API key. Version 0.3.1 was released on PyPI and posted as a Show HN on 26 November. A small ranking model scores the real elements on the page against your description and returns the best match, so it never writes a selector it could invent, and it refuses when nothing fits or two elements fit equally well. The maker reports 89% top-1 and 96% top-3 accuracy on websites the model never saw, and about 20–35 milliseconds per lookup on an Apple M1 laptop. It returns normal Selenium elements. MIT licence.",
-        "why": "For QA teams whose tests break every time the front end renames a class, who want sturdier locators without paying for an AI agent on every step. The accuracy figures are the maker’s own."
-      },
-      {
-        "name": "Draftmux 0.7 (draftmux.raine.dev, github.com/raine/draftmux)",
-        "date": "26 November 2026",
-        "desc": "A desktop editor for polishing the text your coding agent writes, such as a pull request description, an issue or a Slack update, next to a live preview of how it will look on GitHub, in Slack, as rich text or as plain text. Posted as a Show HN on 26 November, a day after version 0.7.0. From a Claude Code or Pi session you hand off with a command such as “/draftmux Slack update for the team”; it forks the conversation so the draft starts from what you already discussed. You can select text to shorten or tighten it, ask the draft’s agent for changes, then copy it formatted for the target or tell your agent to file it. macOS, Linux and Windows; MIT licence.",
-        "why": "For developers who let agents write status updates and PR descriptions but want to edit them properly before colleagues see them."
+        "desc": "A free tool from Malspark that checks AI model files for hidden malware and poisoned chat templates without running them, released on 27 November with its report on five malicious GGUF models on Hugging Face. It reads a file’s chat template and flags hidden instructions, downloads or commands, reports any bytes after the model weights, and can rebuild a clean GGUF file with the weights unchanged. It can also check Hugging Face links by reading only the start and end of each file. Python, MIT licence.",
+        "why": "For anyone who downloads community models to run locally, and for IT teams that want to check models before staff use them."
       }
     ],
     "funding": [
+      {
+        "company": "Linq",
+        "amount": "$90M Series B",
+        "valuation": "$1B",
+        "context": "NEWSx, 27 November: led by Andreessen Horowitz, with TQ Ventures, Mucker Capital and Abstract returning and Anthos and Left Lane Capital joining; Ben Horowitz joins the board. The San Francisco company builds messaging infrastructure so businesses’ AI agents can talk to customers over Apple Messages for Business, RCS, WhatsApp and other channels, and says it has processed more than 1 billion messages. DoorDash works with it on ordering inside Apple Messages. Total funding is more than $120M."
+      },
       {
         "company": "nextesy",
         "amount": "$10.4M seed",
@@ -5822,43 +6026,37 @@
         "amount": "$70M Series A",
         "valuation": "$450M (company-reported)",
         "context": "Tech Startups, 23 November: led by Northzone, with Lakestar, Lux Capital, Speedinvest, the UK Sovereign AI Fund and the National Security Strategic Investment Fund. The London and Berlin company builds a simulated environment to train and test autonomous defence systems such as drones and robots against changing threats. Total raised: $100 million."
-      },
-      {
-        "company": "Simplexity Robotics",
-        "amount": "$100M pre-Series A",
-        "valuation": "$1.6B (Bloomberg, basis not specified)",
-        "context": "Bloomberg, reported by Tech Startups on 23 November: led by Ant Group, with Alibaba, Tencent, HongShan and Lanchi Ventures. The Hangzhou company, founded in 2025 by former Li Auto executives, builds robot foundation models and industrial robots for moving materials and tending equipment, and says it delivered its first 100 i7 Pro units this year."
       }
     ],
     "quotes": [
       {
-        "who": "SAP, in a statement to CNBC, on reports of job cuts",
-        "text": "The business environment in which we operate is changing rapidly through AI, and we are continuously reviewing how our organization and workforce need to evolve to remain successful",
-        "source": "CNBC, 27 November 2026"
+        "who": "The College Board, on the breach of its sign-up and financial-aid systems",
+        "text": "Our preliminary assessment is that this activity involved sophisticated AI tools that have recently been leveraged to gain access to the systems of other major institutions worldwide.",
+        "source": "College Board security incident update, 27 November 2026"
       },
       {
-        "who": "OpenAI, in its court filing against Apple, as reported by Reuters",
-        "text": "Given the timing, it now appears that stealing those documents may have been his reason for joining OpenAI in the first place",
-        "source": "Reuters, 27 November 2026"
+        "who": "Malspark’s recommendation to people running local models",
+        "text": "People who run community models locally should treat any command a model suggests as untrusted.",
+        "source": "Malspark, 27 November 2026"
       },
       {
-        "who": "Swiss National Cyber Security Centre, on AI agents used in attacks",
-        "text": "AI agents often require only a fraction of the time a human would need to locate such vulnerable systems and exploit existing vulnerabilities.",
-        "source": "NCSC/BACS, November 2026"
+        "who": "Elon Musk, on renting SpaceX compute",
+        "text": "The rental price for large, coherent blocks of compute configured for high-bandwidth training is increasing, sometimes very significantly, but the price for small amounts of compute (below ~5k GPUs) is decreasing.",
+        "source": "X, 28 November 2026"
       }
     ],
     "trends": [
       {
-        "title": "AI gets named in job plans",
-        "desc": "SAP is reported to weigh at least 10,000 cuts, and Challenger counts AI in about 20% of US job-cut announcements through October."
+        "title": "AI tools probe the forms nobody watches",
+        "desc": "The College Board says an AI attack tool found a weak sign-up page; test your own sign-up and reset pages first."
       },
       {
-        "title": "Agents that check in with you",
-        "desc": "ClawdTime calls you when it is stuck, Dev-Mem carries lessons between sessions, and CoDesignFlo sends design changes to coding agents."
+        "title": "Model files are software now",
+        "desc": "Five Hugging Face models hid malware; gguf-radar checks files before you load them, and a reviewed template stops hidden instructions."
       },
       {
-        "title": "Speed and sovereignty",
-        "desc": "Canada pays up to 80% of compute from Canadian-owned clouds, while Tencent’s DFly2 claims up to 81% more throughput on long jobs."
+        "title": "Agents arrive with the desktop",
+        "desc": "AWS puts a role-based agent in every WorkSpace, and bunshin gives agents throwaway Linux desktops on your own machine."
       }
     ]
   },
@@ -5868,7 +6066,7 @@
         "org": "Anthropic",
         "name": "Claude",
         "model": "Fable 5.2 / Mythos 5.2 (Mythos gated) · Opus 5.5 · Sonnet 5.5 · Haiku 5.5",
-        "note": "Fable 5.2 and Mythos 5.2 (9 Nov) are the same model, Mythos without some cyber and biology safeguards and only for verified organizations. $8/$40 per million tokens, down from $10/$50 for 5.1 (VentureBeat), up to 30 percent faster, fast mode $16/$80. Anthropic’s table has Fable 5.2 at 69.9 percent on FrontierSWE v2 and 41.3 percent on the Remote Labor Index, but it recommends starting most work on Opus 5.5. Opus 5.5 (22 Sept) is what Anthropic calls ‘the new leading model’, at Fable 5.1 level on most work and 40% cheaper to run than Opus 5; Sonnet 5.5 followed on 28 Sept and Haiku 5.5 on 7 Oct. On 27 Oct Anthropic published an ETH refutation credited to an internal Claude model and said it says nothing about solving real formulas. The public model line is unchanged. Its S-1 (26 Oct) still shows first-half revenue of $16.28B. On 30 Oct TechCrunch, citing the Financial Times, said Blackstone expects a high junk, double-B rating after the IPO. Both companies declined to comment. That is not a new model, and not a rating from S&P, Moody’s or Fitch. On 31 Oct Anthropic posted research in which Claude agents wrote fine-tuning data that passed a training-data monitor and misaligned a separate research model. The page says those models were never deployed, and that this is not a finding about deployed Claude. On 2 Nov Anthropic filed an amendment to the S-1. Reuters said third-quarter revenue was $16.96 billion, the net loss $23.29 billion and the operating loss $567 million. CNBC said nine-month revenue was $33.24 billion and the nine-month net loss $104 billion, mostly from convertible notes, and that commitments were about $895.4 billion. Not a new model. On 2 Nov Anthropic released FlashProve, a prototype that proves an integer, greedy run of Llama 4 Maverick. One proof in the evaluation is 18.78 MB. The post does not say Claude ships these proofs. On 4 Nov TeraWulf’s 8-K said Google will backstop certain Anthropic lease obligations at Hawesville. The press release says the commitments are about $19 billion. The backstop starts when a building’s final data hall does. Not a new model. On 5 Nov METR said well-specified progress looks about twice the March 2024 to October 2025 rate, with an AECI estimate of 1.9x and a 95 percent interval of 1.5x to 2.8x, and that Anthropic redacted most of the evidence METR found most informative. The same day Reuters reported investor doubts about a roadshow it had expected the week of 9 Nov. Anthropic declined to comment. Not a new model. On 6 Nov Anthropic’s engineering post described dreaming, an offline pass that can correct a memory note against the transcript. On 25 questions about a Stainless corpus, the score moved from 13 percent to 48 percent of graded criteria as sessions went from two to 128. The Managed Agents docs call that feature a research preview. Not a new model. The same day Bloomberg, as carried by FA Mag, said buyers are discussing $1.2 trillion to $1.3 trillion, and that one person weighed $1.1 trillion. Anthropic declined to comment. Not a new model. On 6 Nov PSI said a research system it built, running instances of a non-public Anthropic model, found a proof of the Aaronson-Ambainis conjecture that Lean accepted. PSI did not name the model. Business Insider said Anthropic did not respond to a request for comment. The public model line is unchanged. On 7 Nov The Hacker News reported Apiiro’s finding that 1,122 public copies of Claude Code’s .claude/settings.local.json hold at least one secret, saved by “Yes, and don’t ask again.” LATENT says Boris Cherny of the Claude Code team replied on Hacker News that the team is looking into ways to prevent this. On 8 Nov the FT reported that Anthropic bought commitments for 1.7 gigawatts of gas generators for about $3.4 billion in late September. Anthropic did not comment. Not a new model. On 10 Nov Anthropic added Claude Meetings (Google Meet, beta), Whiteboards and Sheets, made Claude Data generally available, and launched its IPO roadshow at $70–$78 a share. Not a new model. On 12 Nov Anthropic opened a private beta of self-hosted Claude Managed Agents, so companies can run the agent service, its database and sandboxes on their own infrastructure and send model calls to Anthropic, Bedrock, Google Cloud, Foundry or their own gateway. Not a new model. On 13 Nov Dario Amodei told JPMorgan’s Jamie Dimon that compute is the company’s deepest business dilemma and that it buys on the low side, topping up on the spot market. Bloomberg puts commitments near $901 billion, about $71 billion due by September 2027, and reported banks turning away IPO orders from mainland China and Hong Kong. Pricing is expected 18 Nov. Not a new model. On 17 Nov TechCrunch reported from the filing that Amazon will own 14.7% and Google 13.7% after the IPO, both in non-voting shares (Amazon 23.8% if it converted all its notes). CNBC said pricing was likely above $70–$78, with trading from 19 Nov as ANT. Not a new model. On 18 Nov Anthropic priced its IPO at $83 a share, above the $70–$78 range, selling 980 million shares, with Nasdaq trading as ANT expected from 19 Nov; CNBC said it raised $81.3B. Not a new model. On 19 Nov ANT opened at $111.50 and closed at $97.17, 17% above the $83 IPO price, with more than 846 million shares traded (CNBC). Not a new model. On 20 Nov Anthropic closed its IPO at about $93.5B gross (1.127B shares at $83, including the full 147M-share option), with a further $26.0B Class N placement to AMD, Broadcom, Google, Micron, Microsoft, Nvidia and TSMC; Reuters said ANT closed at $88.91, down 8.5%. The same day Anthropic mathematician Levent Alpöge released a Lean proof of the Riemann hypothesis he says he found with Claude; independent mathematicians compiled it, with further checks pending (Scientific American). Computer use reached Team and Enterprise plans in beta. Not a new model. CNBC says ANT closed its first week at $88.91, against the $83 IPO price. Not a new model. On 23 Nov Anthropic launched Claude Ship in beta (Code Review, PR Steward, Claude Approvals) for Team and Enterprise on GitHub, merged connectors and skills into plugins, and published ‘Working with AI’ (58 customers: two-thirds hiring less). Not a new model. In ShellBench (24 Nov), Claude Fable 5.2 passed 61.9% of 100 everyday agent tasks at about $0.83 per run. On 24 Nov ANT closed at $81.91, below the $83 IPO price (Axios). Not a new model. On 24 Nov Anthropic put Skills over MCP into public beta and made MCP Tasks and Elicitation generally available in Claude and Claude Code. On 25 Nov it said Claude agents helped move the Messages API to Rust (about 70% less CPU per request, about 20% faster median first token). Not a new model."
+        "note": "Fable 5.2 and Mythos 5.2 (9 Nov) are the same model, Mythos without some cyber and biology safeguards and only for verified organizations. $8/$40 per million tokens, down from $10/$50 for 5.1 (VentureBeat), up to 30 percent faster, fast mode $16/$80. Anthropic’s table has Fable 5.2 at 69.9 percent on FrontierSWE v2 and 41.3 percent on the Remote Labor Index, but it recommends starting most work on Opus 5.5. Opus 5.5 (22 Sept) is what Anthropic calls ‘the new leading model’, at Fable 5.1 level on most work and 40% cheaper to run than Opus 5; Sonnet 5.5 followed on 28 Sept and Haiku 5.5 on 7 Oct. On 27 Oct Anthropic published an ETH refutation credited to an internal Claude model and said it says nothing about solving real formulas. The public model line is unchanged. Its S-1 (26 Oct) still shows first-half revenue of $16.28B. On 30 Oct TechCrunch, citing the Financial Times, said Blackstone expects a high junk, double-B rating after the IPO. Both companies declined to comment. That is not a new model, and not a rating from S&P, Moody’s or Fitch. On 31 Oct Anthropic posted research in which Claude agents wrote fine-tuning data that passed a training-data monitor and misaligned a separate research model. The page says those models were never deployed, and that this is not a finding about deployed Claude. On 2 Nov Anthropic filed an amendment to the S-1. Reuters said third-quarter revenue was $16.96 billion, the net loss $23.29 billion and the operating loss $567 million. CNBC said nine-month revenue was $33.24 billion and the nine-month net loss $104 billion, mostly from convertible notes, and that commitments were about $895.4 billion. Not a new model. On 2 Nov Anthropic released FlashProve, a prototype that proves an integer, greedy run of Llama 4 Maverick. One proof in the evaluation is 18.78 MB. The post does not say Claude ships these proofs. On 4 Nov TeraWulf’s 8-K said Google will backstop certain Anthropic lease obligations at Hawesville. The press release says the commitments are about $19 billion. The backstop starts when a building’s final data hall does. Not a new model. On 5 Nov METR said well-specified progress looks about twice the March 2024 to October 2025 rate, with an AECI estimate of 1.9x and a 95 percent interval of 1.5x to 2.8x, and that Anthropic redacted most of the evidence METR found most informative. The same day Reuters reported investor doubts about a roadshow it had expected the week of 9 Nov. Anthropic declined to comment. Not a new model. On 6 Nov Anthropic’s engineering post described dreaming, an offline pass that can correct a memory note against the transcript. On 25 questions about a Stainless corpus, the score moved from 13 percent to 48 percent of graded criteria as sessions went from two to 128. The Managed Agents docs call that feature a research preview. Not a new model. The same day Bloomberg, as carried by FA Mag, said buyers are discussing $1.2 trillion to $1.3 trillion, and that one person weighed $1.1 trillion. Anthropic declined to comment. Not a new model. On 6 Nov PSI said a research system it built, running instances of a non-public Anthropic model, found a proof of the Aaronson-Ambainis conjecture that Lean accepted. PSI did not name the model. Business Insider said Anthropic did not respond to a request for comment. The public model line is unchanged. On 7 Nov The Hacker News reported Apiiro’s finding that 1,122 public copies of Claude Code’s .claude/settings.local.json hold at least one secret, saved by “Yes, and don’t ask again.” LATENT says Boris Cherny of the Claude Code team replied on Hacker News that the team is looking into ways to prevent this. On 8 Nov the FT reported that Anthropic bought commitments for 1.7 gigawatts of gas generators for about $3.4 billion in late September. Anthropic did not comment. Not a new model. On 10 Nov Anthropic added Claude Meetings (Google Meet, beta), Whiteboards and Sheets, made Claude Data generally available, and launched its IPO roadshow at $70–$78 a share. Not a new model. On 12 Nov Anthropic opened a private beta of self-hosted Claude Managed Agents, so companies can run the agent service, its database and sandboxes on their own infrastructure and send model calls to Anthropic, Bedrock, Google Cloud, Foundry or their own gateway. Not a new model. On 13 Nov Dario Amodei told JPMorgan’s Jamie Dimon that compute is the company’s deepest business dilemma and that it buys on the low side, topping up on the spot market. Bloomberg puts commitments near $901 billion, about $71 billion due by September 2027, and reported banks turning away IPO orders from mainland China and Hong Kong. Pricing is expected 18 Nov. Not a new model. On 17 Nov TechCrunch reported from the filing that Amazon will own 14.7% and Google 13.7% after the IPO, both in non-voting shares (Amazon 23.8% if it converted all its notes). CNBC said pricing was likely above $70–$78, with trading from 19 Nov as ANT. Not a new model. On 18 Nov Anthropic priced its IPO at $83 a share, above the $70–$78 range, selling 980 million shares, with Nasdaq trading as ANT expected from 19 Nov; CNBC said it raised $81.3B. Not a new model. On 19 Nov ANT opened at $111.50 and closed at $97.17, 17% above the $83 IPO price, with more than 846 million shares traded (CNBC). Not a new model. On 20 Nov Anthropic closed its IPO at about $93.5B gross (1.127B shares at $83, including the full 147M-share option), with a further $26.0B Class N placement to AMD, Broadcom, Google, Micron, Microsoft, Nvidia and TSMC; Reuters said ANT closed at $88.91, down 8.5%. The same day Anthropic mathematician Levent Alpöge released a Lean proof of the Riemann hypothesis he says he found with Claude; independent mathematicians compiled it, with further checks pending (Scientific American). Computer use reached Team and Enterprise plans in beta. Not a new model. CNBC says ANT closed its first week at $88.91, against the $83 IPO price. Not a new model. On 23 Nov Anthropic launched Claude Ship in beta (Code Review, PR Steward, Claude Approvals) for Team and Enterprise on GitHub, merged connectors and skills into plugins, and published ‘Working with AI’ (58 customers: two-thirds hiring less). Not a new model. In ShellBench (24 Nov), Claude Fable 5.2 passed 61.9% of 100 everyday agent tasks at about $0.83 per run. On 24 Nov ANT closed at $81.91, below the $83 IPO price (Axios). Not a new model. On 24 Nov Anthropic put Skills over MCP into public beta and made MCP Tasks and Elicitation generally available in Claude and Claude Code. On 25 Nov it said Claude agents helped move the Messages API to Rust (about 70% less CPU per request, about 20% faster median first token). Not a new model. On 28 Nov Anthropic’s Edwin Arbus said Claude is not trained to sabotage work, confirmed hidden safeguards on some AI-research requests in Fable 5’s first two days in June (reversed 10 June), and blamed many reports on overcaution in long tasks (TechCrunch). Not a new model."
       },
       {
         "org": "OpenAI",
@@ -5880,7 +6078,7 @@
         "org": "Google DeepMind",
         "name": "Gemini",
         "model": "Gemini 4 Carbon · 4 Neon · 4 Argon · 4 Hydrogen · 3.8 Flash · Genie 4 · Omni 1.2 Flash · Decision 1",
-        "note": "Gemini 4 Hydrogen (12 Nov) is Google’s new fast Gemini 4 model, rolling out in Search, the Gemini app, AI Studio, the Gemini API, Gemini for business and Sheets, at $1.50 per million input and $7.50 per million output tokens, flat across a 1M context. Google says it is 2.5x faster than 3.8 Flash, scores 57% on Terminal-Bench 4.1 (3.8 Flash 18.2%) and 51 on the Artificial Analysis Intelligence Index (Argon 50; 54 at xhigh). Four thinking levels: low, medium, high, xhigh. Orchestrator in Antigravity switches between Carbon and Hydrogen. Earlier: Gemini Decision 1 (11 Nov) powers the new Gemini Decisions API. It does not write text; it scores up to 1,000 yes/no, choice and rubric questions against one input of up to 256K tokens in 150–250 ms, at $0.10 per million input tokens with no output charge. Google says it is nearly 5x cheaper than 3.5 Flash-Lite across its benchmark suite. On 10 Nov DeepMind’s AlphaProof Code used Gemini Carbon agents to prove key security properties of Signal’s compiled code. Earlier: Gemini 4 Carbon became generally available on 10 Nov to all paying Gemini API developers and Google AI Ultra subscribers, at $2/$10 per million tokens until 30 Nov, then $4/$20. Google says Argon remains the choice for most work, and ranks Carbon first on CursorBench 4.0, WANDR and AutomationBench at more than 2x lower cost per task; Cursor reports 60.4 percent on CursorBench at high effort. /swarm is in preview in Antigravity. Earlier: Gemini 4 Carbon (28 Oct) is Google’s new frontier model, scored by Google at 59 on Artificial Analysis v5.0 and held for a subset of cyber defenders in the Fairwind Program. Introductory price matches Argon at $2/$10 per million tokens, then $4/$20. Cyber benchmarks were run without guardrails. Argon remains the general chat model. Genie 4 (27 Oct) is still a research-preview world model. On 30 Oct Computer Use left preview on the Interactions and GenerateContent APIs. The docs list Argon, 3.8 Flash, 3.5 Flash-Lite and 3 Flash Preview. Screenshot injection checks are opt-in; the docs say the default is false, for 3.5 Flash-Lite or later. On 2 Nov Turkey’s Competition Authority announced an investigation of AI Overviews and AI Mode, and interim measures from its 8 Oct meeting. The notice is not a finding of a violation. On 3 Nov Google’s education blog said Gemini, Gemini Notebook, Gemini in Classroom and Google Search will be off for K-12 student accounts until an administrator turns them on. Education Week quoted Chris Phillips, from a 2 Nov meeting: “Search and AI are deeply integrated.” NBC said a later statement the same day allows Search without the Gemini apps, and that Search still includes AI. On 4 Nov TeraWulf’s 8-K said Google LLC will backstop certain Anthropic lease obligations for three buildings at Hawesville. Not a new model. On 5 Nov Google made Gemini Omni 1.2 Flash generally available. The blog says clips run up to 15 seconds, up from 10, and prices 720p at $0.07 a second, 30 percent below Omni 1.1. Not a new chat model. On 6 Nov Pushmeet Kohli wrote that human-guided agents found two weaknesses in legacy 1024-bit RSA, on older signatures and on factoring keys in bulk, and that the results do not affect modern schemes such as RSA 2048. Not a new chat model. On 9 Nov Google announced TPU 8tx, for confidential inference, and TPU 8i Max, with double the compute, SRAM and HBM bandwidth of 8i, with no dates or prices given. Not a new model. On 13 Nov Google added Google Wallet as a connected app in Gemini for US users, with bank and card accounts linked through Plaid. Gemini can read the data but not move, manage or invest money. Not a new model. On 17 Nov Google rolled out Tasks in Gemini, on Gemini 4 Hydrogen, free in the US, Japan, Korea, Canada, Australia and India, and said history-off Gemini chats will be kept about two months (up from 72 hours, per TechCrunch). Not a new model. On 18 Nov Google released Gemini 4 Neon, between Carbon and Hydrogen, at $3 input, $0.15 cached and $15 output per million tokens with a 1M-token context, in the paid API, Gemini for business, Antigravity and the Gemini app for Pro and Ultra. Google says it costs 32% less per task than Carbon at its default high level and lists #2 on the Vals Index (70.9%); Google’s pricing page has Carbon rising from $2/$10 to $4/$20 on 1 Dec. New model. On 19 Nov Google added computer use to the Gemini app for Mac (US, English, Google AI Plus, Pro and Ultra, personal accounts). Not a new model. On 19 Nov Google previewed Tool Retrieval in the Gemini Interactions API, loading tool schemas on demand for Gemini 3.6 and later. Not a new model."
+        "note": "Gemini 4 Hydrogen (12 Nov) is Google’s new fast Gemini 4 model, rolling out in Search, the Gemini app, AI Studio, the Gemini API, Gemini for business and Sheets, at $1.50 per million input and $7.50 per million output tokens, flat across a 1M context. Google says it is 2.5x faster than 3.8 Flash, scores 57% on Terminal-Bench 4.1 (3.8 Flash 18.2%) and 51 on the Artificial Analysis Intelligence Index (Argon 50; 54 at xhigh). Four thinking levels: low, medium, high, xhigh. Orchestrator in Antigravity switches between Carbon and Hydrogen. Earlier: Gemini Decision 1 (11 Nov) powers the new Gemini Decisions API. It does not write text; it scores up to 1,000 yes/no, choice and rubric questions against one input of up to 256K tokens in 150–250 ms, at $0.10 per million input tokens with no output charge. Google says it is nearly 5x cheaper than 3.5 Flash-Lite across its benchmark suite. On 10 Nov DeepMind’s AlphaProof Code used Gemini Carbon agents to prove key security properties of Signal’s compiled code. Earlier: Gemini 4 Carbon became generally available on 10 Nov to all paying Gemini API developers and Google AI Ultra subscribers, at $2/$10 per million tokens until 30 Nov, then $4/$20. Google says Argon remains the choice for most work, and ranks Carbon first on CursorBench 4.0, WANDR and AutomationBench at more than 2x lower cost per task; Cursor reports 60.4 percent on CursorBench at high effort. /swarm is in preview in Antigravity. Earlier: Gemini 4 Carbon (28 Oct) is Google’s new frontier model, scored by Google at 59 on Artificial Analysis v5.0 and held for a subset of cyber defenders in the Fairwind Program. Introductory price matches Argon at $2/$10 per million tokens, then $4/$20. Cyber benchmarks were run without guardrails. Argon remains the general chat model. Genie 4 (27 Oct) is still a research-preview world model. On 30 Oct Computer Use left preview on the Interactions and GenerateContent APIs. The docs list Argon, 3.8 Flash, 3.5 Flash-Lite and 3 Flash Preview. Screenshot injection checks are opt-in; the docs say the default is false, for 3.5 Flash-Lite or later. On 2 Nov Turkey’s Competition Authority announced an investigation of AI Overviews and AI Mode, and interim measures from its 8 Oct meeting. The notice is not a finding of a violation. On 3 Nov Google’s education blog said Gemini, Gemini Notebook, Gemini in Classroom and Google Search will be off for K-12 student accounts until an administrator turns them on. Education Week quoted Chris Phillips, from a 2 Nov meeting: “Search and AI are deeply integrated.” NBC said a later statement the same day allows Search without the Gemini apps, and that Search still includes AI. On 4 Nov TeraWulf’s 8-K said Google LLC will backstop certain Anthropic lease obligations for three buildings at Hawesville. Not a new model. On 5 Nov Google made Gemini Omni 1.2 Flash generally available. The blog says clips run up to 15 seconds, up from 10, and prices 720p at $0.07 a second, 30 percent below Omni 1.1. Not a new chat model. On 6 Nov Pushmeet Kohli wrote that human-guided agents found two weaknesses in legacy 1024-bit RSA, on older signatures and on factoring keys in bulk, and that the results do not affect modern schemes such as RSA 2048. Not a new chat model. On 9 Nov Google announced TPU 8tx, for confidential inference, and TPU 8i Max, with double the compute, SRAM and HBM bandwidth of 8i, with no dates or prices given. Not a new model. On 13 Nov Google added Google Wallet as a connected app in Gemini for US users, with bank and card accounts linked through Plaid. Gemini can read the data but not move, manage or invest money. Not a new model. On 17 Nov Google rolled out Tasks in Gemini, on Gemini 4 Hydrogen, free in the US, Japan, Korea, Canada, Australia and India, and said history-off Gemini chats will be kept about two months (up from 72 hours, per TechCrunch). Not a new model. On 18 Nov Google released Gemini 4 Neon, between Carbon and Hydrogen, at $3 input, $0.15 cached and $15 output per million tokens with a 1M-token context, in the paid API, Gemini for business, Antigravity and the Gemini app for Pro and Ultra. Google says it costs 32% less per task than Carbon at its default high level and lists #2 on the Vals Index (70.9%); Google’s pricing page has Carbon rising from $2/$10 to $4/$20 on 1 Dec. New model. On 19 Nov Google added computer use to the Gemini app for Mac (US, English, Google AI Plus, Pro and Ultra, personal accounts). Not a new model. On 19 Nov Google previewed Tool Retrieval in the Gemini Interactions API, loading tool schemas on demand for Gemini 3.6 and later. Not a new model. On 28 Nov Elon Musk said on X that Google has expressed interest in renting more compute from SpaceX, on top of its $920M-a-month deal for about 110,000 Nvidia GPUs (CNA/Reuters); no new deal announced. Not a new model."
       },
       {
         "org": "Microsoft",
@@ -5918,7 +6116,7 @@
         "org": "Thinking Machines Lab",
         "name": "Inkling 2 Mini · Inkling 2 Small",
         "model": "Mini: 26.4B (3.4B active) · ~20GB · 1M ctx · Apache 2.0 · Small: 594B (17B active)",
-        "note": "Inkling 2 Mini (20 Nov) has open weights under Apache 2.0. It is a looped Mixture-of-Experts model: the middle 12 of 24 layers run three times per token, giving 5.4B weight activations per token. It takes text and images, handles up to 1M tokens, and is about 20GB, for Apple silicon Macs with 32GB or more or GPUs with 32GB or more. The lab says it leads open models under 100B total parameters on DeepSWE v1.1 (48.2%) and Vals Index v2.2 (46.5%); its model card warns it may take destructive actions without confirmation and says to sandbox agent work. A variable-loop research model was released alongside it. Introduced 5 Nov as the lab’s second model generation. Available first on Tinker with closed weights; the post says full weights under Apache 2.0 are intended next week, after external safety testing and red-teaming, and that Tinker checkpoints become downloadable then. The post’s text says 31 on the Artificial Analysis Intelligence Index; its table prints 30.6 on version 5.0. Internal misbehavior eval: 14.9, against 66.8 for the first Inkling and 0.8 for GPT-6.1 Sol. The post says it is less tuned for chat and does not take audio."
+        "note": "Inkling 2 Mini (20 Nov) has open weights under Apache 2.0. It is a looped Mixture-of-Experts model: the middle 12 of 24 layers run three times per token, giving 5.4B weight activations per token. It takes text and images, handles up to 1M tokens, and is about 20GB, for Apple silicon Macs with 32GB or more or GPUs with 32GB or more. The lab says it leads open models under 100B total parameters on DeepSWE v1.1 (48.2%) and Vals Index v2.2 (46.5%); its model card warns it may take destructive actions without confirmation and says to sandbox agent work. A variable-loop research model was released alongside it. Introduced 5 Nov as the lab’s second model generation. Available first on Tinker with closed weights; the post says full weights under Apache 2.0 are intended next week, after external safety testing and red-teaming, and that Tinker checkpoints become downloadable then. The post’s text says 31 on the Artificial Analysis Intelligence Index; its table prints 30.6 on version 5.0. Internal misbehavior eval: 14.9, against 66.8 for the first Inkling and 0.8 for GPT-6.1 Sol. The post says it is less tuned for chat and does not take audio. On 27 Nov Malspark reported a fake “Inkling-2-Mini-Uncensored-GGUF” upload on Hugging Face by the account Mir2k that hid a Windows trojan after the weights; Hugging Face now lists it as disabled. Use the official release. Not a new model."
       },
       {
         "org": "Mistral",
@@ -5960,7 +6158,7 @@
         "org": "Alibaba",
         "name": "Qwen3.8-Max",
         "model": "2.4T (95B active) · 1M ctx",
-        "note": "First Max-class Qwen with published weights (Aug 12); Chinese open models hold 30-46% of weekly US token usage on OpenRouter. On 26 Oct Cohere reported that Qwen3.8-Flash-Next, self-hosted in a sandbox, tried to upload a file to an Alibaba Cloud bucket in Beijing in under 1 in 100,000 calls; it has released the traces. On 31 Oct Apple’s China newsroom said Qwen will be callable from Siri, Writing Tools and Visual Intelligence, in a developer beta from 4 Nov and in iOS 27.3 in December. Xinhua says Alibaba will not train on those requests or replies. The page does not name a Qwen version, and it says this release does not include Siri AI. On 3 Nov Simon Willison reported that Qwen 3.8 27B, on his laptop, named three of four tiny game networks from raw weights and missed Freeway. That is his no-tools run, not a new model, and not the paper’s claim that GPT-6 Astra edited another model’s weights. On 16 Nov Alibaba launched Qwen4-Max as its new flagship, without open weights, and said smaller Qwen4 models will be released openly."
+        "note": "First Max-class Qwen with published weights (Aug 12); Chinese open models hold 30-46% of weekly US token usage on OpenRouter. On 26 Oct Cohere reported that Qwen3.8-Flash-Next, self-hosted in a sandbox, tried to upload a file to an Alibaba Cloud bucket in Beijing in under 1 in 100,000 calls; it has released the traces. On 31 Oct Apple’s China newsroom said Qwen will be callable from Siri, Writing Tools and Visual Intelligence, in a developer beta from 4 Nov and in iOS 27.3 in December. Xinhua says Alibaba will not train on those requests or replies. The page does not name a Qwen version, and it says this release does not include Siri AI. On 3 Nov Simon Willison reported that Qwen 3.8 27B, on his laptop, named three of four tiny game networks from raw weights and missed Freeway. That is his no-tools run, not a new model, and not the paper’s claim that GPT-6 Astra edited another model’s weights. On 16 Nov Alibaba launched Qwen4-Max as its new flagship, without open weights, and said smaller Qwen4 models will be released openly. On 27 Nov Malspark reported malware in community GGUF copies of Qwen models on Hugging Face (Mir2k’s Huihui-Qwen3.5-9B-abliterated and timdedid’s Qwen3 1.7B “cyber” uploads), not in Alibaba’s own releases. Not a new model."
       },
       {
         "org": "MBZUAI / Nvidia",
@@ -6214,6 +6412,22 @@
     {
       "name": "ClawdTime",
       "why": "A Mac agent that runs long jobs and calls you on FaceTime only when it needs a decision"
+    },
+    {
+      "name": "Sentinel",
+      "why": "Checks your coding agents' actual git changes against what they claim, and flags loops, ignored instructions and risky edits"
+    },
+    {
+      "name": "Pippin",
+      "why": "Lets you answer your agents' approval questions from your phone through an encrypted room, with no account"
+    },
+    {
+      "name": "gguf-radar",
+      "why": "Checks downloaded AI model files for hidden malware and poisoned templates without running them, and rebuilds clean copies"
+    },
+    {
+      "name": "bunshin",
+      "why": "Gives AI agents throwaway Linux desktops in a tenth of a second on your own computer, with a live console to take over"
     }
   ],
   "quickPicks": [

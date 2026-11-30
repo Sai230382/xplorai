@@ -1,5 +1,59 @@
 [
   {
+    "name": "BleepingComputer",
+    "handle": "BleepinComputer",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/1699832227062792192/hqaQ8bMZ_normal.jpg",
+    "text": "🚨 SCOOP: College Board, the organization that develops and administers AP and SAT exams, confirms a data breach after threat actors used AI tools to discover a vulnerability in its professional account signup page.\n\n🔓 Attackers accessed personal information and reset student passwords.\n\n💰 A vendor storing financial aid data was also breached in a suspected linked attack, raising concerns over the potential exposure of sensitive financial information and tax documents.",
+    "url": "https://x.com/BleepinComputer/status/2126734751381823585",
+    "postedAt": "2026-11-28T17:47:32.000Z",
+    "take": "The way in was a sign-up page for professional accounts. If you run public forms, test the ones nobody looks at before an attacker’s AI does."
+  },
+  {
+    "name": "Elon Musk",
+    "handle": "elonmusk",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+    "text": "The rental price for large, coherent blocks of compute configured for high-bandwidth training is increasing, sometimes very significantly, but the price for small amounts of compute (below ~5k GPUs) is decreasing. \n\nOverall, the average rental price per GPU for SpaceX compute is rising.",
+    "url": "https://x.com/elonmusk/status/2126572259896623544",
+    "postedAt": "2026-11-28T07:01:51.000Z",
+    "take": "One seller’s view, posted right after he said Google wants more SpaceX compute. If you rent small GPU clusters, it may be a good time to ask for new quotes."
+  },
+  {
+    "name": "Düzgün",
+    "handle": "Root0ne",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/2005408357453021184/BZRINQJl_normal.jpg",
+    "text": "New blog post: GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims. Scanning 3.27 million public model repositories, I found 5 GGUF models with hidden malware, downloaded more than 2400 times. A GGUF file's header says where the model weights end, and loaders read nothing beyond that point, so an attacker can append an executable there and the model still works normally. The chat template, a small program in the GGUF metadata, can then add hidden instructions, such as making the model print a command that pulls those bytes out of the file and runs them. I also released GGUF Radar, an open-source tool that detects and removes these payloads.\n\nhttps://t.co/7rrlZzRR78",
+    "url": "https://x.com/Root0ne/status/2126371249936806219",
+    "postedAt": "2026-11-27T17:43:06.000Z",
+    "take": "The researcher’s own summary. The rule for anyone running local models: never run a command just because the model printed it."
+  },
+  {
+    "name": "Edwin Arbus",
+    "handle": "edwinarbus",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/2088340606859030528/fsLJ9DQw_normal.jpg",
+    "text": "Claude has not been trained to sabotage work. Yes, it sometimes makes mistakes, and other agents might identify them, but this isn’t sabotage.\n\nThere have been a few screenshots floating around of an outdated Fable 5 system card. For the first two days of Fable 5's launch in June, we did apply non-visible safeguards to some LLM research. This was a mistake, and we reversed it on June 10. These safeguards now clearly block the request or fall back, with a message users can see (https://t.co/s0bsvowSR8).\n\nWe did train Fable 5.2 to have LLM research capabilities at about the level of Opus 5.5, and said so at launch (https://t.co/Zuk2DqOikH). This impacts capability, but doesn’t silently sabotage work.\n\nAs far as we can tell, some reports look like what we call \"overcaution\" in model behavior, where Claude gets overly attached to rules it makes for itself during long-running tasks. This isn’t specific to ML research, and we see it in models without these training changes (including Opus 5.5) and in our own work too. You can ask Claude to review and remove rules it made for itself, and we're working on reducing overcaution in future models. We’re not in the practice of intentionally disrupting users’ work.\n\nWe've replied directly to a bunch of reports on here asking for session IDs but please share (run `/status`)!",
+    "url": "https://x.com/edwinarbus/status/2126507795642187855",
+    "postedAt": "2026-11-28T02:45:41.000Z",
+    "take": "Anthropic’s own answer. The practical tip: in a long task, ask Claude which rules it set itself and remove the ones you didn’t ask for."
+  },
+  {
+    "name": "Nikkei Asia",
+    "handle": "NikkeiAsia",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_normal.jpg",
+    "text": "Japan's JERA aims to build data centers for Anthropic, other AI players near power plants https://t.co/ZjuuJLaeI4",
+    "url": "https://x.com/NikkeiAsia/status/2126317129813098940",
+    "postedAt": "2026-11-27T14:08:03.000Z",
+    "take": "Talks, not deals. But it shows power supply now decides where AI gets built, and more AI capacity may land inside Japan."
+  },
+  {
+    "name": "朝日新聞(asahi shimbun）",
+    "handle": "asahi",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/1278264370623963138/r0QWCaBf_normal.png",
+    "text": "AI事業者に安全確保や「暴走」時の報告義務、罰則も　AI法改正案 https://t.co/jmU5wXRwwf\n \n政府は27日、高性能AI（人工知能）を提供する企業に対し、安全確保や、誤作動などの事故が起きた際の報告を義務づけるAI法改正案の概要を示した。命令に従わなければ罰則を科す。",
+    "url": "https://x.com/asahi/status/2126284413680189708",
+    "postedAt": "2026-11-27T11:58:03.000Z",
+    "take": "Asahi on Japan’s draft: providers of high-capability AI must keep it safe and report incidents, with penalties for ignoring orders. Users aren’t the target."
+  },
+  {
     "name": "Reuters",
     "handle": "Reuters",
     "avatarUrl": "https://pbs.twimg.com/profile_images/1874154135869616128/nJDmubGJ_normal.jpg",

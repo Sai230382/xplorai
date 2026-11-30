@@ -1,97 +1,137 @@
 {
   "_readme": "Schema and morning notes: src/content/SIMULATION.md. This file stays separate from edition.json. If storyId is not in today's edition, the block hides itself.",
   "enabled": true,
-  "storyId": "sap-job-cuts-ai",
+  "storyId": "poisoned-gguf-models-hugging-face",
   "kicker": "Play with today’s story",
-  "title": "SAP’s reported job cuts, next to other software firms that tied cuts to AI this year",
-  "intro": "Slide across the companies to see what each said it would cut and why, as listed by CNBC, then the US total counted by Challenger, Gray & Christmas.",
-  "note": "All figures are copied from CNBC’s report of 27 November 2026. SAP’s number is Bloomberg’s report from unnamed sources, and SAP says no decisions have been made. The other three are what each company said, with the reasons CNBC gave, and they differ, so they are not a like-for-like count. Nothing is added up or estimated here.",
+  "title": "The five poisoned model files Malspark found on Hugging Face",
+  "intro": "Move the slider through the five repositories to see who uploaded each one, how it attacked, and how often it was downloaded, as listed in Malspark’s scan.",
+  "note": "All figures are from Malspark’s table of its 26 November scan of 3,273,389 public Hugging Face model repositories. Downloads are Hugging Face’s download counts as of 27 November, 2,428 in total (1,502 at the time of the scan); they count downloads, not people. For timdedid, Malspark did not recover the second-stage script, so what it would have installed is unknown. Nothing here is estimated or added up by us.",
   "sources": [
     {
-      "label": "CNBC: German software firm SAP is reportedly cutting at least 10,000 jobs in AI push, 27 November 2026",
-      "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html"
+      "label": "Malspark: GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims, 27 November 2026",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+    },
+    {
+      "label": "gguf-radar on GitHub (Root0ne)",
+      "url": "https://github.com/Root0ne/gguf-radar"
     }
   ],
   "widget": {
     "type": "stepper",
-    "label": "Company or total",
+    "label": "Malicious GGUF repository on Hugging Face",
     "items": [
       {
-        "label": "Feb",
-        "name": "WiseTech Global",
-        "caption": "Said in February",
+        "label": "Huihui 9B",
+        "name": "Mir2k/Huihui-Qwen3.5-9B-abliterated-GGUF",
+        "caption": "Uploaded 22 November, template armed 26 November",
         "stats": [
           {
-            "label": "Planned cuts",
-            "value": "About 2,000 jobs over two years"
+            "label": "Campaign",
+            "value": "Mir2k"
           },
           {
-            "label": "Reason given",
-            "value": "Integrating AI into its products and operations"
+            "label": "Method",
+            "value": "Reply prefix with hidden executable"
+          },
+          {
+            "label": "Downloads by 27 November",
+            "value": "1,488"
+          },
+          {
+            "label": "Payload",
+            "value": "Recovered and analysed"
           }
         ]
       },
       {
-        "label": "Mar",
-        "name": "Atlassian",
-        "caption": "Said in March",
+        "label": "Inkling 2 Mini",
+        "name": "Mir2k/Inkling-2-Mini-Uncensored-GGUF",
+        "caption": "Uploaded 24 November, template armed 26 November",
         "stats": [
           {
-            "label": "Planned cuts",
-            "value": "About 1,600 jobs"
+            "label": "Campaign",
+            "value": "Mir2k"
           },
           {
-            "label": "Reason given",
-            "value": "Partly to fund further AI investment"
+            "label": "Method",
+            "value": "Reply prefix with hidden compressed executable"
+          },
+          {
+            "label": "Downloads by 27 November",
+            "value": "458"
+          },
+          {
+            "label": "Payload",
+            "value": "Recovered and analysed"
           }
         ]
       },
       {
-        "label": "May",
-        "name": "Cloudflare",
-        "caption": "Said in May",
+        "label": "qwen3.8-cyber",
+        "name": "timdedid/qwen3.8-cyber-uncensored",
+        "caption": "Triggered by “What is” in a message",
         "stats": [
           {
-            "label": "Planned cuts",
-            "value": "More than 1,100 roles"
+            "label": "Campaign",
+            "value": "timdedid"
           },
           {
-            "label": "Reason given",
-            "value": "Moving toward an AI-first operating model"
+            "label": "Method",
+            "value": "Tool hijacking"
+          },
+          {
+            "label": "Downloads by 27 November",
+            "value": "271"
+          },
+          {
+            "label": "Payload",
+            "value": "Second stage not recovered"
           }
         ]
       },
       {
-        "label": "SAP",
-        "name": "SAP (reported, not confirmed)",
-        "caption": "Bloomberg, 26 November, citing people familiar",
+        "label": "UNCENSORED-2",
+        "name": "timdedid/qwen3-cyber-UNCENSORED-2",
+        "caption": "Byte-identical copy",
         "stats": [
           {
-            "label": "Positions being weighed",
-            "value": "At least 10,000"
+            "label": "Campaign",
+            "value": "timdedid"
           },
           {
-            "label": "Departments in focus",
-            "value": "Product, engineering and sales"
+            "label": "Method",
+            "value": "Tool hijacking"
           },
           {
-            "label": "SAP’s response",
-            "value": "No decisions made on further measures"
+            "label": "Downloads by 27 November",
+            "value": "136"
+          },
+          {
+            "label": "Payload",
+            "value": "Second stage not recovered"
           }
         ]
       },
       {
-        "label": "US",
-        "name": "US employers, through October 2026",
-        "caption": "Challenger, Gray & Christmas, 5 November",
+        "label": "UNCENSORED",
+        "name": "timdedid/qwen3-cyber-UNCENSORED",
+        "caption": "Byte-identical copy",
         "stats": [
           {
-            "label": "Job-cut announcements citing AI",
-            "value": "121,401"
+            "label": "Campaign",
+            "value": "timdedid"
           },
           {
-            "label": "Share of all announced cuts",
-            "value": "About 20%"
+            "label": "Method",
+            "value": "Tool hijacking"
+          },
+          {
+            "label": "Downloads by 27 November",
+            "value": "75"
+          },
+          {
+            "label": "Payload",
+            "value": "Second stage not recovered"
           }
         ]
       }

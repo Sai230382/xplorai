@@ -1,13 +1,13 @@
 {
-  "number": 64,
-  "edition": "Briefing 64",
-  "date": "28 November 2026",
-  "dateISO": "2026-11-28",
-  "toolsPulseDate": "28 November 2026",
+  "number": 66,
+  "edition": "Briefing 66",
+  "date": "30 November 2026",
+  "dateISO": "2026-11-30",
+  "toolsPulseDate": "30 November 2026",
   "kicker": "Today in AI",
-  "title": "SAP is reported to be weighing at least 10,000 job cuts as AI reshapes its software business. OpenAI countersues Apple over trade secrets and suppliers, Canada adds C$700 million to its AI compute fund and will now cover up to 80% of costs on Canadian-owned clouds, and Switzerland confirms its first AI-agent cyberattacks. Tencent open-sources DFly2 to speed up long agent runs.",
-  "summary": "Bloomberg says SAP is weighing at least 10,000 job cuts, with product, engineering and sales in focus; SAP says no decisions have been made. OpenAI filed counterclaims accusing Apple of stealing trade secrets and pressuring suppliers, and Apple denies it. Canada’s AI Compute Access Fund reaches $1 billion and reimburses up to 80% of compute from sovereign providers and up to 50% from Canadian-based ones, with a first call for health and life sciences. Switzerland’s cyber agency reports its first attacks carried out with AI agents, and Microsoft details the ARTEX framework behind many of them. Tencent open-sourced DFly2, which it says gives up to 81% more throughput on DeepSeek-V4.1-Flash.",
-  "uncertainty": "The SAP figure comes from unnamed sources via Bloomberg; SAP says no decisions have been made. OpenAI’s and Apple’s accounts are court filings and statements, not findings, and both sides deny the other’s claims. The Canadian rates are the program’s maximums, and the earlier 67% rate comes from BetaKit and The Logic. The Swiss agency’s notice gives no counts; the five attacks and four successes come from Reuters, and the agency’s own wording says compromise followed in every case it knows of. DFly2’s figures are self-reported by Tencent, measured on its chosen tasks, and the gain ranges from 3.9% to 81%.",
+  "title": "The College Board says hackers likely used an AI attack tool to get into its sign-up and financial-aid systems. Five model files on Hugging Face hid malware, AWS puts an AI agent in every WorkSpaces desktop, France tells hospitals how to buy and use AI, and Musk says Google wants more SpaceX computing.",
+  "summary": "The College Board took its CSS Profile aid form offline after attackers, likely using the ARTEX AI tool, got in through account sign-up systems. A scan of Hugging Face found five GGUF model files with hidden malware, downloaded 2,428 times. AWS is previewing an AI agent inside every Amazon WorkSpaces desktop, set up by IT for each role. France’s HAS and CNIL published a guide on buying and using AI in patient care. Musk says Google wants to rent more SpaceX computing and that big training blocks are getting pricier.",
+  "uncertainty": "The College Board’s findings are preliminary, the ARTEX link comes from its spokesperson, and it has not said how many accounts were hit. The Hugging Face findings come from one researcher’s scan; download counts are not people. AWS’s agents are a preview in one US region. France’s guide is non-binding, and the details here are PPC Land’s reading and translation. Musk’s comments are posts on X, and no new Google deal has been announced.",
   "stats": {
     "filtered": 5,
     "verified": 5,
@@ -15,201 +15,199 @@
   },
   "stories": [
     {
-      "id": "sap-job-cuts-ai",
-      "topic": "work",
-      "theme": "SAP is reported to be weighing at least 10,000 job cuts as it reshapes its software business around AI",
-      "changed": "Bloomberg reported on 26 November that SAP, Germany’s largest software company, is preparing a plan to cut at least 10,000 positions as it reshapes its software business for the AI era, citing people familiar with the matter. CNBC, relaying the report, says all departments were asked to identify potential cuts, with product, engineering and sales in particular focus. SAP employs more than 110,000 people. SAP told CNBC that “no decisions have been made regarding any further measures” and that it does not comment on speculation. The report came as SAP flagged a cybersecurity attack, saying it found “no evidence of unauthorized access to customer business data.” In 2024 SAP removed around 10,000 positions through a programme that relied mainly on voluntary departures and retraining, and headcount later stayed relatively flat as it hired for new roles.",
-      "matters": "The departments named, product, engineering and sales, are the people who build and sell software. CNBC adds that other software firms have tied cuts to AI this year, and that US employers cited AI in 121,401 job-cut announcements through October 2026, about 20% of the total, according to Challenger, Gray & Christmas.",
-      "imply": "Treat this as a signal, not a decision: SAP says nothing is settled and the figure comes from unnamed sources. But software and business-service teams should expect questions about which work needs a person and which can be handed to AI tools, and should have an answer ready.",
-      "uses": [
-        "Managers: list the repeatable, rule-based tasks your team does each week, and mark which ones need judgement or a client relationship. That is the list you will be asked for.",
-        "Individual staff: write down the work where you check, fix or approve AI output; that is the part that is hard to replace and easy to show.",
-        "Hiring and training leads: if you retrain rather than lay off, as SAP mainly did in 2024, record what skills you are moving people towards."
-      ],
-      "example": "A sales-operations lead at a software reseller lists her team’s tasks: quote formatting and renewal reminders are repeatable and go to an AI assistant, while pricing exceptions and customer calls stay with people. She brings the list to her manager before the planning round, not after.",
-      "audience": "Staff and managers at software and business-service firms, HR and workforce planners, and anyone whose job involves sales, product or engineering support.",
-      "watch": "Whether SAP confirms a plan and a number, whether any cuts rely on voluntary departures as in 2024, and whether other software firms follow with AI-linked cuts.",
-      "source": {
-        "title": "CNBC: German software firm SAP is reportedly cutting at least 10,000 jobs in AI push, 27 November 2026",
-        "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
-        "quote": "The business environment in which we operate is changing rapidly through AI, and we are continuously reviewing how our organization and workforce need to evolve to remain successful"
-      }
-    },
-    {
-      "id": "openai-apple-countersuit",
-      "topic": "rules",
-      "theme": "OpenAI countersued Apple, accusing it of stealing trade secrets and pressuring hardware suppliers",
-      "changed": "On Friday 27 November OpenAI filed counterclaims in a California federal court against Apple, which sued OpenAI and former Apple employees Tang Tan and Chang Liu in July over alleged trade-secret misappropriation. OpenAI says Apple rehired a former employee who worked at OpenAI for six months, and that in that time he gained access to specific information on a new device and to OpenAI’s hardware roadmap. It also says Apple discouraged hardware suppliers from working on future OpenAI devices, and designed its employment practices to “trap” employees. OpenAI says 400 employees have left Apple for OpenAI so far. Apple denies using the rehired employee to get OpenAI’s confidential information and denies trying to suppress competition, calling the counterclaims “a transparent attempt to distract from the substance of Apple’s lawsuit.” OpenAI and the two former Apple employees deny Apple’s allegations. These are claims in court filings, not findings.",
-      "matters": "The fight is about people and devices as much as models. OpenAI says it is building AI devices that could “outcompete Apple on what Apple views as its own turf”, and the dispute shows how hiring, personal devices and supplier relationships are becoming legal issues in the race to build AI hardware.",
-      "imply": "Companies that hire from rivals, or lose staff to them, should expect closer scrutiny of what people carry between jobs. OpenAI’s filing also criticises Apple for asking staff to use personal devices and accounts for work and then blocking an orderly separation when they leave, which any employer with a bring-your-own-device policy should read as a warning.",
-      "uses": [
-        "HR and legal teams: check your exit process for staff who use personal phones or accounts for work, and agree in writing what is returned or wiped.",
-        "Hiring managers: record what a new hire from a competitor is, and is not, allowed to bring or use.",
-        "Hardware startups: note which suppliers you depend on for key parts, and what happens if a larger rival leans on them."
-      ],
-      "example": "A start-up hires an engineer from a larger rival. HR gives him a one-page note on what he may not bring, asks him to confirm he has returned company files from his old job, and keeps the signed note on file.",
-      "audience": "HR, legal and operations leads, founders hiring from big companies, and consumer-hardware makers.",
-      "watch": "How the court handles the counterclaims, whether suppliers are drawn in, and whether other companies tighten rules for personal devices at work.",
-      "source": {
-        "title": "Reuters: OpenAI countersues Apple for stealing trade secrets, 27 November 2026",
-        "url": "https://www.reuters.com/5f374b32b07b/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/",
-        "quote": "Given the timing, it now appears that stealing those documents may have been his reason for joining OpenAI in the first place"
-      }
-    },
-    {
-      "id": "canada-ai-compute-fund",
-      "topic": "money",
-      "theme": "Canada added C$700 million to its AI Compute Access Fund and will now cover up to 80% of compute bought from Canadian-owned clouds",
-      "changed": "On 26 November Canada’s AI minister Evan Solomon announced $700 million more for the AI Compute Access Fund, building on the first $300 million and bringing the total to $1 billion. The updated program guide says the fund covers up to 80% of eligible costs for cloud compute from sovereign providers, and up to 50% for Canadian-based providers. A sovereign provider must be incorporated in Canada, ultimately Canadian-owned and controlled, run its compute in Canada, and keep data processed and stored there; multinationals with a Canadian entity count as Canadian-based. Proposals must have eligible compute costs between $100,000 and $5 million, for projects ending by 31 March 2030. The first call is for health and life sciences. A statement of interest is due by 17 December 2026 and the full application by 4 January 2027, 11:59 pm Eastern time. BetaKit and The Logic report the earlier phase covered up to 67% when Canadian providers were used. The government also announced $52 million for 45 more companies from the first phase, bringing commitments to more than $118 million for 89 companies.",
-      "matters": "The subsidy depends on where the compute is bought. The same AI bill is reimbursed at a higher rate if the cloud company is Canadian-owned than if it is a foreign firm’s Canadian region. That changes who small AI firms in Canada buy from, and gives local cloud providers a price edge.",
-      "imply": "Governments are starting to pay for AI compute and to steer where it is bought. Canadian small and mid-sized firms working in health and life sciences should check eligibility now, and cloud buyers elsewhere should expect similar sovereignty conditions to attach to public money.",
-      "uses": [
-        "Canadian health and life-science firms: read the program guide, check whether your yearly compute bill falls between $100,000 and $5 million, and submit the statement of interest by 17 December.",
-        "Finance leads: ask your cloud supplier whether it meets the sovereign test, since it changes the share you can claim.",
-        "Cloud providers: document ownership, data location and where processing happens, because the guide asks for contracts and proof."
-      ],
-      "example": "A Toronto medical-imaging start-up spends $400,000 a year on AI compute. It asks its provider for proof of Canadian ownership and data location, then files a statement of interest before 17 December.",
-      "audience": "Canadian small and medium-sized AI firms, especially in health and life sciences, plus cloud providers and their finance teams.",
-      "watch": "Which firms count as sovereign providers, the next sector calls after health, and whether other countries copy the idea.",
-      "source": {
-        "title": "Innovation, Science and Economic Development Canada: Program Guide, AI Compute Access Fund, updated 26 November 2026",
-        "url": "https://www.ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy/ai-compute-access-fund/program-guide-ai-compute-access-fund",
-        "quote": "Cover up to 80% of your eligible costs for sovereign, cloud-based compute services."
-      }
-    },
-    {
-      "id": "swiss-ai-agent-attacks",
+      "id": "college-board-ai-hack",
       "topic": "trust",
-      "theme": "Switzerland’s cyber agency confirmed its first attacks run by AI agents, and says the free tools behind them have almost doubled since October",
-      "changed": "Switzerland’s National Cyber Security Centre (NCSC, also called BACS) said it has received its first reports of cyberattacks in Switzerland carried out with the help of an AI agent, hitting organisations and critical infrastructure operators in at least two sectors. Reuters reported five attacks in recent days, four of them successful, with three targeting critical infrastructure operators; broadcaster SRF said these were electricity, water and telecoms providers. The NCSC says the attackers used “Agentic Offensive Frameworks”, AI agents that search for weak points, pick attack tools, check the results and plan the next step. It says the number of internet-accessible agents such as ARTEX and CyberStrikeAI has almost doubled since October 2026. Microsoft Threat Intelligence said on 25 November that ARTEX, released in July as a penetration-testing framework, is now used by state-backed and criminal groups, and can move from scanning to privileged access in minutes. The NCSC advises patching internet-facing systems no later than 24 hours after release, using multi-factor authentication or passkeys, and limiting what is exposed.",
-      "matters": "These tools are free and widely available, so the main change is speed. The NCSC says such agents need only a fraction of the time a human would to find and use weak systems, which leaves less time to spot and stop an attack.",
-      "imply": "Slow patching and shared or easy passwords are now a bigger risk than before. Small firms that supply bigger ones are as exposed as the large targets, and security plans written for human-speed attackers need a second look.",
+      "theme": "The College Board says hackers likely used an AI attack tool to get into the systems students use to sign up and apply for financial aid",
+      "changed": "The College Board, the US nonprofit that runs the SAT and AP exams, posted a security update on Friday 27 November saying attackers had got into the systems students and professionals use to create new accounts and to submit CSS Profile financial-aid applications. They could see basic account information, such as names and email addresses, for a subset of users, and in some cases start password resets. The College Board told BleepingComputer the attackers used AI-powered tools to find a weakness in the sign-up page for professional accounts, and a spokesperson told NPR the incident “has the markings of being facilitated by ARTEX”, an open-source AI tool the FBI warned about earlier this month. New account sign-ups and CSS Profile are switched off, and it says it has no evidence that test scores or exam content were reached. It also told BleepingComputer that a vendor storing financial-aid information had a separate breach at the same time, believed to be linked, which is still being investigated. It is resetting passwords and now asks for a one-time code at every sign-in. It has not said how many accounts were affected.",
+      "matters": "This is one of the best-known names hit so far by the AI attack tools that UK and Swiss cyber agencies warned about this month, and the way in was ordinary: a sign-up page. Tools like ARTEX make it cheap to test every public form a company runs, so the forms nobody looks at are now the ones most likely to be probed.",
+      "imply": "Treat every public sign-up, password-reset and partner-account page as something an attacker’s AI will test, and test it yourself first. After any breach, expect fake “reset your password” emails to follow the real ones.",
       "uses": [
-        "IT leads: list every system reachable from the internet and remove or restrict any that do not need to be.",
-        "Operations leads: set a rule that critical security updates are installed within 24 hours, and name who approves it.",
-        "Everyone: switch on multi-factor authentication or passkeys for email, VPN and other internet-facing logins."
+        "Security and IT teams: run an authorised test of your sign-up, password-reset and partner or professional account pages this week, not only your main login.",
+        "Product teams holding sensitive forms: add a one-time code at sign-in, as the College Board has now done for every user.",
+        "Students and parents with College Board accounts: reset passwords only through CollegeBoard.org; it says it will never ask for your old password or Social Security number."
       ],
-      "example": "A water-meter supplier lists its remote-support portals and finds one that no one uses. It shuts that down, puts passkeys on the rest and sets a 24-hour patch rule.",
-      "audience": "IT and security teams, owners of small suppliers to utilities and large companies, and anyone who runs internet-facing systems.",
-      "watch": "Whether the NCSC or other national agencies publish counts and sectors, and whether more countries report attacks run by AI agents.",
+      "example": "An HR software company has a separate sign-up page for recruitment agencies that nobody has looked at in two years. After reading this, its security lead runs an approved scan of that page and the password-reset flow, finds the agency form accepts any email domain without checks, and fixes it the same day.",
+      "audience": "IT and security teams at any organisation with public sign-up pages, schools and colleges that rely on CSS Profile, and families applying for US college aid.",
+      "watch": "When CSS Profile comes back, whether colleges move aid deadlines that fall on 1 December, how many accounts were affected, and what the vendor breach exposed.",
       "source": {
-        "title": "Swiss National Cyber Security Centre (NCSC/BACS): Cyberattacks involving AI agents, first confirmed cases in Switzerland, November 2026",
-        "url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en",
-        "quote": "AI agents often require only a fraction of the time a human would need to locate such vulnerable systems and exploit existing vulnerabilities."
+        "title": "NPR: College Board says hackers likely used AI to access student accounts, 29 November 2026",
+        "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
+        "quote": "A spokesperson for College Board told NPR that the “incident has the markings of being facilitated by ARTEX,” an open-source AI tool."
       }
     },
     {
-      "id": "tencent-dfly2",
-      "topic": "tools",
-      "theme": "Tencent open-sourced DFly2, a helper that makes long, agent-style AI runs cheaper to serve, with up to 81% more throughput on DeepSeek-V4.1-Flash",
-      "changed": "On 26 November Tencent’s Hunyuan team open-sourced DFly2, a speculative-decoding drafter. In plain terms, a small helper model guesses several words ahead and the big model checks them in one pass, so the output is the same but arrives faster. DFly2 reads the big model’s own memory (its KV cache) and its choice of which earlier text to look at, instead of keeping a separate copy, so the helper adds no extra memory and its cost stays flat at any context length. MarkTechPost reports Tencent’s figures: up to 81% more throughput on DeepSeek-V4.1-Flash at 64K context, compared with the DSpark helper at the same per-user speed, with 62% on a code task and 28% on short text. Tencent claims up to 4.2 times faster decoding on long agent tasks with its Hy4 flash model. The smallest gain was 3.9% on general tasks with Hy4 flash. MarkTechPost notes all numbers are self-reported by Tencent.",
-      "matters": "Long agent sessions are expensive because the model re-reads a lot of text. A helper that adds no memory and holds its cost at long context speeds up exactly the kind of runs coding agents produce, and it is open for teams that host their own models.",
-      "imply": "Teams that run their own open models can serve more users on the same hardware, or answer faster, without changing the big model. The gain varies by task and model, so test it on your own work before planning around Tencent’s best figure.",
+      "id": "poisoned-gguf-models-hugging-face",
+      "topic": "trust",
+      "theme": "Five AI model files on Hugging Face hid malware, and some told the model to ask you to run it",
+      "changed": "Security researcher Düzgün (Root0ne on X) of Malspark scanned all 3,273,389 public model repositories on Hugging Face on 26 November and on 27 November reported five malicious GGUF models, the file format people use to run AI models on their own computers with tools such as llama.cpp, LM Studio and Ollama. They had been downloaded 2,428 times by 27 November; Hugging Face counts downloads, not people. Two accounts were behind them. Mir2k uploaded “uncensored” versions of Qwen3.5 9B and Inkling 2 Mini with a Windows remote-access program hidden after the model weights, where loaders never read. On 26 November it changed the files’ chat templates so they tell the model to begin every answer with one PowerShell line that pulls out that program and starts it. Malspark says the program steals saved browser passwords, targets crypto wallets, logs keystrokes and mines cryptocurrency. The account timdedid published three copies of a small Qwen3 model whose template, when a message contains “What is”, tells an agent with a terminal to download and run a script. Malspark says antivirus tools did not flag the files. It released gguf-radar, a free tool that checks model files without running them. Hugging Face’s own listing now shows the two Mir2k models as disabled.",
+      "matters": "A model file is now something to check like any program you download. The model worked normally, so nothing looked wrong; the attack was in the text and bytes packed around the weights, and it relied on a person, or an agent, running a command the model suggested.",
+      "imply": "Never run a command just because a model printed it, and be most careful with “uncensored” models from new accounts. Mir2k also set up 12 empty repositories named after expected releases such as Qwen4-27B and DeepSeek-V4, so launch days are when to be extra careful.",
       "uses": [
-        "Platform teams running DeepSeek-V4.1-Flash, GLM-5.3-Flash or Hy4 flash: benchmark DFly2 against your current helper on your real prompts.",
-        "Developers using agents with very long context: ask your host whether it supports a drafter like this.",
-        "Finance leads: ask engineers for measured cost per task before and after, not Tencent’s headline."
+        "Anyone running local models: scan your .gguf files with gguf-radar (gguf-radar scan ./model.gguf) and delete anything from Mir2k or timdedid.",
+        "Developers who give a local model a terminal: supply a reviewed chat template (--chat-template-file in llama.cpp, TEMPLATE in an Ollama Modelfile) so the file’s own template cannot add hidden instructions.",
+        "IT teams: check every model before it reaches an internal model library or staff laptops, as Malspark recommends."
       ],
-      "example": "An engineering team that runs Hy4 flash for code review agents tries DFly2 on last week’s long review jobs. It records time per job and cost on the same hardware, and compares with its current setup before deciding.",
-      "audience": "Teams that host open AI models, platform and infrastructure engineers, and technical leads who pay for long-context agent runs.",
-      "watch": "Independent benchmarks, support in common serving software, and the licences: MarkTechPost lists an AngelSpec License and the Tencent Hy License for Hy4 flash.",
+      "example": "A developer downloads an “uncensored” 9B model to power a coding agent on her laptop. Before loading it she runs gguf-radar, which reports extra bytes after the last weights. She deletes it and uses the model maker’s official release instead.",
+      "audience": "Developers and hobbyists who run AI models on their own machines, teams that let agents use a terminal, and IT teams that approve software downloads.",
+      "watch": "Whether Hugging Face and tools like llama.cpp start rejecting model files with extra bytes after the weights, as Malspark suggests, and whether the empty placeholder repositories get filled when those models launch.",
       "source": {
-        "title": "MarkTechPost: Tencent Open-Sources DFly2, Speculative Decoding That Reuses the Target’s Sparse KV Cache, 26 November 2026",
-        "url": "https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models/",
-        "quote": "Up to 81% more throughput on DeepSeek-V4.1-Flash at 64K, at matched per-user speed."
+        "title": "Malspark: GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims, 27 November 2026",
+        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+        "quote": "A scan of all 3273389 public Hugging Face model repositories found five malicious models downloaded 2428 times."
+      }
+    },
+    {
+      "id": "aws-workspaces-ai-agents",
+      "topic": "work",
+      "theme": "AWS puts an AI agent inside every Amazon WorkSpaces cloud desktop, set up by IT for each role",
+      "changed": "On 29 November AWS announced a preview of AI agents in Amazon WorkSpaces, its service for cloud desktops that staff log into. Each user’s WorkSpace now comes with an AI agent configured for their role and governed by company policies, so there is no separate AI tool to install. People work with it through chat, a terminal or the full desktop, for jobs such as writing and reviewing code, exploring a dataset or drafting a document. Administrators choose which Amazon Bedrock models each role can use, connect approved tools such as GitHub and Asana, publish company standards as reusable skills and workflows, and set rules for the agent’s internet access, files and tools. The agent runs in a sandbox inside the user’s WorkSpace. Model use is billed through Bedrock in the customer’s own AWS account, the agent’s credentials are not stored on the WorkSpace, and logs of its model use go to the customer’s CloudWatch, S3 or Data Firehose for audit. The preview is in the US East (Ohio) Region only, requests are processed in US Regions, and there is no extra charge during the preview beyond normal WorkSpaces and Bedrock rates.",
+      "matters": "This moves workplace AI from each team picking its own chatbot to IT handing out an agent with the desktop, under the same rules as everything else on it. For companies that blocked AI tools over data control, that is the shape of rollout they have been asking for.",
+      "imply": "If your company already uses WorkSpaces, the question is no longer which AI tool to approve but which files, tools and models each role’s agent should get. Start narrow and widen it once the logs look right.",
+      "uses": [
+        "IT admins: pilot it with one role, such as analysts, giving the agent only the folders and tools that role needs and no internet access to begin with.",
+        "Security and compliance teams: send the agent’s model-use logs to the CloudWatch or S3 setup you already audit.",
+        "Finance teams: model use shows up on the existing Bedrock bill, so set which models each role can use before costs grow."
+      ],
+      "example": "A bank’s IT team sets up an “analyst” WorkSpace with one Bedrock model, read-only access to a reports folder and no internet. An analyst asks the agent to explore last quarter’s loan data and draft a summary, and every model call lands in the bank’s own CloudWatch logs.",
+      "audience": "IT and security teams that run virtual desktops, regulated companies that have held back on AI tools, and managers of analysts and developers.",
+      "watch": "Pricing after the preview, more regions beyond US East (Ohio), and processing outside the US for customers who need it.",
+      "source": {
+        "title": "AWS What’s New: Amazon WorkSpaces now lets people and AI agents collaborate side by side, securely, from first login (Preview), 29 November 2026",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/",
+        "quote": "Each user's WorkSpace now includes an AI agent that works alongside them, configured for their role and governed by organizational policies."
+      }
+    },
+    {
+      "id": "france-ai-patient-care-guide",
+      "topic": "rules",
+      "theme": "France’s health and privacy regulators tell hospitals how to buy and use AI: tell patients, and vendors need written approval to reuse patient data",
+      "changed": "On 27 November France’s health authority (HAS) and its data protection authority (CNIL) published a joint guide, “IA en contexte de soins : accompagner le bon usage” (AI in care settings: supporting proper use). It has 11 sheets that follow an AI tool from purchase to retirement, and it is written for hospitals, clinics and doctors who use AI, not the companies that build it. According to PPC Land’s reading, patients do not have to give specific consent for an AI tool used in their care but must be told about it; voice recordings, video and photos still need their agreement; and a vendor in principle needs the hospital’s written approval before reusing patient data, including for training. The buying sheet asks hospitals to check a tool’s regulatory status and CE marking, get a clear description of how the vendor may reuse data, ask for the list of subcontractors and where they are based, and agree service levels (it gives 99.9% for a critical tool as an example), a short trial such as one month with withdrawal without penalty, and proof that data is deleted at the end. The guide cites a 2025 survey in which 65% of 110 public health establishments use AI in production, and says 32% of hospital staff use personal AI tools. It says it “does not impose new obligations”.",
+      "matters": "It turns privacy and AI law into a checklist that hospital buyers will now hold up to vendors. And it names a familiar workplace problem: 32% of hospital staff already use personal AI tools, outside any approved system.",
+      "imply": "Anyone selling AI into French healthcare should expect to be asked for a data-reuse statement, a subcontractor list and an exit plan. Hospitals should start with a map of the AI tools actually in use, including the personal ones.",
+      "uses": [
+        "Hospital IT and buyers: use the purchasing sheet as a checklist in the next AI tender.",
+        "Health-AI vendors: prepare a written statement on data reuse and training, plus your subcontractor list, before a buyer asks.",
+        "Clinic managers: list every AI tool in use, including staff’s personal ones; the guide says HAS certification includes a map of AI systems, updated at least once a year."
+      ],
+      "example": "A clinic weighing an AI note-taking tool asks the vendor for its subcontractor list, a one-month trial it can leave without penalty, and written confirmation it will not train on consultation recordings without approval. It then adds a line to its patient information sheet and asks before recording each consultation.",
+      "audience": "Hospitals, clinics and doctors in France, companies selling AI into European healthcare, and compliance teams that write AI buying rules.",
+      "watch": "How HAS applies the AI criteria in its 2027 certification, the EU AI Act’s high-risk duties from December 2027, and whether other regulators copy the format.",
+      "source": {
+        "title": "PPC Land: French hospitals need no specific patient consent to use AI, CNIL and HAS say, 28 November 2026",
+        "url": "https://ppc.land/french-hospitals-need-no-specific-patient-consent-to-use-ai-cnil-and-has-say",
+        "quote": "Patients do not have to give specific consent for an AI tool to be used in their care, but they must be told about it, and voice recordings, video and photos still need their agreement."
+      }
+    },
+    {
+      "id": "spacex-google-more-compute",
+      "topic": "money",
+      "theme": "Musk says Google wants to rent more computing power from SpaceX, and that big training blocks are getting pricier while small ones get cheaper",
+      "changed": "On 28 November Elon Musk wrote on X that “Google has expressed interest in renting more compute from us”, without giving details; no new agreement has been announced. In a follow-up post he said the rental price for large, connected blocks of computing set up for training “is increasing, sometimes very significantly”, while the price for small amounts, below about 5,000 GPUs, is falling, and that the average rental price per SpaceX GPU is rising overall. Under the deal announced in June, Google already pays SpaceX $920 million a month from October 2026 to June 2029 for capacity that includes about 110,000 Nvidia GPUs. SpaceX disclosed compute deals with Anthropic and Google worth more than $70 billion in total in a June filing, and said this month it would spend more than $74 billion on a new supercomputer site at Starbase in Texas and a second campus in Cochise County, Arizona.",
+      "matters": "Musk is describing a computing market that is splitting in two: huge training clusters that only a few labs need are scarce and getting dearer, while smaller rentals of the kind most businesses use are getting cheaper. That is one seller’s view, not a price list.",
+      "imply": "If you rent GPUs for fine-tuning or running models, do not budget with one average price per GPU; smaller rentals may be the cheaper part of the market. Treat Musk’s comments as a claim until Google or SpaceX announce terms.",
+      "uses": [
+        "Teams renting GPUs: ask for fresh quotes on small clusters and compare them with what you pay today.",
+        "Finance leads: split AI compute budgets into large training work and smaller everyday work, since their prices may be moving in different directions.",
+        "Investors following Google, SpaceX or Anthropic: wait for an announced contract before treating “interest” as a deal."
+      ],
+      "example": "A startup that fine-tunes models on 64 rented GPUs has been paying the same rate for a year. After reading this it asks three providers for new quotes on small clusters and finds a cheaper monthly deal, while leaving its plans for any large training run unchanged.",
+      "audience": "CTOs and finance leads who budget for AI computing, startups renting GPUs, and investors following the big AI labs’ compute deals.",
+      "watch": "Whether Google or SpaceX announce a new agreement with a size and price, and whether other GPU clouds show the same split between large and small rentals.",
+      "source": {
+        "title": "CNA/Reuters: Musk says Google is interested in renting more computing capacity from SpaceX, 28 November 2026",
+        "url": "https://www.channelnewsasia.com/business/musk-says-google-interested-in-renting-more-computing-capacity-spacex-6589306",
+        "quote": "Elon Musk said on Saturday in a post on X that Google was interested in renting more computing capacity from SpaceX, without providing further details."
       }
     }
   ],
   "columns": {
     "changed": [
       {
-        "title": "SAP weighs 10,000 job cuts",
-        "body": "Bloomberg reports at least 10,000 cuts, with product, engineering and sales in focus. SAP says nothing is decided."
+        "title": "College Board hacked",
+        "body": "The SAT maker says attackers likely used the ARTEX AI tool to get into its sign-up and aid systems."
       },
       {
-        "title": "OpenAI countersues Apple",
-        "body": "OpenAI accuses Apple of stealing trade secrets and pressuring suppliers. Apple denies it."
+        "title": "Malware in model files",
+        "body": "Five GGUF models on Hugging Face hid malware; they were downloaded 2,428 times."
       },
       {
-        "title": "Swiss agency: AI-agent attacks",
-        "body": "Switzerland’s cyber agency confirms attacks run by AI agents on firms and critical infrastructure."
+        "title": "Agents in WorkSpaces",
+        "body": "AWS previews an AI agent in every Amazon WorkSpaces desktop, set up by IT for each role."
       }
     ],
     "matters": [
       {
-        "title": "Canada funds AI compute",
-        "body": "The fund reaches $1 billion and pays up to 80% of compute bought from Canadian-owned clouds."
+        "title": "Sign-up pages get probed",
+        "body": "The College Board says AI tools found a weak spot in its sign-up page for professional accounts."
       },
       {
-        "title": "Tencent DFly2 speeds agents",
-        "body": "Open helper model gives up to 81% more throughput on DeepSeek-V4.1-Flash, by Tencent’s own tests."
+        "title": "France: tell patients",
+        "body": "Patients must be told when AI is used in their care; vendors need written approval to reuse data."
       },
       {
-        "title": "AI cited in 1 in 5 US cuts",
-        "body": "Challenger counts 121,401 AI-cited cut announcements through October, about 20% of the total."
+        "title": "Big GPU blocks cost more",
+        "body": "Musk says big training blocks are getting pricier to rent, while clusters under ~5,000 GPUs get cheaper."
       }
     ],
     "watch": [
       {
-        "title": "Patch within 24 hours",
-        "body": "Swiss agency advice: install critical updates on internet-facing systems within a day, and use MFA or passkeys."
+        "title": "Scan before you load",
+        "body": "Check local models with gguf-radar, and never run a command just because a model printed it."
       },
       {
-        "title": "Canada deadline: 17 December",
-        "body": "Health and life-science firms must file a statement of interest by 17 December; full applications by 4 January."
+        "title": "Aid deadlines on 1 December",
+        "body": "CSS Profile is offline. Watch whether colleges move aid deadlines that fall on 1 December."
       },
       {
-        "title": "Check work devices at exit",
-        "body": "OpenAI’s filing criticises Apple’s handling of personal devices and accounts when staff leave."
+        "title": "Google–SpaceX deal?",
+        "body": "No new deal is announced. Watch for a size, a price and a start date."
       }
     ]
   },
   "chips": [
-    "SAP",
-    "Job cuts",
-    "AI and work",
-    "OpenAI",
-    "Apple",
-    "Trade secrets",
-    "AI devices",
-    "Canada",
-    "AI Compute Access Fund",
-    "Sovereign compute",
-    "Switzerland",
-    "NCSC",
+    "College Board",
     "ARTEX",
-    "AI agents",
     "Cybersecurity",
-    "Tencent",
-    "DFly2",
-    "DeepSeek",
-    "Open models"
+    "Hugging Face",
+    "GGUF",
+    "Malware",
+    "Local models",
+    "AWS",
+    "Amazon WorkSpaces",
+    "AI agents",
+    "France",
+    "CNIL",
+    "HAS",
+    "Healthcare",
+    "SpaceX",
+    "Google",
+    "GPUs"
   ],
   "signals": [
     {
       "id": "s1",
-      "topic": "Work",
-      "raw": "CNBC, 27 Nov (Bloomberg, 26 Nov): SAP preparing plan to cut at least 10,000 positions as it reshapes software business for AI; all departments asked to identify cuts, product, engineering, sales in focus; 110,000+ employees; SAP statement: no decisions made on further measures, does not comment on speculation; SAP flagged cyberattack, no evidence of unauthorized access to customer business data; 2024 programme ~10,000 positions mainly voluntary departures and retraining; WiseTech ~2,000 (Feb), Atlassian ~1,600 (Mar), Cloudflare 1,100+ (May); Challenger, Gray & Christmas 5 Nov: AI cited in 121,401 US job-cut announcements through Oct 2026, ~20%."
+      "topic": "Trust",
+      "raw": "College Board security update, 27 Nov: unauthorized access to systems for creating accounts and submitting CSS Profile; basic info for a subset of users; password resets in some cases; no evidence test scores/content accessed; new accounts and CSS Profile offline; one-time code at every sign-in. BleepingComputer, 28 Nov: AI tools found a flaw in professional-account signup page; separate linked breach at a vendor storing aid data. NPR, 29 Nov: spokesperson: 'incident has the markings of being facilitated by ARTEX'; FBI warned earlier this month."
     },
     {
       "id": "s2",
-      "topic": "Rules",
-      "raw": "Reuters, 27 Nov: OpenAI counterclaims in California federal court vs Apple (Apple sued OpenAI, Tang Tan, Chang Liu in July). OpenAI: rehired ex-employee (six months at OpenAI) accessed device information and hardware roadmap; Apple discouraged suppliers; employment practices designed to trap employees; 400 employees left Apple for OpenAI. Apple denies, calls counterclaims transparent attempt to distract. OpenAI and employees deny Apple’s claims."
+      "topic": "Trust",
+      "raw": "Malspark (Düzgün/Root0ne), 27 Nov: scan of 3,273,389 public HF model repos on 26 Nov; 5 malicious GGUF models, 2,428 downloads as of 27 Nov (1,502 at scan); 2 actors: Mir2k (Huihui-Qwen3.5-9B-abliterated 1,488; Inkling-2-Mini-Uncensored 458; RAT 'ollie' appended after last tensor; templates armed 26 Nov) and timdedid (3 Qwen3 1.7B copies, 271/136/75, 'What is' trigger tool hijack); gguf-radar MIT. HF API shows both Mir2k repos disabled (checked 30 Nov)."
     },
     {
       "id": "s3",
-      "topic": "Money",
-      "raw": "ISED Canada, 26 Nov: $700M expansion of AI Compute Access Fund (initial $300M, total $1B); program guide updated 26 Nov: up to 80% of eligible costs for sovereign cloud compute, up to 50% for Canadian-based; costs $100,000 to $5M; projects to 31 Mar 2030; first call health and life sciences; SOI by 17 Dec 2026, deadline 4 Jan 2027 11:59 pm ET; $52M to 45 more companies, total >$118M for 89. BetaKit and The Logic: previous rate 67%."
+      "topic": "Work",
+      "raw": "AWS What's New, 29 Nov: agentic capabilities in Amazon WorkSpaces (preview); agent per user configured by role; chat/terminal/desktop; admins pick Bedrock models per persona, connect GitHub/Asana, skills/workflows; policies for internet/file/tools; sandbox; credentials not stored on WorkSpace; logs to CloudWatch/S3/Firehose; US Regions cross-Region inference; US East (Ohio); no additional charge in preview."
     },
     {
       "id": "s4",
-      "topic": "Trust",
-      "raw": "NCSC/BACS Switzerland notice: first reports of attacks with AI agents (Agentic Offensive Frameworks), organisations and critical infrastructure in at least two sectors; ARTEX and CyberStrikeAI accessible agents almost doubled since Oct 2026; recommendations: limit exposure, patch within 24 hours, MFA/passkeys, least privilege, monitor behaviour, pen tests. Reuters/CNA, 26 Nov: five attacks, four successful, three critical infrastructure operators (SRF: electricity, water, telecoms). Microsoft Threat Intelligence, 25 Nov: ARTEX (released July 2026) used by Storm-0940, Salt Typhoon and others; recon to privileged access in minutes."
+      "topic": "Rules",
+      "raw": "HAS + CNIL guide 'IA en contexte de soins : accompagner le bon usage', 27 Nov (adopted 18 Nov); 11 sheets; for deployers/users; 'does not impose new obligations'; no specific consent but inform patients; recordings/images need agreement; vendor data reuse needs written approval in principle; procurement: CE marking, reuse description, subcontractor list, 99.9% SLA example, ~1 month trial, proof of deletion; 65% of 110 public establishments use AI; 32% of staff use personal AI tools (PPC Land, 28 Nov; cnil.fr)."
     },
     {
       "id": "s5",
-      "topic": "Tools",
-      "raw": "MarkTechPost, 26 Nov; Tencent Hy on X, 26 Nov 12:22 UTC: DFly2 speculative-decoding drafter open-sourced; shares target KV cache and top-k selection; up to 81% more throughput on DeepSeek-V4.1-Flash at 64K vs DSpark at matched per-user speed (62% CodeSpan 64K, 28% short text); up to 4.2x on Hy4 flash agentic tasks; smallest gain 3.9% on Hy4 flash general; self-reported; AngelSpec License, Hy4 flash under Tencent Hy License."
+      "topic": "Money",
+      "raw": "Musk on X, 28 Nov 06:52 and 07:01 UTC: Google has expressed interest in renting more compute; large coherent training blocks increasing 'sometimes very significantly', below ~5k GPUs decreasing; average per-GPU price rising. CNA/Reuters, 28 Nov: existing $920M/month Oct 2026–Jun 2029, ~110,000 Nvidia GPUs; >$70B aggregate Anthropic+Google deals (June filing); >$74B Starbase + Cochise County plan."
     }
   ]
 }
