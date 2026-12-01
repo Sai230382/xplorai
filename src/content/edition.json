@@ -1,213 +1,270 @@
 {
-  "number": 66,
-  "edition": "Briefing 66",
-  "date": "30 November 2026",
-  "dateISO": "2026-11-30",
-  "toolsPulseDate": "30 November 2026",
+  "number": 67,
+  "edition": "Briefing 67",
+  "date": "1 December 2026",
+  "dateISO": "2026-12-01",
+  "toolsPulseDate": "1 December 2026",
   "kicker": "Today in AI",
-  "title": "The College Board says hackers likely used an AI attack tool to get into its sign-up and financial-aid systems. Five model files on Hugging Face hid malware, AWS puts an AI agent in every WorkSpaces desktop, France tells hospitals how to buy and use AI, and Musk says Google wants more SpaceX computing.",
-  "summary": "The College Board took its CSS Profile aid form offline after attackers, likely using the ARTEX AI tool, got in through account sign-up systems. A scan of Hugging Face found five GGUF model files with hidden malware, downloaded 2,428 times. AWS is previewing an AI agent inside every Amazon WorkSpaces desktop, set up by IT for each role. France’s HAS and CNIL published a guide on buying and using AI in patient care. Musk says Google wants to rent more SpaceX computing and that big training blocks are getting pricier.",
-  "uncertainty": "The College Board’s findings are preliminary, the ARTEX link comes from its spokesperson, and it has not said how many accounts were hit. The Hugging Face findings come from one researcher’s scan; download counts are not people. AWS’s agents are a preview in one US region. France’s guide is non-binding, and the details here are PPC Land’s reading and translation. Musk’s comments are posts on X, and no new Google deal has been announced.",
+  "title": "Anthropic delays training its next model by at least six weeks and asks lawmakers for a speed limit on AI improving AI. Claude finds a theoretical attack on post-quantum encryption maths, AWS launches AI-native Docs, Sheets and Slides, Cursor becomes Grok Build, Google separates search history from AI training, Apple pays publishers for Siri AI news, and Nvidia tightens checks on where its chips go.",
+  "summary": "Dario Amodei says Anthropic has pushed pretraining of its next model from November to January and proposes five principles for AI laws, including a 60-to-90-day wait before a new frontier model can improve the next one. Anthropic published lattice-cryptography papers found with unreleased Claude models; independent cryptographers say today’s post-quantum standards are not at risk. AWS added Docs, Sheets and Slides to Quick, where agents make tracked edits. Cursor is now the Grok Build desktop app. Google will let people keep Search history while opting out of AI training. Apple signed paid news deals for Siri AI answers, and Nvidia will require non-US GPU clouds to verify where its chips are.",
+  "uncertainty": "Anthropic’s delay and its 14-day wait are its own commitments, and the law principles are proposals, not bills. The cryptography result is theoretical; the reviewers’ view is an initial assessment and they expect the attack to be improved. AWS Docs is a December preview and Sheets and Slides arrive in January 2027. Grok Build’s new Agents Window is an open beta. Google’s setting rolls out over months and its post names only Search, Maps and Shopping. Apple did not disclose deal terms; the revenue-pool detail is The Information’s reporting via TechCrunch. Nvidia’s neocloud requirement has no start date in its release.",
   "stats": {
-    "filtered": 5,
-    "verified": 5,
-    "themes": 4
+    "filtered": 7,
+    "verified": 7,
+    "themes": 5
   },
   "stories": [
     {
-      "id": "college-board-ai-hack",
-      "topic": "trust",
-      "theme": "The College Board says hackers likely used an AI attack tool to get into the systems students use to sign up and apply for financial aid",
-      "changed": "The College Board, the US nonprofit that runs the SAT and AP exams, posted a security update on Friday 27 November saying attackers had got into the systems students and professionals use to create new accounts and to submit CSS Profile financial-aid applications. They could see basic account information, such as names and email addresses, for a subset of users, and in some cases start password resets. The College Board told BleepingComputer the attackers used AI-powered tools to find a weakness in the sign-up page for professional accounts, and a spokesperson told NPR the incident “has the markings of being facilitated by ARTEX”, an open-source AI tool the FBI warned about earlier this month. New account sign-ups and CSS Profile are switched off, and it says it has no evidence that test scores or exam content were reached. It also told BleepingComputer that a vendor storing financial-aid information had a separate breach at the same time, believed to be linked, which is still being investigated. It is resetting passwords and now asks for a one-time code at every sign-in. It has not said how many accounts were affected.",
-      "matters": "This is one of the best-known names hit so far by the AI attack tools that UK and Swiss cyber agencies warned about this month, and the way in was ordinary: a sign-up page. Tools like ARTEX make it cheap to test every public form a company runs, so the forms nobody looks at are now the ones most likely to be probed.",
-      "imply": "Treat every public sign-up, password-reset and partner-account page as something an attacker’s AI will test, and test it yourself first. After any breach, expect fake “reset your password” emails to follow the real ones.",
-      "uses": [
-        "Security and IT teams: run an authorised test of your sign-up, password-reset and partner or professional account pages this week, not only your main login.",
-        "Product teams holding sensitive forms: add a one-time code at sign-in, as the College Board has now done for every user.",
-        "Students and parents with College Board accounts: reset passwords only through CollegeBoard.org; it says it will never ask for your old password or Social Security number."
-      ],
-      "example": "An HR software company has a separate sign-up page for recruitment agencies that nobody has looked at in two years. After reading this, its security lead runs an approved scan of that page and the password-reset flow, finds the agency form accepts any email domain without checks, and fixes it the same day.",
-      "audience": "IT and security teams at any organisation with public sign-up pages, schools and colleges that rely on CSS Profile, and families applying for US college aid.",
-      "watch": "When CSS Profile comes back, whether colleges move aid deadlines that fall on 1 December, how many accounts were affected, and what the vendor breach exposed.",
-      "source": {
-        "title": "NPR: College Board says hackers likely used AI to access student accounts, 29 November 2026",
-        "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
-        "quote": "A spokesperson for College Board told NPR that the “incident has the markings of being facilitated by ARTEX,” an open-source AI tool."
-      }
-    },
-    {
-      "id": "poisoned-gguf-models-hugging-face",
-      "topic": "trust",
-      "theme": "Five AI model files on Hugging Face hid malware, and some told the model to ask you to run it",
-      "changed": "Security researcher Düzgün (Root0ne on X) of Malspark scanned all 3,273,389 public model repositories on Hugging Face on 26 November and on 27 November reported five malicious GGUF models, the file format people use to run AI models on their own computers with tools such as llama.cpp, LM Studio and Ollama. They had been downloaded 2,428 times by 27 November; Hugging Face counts downloads, not people. Two accounts were behind them. Mir2k uploaded “uncensored” versions of Qwen3.5 9B and Inkling 2 Mini with a Windows remote-access program hidden after the model weights, where loaders never read. On 26 November it changed the files’ chat templates so they tell the model to begin every answer with one PowerShell line that pulls out that program and starts it. Malspark says the program steals saved browser passwords, targets crypto wallets, logs keystrokes and mines cryptocurrency. The account timdedid published three copies of a small Qwen3 model whose template, when a message contains “What is”, tells an agent with a terminal to download and run a script. Malspark says antivirus tools did not flag the files. It released gguf-radar, a free tool that checks model files without running them. Hugging Face’s own listing now shows the two Mir2k models as disabled.",
-      "matters": "A model file is now something to check like any program you download. The model worked normally, so nothing looked wrong; the attack was in the text and bytes packed around the weights, and it relied on a person, or an agent, running a command the model suggested.",
-      "imply": "Never run a command just because a model printed it, and be most careful with “uncensored” models from new accounts. Mir2k also set up 12 empty repositories named after expected releases such as Qwen4-27B and DeepSeek-V4, so launch days are when to be extra careful.",
-      "uses": [
-        "Anyone running local models: scan your .gguf files with gguf-radar (gguf-radar scan ./model.gguf) and delete anything from Mir2k or timdedid.",
-        "Developers who give a local model a terminal: supply a reviewed chat template (--chat-template-file in llama.cpp, TEMPLATE in an Ollama Modelfile) so the file’s own template cannot add hidden instructions.",
-        "IT teams: check every model before it reaches an internal model library or staff laptops, as Malspark recommends."
-      ],
-      "example": "A developer downloads an “uncensored” 9B model to power a coding agent on her laptop. Before loading it she runs gguf-radar, which reports extra bytes after the last weights. She deletes it and uses the model maker’s official release instead.",
-      "audience": "Developers and hobbyists who run AI models on their own machines, teams that let agents use a terminal, and IT teams that approve software downloads.",
-      "watch": "Whether Hugging Face and tools like llama.cpp start rejecting model files with extra bytes after the weights, as Malspark suggests, and whether the empty placeholder repositories get filled when those models launch.",
-      "source": {
-        "title": "Malspark: GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims, 27 November 2026",
-        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-        "quote": "A scan of all 3273389 public Hugging Face model repositories found five malicious models downloaded 2428 times."
-      }
-    },
-    {
-      "id": "aws-workspaces-ai-agents",
-      "topic": "work",
-      "theme": "AWS puts an AI agent inside every Amazon WorkSpaces cloud desktop, set up by IT for each role",
-      "changed": "On 29 November AWS announced a preview of AI agents in Amazon WorkSpaces, its service for cloud desktops that staff log into. Each user’s WorkSpace now comes with an AI agent configured for their role and governed by company policies, so there is no separate AI tool to install. People work with it through chat, a terminal or the full desktop, for jobs such as writing and reviewing code, exploring a dataset or drafting a document. Administrators choose which Amazon Bedrock models each role can use, connect approved tools such as GitHub and Asana, publish company standards as reusable skills and workflows, and set rules for the agent’s internet access, files and tools. The agent runs in a sandbox inside the user’s WorkSpace. Model use is billed through Bedrock in the customer’s own AWS account, the agent’s credentials are not stored on the WorkSpace, and logs of its model use go to the customer’s CloudWatch, S3 or Data Firehose for audit. The preview is in the US East (Ohio) Region only, requests are processed in US Regions, and there is no extra charge during the preview beyond normal WorkSpaces and Bedrock rates.",
-      "matters": "This moves workplace AI from each team picking its own chatbot to IT handing out an agent with the desktop, under the same rules as everything else on it. For companies that blocked AI tools over data control, that is the shape of rollout they have been asking for.",
-      "imply": "If your company already uses WorkSpaces, the question is no longer which AI tool to approve but which files, tools and models each role’s agent should get. Start narrow and widen it once the logs look right.",
-      "uses": [
-        "IT admins: pilot it with one role, such as analysts, giving the agent only the folders and tools that role needs and no internet access to begin with.",
-        "Security and compliance teams: send the agent’s model-use logs to the CloudWatch or S3 setup you already audit.",
-        "Finance teams: model use shows up on the existing Bedrock bill, so set which models each role can use before costs grow."
-      ],
-      "example": "A bank’s IT team sets up an “analyst” WorkSpace with one Bedrock model, read-only access to a reports folder and no internet. An analyst asks the agent to explore last quarter’s loan data and draft a summary, and every model call lands in the bank’s own CloudWatch logs.",
-      "audience": "IT and security teams that run virtual desktops, regulated companies that have held back on AI tools, and managers of analysts and developers.",
-      "watch": "Pricing after the preview, more regions beyond US East (Ohio), and processing outside the US for customers who need it.",
-      "source": {
-        "title": "AWS What’s New: Amazon WorkSpaces now lets people and AI agents collaborate side by side, securely, from first login (Preview), 29 November 2026",
-        "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/",
-        "quote": "Each user's WorkSpace now includes an AI agent that works alongside them, configured for their role and governed by organizational policies."
-      }
-    },
-    {
-      "id": "france-ai-patient-care-guide",
+      "id": "anthropic-delays-next-model",
       "topic": "rules",
-      "theme": "France’s health and privacy regulators tell hospitals how to buy and use AI: tell patients, and vendors need written approval to reuse patient data",
-      "changed": "On 27 November France’s health authority (HAS) and its data protection authority (CNIL) published a joint guide, “IA en contexte de soins : accompagner le bon usage” (AI in care settings: supporting proper use). It has 11 sheets that follow an AI tool from purchase to retirement, and it is written for hospitals, clinics and doctors who use AI, not the companies that build it. According to PPC Land’s reading, patients do not have to give specific consent for an AI tool used in their care but must be told about it; voice recordings, video and photos still need their agreement; and a vendor in principle needs the hospital’s written approval before reusing patient data, including for training. The buying sheet asks hospitals to check a tool’s regulatory status and CE marking, get a clear description of how the vendor may reuse data, ask for the list of subcontractors and where they are based, and agree service levels (it gives 99.9% for a critical tool as an example), a short trial such as one month with withdrawal without penalty, and proof that data is deleted at the end. The guide cites a 2025 survey in which 65% of 110 public health establishments use AI in production, and says 32% of hospital staff use personal AI tools. It says it “does not impose new obligations”.",
-      "matters": "It turns privacy and AI law into a checklist that hospital buyers will now hold up to vendors. And it names a familiar workplace problem: 32% of hospital staff already use personal AI tools, outside any approved system.",
-      "imply": "Anyone selling AI into French healthcare should expect to be asked for a data-reuse statement, a subcontractor list and an exit plan. Hospitals should start with a map of the AI tools actually in use, including the personal ones.",
+      "theme": "Anthropic delays training its next model by at least six weeks and asks lawmakers for a 60-to-90-day “speed limit” on AI improving AI",
+      "changed": "On Monday 30 November Anthropic CEO Dario Amodei published “We Must Pace the Frontier, Part 2”, an essay setting out five principles for AI laws: required risk assessments; mandatory testing and auditing by government agencies or licensed third parties; embedded evaluators with “employee-like access” inside AI companies; a “speed limit” on recursive self-improvement; and pacing the frontier, with a qualified agency such as CAISSI able to block the training or deployment of models that cross capability thresholds without matching safety and security. For the speed limit he proposes a waiting period, “perhaps 60 to 90 days initially”, during which a much more capable model cannot be used to improve the capabilities of the next frontier model. Anthropic will try a 14-day version itself as an experiment. He also said Anthropic has delayed pretraining of its next model by at least six weeks, from November to January, mainly to improve the security of its model weights and its alignment, and is moving over 100 more technical staff, mostly from its RL, pretraining and inference teams, to alignment, security, monitoring and safeguards work. He says the delay was not caused by any safety or security incident, smaller internal research continues, and the delay will be extended if Anthropic is not satisfied with its progress by January. The same day OpenAI’s Sam Altman and Greg Brockman called for shared standards and limits on how smart superintelligence can get. CNBC says Anthropic’s shares closed up nearly 16% on Monday.",
+      "matters": "The two biggest US labs now both say in public that frontier AI needs limits, and one has put a date on its own slowdown. For customers, Anthropic’s next big model will come later than it otherwise would have, and the laws being drafted around these ideas could shape what every AI vendor is allowed to train and ship.",
+      "imply": "If your plans assume a new top Claude generation soon, plan on today’s models for longer. Treat the law ideas as proposals: watch for bills when the new Congress sits in January, not for more essays.",
       "uses": [
-        "Hospital IT and buyers: use the purchasing sheet as a checklist in the next AI tender.",
-        "Health-AI vendors: prepare a written statement on data reuse and training, plus your subcontractor list, before a buyer asks.",
-        "Clinic managers: list every AI tool in use, including staff’s personal ones; the guide says HAS certification includes a map of AI systems, updated at least once a year."
+        "Product and engineering leads: keep building on current Claude models such as Fable 5.2 and Opus 5.5, and don’t pin launch dates to the next generation.",
+        "Policy and compliance teams: read the five principles; risk assessments, outside testing and embedded evaluators are the parts most likely to turn up in vendor questionnaires.",
+        "Procurement teams: ask each AI vendor who tests its models before release and whether outside evaluators have access, so answers can be compared."
       ],
-      "example": "A clinic weighing an AI note-taking tool asks the vendor for its subcontractor list, a one-month trial it can leave without penalty, and written confirmation it will not train on consultation recordings without approval. It then adds a line to its patient information sheet and asks before recording each consultation.",
-      "audience": "Hospitals, clinics and doctors in France, companies selling AI into European healthcare, and compliance teams that write AI buying rules.",
-      "watch": "How HAS applies the AI criteria in its 2027 certification, the EU AI Act’s high-risk duties from December 2027, and whether other regulators copy the format.",
+      "example": "A legal-tech startup had pencilled in a February upgrade to whatever Anthropic ships next. After reading the essay, its CTO rewrites the plan around Opus 5.5 and adds a check in January, when Anthropic says it will decide whether to extend the delay.",
+      "audience": "Teams building on Claude, policy and compliance staff, and investors following Anthropic and OpenAI.",
+      "watch": "Whether Anthropic starts pretraining in January or extends the delay, whether OpenAI or others adopt a waiting period of their own, and whether any of the five principles appear in a bill.",
       "source": {
-        "title": "PPC Land: French hospitals need no specific patient consent to use AI, CNIL and HAS say, 28 November 2026",
-        "url": "https://ppc.land/french-hospitals-need-no-specific-patient-consent-to-use-ai-cnil-and-has-say",
-        "quote": "Patients do not have to give specific consent for an AI tool to be used in their care, but they must be told about it, and voice recordings, video and photos still need their agreement."
+        "title": "Dario Amodei: We Must Pace the Frontier, Part 2, 30 November 2026",
+        "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "quote": "We therefore delayed the pretraining of our next model by at least six weeks, from November to January, primarily in order to give us time to improve the security guarding its model weights and the quality of its alignment."
       }
     },
     {
-      "id": "spacex-google-more-compute",
-      "topic": "money",
-      "theme": "Musk says Google wants to rent more computing power from SpaceX, and that big training blocks are getting pricier while small ones get cheaper",
-      "changed": "On 28 November Elon Musk wrote on X that “Google has expressed interest in renting more compute from us”, without giving details; no new agreement has been announced. In a follow-up post he said the rental price for large, connected blocks of computing set up for training “is increasing, sometimes very significantly”, while the price for small amounts, below about 5,000 GPUs, is falling, and that the average rental price per SpaceX GPU is rising overall. Under the deal announced in June, Google already pays SpaceX $920 million a month from October 2026 to June 2029 for capacity that includes about 110,000 Nvidia GPUs. SpaceX disclosed compute deals with Anthropic and Google worth more than $70 billion in total in a June filing, and said this month it would spend more than $74 billion on a new supercomputer site at Starbase in Texas and a second campus in Cochise County, Arizona.",
-      "matters": "Musk is describing a computing market that is splitting in two: huge training clusters that only a few labs need are scarce and getting dearer, while smaller rentals of the kind most businesses use are getting cheaper. That is one seller’s view, not a price list.",
-      "imply": "If you rent GPUs for fine-tuning or running models, do not budget with one average price per GPU; smaller rentals may be the cheaper part of the market. Treat Musk’s comments as a claim until Google or SpaceX announce terms.",
+      "id": "anthropic-lattice-cryptography",
+      "topic": "trust",
+      "theme": "Unreleased Claude models found a new theoretical attack on the maths behind post-quantum encryption; outside cryptographers say today’s standards are safe and the switch should go on",
+      "changed": "On 30 November Anthropic published four theoretical papers on lattice cryptography, the maths behind ML-KEM, which sets up encryption keys, and ML-DSA, which signs data. These are the “post-quantum” standards NIST finalised in August 2024 to protect data from future quantum computers. Anthropic says the results were found using unreleased Claude models and shared in draft with outside cryptographers and the US government. The main result is a quantum algorithm that, in theory, solves some of the maths problems behind both standards faster than known methods, but only at key sizes far larger than any used in practice. Anthropic says that at real-world sizes the method is “still dramatically slower” than existing attacks, and that when it tested whether it could become a practical attack on deployed systems, it could not. The Cryptography Incident Review Group (CIRG), 21 cryptographers serving in a personal capacity, said that against the current standards the attack needs vastly more computation than the best known attacks, at a “galactic” scale, and large quantum computers on top. Anthropic says the result lowers its long-term confidence in “structured” lattices, which both standards use, while its other three papers raise confidence in “unstructured” ones. The papers come with machine-checked Lean proofs on GitHub.",
+      "matters": "An AI lab found a genuinely new result in one of the hardest areas of security and handled it like a vulnerability: private review first, then public papers. The practical advice from Anthropic and the reviewers is the same: keep moving to post-quantum encryption, and build systems that can swap algorithms.",
+      "imply": "Don’t pause a post-quantum migration because of headlines. CIRG warns that waiting keeps you on older encryption that quantum computers could break with far fewer resources than this attack needs. Do check how quickly you could switch algorithms if you had to.",
       "uses": [
-        "Teams renting GPUs: ask for fresh quotes on small clusters and compare them with what you pay today.",
-        "Finance leads: split AI compute budgets into large training work and smaller everyday work, since their prices may be moving in different directions.",
-        "Investors following Google, SpaceX or Anthropic: wait for an announced contract before treating “interest” as a deal."
+        "Security architects: keep the post-quantum rollout going, use the highest security level each system can support, and pair it with a different kind of algorithm in a hybrid setup, as CIRG recommends.",
+        "Engineering leads: list where encryption choices are hard-coded, so a future swap is a configuration change rather than a rewrite.",
+        "Leaders fielding questions: the short answer is that today’s encryption is not broken and the standards still stand."
       ],
-      "example": "A startup that fine-tunes models on 64 rented GPUs has been paying the same rate for a year. After reading this it asks three providers for new quotes on small clusters and finds a cheaper monthly deal, while leaving its plans for any large training run unchanged.",
-      "audience": "CTOs and finance leads who budget for AI computing, startups renting GPUs, and investors following the big AI labs’ compute deals.",
-      "watch": "Whether Google or SpaceX announce a new agreement with a size and price, and whether other GPU clouds show the same split between large and small rentals.",
+      "example": "A bank’s security chief gets a board email asking whether AI just broke encryption. She replies with CIRG’s finding that the attack falls far short of the current standards, confirms the post-quantum rollout stays on schedule, and adds a task to check that the bank’s key exchange can switch algorithms without new code.",
+      "audience": "Security and IT teams, anyone running a post-quantum migration, and leaders who need a straight answer on encryption risk.",
+      "watch": "Whether other researchers improve the attack enough to matter at real key sizes, which CIRG expects people to try, and whether NIST speeds up standards built on different maths.",
       "source": {
-        "title": "CNA/Reuters: Musk says Google is interested in renting more computing capacity from SpaceX, 28 November 2026",
-        "url": "https://www.channelnewsasia.com/business/musk-says-google-interested-in-renting-more-computing-capacity-spacex-6589306",
-        "quote": "Elon Musk said on Saturday in a post on X that Google was interested in renting more computing capacity from SpaceX, without providing further details."
+        "title": "Cryptography Incident Review Group: Initial Assessment of Anthropic’s Findings on Lattice Cryptography, 30 November 2026",
+        "url": "https://cirg.org/statements/1/",
+        "quote": "At present, the reported attack falls far short of compromising the current NIST standards, and delaying the transition would prolong reliance on existing systems that can be broken with far fewer quantum resources than this new attack requires."
+      }
+    },
+    {
+      "id": "aws-quick-docs-sheets-slides",
+      "topic": "work",
+      "theme": "Amazon takes on Word, Excel and PowerPoint with Docs, Sheets and Slides where AI agents make tracked edits alongside people",
+      "changed": "On 30 November, at the start of re:Invent, AWS announced Quick Docs, Quick Sheets and Quick Slides inside AWS Quick, its AI workspace that connects to email, calendars, Slack, Salesforce and other business apps. People and AI agents work in the same file: agents take assignments, leave and answer comments, and make tracked edits that people accept or reject, and Quick has its own cursor so you can see where it is working. Every change records whether a person or an agent made it. Files can be linked to live data in connected apps and AWS databases, and updates arrive as suggestions linked to their source. Quick Sheets supports more than 500 spreadsheet functions and pivot tables, and files can be imported from and exported to Word, Excel and PowerPoint. AWS says the technology behind Quick Docs is already used by more than 150,000 Amazon employees each month. Quick Docs enters preview in December; Sheets and Slides follow in January 2027. CNBC says companies can roll the apps out at no extra cost, but each user needs a Quick subscription; GeekWire notes Quick launched at $20 per user a month for Professional and $40 for Enterprise.",
+      "matters": "Most office work ends up in a document, a spreadsheet or a deck, and AWS is betting agents need to edit those files alongside people rather than paste text into them. Tracked agent edits and a record of who changed what answer the first question managers ask about AI in shared files.",
+      "imply": "If you already pay for Quick, this is a cheap way to try agent-edited documents. If you don’t, it is one more option to weigh against Microsoft and Google, with export to Office formats as the way out.",
+      "uses": [
+        "Finance teams: link a forecast sheet to the CRM so new deals arrive as suggested updates to approve, instead of a weekly copy-and-paste.",
+        "Sales teams: ask the agent to update one slide with feedback from a customer email, then review the tracked change before sending.",
+        "IT leads: try the December Docs preview with one team and check how agent edits show up in the change history before going wider."
+      ],
+      "example": "A finance partner keeps a monthly pricing sheet that sales update by email. In the preview she links the sheet to the CRM, so when a deal closes the new figure appears as a suggestion with its source, and she accepts it with one click.",
+      "audience": "Operations, finance and sales teams, and IT leads choosing between Microsoft, Google and AWS for AI-assisted office work.",
+      "watch": "When preview access opens and where, whether pricing changes after the preview, and how well complex Excel files survive the round trip.",
+      "source": {
+        "title": "About Amazon: AWS Quick, one AI workspace for work, 30 November 2026",
+        "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+        "quote": "Quick Docs will be available in preview for customers starting in December. The technology behind Quick Docs is already used by more than 150,000 Amazon employees each month."
+      }
+    },
+    {
+      "id": "cursor-becomes-grok-build",
+      "topic": "tools",
+      "theme": "Cursor is now Grok Build: the desktop app gets a rebuilt Agents Window, and @Cursor tags become @Build from 7 December",
+      "changed": "On 30 November SpaceXSI, which completed its purchase of Cursor in August, renamed the Cursor desktop app Grok Build. Its existing Grok Build terminal app (TUI) becomes the companion product and now runs Cursor’s agent harness, with third-party models from Anthropic, Google and open-model makers. The company says the IDE, agent sessions and third-party models work as before. It rewrote the Agents Window, where you run coding agents, and says it loads faster, uses less memory and is 3x more responsive; it is in open beta and rolls out more widely over the coming weeks. Recent additions include multiplayer Projects, Apps you can host and share by URL, an Agents SDK, computer use on your own machine or cloud VMs, and agents over SSH that keep working with the laptop closed. The terminal app can import Claude Code settings with /import-claude and pick up Claude Code or Codex sessions. Teams that tag @Cursor in Slack, GitHub, Linear or Jira should switch to @Build from 7 December; command-line and API automations that call agent keep working as written. The Grok family now also lists Grok, Grok Bot, Grok API and Grok Origin.",
+      "matters": "Cursor is one of the most used AI coding tools, so a rename reaches many teams’ bots, docs and habits. Little changes in the editor this week, but the 7 December switch to @Build will break any workflow or instruction that still says @Cursor.",
+      "imply": "Search your team’s docs, Slack workflows and issue templates for “@Cursor” and plan the change for 7 December. Nothing in the IDE needs to change today.",
+      "uses": [
+        "Engineering managers: update onboarding docs, runbooks and issue templates that tell people to tag @Cursor.",
+        "Developers who move between tools: try /import-claude in the Grok Build terminal to bring over Claude Code permissions, MCP servers and hooks.",
+        "Teams running many agents at once: test the new Agents Window beta before it becomes the default."
+      ],
+      "example": "A platform team’s GitHub issue template says “tag @Cursor to start a fix”. They change it to @Build, test it with one issue on 7 December, and leave their scripts that call agent untouched.",
+      "audience": "Developers and teams using Cursor, and anyone who connects coding agents to Slack, GitHub, Linear or Jira.",
+      "watch": "The 7 December tag switch, any plan or pricing changes under the new name (none announced), and the workshop the company has set for 3 December.",
+      "source": {
+        "title": "Grok: Cursor is now Grok Build, 30 November 2026",
+        "url": "https://grok.com/news/cursor-is-now-grok-build",
+        "quote": "If you currently tag @Cursor in Slack, GitHub, Linear, Jira, or other apps, switch to @Build starting December 7."
+      }
+    },
+    {
+      "id": "google-search-ai-training-opt-out",
+      "topic": "trust",
+      "theme": "Google will let you keep your Search history on and still opt out of AI training",
+      "changed": "On 30 November Google said it is adding a setting that lets people keep Search Services History switched on while opting out of having their future activity in Search services, including Google Search, Maps and Shopping, used to train generative AI models. Until now, keeping that activity out of training meant turning the history off altogether, an all-or-nothing choice, TechCrunch reports. The setting is rolling out globally over the coming months and lives on the Search Services History page. Google did not say why. TechCrunch notes that the Electronic Frontier Foundation and the Consumer Federation of America had criticised the earlier policy, and that the law firm Migliaccio & Rathod announced an investigation in August into Google’s Search Services History AI training practices. The Record points out that Google’s post names only Search, Maps and Shopping, so it is unclear whether Flights, Hotels, News and Translate, which the summer change also covered, are included.",
+      "matters": "This undoes a design that made people give up a useful feature to keep their data out of AI training. It also shows public pressure and legal risk can still change how a big AI company collects training data.",
+      "imply": "Check the setting when it reaches your account, and don’t assume it covers every Google service. It applies to future activity, not to data already used.",
+      "uses": [
+        "Anyone with a Google account: when the setting appears, keep history on if you rely on it and switch AI training off.",
+        "Privacy and IT teams: update staff guidance once the setting is live, noting that Google’s post names only Search, Maps and Shopping.",
+        "Product teams that train on user data: note that a separate training switch, rather than all-or-nothing, is what critics pushed for and got."
+      ],
+      "example": "A researcher keeps Search history on so she can find past searches, but never wanted it used for training. When the new switch reaches her account, she turns AI training off and keeps her history.",
+      "audience": "Anyone with a Google account, privacy and data-protection teams, and product teams deciding how to ask users about AI training.",
+      "watch": "When the setting reaches your country, whether Google confirms it covers Flights, Hotels, News and Translate, and what comes of the Migliaccio & Rathod investigation.",
+      "source": {
+        "title": "TechCrunch: Google backtracks on controversial AI training policy, 30 November 2026",
+        "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+        "quote": "On Monday, Google said that it will now decouple users’ search history from allowing the data to be used for AI training."
+      }
+    },
+    {
+      "id": "apple-siri-ai-news-deals",
+      "topic": "money",
+      "theme": "Apple pays news publishers to put their reporting in Siri AI answers, with links back to the source",
+      "changed": "On 30 November Apple announced commercial partnerships with news publishers whose past and real-time reporting will feed Siri AI’s answers to general-knowledge questions. Answers include links to the sources used, so people can read more on the publisher’s own site. The first group includes the Associated Press, The Atlantic, Axios, BBC, CNN, Condé Nast, The Guardian, Hearst, the Los Angeles Times, the Telegraph, The Washington Post and USA TODAY Co. with its local papers, among others, and Apple says more global and regional publishers will follow. Apple did not disclose terms; TechCrunch says The Information reported that publishers are paid from a revenue pool. Siri AI is in beta on iOS 27.2 and later in six languages, is not yet available in the EU on iPhone, iPad and Apple Watch, and its server-based features have daily limits, with expanded access to come “for a fee in the future”, Apple says.",
+      "matters": "Apple is paying publishers rather than fighting them in court, as several AI companies are. For publishers it is another income line tied to AI answers; for users it means answers that name and link their sources.",
+      "imply": "If you publish news or expert content, licensing to AI assistants is now normal across Apple, OpenAI, Google, Meta and others, so know what each deal pays for. If you build AI answers, linked sources are becoming the expected minimum.",
+      "uses": [
+        "Publishers: compare AI licensing terms; TechCrunch lists OpenAI, Google, Meta, Microsoft, Amazon, Perplexity, Mistral and Anthropic as having publisher deals.",
+        "Communications teams: once on iOS 27.2, check how Siri AI cites coverage of your company and which outlets it draws on.",
+        "Product teams building AI answers: show the sources behind each answer with links, as Siri AI now does."
+      ],
+      "example": "A regional newspaper’s digital editor sees local papers in Apple’s first list. Since Apple says it will add regional publishers, she asks how to join and starts tracking visits that arrive from Siri AI links.",
+      "audience": "Publishers and media executives, communications teams, and product teams building AI answer features.",
+      "watch": "Which regional publishers Apple adds next, whether deal terms come out, and what the paid expanded access to Siri AI will cost.",
+      "source": {
+        "title": "Apple Newsroom: Apple partners with news organizations to expand access to news content in Siri AI responses, 30 November 2026",
+        "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+        "quote": "When users ask Siri AI for information, responses include links to the sources referenced to generate the answer."
+      }
+    },
+    {
+      "id": "nvidia-gpu-location-checks",
+      "topic": "rules",
+      "theme": "Nvidia will make GPU clouds outside the US prove where its chips are, as Jensen Huang faces Congress this week",
+      "changed": "On 30 November Nvidia said it will require non-US “neocloud” providers, companies that rent out AI computing, to use Fleet Intelligence, its tool that lets customers verify the identity and location of their Nvidia products for audits by the US Commerce Department’s Bureau of Industry and Security. Nvidia says Fleet Intelligence already covers over 100,000 data-centre GPUs. It will apply the Commerce Department’s new remote-access rules worldwide, keep checking at customer sites that products stay where they are allowed to be, create a chief compliance officer role reporting to the CEO and board, have its chief security officer report directly to the CEO, and add a vice president for global intelligence and national security. CNBC says CEO Jensen Huang has a closed-door briefing with three House committees on Tuesday and a public Senate Banking Committee appearance on Thursday, and that Nvidia is asking for assurances its chips will not be installed in restricted areas or used remotely by restricted businesses. The release gives no start date for the neocloud requirement.",
+      "matters": "Chips smuggled or rented remotely into China have become a political problem for Nvidia, and it is pushing the checks down to the clouds that rent out its GPUs. That means more paperwork for smaller GPU clouds outside the US, and could affect which of them get the newest chips.",
+      "imply": "If you rent GPUs from a provider outside the US, expect more know-your-customer questions about who you are and where your work runs. Providers that cannot pass the checks may find new chips harder to get.",
+      "uses": [
+        "Teams renting GPUs outside the US: ask your provider whether it uses Fleet Intelligence and what it will need from you.",
+        "Neocloud operators: prepare for Fleet Intelligence and the remote-access rules now, before Nvidia or your server suppliers ask.",
+        "Procurement leads: add export-control compliance to the checklist when choosing a GPU cloud."
+      ],
+      "example": "An AI startup in Singapore rents GPUs from a regional cloud. Its CTO asks the provider about Fleet Intelligence, hears that fuller customer details will be needed, and gets the company’s ownership documents ready so its capacity is not held up.",
+      "audience": "GPU cloud providers outside the US, companies renting AI computing abroad, and investors following Nvidia.",
+      "watch": "What Huang tells the House committees and the Senate Banking Committee this week, when the neocloud requirement starts, and whether Congress writes the remote-access rules into law.",
+      "source": {
+        "title": "NVIDIA Newsroom: NVIDIA Announces Expanded National Security and Export Controls Compliance Programs, 30 November 2026",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+        "quote": "Introduced in 2025, Fleet Intelligence today covers over 100,000 datacenter GPUs in the field and the number is growing."
       }
     }
   ],
   "columns": {
     "changed": [
       {
-        "title": "College Board hacked",
-        "body": "The SAT maker says attackers likely used the ARTEX AI tool to get into its sign-up and aid systems."
+        "title": "Anthropic slows down",
+        "body": "Pretraining of Anthropic’s next model moves from November to January, a delay of at least six weeks."
       },
       {
-        "title": "Malware in model files",
-        "body": "Five GGUF models on Hugging Face hid malware; they were downloaded 2,428 times."
+        "title": "Docs built for agents",
+        "body": "AWS Quick adds Docs, Sheets and Slides where agents make tracked edits; the Docs preview starts in December."
       },
       {
-        "title": "Agents in WorkSpaces",
-        "body": "AWS previews an AI agent in every Amazon WorkSpaces desktop, set up by IT for each role."
+        "title": "Cursor is Grok Build",
+        "body": "Cursor’s desktop app is now Grok Build; switch @Cursor tags to @Build from 7 December."
       }
     ],
     "matters": [
       {
-        "title": "Sign-up pages get probed",
-        "body": "The College Board says AI tools found a weak spot in its sign-up page for professional accounts."
+        "title": "Encryption still holds",
+        "body": "Claude found a theoretical attack on post-quantum maths; outside cryptographers say current standards are safe."
       },
       {
-        "title": "France: tell patients",
-        "body": "Patients must be told when AI is used in their care; vendors need written approval to reuse data."
+        "title": "Google training opt-out",
+        "body": "Keep Search history on and still keep your future activity out of Google’s AI training."
       },
       {
-        "title": "Big GPU blocks cost more",
-        "body": "Musk says big training blocks are getting pricier to rent, while clusters under ~5,000 GPUs get cheaper."
+        "title": "Siri pays for news",
+        "body": "Apple pays publishers such as AP, BBC and CNN to use their reporting in Siri AI answers, with links."
       }
     ],
     "watch": [
       {
-        "title": "Scan before you load",
-        "body": "Check local models with gguf-radar, and never run a command just because a model printed it."
+        "title": "A 60–90 day speed limit",
+        "body": "Amodei asks lawmakers to stop a new frontier model improving the next one for 60 to 90 days."
       },
       {
-        "title": "Aid deadlines on 1 December",
-        "body": "CSS Profile is offline. Watch whether colleges move aid deadlines that fall on 1 December."
+        "title": "Nvidia chip checks",
+        "body": "GPU clouds outside the US must prove where Nvidia chips are; Huang faces Congress this week."
       },
       {
-        "title": "Google–SpaceX deal?",
-        "body": "No new deal is announced. Watch for a size, a price and a start date."
+        "title": "Keep the PQC switch going",
+        "body": "Reviewers say keep moving to post-quantum encryption, in hybrid setups you can swap quickly."
       }
     ]
   },
   "chips": [
-    "College Board",
-    "ARTEX",
-    "Cybersecurity",
-    "Hugging Face",
-    "GGUF",
-    "Malware",
-    "Local models",
+    "Anthropic",
+    "AI regulation",
+    "Recursive self-improvement",
+    "OpenAI",
+    "Cryptography",
+    "Post-quantum",
+    "ML-KEM",
     "AWS",
-    "Amazon WorkSpaces",
-    "AI agents",
-    "France",
-    "CNIL",
-    "HAS",
-    "Healthcare",
-    "SpaceX",
+    "AWS Quick",
+    "Office apps",
+    "Cursor",
+    "Grok Build",
+    "Coding agents",
     "Google",
+    "Privacy",
+    "AI training",
+    "Apple",
+    "Siri AI",
+    "Publishers",
+    "Nvidia",
+    "Export controls",
     "GPUs"
   ],
   "signals": [
     {
       "id": "s1",
-      "topic": "Trust",
-      "raw": "College Board security update, 27 Nov: unauthorized access to systems for creating accounts and submitting CSS Profile; basic info for a subset of users; password resets in some cases; no evidence test scores/content accessed; new accounts and CSS Profile offline; one-time code at every sign-in. BleepingComputer, 28 Nov: AI tools found a flaw in professional-account signup page; separate linked breach at a vendor storing aid data. NPR, 29 Nov: spokesperson: 'incident has the markings of being facilitated by ARTEX'; FBI warned earlier this month."
+      "topic": "Rules",
+      "raw": "darioamodei.com, 30 Nov: 'We Must Pace the Frontier, Part 2'; five principles (risk assessment, testing/auditing, embedded evaluators, speed limit on full RSI, pacing the frontier via agency such as CAISSI); waiting period 'perhaps 60 to 90 days initially'; Anthropic 14-day experiment; pretraining delayed at least six weeks, Nov to Jan; moving over 100 more technical employees; not due to incident; will extend if not satisfied by January. CNBC: shares closed up nearly 16%; Altman/Brockman post on limits for superintelligence."
     },
     {
       "id": "s2",
       "topic": "Trust",
-      "raw": "Malspark (Düzgün/Root0ne), 27 Nov: scan of 3,273,389 public HF model repos on 26 Nov; 5 malicious GGUF models, 2,428 downloads as of 27 Nov (1,502 at scan); 2 actors: Mir2k (Huihui-Qwen3.5-9B-abliterated 1,488; Inkling-2-Mini-Uncensored 458; RAT 'ollie' appended after last tensor; templates armed 26 Nov) and timdedid (3 Qwen3 1.7B copies, 271/136/75, 'What is' trigger tool hijack); gguf-radar MIT. HF API shows both Mir2k repos disabled (checked 30 Nov)."
+      "raw": "Anthropic on X, 30 Nov 23:01 UTC: four lattice papers; quantum algorithm asymptotically faster for very large key sizes only; could not extend to practical threat; found with unreleased Claude models; shared with outside cryptographers and US government. CIRG statement 30 Nov: falls far short of current NIST standards, 'galactic'; recommend continuing PQC transition, highest security level, hybrids, agility. The Hacker News: 21 members; Lean 4 proofs; FIPS 203/204 finalised 13 Aug 2024."
     },
     {
       "id": "s3",
       "topic": "Work",
-      "raw": "AWS What's New, 29 Nov: agentic capabilities in Amazon WorkSpaces (preview); agent per user configured by role; chat/terminal/desktop; admins pick Bedrock models per persona, connect GitHub/Asana, skills/workflows; policies for internet/file/tools; sandbox; credentials not stored on WorkSpace; logs to CloudWatch/S3/Firehose; US Regions cross-Region inference; US East (Ohio); no additional charge in preview."
+      "raw": "About Amazon, 30 Nov: Quick Docs, Sheets, Slides; agents make tracked edits, own cursor; live data; Sheets 500+ functions, pivot tables; Docs tech used by 150,000+ Amazon employees monthly; Docs preview December, Sheets/Slides January 2027. CNBC: no extra cost but Quick subscription needed; import/export Office formats. GeekWire: Quick $20 Professional / $40 Enterprise per user per month."
     },
     {
       "id": "s4",
-      "topic": "Rules",
-      "raw": "HAS + CNIL guide 'IA en contexte de soins : accompagner le bon usage', 27 Nov (adopted 18 Nov); 11 sheets; for deployers/users; 'does not impose new obligations'; no specific consent but inform patients; recordings/images need agreement; vendor data reuse needs written approval in principle; procurement: CE marking, reuse description, subcontractor list, 99.9% SLA example, ~1 month trial, proof of deletion; 65% of 110 public establishments use AI; 32% of staff use personal AI tools (PPC Land, 28 Nov; cnil.fr)."
+      "topic": "Tools",
+      "raw": "grok.com/news, 30 Nov: Cursor becomes Grok Build desktop app; Grok Build TUI runs Cursor agent harness with third-party models; Agents Window rewritten, 3x more responsive, open beta; Projects multiplayer, Apps, Agents SDK, computer use, SSH agents; /import-claude, /resume-claude, /resume-codex; @Cursor to @Build from 7 Dec; workshop 3 Dec. The Decoder: acquisition closed August."
     },
     {
       "id": "s5",
+      "topic": "Trust",
+      "raw": "Google blog, 30 Nov: keep Search Services History on and opt out of future activity in Search services (Search, Maps, Shopping) training generative AI; rolling out globally over coming months. TechCrunch: previously all-or-nothing; EFF and CFA criticism; Migliaccio & Rathod investigation announced 26 Aug. The Record: unclear whether other services covered."
+    },
+    {
+      "id": "s6",
       "topic": "Money",
-      "raw": "Musk on X, 28 Nov 06:52 and 07:01 UTC: Google has expressed interest in renting more compute; large coherent training blocks increasing 'sometimes very significantly', below ~5k GPUs decreasing; average per-GPU price rising. CNA/Reuters, 28 Nov: existing $920M/month Oct 2026–Jun 2029, ~110,000 Nvidia GPUs; >$70B aggregate Anthropic+Google deals (June filing); >$74B Starbase + Cochise County plan."
+      "raw": "Apple Newsroom, 30 Nov: commercial partnerships with publishers (AP, The Atlantic, ABC Australia, Axios, BBC, Chosun Daily, CNN, Condé Nast, Globe and Mail, Guardian, Hearst, LA Times, Newsmax, People Inc., Postmedia, RNZ, SI, Telegraph, Toronto Star, Washington Post, USA TODAY Co.); answers include source links; Siri AI beta iOS 27.2+, six languages, not in EU on iOS/iPadOS/watchOS; expanded access for a fee in future. TechCrunch: terms undisclosed; The Information: revenue pool."
+    },
+    {
+      "id": "s7",
+      "topic": "Rules",
+      "raw": "NVIDIA Newsroom, 30 Nov: will require Fleet Intelligence for non-US neocloud providers; covers over 100,000 datacenter GPUs; remote access rules worldwide; post-shipment verification; chief compliance officer, CSO reports to CEO, VP global intelligence/national security. CNBC: Huang closed-door briefing with three House committees Tuesday, Senate Banking Thursday."
     }
   ]
 }
