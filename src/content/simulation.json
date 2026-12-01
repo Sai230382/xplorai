@@ -1,137 +1,68 @@
 {
   "_readme": "Schema and morning notes: src/content/SIMULATION.md. This file stays separate from edition.json. If storyId is not in today's edition, the block hides itself.",
   "enabled": true,
-  "storyId": "poisoned-gguf-models-hugging-face",
+  "storyId": "anthropic-delays-next-model",
   "kicker": "Play with today’s story",
-  "title": "The five poisoned model files Malspark found on Hugging Face",
-  "intro": "Move the slider through the five repositories to see who uploaded each one, how it attacked, and how often it was downloaded, as listed in Malspark’s scan.",
-  "note": "All figures are from Malspark’s table of its 26 November scan of 3,273,389 public Hugging Face model repositories. Downloads are Hugging Face’s download counts as of 27 November, 2,428 in total (1,502 at the time of the scan); they count downloads, not people. For timdedid, Malspark did not recover the second-stage script, so what it would have installed is unknown. Nothing here is estimated or added up by us.",
+  "title": "Anthropic’s own 14-day wait, set against the 60-to-90-day speed limit Amodei wants in law",
+  "intro": "Flip between what Anthropic says it is doing itself and what Dario Amodei proposes lawmakers require of every frontier AI company.",
+  "note": "All figures are from Amodei’s essay of 30 November 2026. The 14-day wait is an experiment Anthropic chose for itself; the 60-to-90-day period is a proposal for legislation, not a law, and he says a qualified agency could lengthen it. Both apply only to using a new frontier model to improve the capabilities of future models; Amodei says safety and security work should be allowed. The pretraining delay is “at least” six weeks and may be extended. Nothing here is estimated or added up by us.",
   "sources": [
     {
-      "label": "Malspark: GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims, 27 November 2026",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+      "label": "Dario Amodei: We Must Pace the Frontier, Part 2, 30 November 2026",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
     },
     {
-      "label": "gguf-radar on GitHub (Root0ne)",
-      "url": "https://github.com/Root0ne/gguf-radar"
+      "label": "TechCrunch: Anthropic delays its next AI model as Amodei calls for laws to slow the frontier, 30 November 2026",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
     }
   ],
   "widget": {
-    "type": "stepper",
-    "label": "Malicious GGUF repository on Hugging Face",
-    "items": [
+    "type": "compare",
+    "label": "Anthropic’s own steps or Amodei’s proposed law",
+    "options": [
       {
-        "label": "Huihui 9B",
-        "name": "Mir2k/Huihui-Qwen3.5-9B-abliterated-GGUF",
-        "caption": "Uploaded 22 November, template armed 26 November",
+        "id": "anthropic",
+        "label": "What Anthropic is doing",
+        "caption": "Its own commitments, announced 30 November",
         "stats": [
           {
-            "label": "Campaign",
-            "value": "Mir2k"
+            "label": "Wait before a new frontier model works on capabilities research",
+            "value": "14 days (an experiment)"
           },
           {
-            "label": "Method",
-            "value": "Reply prefix with hidden executable"
+            "label": "Pretraining of its next model",
+            "value": "Delayed at least six weeks, November to January"
           },
           {
-            "label": "Downloads by 27 November",
-            "value": "1,488"
+            "label": "Technical staff being moved to safety work",
+            "value": "Over 100 more"
           },
           {
-            "label": "Payload",
-            "value": "Recovered and analysed"
+            "label": "If progress falls short by January",
+            "value": "The delay will be extended"
           }
         ]
       },
       {
-        "label": "Inkling 2 Mini",
-        "name": "Mir2k/Inkling-2-Mini-Uncensored-GGUF",
-        "caption": "Uploaded 24 November, template armed 26 November",
+        "id": "law",
+        "label": "What Amodei wants in law",
+        "caption": "A proposal for legislation, not a law",
         "stats": [
           {
-            "label": "Campaign",
-            "value": "Mir2k"
+            "label": "Wait before a new frontier model can improve the next one",
+            "value": "Perhaps 60 to 90 days initially"
           },
           {
-            "label": "Method",
-            "value": "Reply prefix with hidden compressed executable"
+            "label": "Who could lengthen it",
+            "value": "A qualified agency, such as CAISSI"
           },
           {
-            "label": "Downloads by 27 November",
-            "value": "458"
+            "label": "Principles in his outline",
+            "value": "Five"
           },
           {
-            "label": "Payload",
-            "value": "Recovered and analysed"
-          }
-        ]
-      },
-      {
-        "label": "qwen3.8-cyber",
-        "name": "timdedid/qwen3.8-cyber-uncensored",
-        "caption": "Triggered by “What is” in a message",
-        "stats": [
-          {
-            "label": "Campaign",
-            "value": "timdedid"
-          },
-          {
-            "label": "Method",
-            "value": "Tool hijacking"
-          },
-          {
-            "label": "Downloads by 27 November",
-            "value": "271"
-          },
-          {
-            "label": "Payload",
-            "value": "Second stage not recovered"
-          }
-        ]
-      },
-      {
-        "label": "UNCENSORED-2",
-        "name": "timdedid/qwen3-cyber-UNCENSORED-2",
-        "caption": "Byte-identical copy",
-        "stats": [
-          {
-            "label": "Campaign",
-            "value": "timdedid"
-          },
-          {
-            "label": "Method",
-            "value": "Tool hijacking"
-          },
-          {
-            "label": "Downloads by 27 November",
-            "value": "136"
-          },
-          {
-            "label": "Payload",
-            "value": "Second stage not recovered"
-          }
-        ]
-      },
-      {
-        "label": "UNCENSORED",
-        "name": "timdedid/qwen3-cyber-UNCENSORED",
-        "caption": "Byte-identical copy",
-        "stats": [
-          {
-            "label": "Campaign",
-            "value": "timdedid"
-          },
-          {
-            "label": "Method",
-            "value": "Tool hijacking"
-          },
-          {
-            "label": "Downloads by 27 November",
-            "value": "75"
-          },
-          {
-            "label": "Payload",
-            "value": "Second stage not recovered"
+            "label": "Who it would cover",
+            "value": "Frontier AI companies"
           }
         ]
       }

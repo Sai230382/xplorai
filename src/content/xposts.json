@@ -1,5 +1,32 @@
 [
   {
+    "name": "Anthropic",
+    "handle": "AnthropicAI",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_normal.jpg",
+    "text": "Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making cryptographic security harder to attack.\n\nThe results do not have practical, real-world consequences for today’s security systems. The main result from one paper is an algorithm that, in theory, solves some of the math problems behind two “post-quantum” standards (ML-KEM and ML-DSA) on quantum computers asymptotically faster than previously-known methods. But it does so only for very large key sizes (much larger than are used in reality; key size is the length of the data string used when protecting or verifying information).\n\nFor real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes—it could not. We still believe that ML-KEM and ML-DSA are two of the strongest public key algorithms available. These results do, however, lower our long-term confidence in structured lattices, on which both schemes rely; we see the results as a limited signal that weaknesses in structured lattices could be found in the future. Notably, though, the other three papers we’re releasing today raise our overall confidence in unstructured lattices.\n\nWe shared these results, which were found using unreleased Claude models, in draft form with a group of outside cryptographers and the US government. The group’s statement is available at the link below. We are now publishing the most impactful full papers and proofs so that others can test the work, find its limits, and use it to guide stronger standards. We recommend continuing the transition to post-quantum cryptography, using hybrid setups and agile systems that can be switched quickly if flaws are found in any given method.\n\nThe statement can be found here: https://t.co/dJ6eM3aZM3\n\nAll four papers are available here: https://t.co/m8GOB0kRx8",
+    "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+    "postedAt": "2026-11-30T23:01:32.000Z",
+    "take": "Anthropic’s own summary: theoretical, not a practical attack, and found with unreleased Claude models. The advice is to keep moving to post-quantum encryption, in setups you can swap."
+  },
+  {
+    "name": "Amazon Web Services",
+    "handle": "awscloud",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/2127460328770605057/mXabFuLP_normal.png",
+    "text": "Six new AWS Quick capabilities, from documents your teams and agents finish together to an assistant that keeps your work current. https://t.co/hCftmu9sKS",
+    "url": "https://x.com/awscloud/status/2127485582267793559",
+    "postedAt": "2026-11-30T19:31:04.000Z",
+    "take": "AWS wants agents editing the same docs, sheets and slides as people, with tracked changes. Docs preview starts in December; Sheets and Slides in January 2027."
+  },
+  {
+    "name": "Dario Amodei",
+    "handle": "DarioAmodei",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/2015835742577012736/uOwdzrEz_normal.jpg",
+    "text": "In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I’ve now written a second part that lays out five principles for AI legislation, including a speed limit on recursive self-improvement to make sure humans stay in the loop of AI development.\n\nI also describe some of the steps Anthropic has taken on its own, in the hope that they’ll be useful to others. For example, we’ve delayed pretraining of our next model by at least six weeks to improve its security and alignment.\n\nhttps://t.co/YWi0uQQ7Te",
+    "url": "https://x.com/DarioAmodei/status/2127395811915145423",
+    "postedAt": "2026-11-30T13:34:21.000Z",
+    "take": "The headline commitment in one line: pretraining of Anthropic’s next model is delayed at least six weeks. If you plan around new Claude models, plan on today’s for longer."
+  },
+  {
     "name": "BleepingComputer",
     "handle": "BleepinComputer",
     "avatarUrl": "https://pbs.twimg.com/profile_images/1699832227062792192/hqaQ8bMZ_normal.jpg",
