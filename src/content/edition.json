@@ -1,270 +1,240 @@
 {
-  "number": 67,
-  "edition": "Briefing 67",
-  "date": "1 December 2026",
-  "dateISO": "2026-12-01",
-  "toolsPulseDate": "1 December 2026",
+  "number": 68,
+  "edition": "Briefing 68",
+  "date": "2 December 2026",
+  "dateISO": "2026-12-02",
+  "toolsPulseDate": "2 December 2026",
   "kicker": "Today in AI",
-  "title": "Anthropic delays training its next model by at least six weeks and asks lawmakers for a speed limit on AI improving AI. Claude finds a theoretical attack on post-quantum encryption maths, AWS launches AI-native Docs, Sheets and Slides, Cursor becomes Grok Build, Google separates search history from AI training, Apple pays publishers for Siri AI news, and Nvidia tightens checks on where its chips go.",
-  "summary": "Dario Amodei says Anthropic has pushed pretraining of its next model from November to January and proposes five principles for AI laws, including a 60-to-90-day wait before a new frontier model can improve the next one. Anthropic published lattice-cryptography papers found with unreleased Claude models; independent cryptographers say today’s post-quantum standards are not at risk. AWS added Docs, Sheets and Slides to Quick, where agents make tracked edits. Cursor is now the Grok Build desktop app. Google will let people keep Search history while opting out of AI training. Apple signed paid news deals for Siri AI answers, and Nvidia will require non-US GPU clouds to verify where its chips are.",
-  "uncertainty": "Anthropic’s delay and its 14-day wait are its own commitments, and the law principles are proposals, not bills. The cryptography result is theoretical; the reviewers’ view is an initial assessment and they expect the attack to be improved. AWS Docs is a December preview and Sheets and Slides arrive in January 2027. Grok Build’s new Agents Window is an open beta. Google’s setting rolls out over months and its post names only Search, Maps and Shopping. Apple did not disclose deal terms; the revenue-pool detail is The Information’s reporting via TechCrunch. Nvidia’s neocloud requirement has no start date in its release.",
+  "title": "Amazon releases Ergo, an open-weights coding and agent model priced at $1 and $3 per million tokens on Bedrock. Canada says AI-enabled attackers took more than 125,000 documents, OpenAI puts its cyber models on Bedrock with $50,000 credits, AWS previews Greenlight to fence in AI agents, Google shows sites their clicks from AI Overviews, and India’s government leads a $27M round for Soket.",
+  "summary": "At re:Invent Amazon released Ergo, a 1.1-trillion-parameter open-weights model for coding and agents, free to download and $1/$3 per million tokens on Bedrock. Canada confirmed data was stolen in intrusions that appear to use AI-enabled tools: one export-permit system breach affected more than 4,600 people and organisations and over 125,000 documents. OpenAI made GPT-6 Cyber and two defensive models available on Bedrock to approved customers and is funding up to $25M in AWS credits for essential-services firms. AWS previewed Greenlight, which turns plain-language rules into checks enforced outside an agent. Google Search Console now shows clicks and click-through rates from AI Overviews and AI Mode. Bengaluru’s Soket released open weights for its 26B EKA-1 model after a $27M seed round led by the IndiaAI Mission.",
+  "uncertainty": "Ergo’s benchmark scores, speed and per-task cost are Amazon’s own runs, and Trainium3SR ‘Turbo’ speed is a limited preview with no price yet. Canada has not named the attackers, and the AI link is described as apparent; the 4,600 and 125,000 figures cover one system. OpenAI’s cyber models need Daybreak approval and the credits need selection and a workshop; GPT-6.2 Cyber is ‘coming soon’ on Bedrock per OpenAI’s blog, while its X post says eligible customers get early access. Greenlight is a preview in seven AWS Regions with no published price. Google’s 50% click-through figure is its own. About $21M of Soket’s $27M is government compute, storage and cash support, per TechCrunch, and Soket says it has no paying customer yet.",
   "stats": {
-    "filtered": 7,
-    "verified": 7,
+    "filtered": 6,
+    "verified": 6,
     "themes": 5
   },
   "stories": [
     {
-      "id": "anthropic-delays-next-model",
-      "topic": "rules",
-      "theme": "Anthropic delays training its next model by at least six weeks and asks lawmakers for a 60-to-90-day “speed limit” on AI improving AI",
-      "changed": "On Monday 30 November Anthropic CEO Dario Amodei published “We Must Pace the Frontier, Part 2”, an essay setting out five principles for AI laws: required risk assessments; mandatory testing and auditing by government agencies or licensed third parties; embedded evaluators with “employee-like access” inside AI companies; a “speed limit” on recursive self-improvement; and pacing the frontier, with a qualified agency such as CAISSI able to block the training or deployment of models that cross capability thresholds without matching safety and security. For the speed limit he proposes a waiting period, “perhaps 60 to 90 days initially”, during which a much more capable model cannot be used to improve the capabilities of the next frontier model. Anthropic will try a 14-day version itself as an experiment. He also said Anthropic has delayed pretraining of its next model by at least six weeks, from November to January, mainly to improve the security of its model weights and its alignment, and is moving over 100 more technical staff, mostly from its RL, pretraining and inference teams, to alignment, security, monitoring and safeguards work. He says the delay was not caused by any safety or security incident, smaller internal research continues, and the delay will be extended if Anthropic is not satisfied with its progress by January. The same day OpenAI’s Sam Altman and Greg Brockman called for shared standards and limits on how smart superintelligence can get. CNBC says Anthropic’s shares closed up nearly 16% on Monday.",
-      "matters": "The two biggest US labs now both say in public that frontier AI needs limits, and one has put a date on its own slowdown. For customers, Anthropic’s next big model will come later than it otherwise would have, and the laws being drafted around these ideas could shape what every AI vendor is allowed to train and ship.",
-      "imply": "If your plans assume a new top Claude generation soon, plan on today’s models for longer. Treat the law ideas as proposals: watch for bills when the new Congress sits in January, not for more essays.",
-      "uses": [
-        "Product and engineering leads: keep building on current Claude models such as Fable 5.2 and Opus 5.5, and don’t pin launch dates to the next generation.",
-        "Policy and compliance teams: read the five principles; risk assessments, outside testing and embedded evaluators are the parts most likely to turn up in vendor questionnaires.",
-        "Procurement teams: ask each AI vendor who tests its models before release and whether outside evaluators have access, so answers can be compared."
-      ],
-      "example": "A legal-tech startup had pencilled in a February upgrade to whatever Anthropic ships next. After reading the essay, its CTO rewrites the plan around Opus 5.5 and adds a check in January, when Anthropic says it will decide whether to extend the delay.",
-      "audience": "Teams building on Claude, policy and compliance staff, and investors following Anthropic and OpenAI.",
-      "watch": "Whether Anthropic starts pretraining in January or extends the delay, whether OpenAI or others adopt a waiting period of their own, and whether any of the five principles appear in a bill.",
-      "source": {
-        "title": "Dario Amodei: We Must Pace the Frontier, Part 2, 30 November 2026",
-        "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-        "quote": "We therefore delayed the pretraining of our next model by at least six weeks, from November to January, primarily in order to give us time to improve the security guarding its model weights and the quality of its alignment."
-      }
-    },
-    {
-      "id": "anthropic-lattice-cryptography",
-      "topic": "trust",
-      "theme": "Unreleased Claude models found a new theoretical attack on the maths behind post-quantum encryption; outside cryptographers say today’s standards are safe and the switch should go on",
-      "changed": "On 30 November Anthropic published four theoretical papers on lattice cryptography, the maths behind ML-KEM, which sets up encryption keys, and ML-DSA, which signs data. These are the “post-quantum” standards NIST finalised in August 2024 to protect data from future quantum computers. Anthropic says the results were found using unreleased Claude models and shared in draft with outside cryptographers and the US government. The main result is a quantum algorithm that, in theory, solves some of the maths problems behind both standards faster than known methods, but only at key sizes far larger than any used in practice. Anthropic says that at real-world sizes the method is “still dramatically slower” than existing attacks, and that when it tested whether it could become a practical attack on deployed systems, it could not. The Cryptography Incident Review Group (CIRG), 21 cryptographers serving in a personal capacity, said that against the current standards the attack needs vastly more computation than the best known attacks, at a “galactic” scale, and large quantum computers on top. Anthropic says the result lowers its long-term confidence in “structured” lattices, which both standards use, while its other three papers raise confidence in “unstructured” ones. The papers come with machine-checked Lean proofs on GitHub.",
-      "matters": "An AI lab found a genuinely new result in one of the hardest areas of security and handled it like a vulnerability: private review first, then public papers. The practical advice from Anthropic and the reviewers is the same: keep moving to post-quantum encryption, and build systems that can swap algorithms.",
-      "imply": "Don’t pause a post-quantum migration because of headlines. CIRG warns that waiting keeps you on older encryption that quantum computers could break with far fewer resources than this attack needs. Do check how quickly you could switch algorithms if you had to.",
-      "uses": [
-        "Security architects: keep the post-quantum rollout going, use the highest security level each system can support, and pair it with a different kind of algorithm in a hybrid setup, as CIRG recommends.",
-        "Engineering leads: list where encryption choices are hard-coded, so a future swap is a configuration change rather than a rewrite.",
-        "Leaders fielding questions: the short answer is that today’s encryption is not broken and the standards still stand."
-      ],
-      "example": "A bank’s security chief gets a board email asking whether AI just broke encryption. She replies with CIRG’s finding that the attack falls far short of the current standards, confirms the post-quantum rollout stays on schedule, and adds a task to check that the bank’s key exchange can switch algorithms without new code.",
-      "audience": "Security and IT teams, anyone running a post-quantum migration, and leaders who need a straight answer on encryption risk.",
-      "watch": "Whether other researchers improve the attack enough to matter at real key sizes, which CIRG expects people to try, and whether NIST speeds up standards built on different maths.",
-      "source": {
-        "title": "Cryptography Incident Review Group: Initial Assessment of Anthropic’s Findings on Lattice Cryptography, 30 November 2026",
-        "url": "https://cirg.org/statements/1/",
-        "quote": "At present, the reported attack falls far short of compromising the current NIST standards, and delaying the transition would prolong reliance on existing systems that can be broken with far fewer quantum resources than this new attack requires."
-      }
-    },
-    {
-      "id": "aws-quick-docs-sheets-slides",
-      "topic": "work",
-      "theme": "Amazon takes on Word, Excel and PowerPoint with Docs, Sheets and Slides where AI agents make tracked edits alongside people",
-      "changed": "On 30 November, at the start of re:Invent, AWS announced Quick Docs, Quick Sheets and Quick Slides inside AWS Quick, its AI workspace that connects to email, calendars, Slack, Salesforce and other business apps. People and AI agents work in the same file: agents take assignments, leave and answer comments, and make tracked edits that people accept or reject, and Quick has its own cursor so you can see where it is working. Every change records whether a person or an agent made it. Files can be linked to live data in connected apps and AWS databases, and updates arrive as suggestions linked to their source. Quick Sheets supports more than 500 spreadsheet functions and pivot tables, and files can be imported from and exported to Word, Excel and PowerPoint. AWS says the technology behind Quick Docs is already used by more than 150,000 Amazon employees each month. Quick Docs enters preview in December; Sheets and Slides follow in January 2027. CNBC says companies can roll the apps out at no extra cost, but each user needs a Quick subscription; GeekWire notes Quick launched at $20 per user a month for Professional and $40 for Enterprise.",
-      "matters": "Most office work ends up in a document, a spreadsheet or a deck, and AWS is betting agents need to edit those files alongside people rather than paste text into them. Tracked agent edits and a record of who changed what answer the first question managers ask about AI in shared files.",
-      "imply": "If you already pay for Quick, this is a cheap way to try agent-edited documents. If you don’t, it is one more option to weigh against Microsoft and Google, with export to Office formats as the way out.",
-      "uses": [
-        "Finance teams: link a forecast sheet to the CRM so new deals arrive as suggested updates to approve, instead of a weekly copy-and-paste.",
-        "Sales teams: ask the agent to update one slide with feedback from a customer email, then review the tracked change before sending.",
-        "IT leads: try the December Docs preview with one team and check how agent edits show up in the change history before going wider."
-      ],
-      "example": "A finance partner keeps a monthly pricing sheet that sales update by email. In the preview she links the sheet to the CRM, so when a deal closes the new figure appears as a suggestion with its source, and she accepts it with one click.",
-      "audience": "Operations, finance and sales teams, and IT leads choosing between Microsoft, Google and AWS for AI-assisted office work.",
-      "watch": "When preview access opens and where, whether pricing changes after the preview, and how well complex Excel files survive the round trip.",
-      "source": {
-        "title": "About Amazon: AWS Quick, one AI workspace for work, 30 November 2026",
-        "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
-        "quote": "Quick Docs will be available in preview for customers starting in December. The technology behind Quick Docs is already used by more than 150,000 Amazon employees each month."
-      }
-    },
-    {
-      "id": "cursor-becomes-grok-build",
+      "id": "amazon-ergo-open-weights",
       "topic": "tools",
-      "theme": "Cursor is now Grok Build: the desktop app gets a rebuilt Agents Window, and @Cursor tags become @Build from 7 December",
-      "changed": "On 30 November SpaceXSI, which completed its purchase of Cursor in August, renamed the Cursor desktop app Grok Build. Its existing Grok Build terminal app (TUI) becomes the companion product and now runs Cursor’s agent harness, with third-party models from Anthropic, Google and open-model makers. The company says the IDE, agent sessions and third-party models work as before. It rewrote the Agents Window, where you run coding agents, and says it loads faster, uses less memory and is 3x more responsive; it is in open beta and rolls out more widely over the coming weeks. Recent additions include multiplayer Projects, Apps you can host and share by URL, an Agents SDK, computer use on your own machine or cloud VMs, and agents over SSH that keep working with the laptop closed. The terminal app can import Claude Code settings with /import-claude and pick up Claude Code or Codex sessions. Teams that tag @Cursor in Slack, GitHub, Linear or Jira should switch to @Build from 7 December; command-line and API automations that call agent keep working as written. The Grok family now also lists Grok, Grok Bot, Grok API and Grok Origin.",
-      "matters": "Cursor is one of the most used AI coding tools, so a rename reaches many teams’ bots, docs and habits. Little changes in the editor this week, but the 7 December switch to @Build will break any workflow or instruction that still says @Cursor.",
-      "imply": "Search your team’s docs, Slack workflows and issue templates for “@Cursor” and plan the change for 7 December. Nothing in the IDE needs to change today.",
+      "theme": "Amazon releases Ergo, an open-weights model for coding and agents, at $1 and $3 per million tokens on Bedrock",
+      "changed": "On Tuesday 1 December, at AWS re:Invent, Amazon’s Frontier Model Research team released Amazon Ergo, a reasoning model built for software engineering and agent work. The weights are free to download from Hugging Face under the Amazon Ergo Open-Weights License, which allows running, fine-tuning, modifying, redistributing and commercial use as long as you follow an acceptable use policy. It is a mixture-of-experts model with 1.1 trillion parameters in total, 55 billion used per token, a 1-million-token context window and up to 128,000 tokens of output. On Amazon Bedrock it costs $1 per million input tokens, $0.03 for cached input and $3 per million output tokens, runs at over 400 output tokens a second on Trainium3, and Amazon says it does not store prompts or outputs. It also works in Claude Code, Codex, OpenCode and Kiro, and self-hosted with SGLang or vLLM. In Amazon’s own runs it scores 74.2% on DeepSWE, second among open-weights models to Kimi K3.1 Pro at 77.9%, and 31.5 on FrontierSWE v2, the best open-weights score Amazon reports; closed models such as Opus 5.5 (62.3) are far ahead on that test. On Amazon’s internal software-engineering tasks it averages 14.3 minutes and $1.41 a task, against 21.7 minutes and $1.58 for Kimi K3.1 Pro.",
+      "matters": "A US company now offers an open-weights model that it says is close to the leading open models on coding, at a low published price and with a licence that allows commercial use. For teams that want to run a capable model on their own hardware, or pay less for routine agent work, there is a new option from a large vendor that will support it.",
+      "imply": "Test Ergo on your own coding and agent tasks before switching; the scores are Amazon’s, and on long, hard tasks closed models still score about twice as high. If you self-host, the safety work is yours: Amazon says customers who run the weights are responsible for safeguarding their own deployments.",
       "uses": [
-        "Engineering managers: update onboarding docs, runbooks and issue templates that tell people to tag @Cursor.",
-        "Developers who move between tools: try /import-claude in the Grok Build terminal to bring over Claude Code permissions, MCP servers and hooks.",
-        "Teams running many agents at once: test the new Agents Window beta before it becomes the default."
+        "Engineering leads: run Ergo in Claude Code or Codex on a week of routine tickets and compare cost and pass rate with your current model.",
+        "Platform teams: if data must stay on your own hardware, try the Hugging Face weights with SGLang or vLLM; Bedrock is the quicker way to start.",
+        "Finance and procurement: use the $1/$3 per million token price to set a cost ceiling for high-volume agent jobs such as test writing or code review."
       ],
-      "example": "A platform team’s GitHub issue template says “tag @Cursor to start a fix”. They change it to @Build, test it with one issue on 7 December, and leave their scripts that call agent untouched.",
-      "audience": "Developers and teams using Cursor, and anyone who connects coding agents to Slack, GitHub, Linear or Jira.",
-      "watch": "The 7 December tag switch, any plan or pricing changes under the new name (none announced), and the workshop the company has set for 3 December.",
+      "example": "A fintech’s platform team routes its nightly dependency-update agent to Ergo on Bedrock for two weeks, keeps its current model on design reviews, and compares pass rates and the bill before deciding.",
+      "audience": "Developers, platform and AI-infrastructure teams, and anyone paying for high-volume coding or agent work.",
+      "watch": "Independent benchmark runs, when Trainium3SR ‘Turbo’ mode (2,200 tokens a second) gets a price, and the larger Ergo models Amazon says it will train.",
       "source": {
-        "title": "Grok: Cursor is now Grok Build, 30 November 2026",
-        "url": "https://grok.com/news/cursor-is-now-grok-build",
-        "quote": "If you currently tag @Cursor in Slack, GitHub, Linear, Jira, or other apps, switch to @Build starting December 7."
+        "title": "Amazon Frontier Model Research: Introducing Amazon Ergo, 1 December 2026",
+        "url": "https://www.aboutamazon.com/amazon-ergo",
+        "quote": "It costs $1 per million input tokens and $3 per million output tokens, a fraction of the cost of models with similar capabilities."
       }
     },
     {
-      "id": "google-search-ai-training-opt-out",
+      "id": "canada-ai-enabled-breach",
       "topic": "trust",
-      "theme": "Google will let you keep your Search history on and still opt out of AI training",
-      "changed": "On 30 November Google said it is adding a setting that lets people keep Search Services History switched on while opting out of having their future activity in Search services, including Google Search, Maps and Shopping, used to train generative AI models. Until now, keeping that activity out of training meant turning the history off altogether, an all-or-nothing choice, TechCrunch reports. The setting is rolling out globally over the coming months and lives on the Search Services History page. Google did not say why. TechCrunch notes that the Electronic Frontier Foundation and the Consumer Federation of America had criticised the earlier policy, and that the law firm Migliaccio & Rathod announced an investigation in August into Google’s Search Services History AI training practices. The Record points out that Google’s post names only Search, Maps and Shopping, so it is unclear whether Flights, Hotels, News and Translate, which the summer change also covered, are included.",
-      "matters": "This undoes a design that made people give up a useful feature to keep their data out of AI training. It also shows public pressure and legal risk can still change how a big AI company collects training data.",
-      "imply": "Check the setting when it reaches your account, and don’t assume it covers every Google service. It applies to future activity, not to data already used.",
+      "theme": "Canada confirms data was stolen in government intrusions that appear to use AI-enabled tools; one breach touched 125,000 documents",
+      "changed": "On Monday 30 November Canada’s Chief Information Officer said the government had detected unauthorized activity in its networks over several weeks that “appears to be the result of malicious cyber threat actors using AI-enabled tools”, and that some public web pages and services might go offline while patches were applied. On Tuesday Prime Minister Mark Carney confirmed some data was compromised and said the hack was still “unfolding”. Foreign Affairs Minister Anita Anand said the breach of the NEXCOL export-permit system, found on 25 November, affected more than 4,600 people and organisations and more than 125,000 documents; NEXCOL was restored on 28 November. Defence Minister David McGuinty said several websites, including a military recruitment site, were temporarily shut down. The Canadian Centre for Cyber Security says AI tools can link, automate and repeat multiple stages of an attack across many targets, and that while many of the weaknesses are well known, AI helps attackers find and use them more quickly.",
+      "matters": "This is a national government saying, on the record, that attackers using AI got into its systems and took data. The method was not new; the speed was. The gap between a patch being published and being installed is now where the risk sits for any organisation with public-facing systems.",
+      "imply": "Shorten patch times for internet-facing systems, check forms and portals that few people look after, and plan for taking a service offline quickly if you have to.",
       "uses": [
-        "Anyone with a Google account: when the setting appears, keep history on if you rely on it and switch AI training off.",
-        "Privacy and IT teams: update staff guidance once the setting is live, noting that Google’s post names only Search, Maps and Shopping.",
-        "Product teams that train on user data: note that a separate training switch, rather than all-or-nothing, is what critics pushed for and got."
+        "IT and security leads: list every public-facing system with its software version and last patch date, and fix the oldest first.",
+        "Operations managers: agree in advance which services can go offline for emergency patching and who tells customers.",
+        "Exporters and suppliers that filed through NEXCOL: watch for Global Affairs Canada’s notice and be wary of follow-up phishing."
       ],
-      "example": "A researcher keeps Search history on so she can find past searches, but never wanted it used for training. When the new switch reaches her account, she turns AI training off and keeps her history.",
-      "audience": "Anyone with a Google account, privacy and data-protection teams, and product teams deciding how to ask users about AI training.",
-      "watch": "When the setting reaches your country, whether Google confirms it covers Flights, Hotels, News and Translate, and what comes of the Migliaccio & Rathod investigation.",
+      "example": "A Canadian defence supplier that files export permits checks its email for a Global Affairs notice, warns staff about fake follow-ups, and resets the portal password it reused elsewhere.",
+      "audience": "Security and IT teams, public-sector staff, and companies that file with Canadian government systems.",
+      "watch": "Whether Canada names the attackers or the tools used, which other departments were hit, and whether the US and Europe report similar intrusions, as McGuinty suggested.",
       "source": {
-        "title": "TechCrunch: Google backtracks on controversial AI training policy, 30 November 2026",
-        "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-        "quote": "On Monday, Google said that it will now decouple users’ search history from allowing the data to be used for AI training."
+        "title": "Global News: Carney says some Canadian data has been ‘compromised’ in AI cyberattacks, 1 December 2026",
+        "url": "https://globalnews.ca/news/12173409/ai-cyber-attacks-canada/",
+        "quote": "This is not just a Canadian phenomenon. This has been happening in the United States. It’s been happening in Europe and it is part and parcel of seemingly a new approach to the utilization of AI, which is disturbing"
       }
     },
     {
-      "id": "apple-siri-ai-news-deals",
+      "id": "openai-cyber-models-bedrock",
       "topic": "money",
-      "theme": "Apple pays news publishers to put their reporting in Siri AI answers, with links back to the source",
-      "changed": "On 30 November Apple announced commercial partnerships with news publishers whose past and real-time reporting will feed Siri AI’s answers to general-knowledge questions. Answers include links to the sources used, so people can read more on the publisher’s own site. The first group includes the Associated Press, The Atlantic, Axios, BBC, CNN, Condé Nast, The Guardian, Hearst, the Los Angeles Times, the Telegraph, The Washington Post and USA TODAY Co. with its local papers, among others, and Apple says more global and regional publishers will follow. Apple did not disclose terms; TechCrunch says The Information reported that publishers are paid from a revenue pool. Siri AI is in beta on iOS 27.2 and later in six languages, is not yet available in the EU on iPhone, iPad and Apple Watch, and its server-based features have daily limits, with expanded access to come “for a fee in the future”, Apple says.",
-      "matters": "Apple is paying publishers rather than fighting them in court, as several AI companies are. For publishers it is another income line tied to AI answers; for users it means answers that name and link their sources.",
-      "imply": "If you publish news or expert content, licensing to AI assistants is now normal across Apple, OpenAI, Google, Meta and others, so know what each deal pays for. If you build AI answers, linked sources are becoming the expected minimum.",
+      "theme": "OpenAI puts GPT-6 Cyber on Amazon Bedrock for approved defenders and funds up to $25M in AWS credits, $50,000 per firm",
+      "changed": "On 1 December OpenAI and AWS said eligible customers can now use OpenAI’s Daybreak security models on Amazon Bedrock: GPT-6 Cyber through Daybreak Red, for authorised vulnerability research and exploit testing, and GPT-6 Sol and GPT-6 Luna through Daybreak Blue, for defensive work such as secure code review, malware analysis and patch checks. AWS says GPT-6 Cyber scores 48.5% on ExploitGym, against 32.1% for GPT-5.6 Cyber. Access needs approval through OpenAI’s Daybreak programme. OpenAI is offering up to $25 million in OpenAI-funded AWS credits to eligible customers in essential-services industries, $50,000 each, expiring on 31 March 2027. Its blog says GPT-6.2 Cyber is coming soon to Bedrock, and JPMorgan Chase is already using the cyber models on Bedrock for red teaming. OpenAI also said AWS Continuum, which checks which code vulnerabilities are actually exploitable, will connect to Daybreak, and that Bedrock Managed Agents for OpenAI is in public preview.",
+      "matters": "The most capable attack-testing models were limited to a small group of approved teams. Putting them on Bedrock, with credits, lets more hospitals, banks, utilities and transport firms test their own systems the way an AI-assisted attacker would.",
+      "imply": "If you are in an essential-services sector, apply early: the credits expire on a fixed date, so a late start leaves less time. Keep people deciding which fixes ship.",
       "uses": [
-        "Publishers: compare AI licensing terms; TechCrunch lists OpenAI, Google, Meta, Microsoft, Amazon, Perplexity, Mistral and Anthropic as having publisher deals.",
-        "Communications teams: once on iOS 27.2, check how Siri AI cites coverage of your company and which outlets it draws on.",
-        "Product teams building AI answers: show the sources behind each answer with links, as Siri AI now does."
+        "Security teams at banks, hospitals or utilities: apply for Daybreak access and the credits, and pick one internet-facing app to test first.",
+        "Developers: pair findings with patch tests so a fix closes the hole without breaking what customers rely on.",
+        "Finance: treat the $50,000 as a pilot budget for model use, not for staff time or other AWS costs."
       ],
-      "example": "A regional newspaper’s digital editor sees local papers in Apple’s first list. Since Apple says it will add regional publishers, she asks how to join and starts tracking visits that arrive from Siri AI links.",
-      "audience": "Publishers and media executives, communications teams, and product teams building AI answer features.",
-      "watch": "Which regional publishers Apple adds next, whether deal terms come out, and what the paid expanded access to Siri AI will cost.",
+      "example": "A regional water utility applies for the credits, attends the joint workshop, and points Daybreak Blue at the customer billing portal it last pen-tested two years ago.",
+      "audience": "Security leaders and engineers in essential services, and AWS customers already using Bedrock.",
+      "watch": "When GPT-6.2 Cyber reaches Bedrock, how quickly approvals come through, and whether attackers’ use of the same class of models rises in parallel.",
       "source": {
-        "title": "Apple Newsroom: Apple partners with news organizations to expand access to news content in Siri AI responses, 30 November 2026",
-        "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
-        "quote": "When users ask Siri AI for information, responses include links to the sources referenced to generate the answer."
+        "title": "OpenAI: OpenAI and AWS expand partnership at re:Invent, 1 December 2026",
+        "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+        "quote": "Each eligible customer can receive $50,000 in credits toward qualifying Daybreak models on Amazon Bedrock. Credits expire March 31, 2027."
       }
     },
     {
-      "id": "nvidia-gpu-location-checks",
-      "topic": "rules",
-      "theme": "Nvidia will make GPU clouds outside the US prove where its chips are, as Jensen Huang faces Congress this week",
-      "changed": "On 30 November Nvidia said it will require non-US “neocloud” providers, companies that rent out AI computing, to use Fleet Intelligence, its tool that lets customers verify the identity and location of their Nvidia products for audits by the US Commerce Department’s Bureau of Industry and Security. Nvidia says Fleet Intelligence already covers over 100,000 data-centre GPUs. It will apply the Commerce Department’s new remote-access rules worldwide, keep checking at customer sites that products stay where they are allowed to be, create a chief compliance officer role reporting to the CEO and board, have its chief security officer report directly to the CEO, and add a vice president for global intelligence and national security. CNBC says CEO Jensen Huang has a closed-door briefing with three House committees on Tuesday and a public Senate Banking Committee appearance on Thursday, and that Nvidia is asking for assurances its chips will not be installed in restricted areas or used remotely by restricted businesses. The release gives no start date for the neocloud requirement.",
-      "matters": "Chips smuggled or rented remotely into China have become a political problem for Nvidia, and it is pushing the checks down to the clouds that rent out its GPUs. That means more paperwork for smaller GPU clouds outside the US, and could affect which of them get the newest chips.",
-      "imply": "If you rent GPUs from a provider outside the US, expect more know-your-customer questions about who you are and where your work runs. Providers that cannot pass the checks may find new chips harder to get.",
+      "id": "aws-greenlight-agent-rules",
+      "topic": "work",
+      "theme": "AWS previews Greenlight, which turns plain-language business rules into checks enforced outside an AI agent",
+      "changed": "On 1 December AWS announced a preview of AWS Greenlight, a service that keeps AI agents within rules a company sets. Teams describe the rules in plain language; Greenlight drafts more from procedures, runbooks and the agent’s past behaviour for people to review, and uses automated reasoning, the maths AWS already uses to check IAM permissions, to find gaps and conflicts between rules. Approved rules are enforced outside the agent, where it cannot see or change them, with a check on every action before it runs. AWS’s example: a customer-service agent can issue refunds knowing it will complete the required checks first. Developers can use it as a power for Kiro and as a plugin for Claude Code and Codex by prompting “govern my agent”; it deploys rules to Amazon Bedrock AgentCore Gateway and the open-source Strands Box sandbox. It is available in seven Regions, including N. Virginia, Frankfurt, Ireland and Sydney. Delta Air Lines and LoanLogics say they plan to use it.",
+      "matters": "Most companies keep a person approving each step an agent takes, which slows everything down. Rules an agent cannot get around are what would let it handle refunds, bookings or loan checks on its own.",
+      "imply": "Write down the rules your agents must follow now, in plain language; that list is the input for Greenlight or any similar tool.",
       "uses": [
-        "Teams renting GPUs outside the US: ask your provider whether it uses Fleet Intelligence and what it will need from you.",
-        "Neocloud operators: prepare for Fleet Intelligence and the remote-access rules now, before Nvidia or your server suppliers ask.",
-        "Procurement leads: add export-control compliance to the checklist when choosing a GPU cloud."
+        "Operations leads: turn refund, discount or approval policies into a short list of rules an agent must not break.",
+        "Developers on Claude Code or Codex: try the plugin on a test agent and review the rules it drafts before approving any.",
+        "Compliance teams: ask for the record of why each agent action was allowed; LoanLogics plans to use exactly that for audits."
       ],
-      "example": "An AI startup in Singapore rents GPUs from a regional cloud. Its CTO asks the provider about Fleet Intelligence, hears that fuller customer details will be needed, and gets the company’s ownership documents ready so its capacity is not held up.",
-      "audience": "GPU cloud providers outside the US, companies renting AI computing abroad, and investors following Nvidia.",
-      "watch": "What Huang tells the House committees and the Senate Banking Committee this week, when the neocloud requirement starts, and whether Congress writes the remote-access rules into law.",
+      "example": "An online retailer writes five refund rules, such as ‘no refund over ₹20,000 without a manager’, lets Greenlight check them for conflicts, and runs its support agent against them in a sandbox for a week.",
+      "audience": "Teams putting agents into customer service, finance, travel or lending, and the compliance staff who sign them off.",
+      "watch": "Pricing when the preview ends, support for multi-agent systems, which AWS says is coming, and whether other clouds ship rule checks outside the agent.",
       "source": {
-        "title": "NVIDIA Newsroom: NVIDIA Announces Expanded National Security and Export Controls Compliance Programs, 30 November 2026",
-        "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
-        "quote": "Introduced in 2025, Fleet Intelligence today covers over 100,000 datacenter GPUs in the field and the number is growing."
+        "title": "AWS What’s New: AWS Greenlight (Preview), 1 December 2026",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/",
+        "quote": "Approved rules are enforced outside the agent, with deterministic checks on every action before it runs."
+      }
+    },
+    {
+      "id": "search-console-ai-clicks",
+      "topic": "work",
+      "theme": "Google Search Console now shows how many clicks sites get from AI Overviews and AI Mode, not just impressions",
+      "changed": "On 1 December Google said sites worldwide can now see clicks and click-through rate from Search AI features, including AI Overviews and AI Mode, alongside impressions in Search Console’s generative AI reports; the same is added for Discover. Query groups, which sort the searches behind a site’s AI appearances into topics with an impression share for each, roll out over the coming weeks. Google also merged Preferred Sources in Search and Follows in Discover into one feature, Favorites; a site that a user favourites is more likely to appear as a supporting link in AI Mode and AI Overviews, with a Favorite badge. Google says that among sites with daily impressions in its AI features, 50% see a higher click-through rate from those features than from Search overall, and that nearly a third of clicks from them go to a site the person had not visited from Search in the past year.",
+      "matters": "Until now publishers and marketers could see how often they appeared in Google’s AI answers but not whether anyone clicked. Now they can measure it, page by page, and judge for themselves whether AI search sends them traffic.",
+      "imply": "Compare AI-feature click-through with your normal Search numbers before changing content plans; Google’s 50% figure is an average across sites, not a promise for yours.",
+      "uses": [
+        "Marketing and SEO teams: export AI-feature clicks by page and see which pages get cited and clicked.",
+        "Publishers: add a ‘favourite us on Google’ prompt; favourited sites are more likely to show as links in AI answers.",
+        "Content leads: when query groups arrive, check your impression share on the topics that matter to your business."
+      ],
+      "example": "A Pune software-training company finds its course-fees page gets AI Overview impressions but few clicks, rewrites the opening to answer the price question directly, and checks the numbers again in a month.",
+      "audience": "Publishers, marketers, SEO staff and small businesses that rely on Google traffic.",
+      "watch": "Whether the click numbers show AI features sending more or less traffic than classic results, and when query groups reach your property.",
+      "source": {
+        "title": "Google: New Google Search updates for audience and AI insights, 1 December 2026",
+        "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+        "quote": "Starting today, sites globally can see clicks and click-through rates from Search AI features, including AI Overviews and AI Mode, alongside impressions."
+      }
+    },
+    {
+      "id": "soket-eka-1-indiaai",
+      "topic": "money",
+      "theme": "India’s government leads a $27M seed round for Bengaluru’s Soket, which releases its 26B EKA-1 model as open weights",
+      "changed": "On 1 December Bengaluru-based Soket AI said it raised a $27 million seed round led by the IndiaAI Mission under MeitY, with Finserv Intelligence (through Bajaj Finance), Pennant Technologies, Finvolve and India Accelerator, and released open weights for EKA-1. TechCrunch reports the model has 26.3 billion parameters, is under an Apache 2.0 licence on Hugging Face, and is aimed at maths, coding, reasoning and agent tasks; Soket says it understands over 100 languages, including Indian ones. Per TechCrunch, about $21 million of the round is government support, mostly compute ($17.6 million) and storage ($1.8 million) with about $1.6 million in cash, and $6 million is private money. Some 60% of the government support converts to equity at a 30% discount at Soket’s next priced round and 40% is a grant. The 20-person startup says the final training run cost $2 million to $3 million, it is in talks to raise more than $200 million, and it has not yet signed a paying customer.",
+      "matters": "It shows how India is funding home-grown models: mostly with subsidised compute rather than venture cash, and on terms that give the government a stake. For Indian firms in banking, defence or cybersecurity that worry about sending data to foreign models, there is now a locally built open model to test.",
+      "imply": "Treat EKA-1 as a model to evaluate, not yet a proven product: it is open and Indian-built, but has no paying customers and no independent benchmarks yet.",
+      "uses": [
+        "Indian banks and fintechs: test EKA-1 on internal documents in Indian languages where data must stay in the country.",
+        "AI teams: compare it with Sarvam and other open models on your own tasks before committing.",
+        "Founders: note the IndiaAI Mission terms; compute support can come with equity conversion at the next round."
+      ],
+      "example": "A Chennai NBFC runs EKA-1 on its own servers to summarise Tamil and English loan files, compares the output with its current model, and keeps the trial inside its network.",
+      "audience": "Indian AI teams, banks and regulated firms, founders and investors following sovereign AI.",
+      "watch": "Independent benchmarks of EKA-1, whether Soket closes its $200M+ raise, and its first paying customer.",
+      "source": {
+        "title": "TechCrunch: India leads Soket’s $27M round after VCs balked at its AI model ambitions, 1 December 2026",
+        "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+        "quote": "The startup has now released the model’s weights on Hugging Face under an Apache 2.0 license."
       }
     }
   ],
   "columns": {
     "changed": [
       {
-        "title": "Anthropic slows down",
-        "body": "Pretraining of Anthropic’s next model moves from November to January, a delay of at least six weeks."
+        "title": "Amazon’s open model",
+        "body": "Ergo is free to download and costs $1 in, $3 out per million tokens on Bedrock."
       },
       {
-        "title": "Docs built for agents",
-        "body": "AWS Quick adds Docs, Sheets and Slides where agents make tracked edits; the Docs preview starts in December."
+        "title": "Cyber models on Bedrock",
+        "body": "Approved defenders can use GPT-6 Cyber on AWS; OpenAI funds $50,000 credits per eligible firm."
       },
       {
-        "title": "Cursor is Grok Build",
-        "body": "Cursor’s desktop app is now Grok Build; switch @Cursor tags to @Build from 7 December."
+        "title": "AI clicks in Search Console",
+        "body": "Sites can now see clicks and click-through rate from AI Overviews and AI Mode."
       }
     ],
     "matters": [
       {
-        "title": "Encryption still holds",
-        "body": "Claude found a theoretical attack on post-quantum maths; outside cryptographers say current standards are safe."
+        "title": "Canada was breached",
+        "body": "AI-enabled intruders hit Canada’s networks; one breach touched 125,000 documents."
       },
       {
-        "title": "Google training opt-out",
-        "body": "Keep Search history on and still keep your future activity out of Google’s AI training."
+        "title": "Rules agents can’t skip",
+        "body": "AWS Greenlight checks every agent action against approved rules, outside the agent."
       },
       {
-        "title": "Siri pays for news",
-        "body": "Apple pays publishers such as AP, BBC and CNN to use their reporting in Siri AI answers, with links."
+        "title": "India backs its own model",
+        "body": "The IndiaAI Mission led Soket’s $27M round, mostly in compute; EKA-1 weights are open."
       }
     ],
     "watch": [
       {
-        "title": "A 60–90 day speed limit",
-        "body": "Amodei asks lawmakers to stop a new frontier model improving the next one for 60 to 90 days."
+        "title": "Patch faster",
+        "body": "Canada says AI helps attackers use known flaws more quickly, leaving less time to respond."
       },
       {
-        "title": "Nvidia chip checks",
-        "body": "GPU clouds outside the US must prove where Nvidia chips are; Huang faces Congress this week."
+        "title": "Test Ergo yourself",
+        "body": "Ergo’s scores are Amazon’s own; closed models still lead by far on long, hard tasks."
       },
       {
-        "title": "Keep the PQC switch going",
-        "body": "Reviewers say keep moving to post-quantum encryption, in hybrid setups you can swap quickly."
+        "title": "Credits run out in March",
+        "body": "OpenAI’s Daybreak credits expire on 31 March 2027, however late you are approved."
       }
     ]
   },
   "chips": [
-    "Anthropic",
-    "AI regulation",
-    "Recursive self-improvement",
-    "OpenAI",
-    "Cryptography",
-    "Post-quantum",
-    "ML-KEM",
-    "AWS",
-    "AWS Quick",
-    "Office apps",
-    "Cursor",
-    "Grok Build",
+    "Amazon",
+    "Ergo",
+    "Open weights",
     "Coding agents",
+    "Canada",
+    "Cybersecurity",
+    "AI-enabled attacks",
+    "OpenAI",
+    "Daybreak",
+    "Amazon Bedrock",
+    "AWS Greenlight",
+    "Agent rules",
     "Google",
-    "Privacy",
-    "AI training",
-    "Apple",
-    "Siri AI",
-    "Publishers",
-    "Nvidia",
-    "Export controls",
-    "GPUs"
+    "Search Console",
+    "AI Overviews",
+    "Soket AI",
+    "IndiaAI Mission",
+    "EKA-1"
   ],
   "signals": [
     {
       "id": "s1",
-      "topic": "Rules",
-      "raw": "darioamodei.com, 30 Nov: 'We Must Pace the Frontier, Part 2'; five principles (risk assessment, testing/auditing, embedded evaluators, speed limit on full RSI, pacing the frontier via agency such as CAISSI); waiting period 'perhaps 60 to 90 days initially'; Anthropic 14-day experiment; pretraining delayed at least six weeks, Nov to Jan; moving over 100 more technical employees; not due to incident; will extend if not satisfied by January. CNBC: shares closed up nearly 16%; Altman/Brockman post on limits for superintelligence."
+      "topic": "Tools",
+      "raw": "aboutamazon.com/amazon-ergo, 1 Dec: open weights (Amazon Ergo Open-Weights License, free, commercial use with AUP); MoE 1.1T total, 55B active, 1M ctx, 128K output; Bedrock $1 in / $0.03 cached / $3 out per M; 400+ tok/s on Trainium3; Trainium3SR 2,200 tok/s limited preview, price later; DeepSWE 74.2 (Kimi K3.1 Pro 77.9); FrontierSWE v2 31.5 (Opus 5.5 62.3, leaderboard); AI SWE 14.3 min/$1.41 vs Kimi 21.7 min/$1.58; works in Claude Code, Codex, OpenCode, Kiro."
     },
     {
       "id": "s2",
       "topic": "Trust",
-      "raw": "Anthropic on X, 30 Nov 23:01 UTC: four lattice papers; quantum algorithm asymptotically faster for very large key sizes only; could not extend to practical threat; found with unreleased Claude models; shared with outside cryptographers and US government. CIRG statement 30 Nov: falls far short of current NIST standards, 'galactic'; recommend continuing PQC transition, highest security level, hybrids, agility. The Hacker News: 21 members; Lean 4 proofs; FIPS 203/204 finalised 13 Aug 2024."
+      "raw": "Canada TBS OCIO statement 30 Nov: unauthorized activity over several weeks, appears to be AI-enabled tools; pages may go offline. GAC 30 Nov: NEXCOL breach found 25 Nov, restored 28 Nov. Global News 1 Dec: Carney 'some data compromised', 'unfolding'; Anand >4,600 people/orgs, >125,000 documents; McGuinty: recruitment site down, 'not just a Canadian phenomenon'."
     },
     {
       "id": "s3",
-      "topic": "Work",
-      "raw": "About Amazon, 30 Nov: Quick Docs, Sheets, Slides; agents make tracked edits, own cursor; live data; Sheets 500+ functions, pivot tables; Docs tech used by 150,000+ Amazon employees monthly; Docs preview December, Sheets/Slides January 2027. CNBC: no extra cost but Quick subscription needed; import/export Office formats. GeekWire: Quick $20 Professional / $40 Enterprise per user per month."
+      "topic": "Money",
+      "raw": "OpenAI 1 Dec: GPT-6 Cyber (Daybreak Red), GPT-6 Sol and Luna (Daybreak Blue) on Bedrock for eligible customers; up to $25M OpenAI-funded AWS credits, $50,000 each, essential services, expire 31 Mar 2027; GPT-6.2 Cyber coming soon to Bedrock; JPMorgan red teaming; AWS Continuum link; Managed Agents preview. AWS What's New: ExploitGym 48.5% vs 32.1% GPT-5.6 Cyber."
     },
     {
       "id": "s4",
-      "topic": "Tools",
-      "raw": "grok.com/news, 30 Nov: Cursor becomes Grok Build desktop app; Grok Build TUI runs Cursor agent harness with third-party models; Agents Window rewritten, 3x more responsive, open beta; Projects multiplayer, Apps, Agents SDK, computer use, SSH agents; /import-claude, /resume-claude, /resume-codex; @Cursor to @Build from 7 Dec; workshop 3 Dec. The Decoder: acquisition closed August."
+      "topic": "Work",
+      "raw": "AWS What's New 1 Dec: Greenlight preview; drafts rules from procedures and traces; automated reasoning finds gaps/conflicts; enforced outside agent, checks every action; Kiro power, Claude Code and Codex plugin; deploys to AgentCore Gateway and Strands Box; seven Regions. About Amazon: Delta, LoanLogics, Datadog, ServiceNow, Salesforce, Accenture."
     },
     {
       "id": "s5",
-      "topic": "Trust",
-      "raw": "Google blog, 30 Nov: keep Search Services History on and opt out of future activity in Search services (Search, Maps, Shopping) training generative AI; rolling out globally over coming months. TechCrunch: previously all-or-nothing; EFF and CFA criticism; Migliaccio & Rathod investigation announced 26 Aug. The Record: unclear whether other services covered."
+      "topic": "Work",
+      "raw": "Google blog 1 Dec: Search Console clicks and CTR from AI Overviews and AI Mode, globally, starting today; 50% of sites with daily AI impressions see higher CTR there; nearly a third of AI-feature clicks to sites not visited from Search in past year; Favorites merges Preferred Sources and Discover Follows; query groups over coming weeks."
     },
     {
       "id": "s6",
       "topic": "Money",
-      "raw": "Apple Newsroom, 30 Nov: commercial partnerships with publishers (AP, The Atlantic, ABC Australia, Axios, BBC, Chosun Daily, CNN, Condé Nast, Globe and Mail, Guardian, Hearst, LA Times, Newsmax, People Inc., Postmedia, RNZ, SI, Telegraph, Toronto Star, Washington Post, USA TODAY Co.); answers include source links; Siri AI beta iOS 27.2+, six languages, not in EU on iOS/iPadOS/watchOS; expanded access for a fee in future. TechCrunch: terms undisclosed; The Information: revenue pool."
-    },
-    {
-      "id": "s7",
-      "topic": "Rules",
-      "raw": "NVIDIA Newsroom, 30 Nov: will require Fleet Intelligence for non-US neocloud providers; covers over 100,000 datacenter GPUs; remote access rules worldwide; post-shipment verification; chief compliance officer, CSO reports to CEO, VP global intelligence/national security. CNBC: Huang closed-door briefing with three House committees Tuesday, Senate Banking Thursday."
+      "raw": "Soket 1 Dec: $27M seed led by IndiaAI Mission (MeitY), with Finserv Intelligence (Bajaj), Pennant, Finvolve, India Accelerator; EKA-1 26B open weights, 100+ languages. TechCrunch: 26.3B, Apache 2.0; ~$21M govt support ($17.6M compute, $1.8M storage, ~$1.6M cash), $6M private; 60% converts at 30% discount; final run $2-3M; in talks for $200M+; no paying customer yet."
     }
   ]
 }

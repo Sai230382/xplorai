@@ -1,68 +1,72 @@
 {
   "_readme": "Schema and morning notes: src/content/SIMULATION.md. This file stays separate from edition.json. If storyId is not in today's edition, the block hides itself.",
   "enabled": true,
-  "storyId": "anthropic-delays-next-model",
+  "storyId": "amazon-ergo-open-weights",
   "kicker": "Play with today’s story",
-  "title": "Anthropic’s own 14-day wait, set against the 60-to-90-day speed limit Amodei wants in law",
-  "intro": "Flip between what Anthropic says it is doing itself and what Dario Amodei proposes lawmakers require of every frontier AI company.",
-  "note": "All figures are from Amodei’s essay of 30 November 2026. The 14-day wait is an experiment Anthropic chose for itself; the 60-to-90-day period is a proposal for legislation, not a law, and he says a qualified agency could lengthen it. Both apply only to using a new frontier model to improve the capabilities of future models; Amodei says safety and security work should be allowed. The pretraining delay is “at least” six weeks and may be extended. Nothing here is estimated or added up by us.",
+  "title": "Amazon’s Ergo against Kimi K3.1 Pro, the open model it most often trails",
+  "intro": "Flip between Ergo and Kimi K3.1 Pro to see their scores on three public coding tests and their time and cost per task on Amazon’s own software-engineering set.",
+  "note": "All figures are from Amazon’s Ergo launch page of 1 December 2026 and were run by Amazon, not independently. Time and cost per task are averages on AI SWE, part of Amazon’s internal FMR-Bench, so they may not match your work. Kimi K3.1 Pro leads on DeepSWE and Terminal-Bench 4.0; closed models such as Opus 5.5 score far higher on FrontierSWE v2. Nothing here is estimated or added up by us.",
   "sources": [
     {
-      "label": "Dario Amodei: We Must Pace the Frontier, Part 2, 30 November 2026",
-      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
-    },
-    {
-      "label": "TechCrunch: Anthropic delays its next AI model as Amodei calls for laws to slow the frontier, 30 November 2026",
-      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+      "label": "Amazon Frontier Model Research: Introducing Amazon Ergo, 1 December 2026",
+      "url": "https://www.aboutamazon.com/amazon-ergo"
     }
   ],
   "widget": {
     "type": "compare",
-    "label": "Anthropic’s own steps or Amodei’s proposed law",
+    "label": "Amazon Ergo or Kimi K3.1 Pro",
     "options": [
       {
-        "id": "anthropic",
-        "label": "What Anthropic is doing",
-        "caption": "Its own commitments, announced 30 November",
+        "id": "ergo",
+        "label": "Amazon Ergo",
+        "caption": "Open weights, released 1 December",
         "stats": [
           {
-            "label": "Wait before a new frontier model works on capabilities research",
-            "value": "14 days (an experiment)"
+            "label": "DeepSWE, first attempt",
+            "value": "74.2%"
           },
           {
-            "label": "Pretraining of its next model",
-            "value": "Delayed at least six weeks, November to January"
+            "label": "FrontierSWE v2 score",
+            "value": "31.5"
           },
           {
-            "label": "Technical staff being moved to safety work",
-            "value": "Over 100 more"
+            "label": "Terminal-Bench 4.0, first attempt",
+            "value": "46.2%"
           },
           {
-            "label": "If progress falls short by January",
-            "value": "The delay will be extended"
+            "label": "Average time per task (AI SWE)",
+            "value": "14.3 minutes"
+          },
+          {
+            "label": "Average cost per task (AI SWE)",
+            "value": "$1.41"
           }
         ]
       },
       {
-        "id": "law",
-        "label": "What Amodei wants in law",
-        "caption": "A proposal for legislation, not a law",
+        "id": "kimi",
+        "label": "Kimi K3.1 Pro",
+        "caption": "Open weights, from Moonshot AI",
         "stats": [
           {
-            "label": "Wait before a new frontier model can improve the next one",
-            "value": "Perhaps 60 to 90 days initially"
+            "label": "DeepSWE, first attempt",
+            "value": "77.9%"
           },
           {
-            "label": "Who could lengthen it",
-            "value": "A qualified agency, such as CAISSI"
+            "label": "FrontierSWE v2 score",
+            "value": "29.3"
           },
           {
-            "label": "Principles in his outline",
-            "value": "Five"
+            "label": "Terminal-Bench 4.0, first attempt",
+            "value": "63.3%"
           },
           {
-            "label": "Who it would cover",
-            "value": "Frontier AI companies"
+            "label": "Average time per task (AI SWE)",
+            "value": "21.7 minutes"
+          },
+          {
+            "label": "Average cost per task (AI SWE)",
+            "value": "$1.58"
           }
         ]
       }
