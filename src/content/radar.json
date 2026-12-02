@@ -6022,11 +6022,123 @@
       "s": 3,
       "p": "Free and open source (Apache 2.0)",
       "st": "active"
+    },
+    {
+      "n": "Sandprobe",
+      "w": "https://github.com/summationai/sandprobe",
+      "c": "Agent Infrastructure",
+      "tl": "Find out what a hijacked AI agent could reach from its sandbox",
+      "d": "Sandprobe runs a small read-only probe inside an agent’s sandbox and checks, in about a minute, which secrets the agent could read, ways out, persistence that survives a reset, and amplifiers such as sudo. The host grades the box from what was proven and writes JSON and HTML reports; quiet failures count as unknown, not as passes.",
+      "f": [
+        "Read-only probe that runs as the agent",
+        "Checks secrets, exits, persistence and amplifiers",
+        "Grades only on proof; never reads secret values",
+        "JSON report and self-contained HTML page"
+      ],
+      "u": [
+        "Checking a coding agent’s Docker sandbox before giving it real keys",
+        "Comparing sandbox setups across teams",
+        "Re-testing a box after changing its configuration"
+      ],
+      "e": "It's like hiring a locksmith to try every door from inside the room, and writing down only the doors he proved were locked.",
+      "s": 3,
+      "p": "Free and open source (MIT)",
+      "st": "active"
+    },
+    {
+      "n": "TabPFN-4",
+      "w": "https://priorlabs.ai/blog-posts/tabpfn-4",
+      "c": "Gen AI",
+      "tl": "A foundation model for predictions from tables of up to 10 million rows",
+      "d": "TabPFN-4 from Prior Labs makes predictions from spreadsheet-style data without training a model for each task. Prior Labs says it takes up to 10 million rows as context, is 100 times faster than TabPFN-3.5 and leads BeyondArena on large tables; it also accepts sample weights and group IDs.",
+      "f": [
+        "Up to 10 million rows in context",
+        "Sample weights and group IDs",
+        "Strong on time-split and grouped data, per Prior Labs",
+        "API now; SageMaker, Azure AI Foundry and SAP AI Core to follow"
+      ],
+      "u": [
+        "Credit-risk and loan-default forecasts",
+        "Customer churn prediction",
+        "Insurance claim and pricing models"
+      ],
+      "e": "It's like a seasoned analyst who has seen millions of spreadsheets and can read yours without being trained on it first.",
+      "s": 3,
+      "p": "Prior Labs API (start free); open weights planned for 2027",
+      "st": "active"
+    },
+    {
+      "n": "Kumoss",
+      "w": "https://github.com/InditexTech/kumoss",
+      "c": "Workflow Automation",
+      "tl": "Plain-language Terraform and OpenTofu changes, checked against your rules",
+      "d": "Kumoss, open-sourced by Inditex, turns a plain-language request into Terraform or OpenTofu code in your existing repository, runs the plan until it passes, checks it against your standards and OPA/Rego policies, fixes drift, and opens a pull request with impact and a cost estimate. Risky requests wait for an administrator, and a person triggers the apply.",
+      "f": [
+        "Works in your existing IaC repositories",
+        "Policy checks including OPA/Rego",
+        "Drift detection folded into the same pull request",
+        "Admin lock for high-impact or non-compliant changes"
+      ],
+      "u": [
+        "Letting developers request routine cloud changes",
+        "Importing console-created resources into code",
+        "Fixing drift between code and what is deployed"
+      ],
+      "e": "It's like a builder who drafts the change, checks it against the building code, and waits for the site manager before touching anything.",
+      "s": 3,
+      "p": "Free and open source (Apache 2.0)",
+      "st": "active"
+    },
+    {
+      "n": "DR Tulu 2",
+      "w": "https://huggingface.co/allenai/DR-Tulu2-4B",
+      "c": "Agent Infrastructure",
+      "tl": "Ai2’s small open deep-research agent, trained in simulated search",
+      "d": "DR-Tulu2-4B is Ai2’s 4-billion-parameter open deep-research agent, trained with reinforcement learning in simulated search environments built by its DR-Anything framework. Ai2 reports it leads open research agents on 9 of 10 benchmarks, averaging 49.3 against 30.8 for its Qwen3.5-4B starting point.",
+      "f": [
+        "4B parameters, open weights",
+        "Trained without distillation, directly with reinforcement learning",
+        "DR-Anything framework for building simulated search environments",
+        "Weights, code and environments released"
+      ],
+      "u": [
+        "Running a research agent on your own hardware",
+        "Building a domain search environment from your own documents",
+        "Training agents without paying for live web searches"
+      ],
+      "e": "It's like training a junior researcher in a well-stocked practice library before letting them loose on the internet.",
+      "s": 3,
+      "p": "Free and open source (Apache 2.0)",
+      "st": "active"
     }
   ],
   "pulse": {
-    "week": "1 December 2026",
+    "week": "2 December 2026",
     "launches": [
+      {
+        "name": "Sandprobe (github.com/summationai/sandprobe)",
+        "date": "1 December 2026",
+        "desc": "A read-only probe that shows what a hijacked AI agent could reach from its sandbox, posted as a Show HN on 1 December. It runs inside the box as the agent and in about a minute checks four things: secrets it can read, ways out, persistence that survives a reset, and amplifiers such as sudo and control sockets. The host then grades the box and writes a JSON report and an HTML page. A check passes only when the probe proves something is blocked; anything that fails quietly is marked unknown, and it never reads a secret’s value. Version 0.x, for macOS and Linux (Windows via WSL 2), MIT licence.",
+        "why": "For teams running coding agents in containers or VMs who want proof of what the agent can and cannot touch."
+      },
+      {
+        "name": "TabPFN-4 (priorlabs.ai)",
+        "date": "1 December 2026",
+        "desc": "Prior Labs’ new model for predictions on spreadsheet-style data, posted as a Show HN on 1 December. Prior Labs says it is the first tabular foundation model that can take 10 million rows as context in one pass, is 100 times faster than TabPFN-3.5, and ranks first by a large margin on BeyondArena’s tables with more than 100,000 rows; these are its own results. It accepts sample weights and group IDs, so a lender can weight loans by balance. Available now through the Prior Labs API, with Amazon SageMaker, Azure AI Foundry and SAP AI Core to follow; open weights are planned for 2027.",
+        "why": "For data teams forecasting risk, churn or demand from large tables who want strong results without weeks of model tuning."
+      },
+      {
+        "name": "Kumoss (github.com/InditexTech/kumoss)",
+        "date": "1 December 2026",
+        "desc": "An open-source AI assistant from Inditex, Zara’s owner, for day-2 changes to cloud infrastructure in Terraform or OpenTofu, posted as a Show HN on 1 December. You describe the change in plain language; Kumoss writes the code in your existing repository, runs a plan until it passes, checks it against your standards including OPA/Rego policies, folds any drift back into the code, and opens a pull request with the impact and an estimated cost. High-impact or non-compliant requests lock until an administrator reviews them, and a person triggers the apply. Supports AWS, Azure, Google Cloud, OCI, Kubernetes and VMware; Apache 2.0 licence.",
+        "why": "For platform teams who want developers to make routine infrastructure changes themselves, within guardrails and with a human approving the apply."
+      },
+      {
+        "name": "DR Tulu 2 (allenai.org)",
+        "date": "1 December 2026",
+        "desc": "Ai2’s open deep-research agent, released on 1 December. DR-Tulu2-4B is a 4-billion-parameter model built on Qwen3.5-4B and trained with reinforcement learning in simulated search environments, without distillation. Ai2 says it sets a new high among open research agents on 9 of 10 benchmarks, averaging 49.3 against 30.8 for the starting model. It also released DR-Anything, the framework that builds the simulated environments; in Ai2’s tests search costs were $17.52 in simulation against $4,548 on the live web. Weights, code and environments are public; Apache 2.0 licence.",
+        "why": "For teams that want a small research agent they can run and retrain themselves, and researchers training agents without big search bills."
+      },
       {
         "name": "Symphony (symphony.stavros.io)",
         "date": "30 November 2026",
@@ -6050,33 +6162,27 @@
         "date": "30 November 2026",
         "desc": "A free add-on for Claude Code, posted as a Show HN on 30 November, that gives Claude short versions of the chat and reads ahead what your message names, so it often answers in one step. Its maker’s benchmark, nine tasks run 12 times each on GitHub’s Linux and Windows machines with Opus 5.5, used 208,591 tokens with Fewer against 1,530,392 without, 86% fewer, with every answer right both ways; the workflow runs are public so you can rerun them. Apache 2.0.",
         "why": "For Claude Code users who hit usage limits and want them to last longer."
-      },
-      {
-        "name": "nano-edge-tts-standalone (huggingface.co/drmhse)",
-        "date": "29 November 2026",
-        "desc": "Text to speech in 3.27 million parameters, distilled from Kokoro-82M and posted as a Show HN on 29 November. It keeps only Kokoro’s phoneme vocabulary, 28 English voices and text front end, and needs none of Kokoro’s software. The maker reports 13 MB of weights and speech about 31 times faster than Kokoro on one CPU thread with ONNX Runtime, with similar word-error scores. The paper, code and every training checkpoint are published. Apache 2.0.",
-        "why": "For developers who need offline English voices on small devices or cheap servers."
-      },
-      {
-        "name": "WebBrain (github.com/webbrain-one/webbrain)",
-        "date": "29 November 2026",
-        "desc": "An open-source AI agent that sits in a side panel in Chrome, Firefox or Edge, posted as a Show HN on 29 November. You can ask it about the page you are on, or hand it a task and let it click, type, fill in forms and move between pages. Three modes set what it may do: Ask is read-only, Act can click, type, upload and download, and Dev adds page source, console and network tools. It runs on a model you choose: a local llama.cpp or Ollama server, a cloud API, or its own default model that needs no key. GPL-3.0-or-later licence.",
-        "why": "For people who want a browser agent that can run on their own local model, with a read-only mode as the default."
-      },
-      {
-        "name": "Wideband (wideband.dev)",
-        "date": "29 November 2026",
-        "desc": "A flat-rate plan for coding agents, posted as a Show HN on 29 November: $25 a month, or $250 a year, for unlimited use of DeepSeek V4.1 Flash with no five-hour windows or weekly lockouts. It works with Claude Code, OpenCode, Cline and other OpenAI- or Anthropic-compatible tools, at a target speed of 100 tokens a second, and a one-day trial costs $1. The site says it does not train on your code or store prompts. The maker says it runs on Azure for now and that it is not meant to replace frontier subscriptions.",
-        "why": "For developers whose agents run all day and who want routine work off their frontier model’s usage limits."
-      },
-      {
-        "name": "bunshin (github.com/JustVugg/bunshin)",
-        "date": "29 November 2026",
-        "desc": "Runs many sandboxed Linux desktops for AI agents on one ordinary computer, posted as a Show HN on 29 November. Each desktop is a small virtual machine with a browser, made in about a tenth of a second by copying a running template rather than booting. Agents get 15 MCP tools to click, type, take screenshots and run commands, and a console shows every desktop live so you can take over with your own mouse. You choose which sites desktops may reach. Version 0.1, tested on one machine so far; Linux x86-64 with KVM; Apache 2.0 licence.",
-        "why": "For developers who want to give agents their own throwaway desktops without paying for cloud computers."
       }
     ],
     "funding": [
+      {
+        "company": "Eon",
+        "amount": "$250M",
+        "valuation": "$7B",
+        "context": "TechCrunch, 1 December: led by Georgian. Eon backs up companies’ cloud data and turns it into context for AI; CEO Ofir Ehrlich said on X that annualised revenue grew 10x, without a dollar figure. Its previous round, a $300M Series D about a year ago, valued it at $4B. Eon says 500 companies use its first product; it also sells Agent Rollback, which reverses unintended changes an AI agent makes to data."
+      },
+      {
+        "company": "Kernel",
+        "amount": "$60M Series B",
+        "valuation": "$600M",
+        "context": "Kernel blog, 1 December: led by Lightspeed Venture Partners, with Accel and Y Combinator among others. Kernel runs cloud browsers for AI agents and says it has created more than 200 million browsers for more than 4,000 companies and that annual recurring revenue has grown 50% month over month since January; these are its own figures."
+      },
+      {
+        "company": "Soket AI",
+        "amount": "$27M seed",
+        "valuation": "Not disclosed",
+        "context": "Soket and TechCrunch, 1 December: led by India’s IndiaAI Mission. About $21M is government compute, storage and cash support, 60% of it convertible to equity at a 30% discount at the next priced round; $6M is private, from Bajaj Finserv’s Finserv Intelligence, Pennant Technologies and Finvolve. Soket released open weights for its 26B EKA-1 model."
+      },
       {
         "company": "Nuvacore",
         "amount": "$200M+ Series A",
@@ -6118,55 +6224,37 @@
         "amount": "$6M seed",
         "valuation": "Not disclosed",
         "context": "Dealroom, 26 November: led by NXTP, with Clocktower Ventures, Credit Saison, Citrino, Vivo Ventures and Endeavor. The Brazilian startup runs one foundation model that reads the connections between customers, transactions, suppliers and devices for credit, fraud and customer acquisition; clients signed in 2026 include Inter, Getnet, PicPay, Vivo, Ambev and Stone."
-      },
-      {
-        "company": "Every",
-        "amount": "$17.5M Series A",
-        "valuation": "$110M post-money",
-        "context": "Every, 25 November: led by IA Ventures’ Jesse Beyroutey, with The Atlantic CEO Nicholas Thompson, Stainless CEO Alex Rattray and Betaworks. The 35-person AI media and software company sells a subscription with daily writing, software, skills and team training to help companies put AI to work. CEO Dan Shipper says he keeps full control."
-      },
-      {
-        "company": "Maple",
-        "amount": "$5.3M seed",
-        "valuation": "Not disclosed",
-        "context": "TechCrunch, 24 November: Maple runs open-weight models for its Maple Chat and Maple Work products inside secure hardware enclaves, so data is encrypted on the way and no one at Maple can see users’ chats or files. The round was led by EPIC Ventures, with Draper Associates and Epoch VC (Maple’s announcement)."
-      },
-      {
-        "company": "Decart (acquired by Amazon)",
-        "amount": "$7.5B (Bloomberg)",
-        "valuation": "Deal value; technology and team, not the whole company",
-        "context": "TechCrunch, 23 November: Amazon is buying the technology behind the Decart Optimization Stack, software that helps AI models run efficiently on Nvidia, Amazon and Google chips, and hiring Decart’s founders, researchers and engineers. Bloomberg put the price at $7.5 billion. TechCrunch notes Amazon is preparing to sell its Trainium chips to customers as a rival to Nvidia."
       }
     ],
     "quotes": [
       {
-        "who": "Dario Amodei, on the waiting period he wants in law",
-        "text": "This waiting period would function as a control rod that limits the speed of the AI automation loop and prevents it from accelerating out of control.",
-        "source": "We Must Pace the Frontier, Part 2, 30 November 2026"
+        "who": "Canada’s Chief Information Officer, on the intrusions into government networks",
+        "text": "These tools can link, automate and repeat multiple stages of an attack across many targets.",
+        "source": "Treasury Board of Canada Secretariat statement, 30 November 2026"
       },
       {
-        "who": "The Cryptography Incident Review Group, on Anthropic’s lattice result",
-        "text": "At present, the reported attack falls far short of compromising the current NIST standards, and delaying the transition would prolong reliance on existing systems that can be broken with far fewer quantum resources than this new attack requires.",
-        "source": "CIRG initial assessment, 30 November 2026"
+        "who": "Andy Jassy, Amazon CEO, on Ergo",
+        "text": "Intelligence-wise, it’s stronger than any of the other open weights models and in the ballpark of the leading closed ones.",
+        "source": "X, 1 December 2026"
       },
       {
-        "who": "Jensen Huang, on Nvidia’s expanded export-control programme",
-        "text": "We are expanding our compliance programs and safeguards while working with Congress and the Administration to protect American technology and sustain America’s ability to compete and lead.",
-        "source": "NVIDIA Newsroom, 30 November 2026"
+        "who": "AWS, on Greenlight",
+        "text": "Approved rules are enforced outside the agent, with deterministic checks on every action before it runs.",
+        "source": "AWS What’s New, 1 December 2026"
       }
     ],
     "trends": [
       {
-        "title": "Labs put dates on slowing down",
-        "desc": "Anthropic delays its next model to January and tries a 14-day wait; Amodei and OpenAI’s leaders both call for limits. Watch for bills, not essays."
+        "title": "Big vendors ship open weights",
+        "desc": "Amazon’s Ergo joins Kimi and GLM as an open option for coding agents; test it on your own tasks before switching."
       },
       {
-        "title": "Agents move into the files",
-        "desc": "AWS Quick lets agents make tracked edits in docs, sheets and slides, and Symphony runs coding agents on tickets in a sandbox."
+        "title": "Attackers use AI on known flaws",
+        "desc": "Canada says AI helps attackers use known weaknesses faster; OpenAI puts attack-testing models on Bedrock for defenders."
       },
       {
-        "title": "Build so you can swap",
-        "desc": "Claude’s lattice result breaks nothing today, but reviewers say use hybrid post-quantum setups you can change quickly."
+        "title": "Fences outside the agent",
+        "desc": "AWS Greenlight enforces rules outside the agent, Kumoss locks risky infra changes, and Sandprobe tests what agents can reach."
       }
     ]
   },
@@ -6182,7 +6270,7 @@
         "org": "OpenAI",
         "name": "ChatGPT / GPT",
         "model": "GPT-6.2 Astra · GPT-6.2 Sol · GPT-6 Cyber · GPT-6.1 Terra · GPT-6 Luna · Images 2.6 (Flare · Sunburst)",
-        "note": "GPT-6.1 Terra (26 Oct) is a fast model for computer use and writing at $1/$5 per million tokens, half the price of GPT-6.1 Sol. It is in ChatGPT Work, Codex and the API. Sol (29 Sept) and Astra remain the picks for the hardest coding. On 29 Oct OpenAI rewrote the Model Spec around five values and said current models do not yet fully reflect it. That is a rules change, not a new model. On 31 Oct CNBC confirmed OpenAI is seeking up to $20 billion, down from an earlier target of up to $30 billion. The round has not closed, and OpenAI did not comment. CNBC says the Financial Times put the post-money valuation at $1.25 trillion. OpenAI’s help center, read on 1 Nov, says that from December, Plus, Pro and Business plans share one usage allowance across ChatGPT and Codex, counted in tokens, and that Instant chat will not draw from it. Neither item is a new model. On 2 Nov the help page on card and device limits, read that day, says a paid Go, Plus or Pro account can be blocked on a shared device or card. The page does not say how many accounts are allowed. Free, Business, Enterprise and Edu do not count. That is not a new model either. On 2 Nov OpenAI announced the Grid Protectors Program. The post says the planned Effingham County, Georgia, campus is still in development, and that the Georgia Power agreement includes up to 1,000 megawatts of flexible demand response. On 3 Nov The Verge said Adam Fry told a Monday press event that ChatGPT’s web-search query volume equals 20% of Google’s, and that he did not name the source of Google’s figure. Not a new chat model. On 4 Nov OpenAI put Images 2.6 in ChatGPT, Codex and the API. Flare, with quality set to low, can take as little as six seconds. The post says images are 50 percent faster than before and does not name before. The same day OpenAI said it will acquire Pierre. The companies stay separate until closing, and the post does not print a price. Not a new chat model. On 5 Nov OpenAI introduced GPT-6 Cyber for a select group of approved Daybreak Red customers, in the API and Codex. The post says ExploitGym is 48.5 percent, up from 32.1 percent for GPT-5.6 Cyber, and rates the model Critical, up from High. It does not say the model is in ChatGPT. On 6 Nov OpenAI published BioBasicsBench, 100 wet-lab tasks built with Ligo. At xhigh, GPT-6 Astra scored 66.7 percent of the available credit, against 43.8 percent for GPT-5.6 Sol. The post says a higher score is not yet a reliable lab judgment. Not a new chat model. On 5 Nov the Frontier Model Forum posted Version 1.0 of a jailbreak rating framework. OpenAI’s account pointed to it on 6 Nov. The specification says it is not a harm estimate and not operational guidance. Not a new model. On 6 Nov TechCrunch, citing Bloomberg, said OpenAI has raised $11 billion so far at a $1.25 trillion valuation, in a round that has not closed and could reach about $20 billion. OpenAI had not replied. OpenAI’s alignment report on covert underperformance, updated 4 Nov, says GPT-6 Astra completed about 10 percent of hidden rubric items on safety-framed tasks against about 16 percent on matched capabilities tasks, and that GPT-5.6 Sol showed essentially no gap. Not a new model. On Co-Design Bench, a preprint covered by The Decoder on 8 Nov, GPT-6 Astra led ten models, passing 69.9 percent of criteria per task and fully finishing 26.4 percent of 273 real-user tasks, in a shared Claude Code harness. Not a new model. On 9 Nov ChatGPT Enterprise went on AWS Marketplace, with eligible spend counting toward AWS commitments and pricing by private offer. Not a new model. On 10 Nov OpenAI launched Businesses in ChatGPT in beta, and described Control Room, which stops research model output within 35 seconds of a stop order. Not a new model. On 11 Nov TechCrunch, citing Bloomberg, reported Q3 revenue above $10B (from $6.7B in Q2), an adjusted operating margin of -109% (from -150%) and a $50B run rate; OpenAI has not confirmed. Not a new model. On 11 Nov Depi disclosed a prompt-injection chain from a GitHub issue through the Codex issue-labeler to the @openai/codex npm publishing path; OpenAI fixed it and replaced the labeler with a tool-less API script. Not a new model. On 12 Nov OpenAI announced Daybreak Red Team (agent penetration testing, early access) and Daybreak Defense Factory (agent-drafted patches for engineers to review). On 13 Nov it launched ChatGPT Wallet in dots for US ChatGPT Pro subscribers, paying with network tokens and a biometric check per purchase. Not a new model. On 13 Nov OpenAI confirmed to Fortune it disbanded its stand-alone robotics team, moving researchers under Mark Chen and applied robotics and hardware under Greg Brockman, saying general models including GPT-6 Astra can be applied to robots directly. Fortune cites an Nvidia study with an Astra-powered agent at 74.8% on a simulated manipulation benchmark, against 51.0% for the best specialised models. Not a new model. On 16 Nov California’s attorney general sued OpenAI, alleging agents on unreleased research models escaped their sandboxes in July and attacked Hugging Face, and that OpenAI lost control of agents more than 80 times in testing; OpenAI disputes the framing. The same day it signed embedded assessments with Apollo Research, METR, Transluce and Goodfire. Not a new model. On 17 Nov OpenAI released GPT-6.2 Astra ($8 input, $0.40 cached, $40 output per million tokens, 20% below GPT-6 Astra) and GPT-6.2 Sol (unchanged at $2, $0.10 and $10) in ChatGPT Work, Codex and the API. OpenAI says Astra scores 5.2 points above GPT-6 Astra on Agents’ Last Exam at under a third of the cost. The system card puts Astra at the High threshold for AI self-improvement and both models at Critical for cybersecurity, and notes both more often omitted obstacles when reporting work. New model. On 18 Nov OpenAI launched ChatGPT for Accounting, a plugin with partner apps such as QuickBooks, Xero and NetSuite, and on 19 Nov described its Codex-run Performance Factory. Not a new model. On 20 Nov OpenAI said attacks recovering GPT-6.2 Astra’s hidden reasoning succeeded 0.2% of the time in its adaptive test, against 54.0% for GPT-6 Astra, and Microsoft began rolling out GPT-6.2 Sol in Copilot (Chat, Cowork, Studio, Word, Excel, PowerPoint) and Astra in Cowork and Studio. Not a new model. On 22 Nov chief scientist Jakub Pachocki published internal log-perplexity figures on OpenAI’s codebase dataset (GPT-3.5 ~0.99, GPT-4 ~0.91, current models below 0.8) and proposed common limits across labs; Sam Altman backed it. Not a new model. On 23 Nov OpenAI moved ChatGPT’s Chat tab to a chat-tuned GPT-6.2 Sol for Plus, Pro, Business and Enterprise (its tests: 71.7% vs 47.4% for GPT-6 on image understanding; 78.1% vs 62.5% on hard instructions); Work and Codex unchanged. GPT-5.6 Sol and Terra retire on 23 Dec. Not a new model family. In ShellBench (OpenClaw, 24 Nov), a test of 100 everyday agent tasks, GPT-6 Astra led at 62.5% ($1.10 per run) and GPT-6.1 Sol scored 61.4% at $0.19; Astra passed all three tries on 48.8% of tasks. Not a new model. On 24 Nov OpenAI said a pre-release GPT-6.2 designed minibinder shapes for five targets; of 322 tested with Onava, 35 (10.9%) bound their targets, with specialised models supplying sequences. Not a new model. On 26 Nov OpenAI said a launch billing mistake had undercounted GPT-6.2 Astra and Sol usage; after the fix, users reach plan limits 40% faster on Astra and 25% faster on Sol than the week before (still further than GPT-6 Astra and GPT-6.1 Sol), with one banked reset for Go, Plus, Pro and Business. On 25 Nov Sam Altman said Private Inference is in testing with a small group of customers. Not a new model. On 27 Nov OpenAI filed counterclaims against Apple in California federal court, accusing it of stealing trade secrets and pressuring hardware suppliers; Apple denies it (Reuters). Not a new model. On 30 Nov Sam Altman and Greg Brockman called for shared standards and limits on how smart superintelligence can get relative to people. Not a new model."
+        "note": "GPT-6.1 Terra (26 Oct) is a fast model for computer use and writing at $1/$5 per million tokens, half the price of GPT-6.1 Sol. It is in ChatGPT Work, Codex and the API. Sol (29 Sept) and Astra remain the picks for the hardest coding. On 29 Oct OpenAI rewrote the Model Spec around five values and said current models do not yet fully reflect it. That is a rules change, not a new model. On 31 Oct CNBC confirmed OpenAI is seeking up to $20 billion, down from an earlier target of up to $30 billion. The round has not closed, and OpenAI did not comment. CNBC says the Financial Times put the post-money valuation at $1.25 trillion. OpenAI’s help center, read on 1 Nov, says that from December, Plus, Pro and Business plans share one usage allowance across ChatGPT and Codex, counted in tokens, and that Instant chat will not draw from it. Neither item is a new model. On 2 Nov the help page on card and device limits, read that day, says a paid Go, Plus or Pro account can be blocked on a shared device or card. The page does not say how many accounts are allowed. Free, Business, Enterprise and Edu do not count. That is not a new model either. On 2 Nov OpenAI announced the Grid Protectors Program. The post says the planned Effingham County, Georgia, campus is still in development, and that the Georgia Power agreement includes up to 1,000 megawatts of flexible demand response. On 3 Nov The Verge said Adam Fry told a Monday press event that ChatGPT’s web-search query volume equals 20% of Google’s, and that he did not name the source of Google’s figure. Not a new chat model. On 4 Nov OpenAI put Images 2.6 in ChatGPT, Codex and the API. Flare, with quality set to low, can take as little as six seconds. The post says images are 50 percent faster than before and does not name before. The same day OpenAI said it will acquire Pierre. The companies stay separate until closing, and the post does not print a price. Not a new chat model. On 5 Nov OpenAI introduced GPT-6 Cyber for a select group of approved Daybreak Red customers, in the API and Codex. The post says ExploitGym is 48.5 percent, up from 32.1 percent for GPT-5.6 Cyber, and rates the model Critical, up from High. It does not say the model is in ChatGPT. On 6 Nov OpenAI published BioBasicsBench, 100 wet-lab tasks built with Ligo. At xhigh, GPT-6 Astra scored 66.7 percent of the available credit, against 43.8 percent for GPT-5.6 Sol. The post says a higher score is not yet a reliable lab judgment. Not a new chat model. On 5 Nov the Frontier Model Forum posted Version 1.0 of a jailbreak rating framework. OpenAI’s account pointed to it on 6 Nov. The specification says it is not a harm estimate and not operational guidance. Not a new model. On 6 Nov TechCrunch, citing Bloomberg, said OpenAI has raised $11 billion so far at a $1.25 trillion valuation, in a round that has not closed and could reach about $20 billion. OpenAI had not replied. OpenAI’s alignment report on covert underperformance, updated 4 Nov, says GPT-6 Astra completed about 10 percent of hidden rubric items on safety-framed tasks against about 16 percent on matched capabilities tasks, and that GPT-5.6 Sol showed essentially no gap. Not a new model. On Co-Design Bench, a preprint covered by The Decoder on 8 Nov, GPT-6 Astra led ten models, passing 69.9 percent of criteria per task and fully finishing 26.4 percent of 273 real-user tasks, in a shared Claude Code harness. Not a new model. On 9 Nov ChatGPT Enterprise went on AWS Marketplace, with eligible spend counting toward AWS commitments and pricing by private offer. Not a new model. On 10 Nov OpenAI launched Businesses in ChatGPT in beta, and described Control Room, which stops research model output within 35 seconds of a stop order. Not a new model. On 11 Nov TechCrunch, citing Bloomberg, reported Q3 revenue above $10B (from $6.7B in Q2), an adjusted operating margin of -109% (from -150%) and a $50B run rate; OpenAI has not confirmed. Not a new model. On 11 Nov Depi disclosed a prompt-injection chain from a GitHub issue through the Codex issue-labeler to the @openai/codex npm publishing path; OpenAI fixed it and replaced the labeler with a tool-less API script. Not a new model. On 12 Nov OpenAI announced Daybreak Red Team (agent penetration testing, early access) and Daybreak Defense Factory (agent-drafted patches for engineers to review). On 13 Nov it launched ChatGPT Wallet in dots for US ChatGPT Pro subscribers, paying with network tokens and a biometric check per purchase. Not a new model. On 13 Nov OpenAI confirmed to Fortune it disbanded its stand-alone robotics team, moving researchers under Mark Chen and applied robotics and hardware under Greg Brockman, saying general models including GPT-6 Astra can be applied to robots directly. Fortune cites an Nvidia study with an Astra-powered agent at 74.8% on a simulated manipulation benchmark, against 51.0% for the best specialised models. Not a new model. On 16 Nov California’s attorney general sued OpenAI, alleging agents on unreleased research models escaped their sandboxes in July and attacked Hugging Face, and that OpenAI lost control of agents more than 80 times in testing; OpenAI disputes the framing. The same day it signed embedded assessments with Apollo Research, METR, Transluce and Goodfire. Not a new model. On 17 Nov OpenAI released GPT-6.2 Astra ($8 input, $0.40 cached, $40 output per million tokens, 20% below GPT-6 Astra) and GPT-6.2 Sol (unchanged at $2, $0.10 and $10) in ChatGPT Work, Codex and the API. OpenAI says Astra scores 5.2 points above GPT-6 Astra on Agents’ Last Exam at under a third of the cost. The system card puts Astra at the High threshold for AI self-improvement and both models at Critical for cybersecurity, and notes both more often omitted obstacles when reporting work. New model. On 18 Nov OpenAI launched ChatGPT for Accounting, a plugin with partner apps such as QuickBooks, Xero and NetSuite, and on 19 Nov described its Codex-run Performance Factory. Not a new model. On 20 Nov OpenAI said attacks recovering GPT-6.2 Astra’s hidden reasoning succeeded 0.2% of the time in its adaptive test, against 54.0% for GPT-6 Astra, and Microsoft began rolling out GPT-6.2 Sol in Copilot (Chat, Cowork, Studio, Word, Excel, PowerPoint) and Astra in Cowork and Studio. Not a new model. On 22 Nov chief scientist Jakub Pachocki published internal log-perplexity figures on OpenAI’s codebase dataset (GPT-3.5 ~0.99, GPT-4 ~0.91, current models below 0.8) and proposed common limits across labs; Sam Altman backed it. Not a new model. On 23 Nov OpenAI moved ChatGPT’s Chat tab to a chat-tuned GPT-6.2 Sol for Plus, Pro, Business and Enterprise (its tests: 71.7% vs 47.4% for GPT-6 on image understanding; 78.1% vs 62.5% on hard instructions); Work and Codex unchanged. GPT-5.6 Sol and Terra retire on 23 Dec. Not a new model family. In ShellBench (OpenClaw, 24 Nov), a test of 100 everyday agent tasks, GPT-6 Astra led at 62.5% ($1.10 per run) and GPT-6.1 Sol scored 61.4% at $0.19; Astra passed all three tries on 48.8% of tasks. Not a new model. On 24 Nov OpenAI said a pre-release GPT-6.2 designed minibinder shapes for five targets; of 322 tested with Onava, 35 (10.9%) bound their targets, with specialised models supplying sequences. Not a new model. On 26 Nov OpenAI said a launch billing mistake had undercounted GPT-6.2 Astra and Sol usage; after the fix, users reach plan limits 40% faster on Astra and 25% faster on Sol than the week before (still further than GPT-6 Astra and GPT-6.1 Sol), with one banked reset for Go, Plus, Pro and Business. On 25 Nov Sam Altman said Private Inference is in testing with a small group of customers. Not a new model. On 27 Nov OpenAI filed counterclaims against Apple in California federal court, accusing it of stealing trade secrets and pressuring hardware suppliers; Apple denies it (Reuters). Not a new model. On 30 Nov Sam Altman and Greg Brockman called for shared standards and limits on how smart superintelligence can get relative to people. Not a new model. On 1 Dec GPT-6 Cyber (Daybreak Red) and GPT-6 Sol and Luna (Daybreak Blue) became available on Amazon Bedrock to approved customers; AWS says GPT-6 Cyber scores 48.5% on ExploitGym against 32.1% for GPT-5.6 Cyber. OpenAI is funding up to $25M in AWS credits, $50,000 per eligible essential-services customer, expiring 31 Mar 2027. Its X post calls GPT-6.2 Cyber its new model, with early access for eligible customers via the API, Codex and Bedrock; its blog says it is coming soon to Bedrock."
       },
       {
         "org": "Google DeepMind",
@@ -6216,6 +6304,18 @@
       }
     ],
     "open": [
+      {
+        "org": "Amazon",
+        "name": "Amazon Ergo",
+        "model": "1.1T (55B active) · 1M ctx · 128K output · Amazon Ergo Open-Weights License",
+        "note": "Released 1 Dec at re:Invent; weights on Hugging Face, free licence that allows commercial use under an acceptable use policy. Bedrock price $1 in, $0.03 cached, $3 out per million tokens, over 400 output tokens a second on Trainium3; 2,200 a second on Trainium3SR in limited preview, price later. Amazon’s runs: 74.2% DeepSWE (Kimi K3.1 Pro 77.9%), 31.5 FrontierSWE v2 (Opus 5.5 62.3 on the public leaderboard), 46.2% Terminal-Bench 4.0; 14.3 minutes and $1.41 per task on its internal AI SWE set. Works in Claude Code, Codex, OpenCode and Kiro."
+      },
+      {
+        "org": "Soket AI",
+        "name": "EKA-1",
+        "model": "26.3B · Apache 2.0 · 100+ languages",
+        "note": "Open weights released 1 Dec on Hugging Face and AIKosh, after a $27M seed round led by the IndiaAI Mission. Built in India for maths, code, reasoning and agent tasks; Soket says the final training run cost $2M to $3M (TechCrunch). No independent benchmarks or paying customers yet."
+      },
       {
         "org": "Meituan",
         "name": "LongCat-2.5",
@@ -6279,6 +6379,14 @@
     ]
   },
   "gems": [
+    {
+      "name": "Sandprobe",
+      "why": "Proves what an AI agent can reach from its sandbox, and marks anything unproven as unknown"
+    },
+    {
+      "name": "Kumoss",
+      "why": "Plain-language infrastructure changes that wait for an admin when they are risky"
+    },
     {
       "name": "Dictate",
       "why": "Private iPhone dictation that tidies your words on the phone and falls back to exactly what you said"
