@@ -1,72 +1,60 @@
 {
   "_readme": "Schema and morning notes: src/content/SIMULATION.md. This file stays separate from edition.json. If storyId is not in today's edition, the block hides itself.",
   "enabled": true,
-  "storyId": "amazon-ergo-open-weights",
+  "storyId": "gemini-4-live-voice",
   "kicker": "Play with today’s story",
-  "title": "Amazon’s Ergo against Kimi K3.1 Pro, the open model it most often trails",
-  "intro": "Flip between Ergo and Kimi K3.1 Pro to see their scores on three public coding tests and their time and cost per task on Amazon’s own software-engineering set.",
-  "note": "All figures are from Amazon’s Ergo launch page of 1 December 2026 and were run by Amazon, not independently. Time and cost per task are averages on AI SWE, part of Amazon’s internal FMR-Bench, so they may not match your work. Kimi K3.1 Pro leads on DeepSWE and Terminal-Bench 4.0; closed models such as Opus 5.5 score far higher on FrontierSWE v2. Nothing here is estimated or added up by us.",
+  "title": "How much shorter the wait is with Google’s new Gemini voice models",
+  "intro": "Flip between the previous Gemini voice models and the new ones to see the wait before the first spoken reply, the wait before live translation starts, and the score on a test of multi-step voice tasks.",
+  "note": "All figures are from Google’s launch post of 2 December 2026 and come from Google’s own tests, not independent ones. Google gives the old waits only as “over a second” and “over three seconds”, and the new translation wait as “under two seconds”, so we show them that way rather than as exact numbers. The 79.6% Tau Voice v2 score is with Gemini 4 Live’s high thinking setting. The previous translation model is Gemini 3.5 Live Translate. Nothing here is estimated or added up by us.",
   "sources": [
     {
-      "label": "Amazon Frontier Model Research: Introducing Amazon Ergo, 1 December 2026",
-      "url": "https://www.aboutamazon.com/amazon-ergo"
+      "label": "Google: Introducing Gemini 4 Live and Gemini 4 Live Translate, 2 December 2026",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
     }
   ],
   "widget": {
     "type": "compare",
-    "label": "Amazon Ergo or Kimi K3.1 Pro",
+    "label": "Previous Gemini voice models or the new ones",
     "options": [
       {
-        "id": "ergo",
-        "label": "Amazon Ergo",
-        "caption": "Open weights, released 1 December",
+        "id": "previous",
+        "label": "Before",
+        "caption": "Gemini 3.8 Live and Gemini 3.5 Live Translate",
         "stats": [
           {
-            "label": "DeepSWE, first attempt",
-            "value": "74.2%"
+            "label": "Wait before the first spoken reply",
+            "value": "Over a second"
           },
           {
-            "label": "FrontierSWE v2 score",
-            "value": "31.5"
+            "label": "Tau Voice v2 score (multi-step voice tasks)",
+            "value": "65.1%"
           },
           {
-            "label": "Terminal-Bench 4.0, first attempt",
-            "value": "46.2%"
-          },
-          {
-            "label": "Average time per task (AI SWE)",
-            "value": "14.3 minutes"
-          },
-          {
-            "label": "Average cost per task (AI SWE)",
-            "value": "$1.41"
+            "label": "Wait before live translation starts",
+            "value": "Over three seconds"
           }
         ]
       },
       {
-        "id": "kimi",
-        "label": "Kimi K3.1 Pro",
-        "caption": "Open weights, from Moonshot AI",
+        "id": "new",
+        "label": "Now",
+        "caption": "Gemini 4 Live and Gemini 4 Live Translate, released 2 December",
         "stats": [
           {
-            "label": "DeepSWE, first attempt",
-            "value": "77.9%"
+            "label": "Wait before the first spoken reply",
+            "value": "0.39 seconds"
           },
           {
-            "label": "FrontierSWE v2 score",
-            "value": "29.3"
+            "label": "Tau Voice v2 score (multi-step voice tasks)",
+            "value": "79.6% (high thinking)"
           },
           {
-            "label": "Terminal-Bench 4.0, first attempt",
-            "value": "63.3%"
+            "label": "Wait before live translation starts",
+            "value": "Under two seconds"
           },
           {
-            "label": "Average time per task (AI SWE)",
-            "value": "21.7 minutes"
-          },
-          {
-            "label": "Average cost per task (AI SWE)",
-            "value": "$1.58"
+            "label": "Languages for live translation",
+            "value": "More than 70"
           }
         ]
       }

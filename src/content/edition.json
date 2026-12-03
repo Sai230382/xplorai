@@ -1,240 +1,270 @@
 {
-  "number": 68,
-  "edition": "Briefing 68",
-  "date": "2 December 2026",
-  "dateISO": "2026-12-02",
-  "toolsPulseDate": "2 December 2026",
+  "number": 69,
+  "edition": "Briefing 69",
+  "date": "3 December 2026",
+  "dateISO": "2026-12-03",
+  "toolsPulseDate": "3 December 2026",
   "kicker": "Today in AI",
-  "title": "Amazon releases Ergo, an open-weights coding and agent model priced at $1 and $3 per million tokens on Bedrock. Canada says AI-enabled attackers took more than 125,000 documents, OpenAI puts its cyber models on Bedrock with $50,000 credits, AWS previews Greenlight to fence in AI agents, Google shows sites their clicks from AI Overviews, and India’s government leads a $27M round for Soket.",
-  "summary": "At re:Invent Amazon released Ergo, a 1.1-trillion-parameter open-weights model for coding and agents, free to download and $1/$3 per million tokens on Bedrock. Canada confirmed data was stolen in intrusions that appear to use AI-enabled tools: one export-permit system breach affected more than 4,600 people and organisations and over 125,000 documents. OpenAI made GPT-6 Cyber and two defensive models available on Bedrock to approved customers and is funding up to $25M in AWS credits for essential-services firms. AWS previewed Greenlight, which turns plain-language rules into checks enforced outside an agent. Google Search Console now shows clicks and click-through rates from AI Overviews and AI Mode. Bengaluru’s Soket released open weights for its 26B EKA-1 model after a $27M seed round led by the IndiaAI Mission.",
-  "uncertainty": "Ergo’s benchmark scores, speed and per-task cost are Amazon’s own runs, and Trainium3SR ‘Turbo’ speed is a limited preview with no price yet. Canada has not named the attackers, and the AI link is described as apparent; the 4,600 and 125,000 figures cover one system. OpenAI’s cyber models need Daybreak approval and the credits need selection and a workshop; GPT-6.2 Cyber is ‘coming soon’ on Bedrock per OpenAI’s blog, while its X post says eligible customers get early access. Greenlight is a preview in seven AWS Regions with no published price. Google’s 50% click-through figure is its own. About $21M of Soket’s $27M is government compute, storage and cash support, per TechCrunch, and Soket says it has no paying customer yet.",
+  "title": "Claude and OpenAI models can now run inside a company’s own data centre through AWS. US security agencies and eight tech giants say speed up the switch to post-quantum encryption, OpenAI’s dots come to ChatGPT Plus worldwide, Gemini 4 Live answers in 0.39 seconds, Instagram buries unlabelled realistic AI, AWS caps AI spend per person, and a court leaves the Ross AI-training ruling in place.",
+  "summary": "AWS and Anthropic made Claude available on premises for the first time through AWS AI Factories, with OpenAI’s models joining too: AWS runs the hardware in the customer’s building and prompts stay there. The NSA, CISA and the National Cyber Director said AI-found maths results are no immediate threat to today’s encryption but told everyone to speed up the move to post-quantum standards, and Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed them. OpenAI put its always-on dots assistants on ChatGPT Plus worldwide, including Europe and the UK. Google released Gemini 4 Live and Live Translate, with faster replies and translation. Instagram will stop recommending realistic AI content without a label. AWS previewed Bedrock Gateway, which sets a dollar AI budget per person, and the Third Circuit refused to rehear Thomson Reuters v. Ross.",
+  "uncertainty": "Claude on premises is for approved geographies only, Fable availability varies, and no price or minimum size is published. The US statement does not say which discoveries it means or set dates for companies. Dots’ email addresses and meeting help are announced, not shipped, and Wallet purchases are US-only. Gemini 4 Live’s speed and Tau Voice scores are Google’s own tests. Instagram has not said how it detects unlabelled AI content. Bedrock Gateway is a gated preview with no published price, and the 40–50% and 57% savings are AWS’s and Monday.com’s own figures. Ross’s Supreme Court plan is as reported by Courthouse News; the court has not said whether it will hear the case.",
   "stats": {
-    "filtered": 6,
-    "verified": 6,
+    "filtered": 7,
+    "verified": 7,
     "themes": 5
   },
   "stories": [
     {
-      "id": "amazon-ergo-open-weights",
+      "id": "claude-openai-on-premises-aws",
       "topic": "tools",
-      "theme": "Amazon releases Ergo, an open-weights model for coding and agents, at $1 and $3 per million tokens on Bedrock",
-      "changed": "On Tuesday 1 December, at AWS re:Invent, Amazon’s Frontier Model Research team released Amazon Ergo, a reasoning model built for software engineering and agent work. The weights are free to download from Hugging Face under the Amazon Ergo Open-Weights License, which allows running, fine-tuning, modifying, redistributing and commercial use as long as you follow an acceptable use policy. It is a mixture-of-experts model with 1.1 trillion parameters in total, 55 billion used per token, a 1-million-token context window and up to 128,000 tokens of output. On Amazon Bedrock it costs $1 per million input tokens, $0.03 for cached input and $3 per million output tokens, runs at over 400 output tokens a second on Trainium3, and Amazon says it does not store prompts or outputs. It also works in Claude Code, Codex, OpenCode and Kiro, and self-hosted with SGLang or vLLM. In Amazon’s own runs it scores 74.2% on DeepSWE, second among open-weights models to Kimi K3.1 Pro at 77.9%, and 31.5 on FrontierSWE v2, the best open-weights score Amazon reports; closed models such as Opus 5.5 (62.3) are far ahead on that test. On Amazon’s internal software-engineering tasks it averages 14.3 minutes and $1.41 a task, against 21.7 minutes and $1.58 for Kimi K3.1 Pro.",
-      "matters": "A US company now offers an open-weights model that it says is close to the leading open models on coding, at a low published price and with a licence that allows commercial use. For teams that want to run a capable model on their own hardware, or pay less for routine agent work, there is a new option from a large vendor that will support it.",
-      "imply": "Test Ergo on your own coding and agent tasks before switching; the scores are Amazon’s, and on long, hard tasks closed models still score about twice as high. If you self-host, the safety work is yours: Amazon says customers who run the weights are responsible for safeguarding their own deployments.",
+      "theme": "Claude and OpenAI models can now run inside a company’s own data centre, on hardware AWS installs and runs",
+      "changed": "On Wednesday 2 December Anthropic and AWS said Claude is now available on premises through AWS AI Factories, for the first time. The customer provides the data centre space, power and cooling; AWS installs and operates the AI chips, networking, storage and services, and holds them to the same standards as an AWS Region. Claude runs through Amazon Bedrock inside that site, so prompts and outputs stay in the customer’s building. Opus, Sonnet and Haiku are available, Fable depends on the country, and new models arrive when they launch in AWS Regions. AWS says its Nitro v7 hardware gives zero operator access, so neither AWS staff nor the model provider can see customer data, and the customer and AWS agree on the nationality and security clearance of the operators. The same day AWS said OpenAI’s models are also available in AI Factories, and AWS and Anthropic opened a preview of Claude Managed Agents for Amazon Bedrock, in which AWS runs Anthropic’s agent harness as a service while the agent’s tools and code stay in the customer’s AWS account. Akbank in Türkiye, the Brazilian legal-software firm Forlex and Petrobras say they are looking at it.",
+      "matters": "Banks, law firms, defence agencies and others that cannot send data to a public cloud have mostly been limited to open models they run themselves. Now the top closed models can sit behind their own walls, managed by someone else. That removes the main reason many regulated teams gave for not using Claude or GPT at all.",
+      "imply": "If data rules have kept you off frontier models, the question changes from ‘can we?’ to ‘is it worth the cost and setup?’. This is a large-organisation product: you supply a data centre with space and power, and access goes through your Anthropic or AWS account team, only in approved countries.",
       "uses": [
-        "Engineering leads: run Ergo in Claude Code or Codex on a week of routine tickets and compare cost and pass rate with your current model.",
-        "Platform teams: if data must stay on your own hardware, try the Hugging Face weights with SGLang or vLLM; Bedrock is the quicker way to start.",
-        "Finance and procurement: use the $1/$3 per million token price to set a cost ceiling for high-volume agent jobs such as test writing or code review."
+        "CIOs at banks and insurers: list the workloads you kept off AI because of data-residency rules and ask your AWS team what an AI Factory would need.",
+        "Legal and compliance teams: check whether ‘inputs and outputs stay on premises’ plus zero operator access meets your client-confidentiality rules.",
+        "Developers already on Bedrock: the same APIs work on site, so code written in the cloud can move later without a rewrite."
       ],
-      "example": "A fintech’s platform team routes its nightly dependency-update agent to Ergo on Bedrock for two weeks, keeps its current model on design reviews, and compares pass rates and the bill before deciding.",
-      "audience": "Developers, platform and AI-infrastructure teams, and anyone paying for high-volume coding or agent work.",
-      "watch": "Independent benchmark runs, when Trainium3SR ‘Turbo’ mode (2,200 tokens a second) gets a price, and the larger Ergo models Amazon says it will train.",
+      "example": "A private bank that keeps customer data in its own country tests Claude on summarising complaint letters inside its existing data centre, using the same Bedrock code its team already wrote for a public-data pilot.",
+      "audience": "Large regulated organisations, public-sector IT leaders, and the security and compliance staff who approve AI projects.",
+      "watch": "Pricing and minimum size, which countries are approved, when Fable becomes available outside today’s geographies, and whether Google and Microsoft answer with similar on-site offers.",
       "source": {
-        "title": "Amazon Frontier Model Research: Introducing Amazon Ergo, 1 December 2026",
-        "url": "https://www.aboutamazon.com/amazon-ergo",
-        "quote": "It costs $1 per million input tokens and $3 per million output tokens, a fraction of the cost of models with similar capabilities."
+        "title": "Anthropic: Run Claude on premises via AWS AI Factories, 2 December 2026",
+        "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+        "quote": "Claude is served through Amazon Bedrock inside the AWS AI Factory, with inference running entirely on AI infrastructure in the customer's own data center, so inputs and outputs stay on premises."
       }
     },
     {
-      "id": "canada-ai-enabled-breach",
+      "id": "us-post-quantum-ai-crypto",
       "topic": "trust",
-      "theme": "Canada confirms data was stolen in government intrusions that appear to use AI-enabled tools; one breach touched 125,000 documents",
-      "changed": "On Monday 30 November Canada’s Chief Information Officer said the government had detected unauthorized activity in its networks over several weeks that “appears to be the result of malicious cyber threat actors using AI-enabled tools”, and that some public web pages and services might go offline while patches were applied. On Tuesday Prime Minister Mark Carney confirmed some data was compromised and said the hack was still “unfolding”. Foreign Affairs Minister Anita Anand said the breach of the NEXCOL export-permit system, found on 25 November, affected more than 4,600 people and organisations and more than 125,000 documents; NEXCOL was restored on 28 November. Defence Minister David McGuinty said several websites, including a military recruitment site, were temporarily shut down. The Canadian Centre for Cyber Security says AI tools can link, automate and repeat multiple stages of an attack across many targets, and that while many of the weaknesses are well known, AI helps attackers find and use them more quickly.",
-      "matters": "This is a national government saying, on the record, that attackers using AI got into its systems and took data. The method was not new; the speed was. The gap between a patch being published and being installed is now where the risk sits for any organisation with public-facing systems.",
-      "imply": "Shorten patch times for internet-facing systems, check forms and portals that few people look after, and plan for taking a service offline quickly if you have to.",
+      "theme": "US security agencies say AI maths breakthroughs are no immediate threat to encryption but tell everyone to speed up the post-quantum switch; eight tech giants back them",
+      "changed": "On 2 December the US Office of the National Cyber Director, the NSA and CISA issued a joint statement saying the latest frontier AI models have solved some previously unsolved maths problems, and that US AI companies have disclosed discoveries that affect the security of some cryptography in use today. Their assessment, made with those companies, is that these advances do not present an immediate and widespread threat to that cryptography, but that industry and government must upgrade digital infrastructure quickly. They point to Executive Order 14412, signed in June, which speeds up the move to post-quantum cryptography. The same day Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle published a joint statement backing the guidance, urging organisations to move to NIST’s post-quantum cryptography standards and to accelerate the migration as soon as possible.",
+      "matters": "Last week’s news about AI-found weaknesses in lattice maths was theory. This week the US government and almost every major AI and cloud company are telling organisations to act on it. Encryption upgrades take years, so the deadline pressure lands on IT and security teams now, not when a real attack appears.",
+      "imply": "Nothing is broken today, so there is no reason to panic, but there is a reason to start. Find where your systems use encryption, ask vendors for their post-quantum plans, and prefer setups that can swap algorithms without a rebuild.",
       "uses": [
-        "IT and security leads: list every public-facing system with its software version and last patch date, and fix the oldest first.",
-        "Operations managers: agree in advance which services can go offline for emergency patching and who tells customers.",
-        "Exporters and suppliers that filed through NEXCOL: watch for Global Affairs Canada’s notice and be wary of follow-up phishing."
+        "Security leads: build an inventory of where your systems use public-key encryption, including VPNs, certificates, code signing and internal APIs.",
+        "Procurement: add a question on post-quantum support and timelines to every security and cloud vendor review.",
+        "Developers: when you next update TLS and crypto libraries, check for hybrid post-quantum key exchange options and plan to turn them on."
       ],
-      "example": "A Canadian defence supplier that files export permits checks its email for a Global Affairs notice, warns staff about fake follow-ups, and resets the portal password it reused elsewhere.",
-      "audience": "Security and IT teams, public-sector staff, and companies that file with Canadian government systems.",
-      "watch": "Whether Canada names the attackers or the tools used, which other departments were hit, and whether the US and Europe report similar intrusions, as McGuinty suggested.",
+      "example": "A payments company’s security team spends one sprint listing every certificate, VPN and signing key it owns, flags the systems whose vendors have no post-quantum plan, and puts those vendors on the next quarter’s review list.",
+      "audience": "CISOs, IT and security teams, and anyone who buys software for banks, hospitals, utilities or government.",
+      "watch": "Whether the US sets firm dates for critical-infrastructure providers, how India’s CERT-In and RBI respond, and any new AI-found results against NIST’s standards.",
       "source": {
-        "title": "Global News: Carney says some Canadian data has been ‘compromised’ in AI cyberattacks, 1 December 2026",
-        "url": "https://globalnews.ca/news/12173409/ai-cyber-attacks-canada/",
-        "quote": "This is not just a Canadian phenomenon. This has been happening in the United States. It’s been happening in Europe and it is part and parcel of seemingly a new approach to the utilization of AI, which is disturbing"
+        "title": "CISA, NSA and ONCD: Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities, 2 December 2026",
+        "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+        "quote": "Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography."
       }
     },
     {
-      "id": "openai-cyber-models-bedrock",
-      "topic": "money",
-      "theme": "OpenAI puts GPT-6 Cyber on Amazon Bedrock for approved defenders and funds up to $25M in AWS credits, $50,000 per firm",
-      "changed": "On 1 December OpenAI and AWS said eligible customers can now use OpenAI’s Daybreak security models on Amazon Bedrock: GPT-6 Cyber through Daybreak Red, for authorised vulnerability research and exploit testing, and GPT-6 Sol and GPT-6 Luna through Daybreak Blue, for defensive work such as secure code review, malware analysis and patch checks. AWS says GPT-6 Cyber scores 48.5% on ExploitGym, against 32.1% for GPT-5.6 Cyber. Access needs approval through OpenAI’s Daybreak programme. OpenAI is offering up to $25 million in OpenAI-funded AWS credits to eligible customers in essential-services industries, $50,000 each, expiring on 31 March 2027. Its blog says GPT-6.2 Cyber is coming soon to Bedrock, and JPMorgan Chase is already using the cyber models on Bedrock for red teaming. OpenAI also said AWS Continuum, which checks which code vulnerabilities are actually exploitable, will connect to Daybreak, and that Bedrock Managed Agents for OpenAI is in public preview.",
-      "matters": "The most capable attack-testing models were limited to a small group of approved teams. Putting them on Bedrock, with credits, lets more hospitals, banks, utilities and transport firms test their own systems the way an AI-assisted attacker would.",
-      "imply": "If you are in an essential-services sector, apply early: the credits expire on a fixed date, so a late start leaves less time. Keep people deciding which fixes ship.",
-      "uses": [
-        "Security teams at banks, hospitals or utilities: apply for Daybreak access and the credits, and pick one internet-facing app to test first.",
-        "Developers: pair findings with patch tests so a fix closes the hole without breaking what customers rely on.",
-        "Finance: treat the $50,000 as a pilot budget for model use, not for staff time or other AWS costs."
-      ],
-      "example": "A regional water utility applies for the credits, attends the joint workshop, and points Daybreak Blue at the customer billing portal it last pen-tested two years ago.",
-      "audience": "Security leaders and engineers in essential services, and AWS customers already using Bedrock.",
-      "watch": "When GPT-6.2 Cyber reaches Bedrock, how quickly approvals come through, and whether attackers’ use of the same class of models rises in parallel.",
-      "source": {
-        "title": "OpenAI: OpenAI and AWS expand partnership at re:Invent, 1 December 2026",
-        "url": "https://openai.com/index/openai-aws-reinvent-2026/",
-        "quote": "Each eligible customer can receive $50,000 in credits toward qualifying Daybreak models on Amazon Bedrock. Credits expire March 31, 2027."
-      }
-    },
-    {
-      "id": "aws-greenlight-agent-rules",
+      "id": "chatgpt-dots-plus-worldwide",
       "topic": "work",
-      "theme": "AWS previews Greenlight, which turns plain-language business rules into checks enforced outside an AI agent",
-      "changed": "On 1 December AWS announced a preview of AWS Greenlight, a service that keeps AI agents within rules a company sets. Teams describe the rules in plain language; Greenlight drafts more from procedures, runbooks and the agent’s past behaviour for people to review, and uses automated reasoning, the maths AWS already uses to check IAM permissions, to find gaps and conflicts between rules. Approved rules are enforced outside the agent, where it cannot see or change them, with a check on every action before it runs. AWS’s example: a customer-service agent can issue refunds knowing it will complete the required checks first. Developers can use it as a power for Kiro and as a plugin for Claude Code and Codex by prompting “govern my agent”; it deploys rules to Amazon Bedrock AgentCore Gateway and the open-source Strands Box sandbox. It is available in seven Regions, including N. Virginia, Frankfurt, Ireland and Sydney. Delta Air Lines and LoanLogics say they plan to use it.",
-      "matters": "Most companies keep a person approving each step an agent takes, which slows everything down. Rules an agent cannot get around are what would let it handle refunds, bookings or loan checks on its own.",
-      "imply": "Write down the rules your agents must follow now, in plain language; that list is the input for Greenlight or any similar tool.",
+      "theme": "OpenAI’s dots, its always-on assistants, now come with ChatGPT Plus worldwide, including Europe and the UK",
+      "changed": "On 2 December OpenAI made dots, the proactive assistants it launched in September, part of ChatGPT Plus worldwide and opened them in the European Economic Area, the UK and Switzerland. They are now on Plus, Pro, Business Standard and Business Premium plans, and switched on by default in Enterprise workspaces. A dot runs on its own cloud computer, remembers how you like to work from past ChatGPT and Codex chats, keeps watch on things in the background and can use more than 10,000 plugins, from Gmail and Slack to HubSpot, Figma and Instacart. New this week: an activity view that shows what your dot is working on so you can stop or delete tasks; with your approval it can fill in a login from 1Password or ChatGPT’s Password Manager; and US Plus and Pro users can let it check out with ChatGPT Wallet, approving each purchase. OpenAI says dots will soon get their own email address and help in meetings. The same day OpenAI and Salesforce added sales, marketing and revenue workflows for ChatGPT and dots in a beta Salesforce plugin.",
+      "matters": "An assistant that works in the background and takes actions has moved from a premium add-on to the standard paid plan, including in Europe. Many more people at work will now have one, whether or not their company has a policy for it.",
+      "imply": "Decide what a dot may touch before staff connect work email, calendars and CRM to it. Use the activity view and approval steps, and keep purchases and outgoing messages on ‘ask me first’.",
       "uses": [
-        "Operations leads: turn refund, discount or approval policies into a short list of rules an agent must not break.",
-        "Developers on Claude Code or Codex: try the plugin on a test agent and review the rules it drafts before approving any.",
-        "Compliance teams: ask for the record of why each agent action was allowed; LoanLogics plans to use exactly that for audits."
+        "Sales teams: ask a dot to track what you promised each prospect across email and Slack, flag deals that go quiet and draft follow-ups for you to send.",
+        "Managers: have it send a weekday morning brief of what changed overnight and which decisions are waiting on you.",
+        "IT and security: review which plugins staff can connect on Business and Enterprise plans, and whether password-manager logins should be allowed."
       ],
-      "example": "An online retailer writes five refund rules, such as ‘no refund over ₹20,000 without a manager’, lets Greenlight check them for conflicts, and runs its support agent against them in a sandbox for a week.",
-      "audience": "Teams putting agents into customer service, finance, travel or lending, and the compliance staff who sign them off.",
-      "watch": "Pricing when the preview ends, support for multi-agent systems, which AWS says is coming, and whether other clouds ship rule checks outside the agent.",
+      "example": "A Bengaluru account manager connects Gmail and Slack, asks her dot to list every commitment she made to five clients this month, and approves each follow-up draft before it goes.",
+      "audience": "ChatGPT Plus and Business users, team leads, and the IT staff who set AI policy.",
+      "watch": "When dots get their own email addresses and join meetings, whether Wallet purchases spread beyond the US, and how European regulators view always-on assistants.",
       "source": {
-        "title": "AWS What’s New: AWS Greenlight (Preview), 1 December 2026",
-        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/",
-        "quote": "Approved rules are enforced outside the agent, with deterministic checks on every action before it runs."
+        "title": "OpenAI: Bringing dots to more people in ChatGPT, 2 December 2026",
+        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+        "quote": "Dots are now available globally on Plus, Pro, Business Standard, and Business Premium plans and are enabled by default on ChatGPT Enterprise."
       }
     },
     {
-      "id": "search-console-ai-clicks",
-      "topic": "work",
-      "theme": "Google Search Console now shows how many clicks sites get from AI Overviews and AI Mode, not just impressions",
-      "changed": "On 1 December Google said sites worldwide can now see clicks and click-through rate from Search AI features, including AI Overviews and AI Mode, alongside impressions in Search Console’s generative AI reports; the same is added for Discover. Query groups, which sort the searches behind a site’s AI appearances into topics with an impression share for each, roll out over the coming weeks. Google also merged Preferred Sources in Search and Follows in Discover into one feature, Favorites; a site that a user favourites is more likely to appear as a supporting link in AI Mode and AI Overviews, with a Favorite badge. Google says that among sites with daily impressions in its AI features, 50% see a higher click-through rate from those features than from Search overall, and that nearly a third of clicks from them go to a site the person had not visited from Search in the past year.",
-      "matters": "Until now publishers and marketers could see how often they appeared in Google’s AI answers but not whether anyone clicked. Now they can measure it, page by page, and judge for themselves whether AI search sends them traffic.",
-      "imply": "Compare AI-feature click-through with your normal Search numbers before changing content plans; Google’s 50% figure is an average across sites, not a promise for yours.",
+      "id": "gemini-4-live-voice",
+      "topic": "tools",
+      "theme": "Google’s Gemini 4 Live answers out loud in 0.39 seconds, and Gemini 4 Live Translate starts translating in under two seconds across 70+ languages",
+      "changed": "On 2 December Google released two voice models. Gemini 4 Live starts speaking more than three times faster than Gemini 3.8 Live, cutting the wait before the first audio to 0.39 seconds from over a second. Developers can turn up a thinking setting for harder requests; at the high setting it scores 79.6% on the Tau Voice v2 test of multi-step voice tasks, up from 65.1%. It can acknowledge a caller at once and keep talking while it calls tools in the background, and a new proactive-video option lets it watch a camera or screen and speak up when something changes. Gemini 4 Live Translate cuts the wait before translation starts from over three seconds to under two, across more than 70 languages, with better accuracy on pairs such as English and Hindi and echo reduction for speakers and wearables. Developers get more than 2,000 preset voices, and custom voice copies for some projects with verbal consent checks. Both are rolling out in Google AI Studio and the Gemini Live API; Gemini 4 Live is in the Gemini app and Antigravity and rolling out in Search, and Live Translate is rolling out in Google Translate and Meet.",
+      "matters": "Long pauses are what make voice bots feel broken. Faster replies that still handle multi-step tasks make AI phone agents for bookings, orders and support more usable, and near-real-time translation helps teams and customers who don’t share a language.",
+      "imply": "If you tried a voice agent and dropped it for being slow or confused, test again, on your own calls. The speed and Tau Voice numbers are Google’s own.",
       "uses": [
-        "Marketing and SEO teams: export AI-feature clicks by page and see which pages get cited and clicked.",
-        "Publishers: add a ‘favourite us on Google’ prompt; favourited sites are more likely to show as links in AI answers.",
-        "Content leads: when query groups arrive, check your impression share on the topics that matter to your business."
+        "Customer-support leads: prototype an order-status voice agent in AI Studio and time how long callers wait.",
+        "Teams across countries: try Live Translate in Google Meet for a Hindi–English or Tamil–English call before paying for interpreters.",
+        "Product teams: test proactive video for guided tasks, such as walking a technician through a repair by watching the camera."
       ],
-      "example": "A Pune software-training company finds its course-fees page gets AI Overview impressions but few clicks, rewrites the opening to answer the price question directly, and checks the numbers again in a month.",
-      "audience": "Publishers, marketers, SEO staff and small businesses that rely on Google traffic.",
-      "watch": "Whether the click numbers show AI features sending more or less traffic than classic results, and when query groups reach your property.",
+      "example": "A Jaipur hotel group builds a booking-line prototype that answers in English or Hindi, checks room availability while it keeps talking, and hands the caller to a person for any refund.",
+      "audience": "Teams building voice agents or call-centre tools, and anyone who works across languages.",
+      "watch": "Pricing in the Gemini Live API, independent latency tests, and the Gemini smart glasses due on 10 December.",
       "source": {
-        "title": "Google: New Google Search updates for audience and AI insights, 1 December 2026",
-        "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
-        "quote": "Starting today, sites globally can see clicks and click-through rates from Search AI features, including AI Overviews and AI Mode, alongside impressions."
+        "title": "Google: Introducing Gemini 4 Live and Gemini 4 Live Translate, 2 December 2026",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+        "quote": "It is more than 3x faster than Gemini 3.8 Live, cutting initial latency down to 0.39 seconds (from over a second in our previous generation)."
       }
     },
     {
-      "id": "soket-eka-1-indiaai",
+      "id": "instagram-ai-label-reach",
+      "topic": "rules",
+      "theme": "Instagram stops recommending realistic AI images and videos that aren’t labelled as AI",
+      "changed": "On 2 December Instagram said AI-generated content that could be mistaken for a real photo must carry an AI disclosure. Cartoons, clearly stylised digital art and content with only minor AI edits do not need one. Realistic AI content without the label becomes ineligible for recommendations to new audiences, and profiles that repeatedly post it without disclosure will no longer be recommended at all. Creators are told when a post may be excluded and can restore it by adding the label or asking for a review. Instagram will also warn creators before they publish if a file carries standard AI signals, and says the AI label on its own does not reduce reach. It recently added a ‘Captured with a camera’ label for photos and videos it can confirm came from a camera with only minor edits. On Facebook, Meta is replacing the ‘AI creator’ label with ‘AI-generated Page’ for Pages that post AI-generated people; Pages that don’t apply it may lose reach and recommendations.",
+      "matters": "For brands and creators, reach on Instagram now depends on honest labelling of realistic AI work. Unlabelled AI product shots, ads or ‘real-looking’ scenes risk disappearing from Explore and Reels for new audiences, and repeated misses can sink a whole account.",
+      "imply": "Label realistic AI visuals by default; Instagram says the label itself does not cut reach. Keep records of which assets were AI-made so your social team can answer a review quickly.",
+      "uses": [
+        "Social media managers: add an ‘AI-made, realistic?’ check to your posting checklist and apply the label before publishing.",
+        "Agencies: tell clients which campaign images are AI-generated so labels are agreed before launch.",
+        "Photographers: use the ‘Captured with a camera’ label on real shoots to separate your work from AI images."
+      ],
+      "example": "A Mumbai skincare brand that uses AI to make lifestyle photos of its bottles labels every realistic image as AI, keeps its stylised illustrations unlabelled, and watches whether recommendations change.",
+      "audience": "Brands, creators, social media teams and agencies that use AI images or video on Instagram and Facebook.",
+      "watch": "How accurately Meta detects unlabelled AI content, how fast reviews are, and whether YouTube and X follow with reach penalties.",
+      "source": {
+        "title": "TechCrunch: Instagram cracks down on undisclosed realistic AI-generated content, 2 December 2026",
+        "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+        "quote": "Instagram says that it’s going to restrict the reach of realistic AI-generated content that isn’t properly labeled, making it ineligible for recommendations to new audiences."
+      }
+    },
+    {
+      "id": "bedrock-gateway-ai-budgets",
       "topic": "money",
-      "theme": "India’s government leads a $27M seed round for Bengaluru’s Soket, which releases its 26B EKA-1 model as open weights",
-      "changed": "On 1 December Bengaluru-based Soket AI said it raised a $27 million seed round led by the IndiaAI Mission under MeitY, with Finserv Intelligence (through Bajaj Finance), Pennant Technologies, Finvolve and India Accelerator, and released open weights for EKA-1. TechCrunch reports the model has 26.3 billion parameters, is under an Apache 2.0 licence on Hugging Face, and is aimed at maths, coding, reasoning and agent tasks; Soket says it understands over 100 languages, including Indian ones. Per TechCrunch, about $21 million of the round is government support, mostly compute ($17.6 million) and storage ($1.8 million) with about $1.6 million in cash, and $6 million is private money. Some 60% of the government support converts to equity at a 30% discount at Soket’s next priced round and 40% is a grant. The 20-person startup says the final training run cost $2 million to $3 million, it is in talks to raise more than $200 million, and it has not yet signed a paying customer.",
-      "matters": "It shows how India is funding home-grown models: mostly with subsidised compute rather than venture cash, and on terms that give the government a stake. For Indian firms in banking, defence or cybersecurity that worry about sending data to foreign models, there is now a locally built open model to test.",
-      "imply": "Treat EKA-1 as a model to evaluate, not yet a proven product: it is open and Indian-built, but has no paying customers and no independent benchmarks yet.",
+      "theme": "AWS previews Bedrock Gateway, which gives each person or team a dollar AI budget that stops requests when it runs out",
+      "changed": "At re:Invent AWS opened a gated preview of Amazon Bedrock Gateway and smart routing. The gateway sits in front of Amazon Bedrock and supported outside model providers. Companies connect Okta, Microsoft Entra ID or AWS IAM, point their apps and coding tools at the gateway, and it ties each request to the person or app that sent it. Admins choose which models each user or group may use and set daily, weekly or monthly dollar limits; once a limit is reached, requests stop before they reach a model, and each response shows the budget left. Every request is logged to the company’s S3 bucket with the caller, model and cost. Smart routing sends harder requests to a family’s frontier model and simpler ones to cheaper models; AWS says early results show comparable quality at 40% to 50% lower cost than always using the most capable model, and it can run in shadow mode first to show projected savings. In preview it works with Anthropic and OpenAI models. Monday.com says it matched its best models’ quality at an average of 57% lower cost on its own tests.",
+      "matters": "Agents run in loops, so AI bills are hard to predict and easy to blow. A hard dollar cap per person, plus a log of who spent what, is the control finance teams have been asking for before they let more staff use AI.",
+      "imply": "Even if you don’t use AWS, copy the idea: give each team a budget, log every request by person and model, and send routine work to cheaper models. The savings figures are AWS’s and Monday.com’s own.",
       "uses": [
-        "Indian banks and fintechs: test EKA-1 on internal documents in Indian languages where data must stay in the country.",
-        "AI teams: compare it with Sarvam and other open models on your own tasks before committing.",
-        "Founders: note the IndiaAI Mission terms; compute support can come with equity conversion at the next round."
+        "Finance: set a monthly AI budget for each department and get alerted before it runs out.",
+        "Platform teams: route developers’ coding tools through one gateway so you can see which projects drive spend.",
+        "Engineering leads: run smart routing in shadow mode for a week and compare its projected savings with your current bill."
       ],
-      "example": "A Chennai NBFC runs EKA-1 on its own servers to summarise Tamil and English loan files, compares the output with its current model, and keeps the trial inside its network.",
-      "audience": "Indian AI teams, banks and regulated firms, founders and investors following sovereign AI.",
-      "watch": "Independent benchmarks of EKA-1, whether Soket closes its $200M+ raise, and its first paying customer.",
+      "example": "A 300-person SaaS company gives its support team a ₹2 lakh monthly AI budget and its R&D team a larger one, and finds in the first week that three test agents caused half the spend.",
+      "audience": "Finance and platform teams, and engineering leaders paying for AI across many teams.",
+      "watch": "When the preview opens beyond select customers, its price, and which outside model providers it supports.",
       "source": {
-        "title": "TechCrunch: India leads Soket’s $27M round after VCs balked at its AI model ambitions, 1 December 2026",
-        "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-        "quote": "The startup has now released the model’s weights on Hugging Face under an Apache 2.0 license."
+        "title": "Amazon: New cost controls and smart routing in Amazon Bedrock, 1 December 2026",
+        "url": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+        "quote": "Once a limit is reached, requests stop before they reach a model."
+      }
+    },
+    {
+      "id": "ross-westlaw-rehearing-denied",
+      "topic": "rules",
+      "theme": "A US appeals court refuses to rehear the Ross case, leaving in place a ruling that training an AI on Westlaw’s headnotes was not fair use",
+      "changed": "On 2 December the US Court of Appeals for the Third Circuit denied Ross Intelligence’s petition for rehearing by the panel and by the full court. That leaves standing the court’s September decision in Thomson Reuters v. Ross: Ross copied Westlaw’s headnotes, the short summaries of legal points before court opinions, to train a legal-research AI that competed with Westlaw, and the court held this was not fair use. As reported by Courthouse News, Ross’s lawyers plan to ask the US Supreme Court to hear the case. Ross shut down in 2021, but the case has continued.",
+      "matters": "A US appeals court has now firmly held that training an AI on someone else’s content can be infringement when the result competes with the original. It does not settle cases about general chatbots, but it raises the risk for anyone building a tool trained on a rival’s data.",
+      "imply": "If you build or buy AI trained on specialised content, such as legal, medical or financial databases, ask where the training data came from and whether it was licensed.",
+      "uses": [
+        "Legal-tech founders: check that the data behind your models is licensed, especially if your product competes with the source.",
+        "In-house counsel: add a training-data question and an indemnity clause to AI vendor contracts.",
+        "Publishers and database owners: review what your content licences say about AI training."
+      ],
+      "example": "A Delhi legal-research start-up audits its training set, drops a batch of scraped case summaries from a commercial database, and replaces them with court judgments and licensed material.",
+      "audience": "Legal-tech and data companies, in-house lawyers, and publishers whose content is used to train AI.",
+      "watch": "Whether the Supreme Court takes the case, and how courts handling the big chatbot copyright suits treat this ruling.",
+      "source": {
+        "title": "US Court of Appeals for the Third Circuit: Order denying rehearing, Thomson Reuters v. Ross Intelligence, No. 25-2153, 2 December 2026",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.ca3.125346/gov.uscourts.ca3.125346.243.0.pdf",
+        "quote": "the petition for rehearing by the panel and the Court en banc, is denied."
       }
     }
   ],
   "columns": {
     "changed": [
       {
-        "title": "Amazon’s open model",
-        "body": "Ergo is free to download and costs $1 in, $3 out per million tokens on Bedrock."
+        "title": "Claude in your data centre",
+        "body": "Claude and OpenAI models can now run on premises via AWS AI Factories, so prompts stay on site."
       },
       {
-        "title": "Cyber models on Bedrock",
-        "body": "Approved defenders can use GPT-6 Cyber on AWS; OpenAI funds $50,000 credits per eligible firm."
+        "title": "Dots for Plus users",
+        "body": "OpenAI’s background assistants now come with ChatGPT Plus worldwide, including Europe and the UK."
       },
       {
-        "title": "AI clicks in Search Console",
-        "body": "Sites can now see clicks and click-through rate from AI Overviews and AI Mode."
+        "title": "Faster Gemini voice",
+        "body": "Gemini 4 Live replies in 0.39 seconds; Live Translate starts in under two seconds in 70+ languages."
       }
     ],
     "matters": [
       {
-        "title": "Canada was breached",
-        "body": "AI-enabled intruders hit Canada’s networks; one breach touched 125,000 documents."
+        "title": "Start the crypto switch",
+        "body": "US agencies and eight tech giants say AI is no immediate threat to encryption, but speed up the move."
       },
       {
-        "title": "Rules agents can’t skip",
-        "body": "AWS Greenlight checks every agent action against approved rules, outside the agent."
+        "title": "Label it or lose reach",
+        "body": "Instagram stops recommending realistic AI images and videos posted without an AI label."
       },
       {
-        "title": "India backs its own model",
-        "body": "The IndiaAI Mission led Soket’s $27M round, mostly in compute; EKA-1 weights are open."
+        "title": "Hard caps on AI spend",
+        "body": "Bedrock Gateway gives each person a dollar budget and blocks requests once it runs out."
       }
     ],
     "watch": [
       {
-        "title": "Patch faster",
-        "body": "Canada says AI helps attackers use known flaws more quickly, leaving less time to respond."
+        "title": "Training-data risk",
+        "body": "An appeals court left in place a ruling that training an AI on Westlaw headnotes was not fair use."
       },
       {
-        "title": "Test Ergo yourself",
-        "body": "Ergo’s scores are Amazon’s own; closed models still lead by far on long, hard tasks."
+        "title": "Rules for dots",
+        "body": "Decide what an always-on assistant may access before staff connect work email and CRM."
       },
       {
-        "title": "Credits run out in March",
-        "body": "OpenAI’s Daybreak credits expire on 31 March 2027, however late you are approved."
+        "title": "Test voice claims",
+        "body": "Gemini’s speed and Tau Voice scores are Google’s own; time it on your own calls."
       }
     ]
   },
   "chips": [
-    "Amazon",
-    "Ergo",
-    "Open weights",
-    "Coding agents",
-    "Canada",
-    "Cybersecurity",
-    "AI-enabled attacks",
+    "AWS AI Factories",
+    "Claude",
+    "On premises",
     "OpenAI",
-    "Daybreak",
-    "Amazon Bedrock",
-    "AWS Greenlight",
-    "Agent rules",
+    "Data sovereignty",
+    "Post-quantum cryptography",
+    "NSA",
+    "CISA",
+    "Encryption",
+    "ChatGPT",
+    "Dots",
+    "AI assistants",
     "Google",
-    "Search Console",
-    "AI Overviews",
-    "Soket AI",
-    "IndiaAI Mission",
-    "EKA-1"
+    "Gemini 4 Live",
+    "Voice agents",
+    "Live translation",
+    "Instagram",
+    "AI labels",
+    "Amazon Bedrock",
+    "AI budgets",
+    "Copyright",
+    "Thomson Reuters v. Ross"
   ],
   "signals": [
     {
       "id": "s1",
       "topic": "Tools",
-      "raw": "aboutamazon.com/amazon-ergo, 1 Dec: open weights (Amazon Ergo Open-Weights License, free, commercial use with AUP); MoE 1.1T total, 55B active, 1M ctx, 128K output; Bedrock $1 in / $0.03 cached / $3 out per M; 400+ tok/s on Trainium3; Trainium3SR 2,200 tok/s limited preview, price later; DeepSWE 74.2 (Kimi K3.1 Pro 77.9); FrontierSWE v2 31.5 (Opus 5.5 62.3, leaderboard); AI SWE 14.3 min/$1.41 vs Kimi 21.7 min/$1.58; works in Claude Code, Codex, OpenCode, Kiro."
+      "raw": "claude.com 2 Dec: Claude via AWS AI Factories now available in approved geographies; customer provides space, power, cooling; AWS operates to Region standards; inference via Bedrock entirely on site; Opus, Sonnet, Haiku; Fable varies by geography; operator nationality and clearance agreed. aboutamazon: first time on premises; Nitro v7 zero operator access; Akbank, Forlex, Petrobras; Claude Managed Agents for Bedrock preview. AWS What's New 2 Dec: OpenAI models also in AI Factories."
     },
     {
       "id": "s2",
       "topic": "Trust",
-      "raw": "Canada TBS OCIO statement 30 Nov: unauthorized activity over several weeks, appears to be AI-enabled tools; pages may go offline. GAC 30 Nov: NEXCOL breach found 25 Nov, restored 28 Nov. Global News 1 Dec: Carney 'some data compromised', 'unfolding'; Anand >4,600 people/orgs, >125,000 documents; McGuinty: recruitment site down, 'not just a Canadian phenomenon'."
+      "raw": "ONCD/NSA/CISA joint statement 2 Dec: frontier models solved previously unsolved maths problems; US AI companies disclosed discoveries affecting some cryptography; no immediate and widespread threat; accelerate upgrades; EO 14412 (June). Anthropic page 2 Dec: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle back move to NIST PQC standards as soon as possible."
     },
     {
       "id": "s3",
-      "topic": "Money",
-      "raw": "OpenAI 1 Dec: GPT-6 Cyber (Daybreak Red), GPT-6 Sol and Luna (Daybreak Blue) on Bedrock for eligible customers; up to $25M OpenAI-funded AWS credits, $50,000 each, essential services, expire 31 Mar 2027; GPT-6.2 Cyber coming soon to Bedrock; JPMorgan red teaming; AWS Continuum link; Managed Agents preview. AWS What's New: ExploitGym 48.5% vs 32.1% GPT-5.6 Cyber."
+      "topic": "Work",
+      "raw": "OpenAI 2 Dec: dots on Plus worldwide, EEA/UK/Switzerland; Plus, Pro, Business Standard, Business Premium; on by default in Enterprise; 10,000+ plugins; activity view; 1Password/Password Manager logins with approval; ChatGPT Wallet for US Plus/Pro; own email address soon; meetings help in the works. Salesforce plugin beta same day."
     },
     {
       "id": "s4",
-      "topic": "Work",
-      "raw": "AWS What's New 1 Dec: Greenlight preview; drafts rules from procedures and traces; automated reasoning finds gaps/conflicts; enforced outside agent, checks every action; Kiro power, Claude Code and Codex plugin; deploys to AgentCore Gateway and Strands Box; seven Regions. About Amazon: Delta, LoanLogics, Datadog, ServiceNow, Salesforce, Accenture."
+      "topic": "Tools",
+      "raw": "Google blog 2 Dec: Gemini 4 Live >3x faster than 3.8 Live, 0.39 s first audio (from over a second); Tau Voice v2 79.6% at high thinking vs 65.1%; proactive video; 2,000+ voices; custom voice for Tier 3 with consent checks. Live Translate: start from over 3 s to under 2 s, 70+ languages, English-Hindi, echo reduction. AI Studio, Live API, Gemini app, Antigravity, Search, Translate, Meet; glasses 10 Dec."
     },
     {
       "id": "s5",
-      "topic": "Work",
-      "raw": "Google blog 1 Dec: Search Console clicks and CTR from AI Overviews and AI Mode, globally, starting today; 50% of sites with daily AI impressions see higher CTR there; nearly a third of AI-feature clicks to sites not visited from Search in past year; Favorites merges Preferred Sources and Discover Follows; query groups over coming weeks."
+      "topic": "Rules",
+      "raw": "TechCrunch 2 Dec: Instagram requires AI disclosure on realistic AI content; unlabelled realistic AI ineligible for recommendations to new audiences; repeat offenders' profiles lose recommendations; notifications and review; pre-publish warning on AI signals; labels alone don't cut reach; 'Captured with a camera' label; Facebook 'AI-generated Page'."
     },
     {
       "id": "s6",
       "topic": "Money",
-      "raw": "Soket 1 Dec: $27M seed led by IndiaAI Mission (MeitY), with Finserv Intelligence (Bajaj), Pennant, Finvolve, India Accelerator; EKA-1 26B open weights, 100+ languages. TechCrunch: 26.3B, Apache 2.0; ~$21M govt support ($17.6M compute, $1.8M storage, ~$1.6M cash), $6M private; 60% converts at 30% discount; final run $2-3M; in talks for $200M+; no paying customer yet."
+      "raw": "AWS What's New / About Amazon 1 Dec: Bedrock Gateway + smart routing gated preview; Okta, Entra ID, IAM; per user/group/role daily, weekly, monthly dollar limits; requests stop before model; S3 log of caller, model, cost; external providers supported; smart routing 40-50% lower cost (early results), shadow mode; Anthropic and OpenAI models; Monday.com 57% lower cost on its benchmark; Bedrock 300,000+ active customers."
+    },
+    {
+      "id": "s7",
+      "topic": "Rules",
+      "raw": "3d Cir. order 2 Dec, No. 25-2153: petition for rehearing by panel and en banc denied. Sept panel: Ross's use of Westlaw headnotes to train AI not fair use (CitiusMinds/Courthouse News). Ross counsel plans Supreme Court petition."
     }
   ]
 }
