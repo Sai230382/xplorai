@@ -1,60 +1,76 @@
 {
   "_readme": "Schema and morning notes: src/content/SIMULATION.md. This file stays separate from edition.json. If storyId is not in today's edition, the block hides itself.",
   "enabled": true,
-  "storyId": "gemini-4-live-voice",
+  "storyId": "minimax-m4-open-weights",
   "kicker": "Play with today’s story",
-  "title": "How much shorter the wait is with Google’s new Gemini voice models",
-  "intro": "Flip between the previous Gemini voice models and the new ones to see the wait before the first spoken reply, the wait before live translation starts, and the score on a test of multi-step voice tasks.",
-  "note": "All figures are from Google’s launch post of 2 December 2026 and come from Google’s own tests, not independent ones. Google gives the old waits only as “over a second” and “over three seconds”, and the new translation wait as “under two seconds”, so we show them that way rather than as exact numbers. The 79.6% Tau Voice v2 score is with Gemini 4 Live’s high thinking setting. The previous translation model is Gemini 3.5 Live Translate. Nothing here is estimated or added up by us.",
+  "title": "What MiniMax M4 costs and scores next to Claude Opus 5.5",
+  "intro": "Flip between MiniMax’s new M4 and Anthropic’s Claude Opus 5.5 to see the published price per million tokens and the scores on three of the tests in MiniMax’s report: desktop computer use, long software-engineering tasks and institutional finance.",
+  "note": "All figures are as listed by VentureBeat on 3 December 2026. Prices are each company’s standard API list prices per million tokens. The test scores come from MiniMax’s own technical report, not from independent testing, and MiniMax chose which tests to publish; on the two coding tests VentureBeat lists, FrontierCode-AA 2.0 and SWE-Marathon, Opus 5.5 is well ahead. M4’s weights are not yet released and its licence is not published. Nothing here is estimated or added up by us.",
   "sources": [
     {
-      "label": "Google: Introducing Gemini 4 Live and Gemini 4 Live Translate, 2 December 2026",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      "label": "VentureBeat: MiniMax M4 is here, 3 December 2026",
+      "url": "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come"
+    },
+    {
+      "label": "MiniMax: MiniMax M4 launch post, 3 December 2026",
+      "url": "https://www.minimax.io/blog/m4"
     }
   ],
   "widget": {
     "type": "compare",
-    "label": "Previous Gemini voice models or the new ones",
+    "label": "MiniMax M4 or Claude Opus 5.5",
     "options": [
       {
-        "id": "previous",
-        "label": "Before",
-        "caption": "Gemini 3.8 Live and Gemini 3.5 Live Translate",
+        "id": "m4",
+        "label": "MiniMax M4",
+        "caption": "Released 3 December; open weights promised, not yet out",
         "stats": [
           {
-            "label": "Wait before the first spoken reply",
-            "value": "Over a second"
+            "label": "Price per million input tokens",
+            "value": "$0.80"
           },
           {
-            "label": "Tau Voice v2 score (multi-step voice tasks)",
-            "value": "65.1%"
+            "label": "Price per million output tokens",
+            "value": "$3.10"
           },
           {
-            "label": "Wait before live translation starts",
-            "value": "Over three seconds"
+            "label": "OSWorld v2.1 (desktop computer use)",
+            "value": "80.0"
+          },
+          {
+            "label": "SWE-Marathon v1.2 (long software tasks)",
+            "value": "44.0"
+          },
+          {
+            "label": "Frontier Finance (institutional finance)",
+            "value": "64.1"
           }
         ]
       },
       {
-        "id": "new",
-        "label": "Now",
-        "caption": "Gemini 4 Live and Gemini 4 Live Translate, released 2 December",
+        "id": "opus",
+        "label": "Claude Opus 5.5",
+        "caption": "Anthropic, closed weights",
         "stats": [
           {
-            "label": "Wait before the first spoken reply",
-            "value": "0.39 seconds"
+            "label": "Price per million input tokens",
+            "value": "$4.00"
           },
           {
-            "label": "Tau Voice v2 score (multi-step voice tasks)",
-            "value": "79.6% (high thinking)"
+            "label": "Price per million output tokens",
+            "value": "$20.00"
           },
           {
-            "label": "Wait before live translation starts",
-            "value": "Under two seconds"
+            "label": "OSWorld v2.1 (desktop computer use)",
+            "value": "81.8"
           },
           {
-            "label": "Languages for live translation",
-            "value": "More than 70"
+            "label": "SWE-Marathon v1.2 (long software tasks)",
+            "value": "72.5"
+          },
+          {
+            "label": "Frontier Finance (institutional finance)",
+            "value": "57.2"
           }
         ]
       }
