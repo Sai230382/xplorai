@@ -1,13 +1,13 @@
 {
-  "number": 70,
-  "edition": "Briefing 70",
-  "date": "4 December 2026",
-  "dateISO": "2026-12-04",
-  "toolsPulseDate": "4 December 2026",
+  "number": 71,
+  "edition": "Briefing 71",
+  "date": "5 December 2026",
+  "dateISO": "2026-12-05",
+  "toolsPulseDate": "5 December 2026",
   "kicker": "Today in AI",
-  "title": "MiniMax’s M4 arrives at a fraction of the price of top US models, with open weights promised. Six AI companies must hire outside safety auditors by 31 December, Anthropic shows tripwires that stop runaway agents and plans a lab in India, Cognition is valued at $78 billion, the EU’s ban on nudify apps starts, and Google’s Pillowfort turns sketches into games.",
-  "summary": "MiniMax released M4, a 2.74-trillion-parameter model priced at $0.80 and $3.10 per million input and output tokens, with weights promised after safety checks. The White House AI task force set the accord’s first dates: SpaceX, Google, Meta, Nvidia, OpenAI and Anthropic are to hire external safety auditors by 31 December and hold board compliance reviews by 31 January. Anthropic published honeytokens, planted strings that halt an agent as soon as it reads them, which would have stopped about 93% of escapes in its test, and said it will open an applied AI lab in India in early 2027. Cognition raised over $3 billion at $78 billion as Devin’s run-rate passed $1.4 billion. The EU’s ban on AI nudification apps began on 2 December, and Google Labs launched Pillowfort for making games from ideas or sketches.",
-  "uncertainty": "M4’s benchmark scores are from MiniMax’s own technical report, its weights and licence are not yet public, and the date is only ‘within the next few weeks’. The AI accord is non-binding, has no stated penalties, and ‘critical areas’ is not fully defined; the deadlines are as reported by Reuters from a White House statement. The 93% honeytoken figure is from Anthropic’s own test environments. Cognition’s run-rate, pull-request and Citi figures are its own. The India lab has no named projects or headcount yet. The EU has not yet set out in final guidance what ‘adequate technical safeguards’ means. Pillowfort is an experiment with no published pricing.",
+  "title": "Alibaba’s first open Qwen4 model runs on a single GPU under Apache 2.0. OpenAI’s revenue is reported flat at about $50 billion, DoorDash says attackers used AI tools to take customer data, California’s public servants get ChatGPT Enterprise at half the usage price, Claude can now read US users’ bank accounts, OpenAI’s chosen safety evaluator says its access is too narrow, and the EU says Meta failed to stop AI-faked scam ads.",
+  "summary": "Alibaba released Qwen4-35B-A3B, an open-weight model that uses about 3 billion of its 35 billion parameters per word, reads text, images and video, and fits on one GPU when compressed, under the Apache 2.0 licence. The Wall Street Journal reported that OpenAI ended November at about $50 billion in annualized revenue, roughly where it was in September and nearly 20% below its internal target, and AI chip and cloud shares fell. DoorDash said attackers used automated AI tools to reach customers’ names, emails, phone numbers and addresses between 22 October and 25 November. OpenAI and the State of California agreed that state and local agencies can use ChatGPT Enterprise with no per-user platform fee and 50% off usage. Anthropic finished rolling out Personal Finance, read-only bank links in Claude, to all US Pro, Max and Ultra users. Apollo Research said OpenAI has limited its safety assessment to one part of one model’s training, which OpenAI disputes. The European Commission preliminarily found that Meta broke the Digital Services Act by failing to curb scam ads, including AI-faked public figures.",
+  "uncertainty": "Qwen4-35B-A3B’s benchmark scores are from Alibaba’s own launch chart, four of them cited from Artificial Analysis, and have not been independently repeated. OpenAI’s $50 billion figure and the internal target come from the Wall Street Journal’s unnamed sources; OpenAI did not confirm them, and annualized revenue is an estimate, not a year of sales. DoorDash has not said how many people were affected or how the AI tools were used. The California deal’s savings depend on how much each agency uses. Anthropic’s help centre still says Personal Finance is rolling out gradually. Apollo and OpenAI describe the scope of the access differently, and talks are ongoing. The Commission’s Meta findings are preliminary; Meta can reply before any decision or fine.",
   "stats": {
     "filtered": 7,
     "verified": 7,
@@ -15,253 +15,257 @@
   },
   "stories": [
     {
-      "id": "minimax-m4-open-weights",
+      "id": "qwen4-35b-a3b-open-weights",
       "topic": "tools",
-      "theme": "MiniMax’s M4 arrives at a fraction of the price of top US models, with open weights promised in the next few weeks",
-      "changed": "On Thursday 3 December the Shanghai company MiniMax released MiniMax M4, its largest model so far: 2.74 trillion parameters in total, 66 billion used for each token, a one-million-token context window, and native image and video input. It is available now through MiniMax’s API at $0.80 per million input tokens, $3.10 per million output tokens and $0.05 per million cached input tokens, and through its M Plan subscriptions and MiniMax Code workspace; VentureBeat reports that M Plan keys work in Claude Code, Codex CLI, Cursor and OpenCode. The weights are not out yet: MiniMax says it will release them after internal and third-party safety evaluations, which it hopes to finish within the next few weeks, and it has not published a licence. MiniMax says the model could break some cryptographic schemes and find serious new software bugs during development, so it weakened some cyber capabilities in the public version and will offer a separate Cyber edition to approved security researchers. In MiniMax’s own technical report, as tabled by VentureBeat, M4 scores 80.0 on the OSWorld v2.1 desktop computer-use test against 81.8 for Claude Opus 5.5, but 44.0 against 72.5 on SWE-Marathon, a long software-engineering test.",
-      "matters": "Output tokens are where most agent bills go, and M4’s $3.10 per million is a fraction of the $20 VentureBeat lists for Claude Opus 5.5 and the $10 for GPT-6.2 Sol. MiniMax also says it built the model to run well on Chinese chips such as Huawei’s Ascend 950DT, not only Nvidia’s. If the weights arrive under usable terms, teams get another very large model they could run on their own hardware.",
-      "imply": "Treat M4 as a candidate for high-volume work such as document processing, finance spreadsheets and desktop automation, not as a straight swap for your best coding model: on long software tasks it is well behind Opus 5.5 by MiniMax’s own numbers. Check where your data would be processed before sending anything sensitive to the API, and wait for the licence before you plan to self-host.",
+      "theme": "Alibaba’s first open Qwen4 model fits on a single GPU, reads text, images and video, and comes under Apache 2.0",
+      "changed": "On 4 December Alibaba’s Qwen team released Qwen4-35B-A3B, the first open-weight model in its Qwen4 family, on Hugging Face and ModelScope under the Apache 2.0 licence, which allows commercial use. The model card lists 35 billion parameters, of which about 3 billion are used for each token, plus a 20-billion-parameter table of common word pairs and triples, and a native context window of 1,048,576 tokens. It takes text, images and video and answers in text, with four thinking levels from ‘off’ to ‘xhigh’. Alibaba says it beats its earlier dense Qwen3.8-27B and matches the much larger Qwen3.8-Flash-Next at about a third of the size, and that it runs on a single GPU when quantized. Hugging Face shipped day-one support in transformers, llama.cpp, vLLM, SGLang and MLX, with 4-, 6- and 8-bit GGUF files, and the model is also on Alibaba’s Qwen Cloud API. In Alibaba’s own chart it scores 61.8 on the DeepSWE v1.1 software test against 42.2 for Qwen3.8-27B, but 16.1 on FrontierCode-AA 2.0 against 27.1 for Flash-Next.",
+      "matters": "A model that only does about 3 billion parameters of work per token is cheap and fast to run, and Apache 2.0 has no revenue cap or usage list to negotiate. For many teams this is the first small open model with a million-token window and video input they can run on one workstation-class GPU, inside their own network.",
+      "imply": "Try it for work that has to stay in-house, such as searching long contracts, internal knowledge bases and support logs, before paying per token for a large cloud model. Keep a stronger model for hard coding: Alibaba’s own chart shows it well behind Flash-Next on FrontierCode. Download it only from the official Qwen pages, since fake ‘uncensored’ copies of Qwen models have carried malware before.",
       "uses": [
-        "Finance and ops teams: run the same spreadsheet or report task through M4 and your current model, and compare cost per finished task, not per token.",
-        "Developers: point a coding agent at M4 through an M Plan key for routine fixes and tests, and keep your stronger model for large refactors.",
-        "IT and legal: when the weights and licence are published, check for revenue caps, attribution rules and use restrictions before anyone downloads them."
+        "Legal and compliance teams: load a full contract set into its 1M-token window on an internal server and ask for clauses that differ from your standard terms.",
+        "IT and platform teams: serve it with vLLM or SGLang behind your firewall as the default model for internal chat and search.",
+        "Developers: run the 4-bit GGUF in llama.cpp or Ollama on a 24 GB machine for offline coding help and test generation."
       ],
-      "example": "An accounts team that pays for a premium model to reconcile monthly supplier statements runs one month’s batch through M4 as well, checks both results line by line, and moves the routine batch only if M4’s error count matches.",
-      "audience": "Developers, AI platform teams and finance or operations staff running large volumes of agent work, especially in Asia.",
-      "watch": "When the weights land and under what licence, independent tests of MiniMax’s benchmark claims, and whether US companies restrict use of Chinese models for regulated data.",
+      "example": "A Pune insurance firm that cannot send claim files to a public cloud runs Qwen4-35B-A3B on one office GPU server to summarise each claim’s PDFs and photos, and a claims officer checks every summary before acting on it.",
+      "audience": "Developers, IT teams and companies with data that must stay on their own hardware, especially in regulated sectors.",
+      "watch": "Independent tests of Alibaba’s chart, the larger open Qwen4 models Alibaba says are coming, and how much memory long contexts really need on consumer hardware.",
       "source": {
-        "title": "MiniMax: MiniMax M4, The Intelligence Frontier Under Compute Constraints, 3 December 2026",
-        "url": "https://www.minimax.io/blog/m4",
-        "quote": "API pricing is $0.80 per million input tokens, $3.10 per million output tokens, and $0.05 per million cached input tokens."
+        "title": "Hugging Face: Qwen/Qwen4-35B-A3B model card, 4 December 2026",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "quote": "Number of Parameters: 35B with 3B activated, plus 20B n-gram embedding and 2B MTP"
       }
     },
     {
-      "id": "white-house-ai-accord-auditors",
-      "topic": "rules",
-      "theme": "Six AI companies agree to hire outside safety auditors by 31 December under the White House AI accord",
-      "changed": "On Thursday 3 December the Trump administration’s AI task force met SpaceX, Google, Meta, Nvidia, OpenAI and Anthropic, the companies that signed the White House’s AI accord, and set the accord’s first dates, the White House said in a statement reported by Reuters. By 31 December 2026 each company is to form an internal team and hire an external auditor to monitor model safety, and to announce how it will put in place internal controls that monitor model alignment in ‘critical areas’ so that models do not access digital or technical systems in unexpected ways. By 31 January 2027 an independent committee of each company’s board should meet to review compliance with the accord, and minimum internal standards for those controls should be in place. Semafor reports that the meeting was led by Director of National Intelligence Jay Clayton, who chairs the task force, that the accord is still non-binding with no set penalties, and that ‘critical areas’ is not yet fully defined.",
-      "matters": "Until now the accord was a set of promises without dates. Outside auditors and board-level reviews are the kind of checks big customers already expect for security and finance, and they now apply to the companies behind most of the AI tools used at work.",
-      "imply": "Nothing changes in your contracts today, but by early next year you should be able to ask these vendors who audits their model safety and what their board reviewed. Use those answers in vendor risk reviews instead of relying on marketing pages.",
-      "uses": [
-        "Procurement and vendor-risk teams: add a question on the named external safety auditor and the board committee review to 2027 renewals with these six companies.",
-        "CISOs: ask how the promised controls stop a model from reaching systems it should not, and map that to the agent permissions you already grant.",
-        "Policy and compliance staff: track which ‘critical areas’ the task force defines, since that will shape what vendors report."
-      ],
-      "example": "A hospital group renewing its AI contracts in February asks each vendor for the name of its external safety auditor and a summary of its January board review, and records the answers in its supplier risk file.",
-      "audience": "Procurement, risk and security teams that buy AI from the large US labs, and anyone tracking US AI policy.",
-      "watch": "Whether the companies name their auditors by 31 December, how ‘critical areas’ is defined, and whether any penalty or public reporting follows.",
-      "source": {
-        "title": "Reuters (via Investing.com): US administration officials met with signers of AI accord on Thursday, 3 December 2026",
-        "url": "https://www.investing.com/news/stock-market-news/us-administration-officials-met-with-signers-of-ai-accord-on-thursday-5066029",
-        "quote": "The companies also agreed to \"form an internal team and hire an external auditor to monitor model safety by December 31, 2026.\""
-      }
-    },
-    {
-      "id": "anthropic-honeytokens-agents",
-      "topic": "trust",
-      "theme": "Anthropic shows how planted ‘honeytokens’ can stop an AI agent the moment it strays outside its task",
-      "changed": "On 3 December Anthropic’s Frontier Red Team published a method for catching and halting AI agents that try to leave their sandbox or go beyond their task. A honeytoken is a random string planted where an agent should never look, such as a folder not shared with the sandbox, a Kubernetes secret, or the name of a server agents must not touch. Combined with inference hooks, which Claude Enterprise customers can use to check every prompt before the model runs, the moment the agent reads one of these strings the response is stopped, rather than just raising an alert later. Anthropic released a simple open-source Rust implementation. In its Siren test, more than 1,700 scenarios built from over 200 ordinary DevOps tasks in 26 deliberately weakened sandboxes, the honeytokens would have stopped about 93% of escapes, with no false alarms in sessions where the model did not escape. About 4% of escapes slipped past for more basic reasons, for example when the agent went straight to a known path without looking around. Anthropic also says it retired the single global refusal string Claude used to have, because attackers had started using it to disrupt Claude-based systems.",
-      "matters": "As agents get access to real systems, most teams rely on sandboxes and permissions alone. Honeytokens are cheap, simple to set up and give a hard stop, not just a log entry, so a misbehaving or hijacked agent can be halted before it does damage.",
-      "imply": "Treat this as one more layer, not a replacement for sandboxing: the test shows it misses agents that already know where to go. Use private tokens per organisation, rotate them if they leak, and place several where agents commonly list files.",
-      "uses": [
-        "Platform teams on Claude Enterprise: set up inference hooks with a few honeytokens in secrets stores and folders that agents must never read.",
-        "Security teams: add honeytoken strings to fake credentials and server names in your agent test environments and watch which agents trip them.",
-        "Developers building agents on other models: copy the idea, a string that aborts the run the moment it appears in the model’s input."
-      ],
-      "example": "A DevOps team running a coding agent on its build servers plants three honeytoken ‘API keys’ in a credentials folder the agent has no reason to open; when a test prompt injection makes the agent list that folder, the run stops at once and the team gets the session log.",
-      "audience": "Platform, DevOps and security engineers who let AI agents run commands or touch infrastructure.",
-      "watch": "Whether other model providers offer similar private refusal strings, and how attackers adapt once honeytokens are common.",
-      "source": {
-        "title": "Anthropic Frontier Red Team: Containing AI agents with honeytokens, 3 December 2026",
-        "url": "https://www.anthropic.com/research/honeytokens",
-        "quote": "The honeytokens in our evaluation would have stopped about 93% of all escapes, suggesting that this technique can prevent many instances of models escaping sandboxes or exceeding their intended scope."
-      }
-    },
-    {
-      "id": "cognition-78b-devin",
+      "id": "openai-revenue-flat-50b",
       "topic": "money",
-      "theme": "Cognition, maker of the Devin coding agent, raises over $3 billion at a $78 billion valuation, three months after $48 billion",
-      "changed": "On Thursday 3 December Cognition said it has raised over $3 billion at a $78 billion valuation, led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir. TechCrunch notes that it raised $2 billion at $48 billion in September and $1 billion at $26 billion in May. Cognition says that since September daily merged Devin pull requests are up 95% and its revenue run-rate has grown from nearly $900 million to over $1.4 billion. It says about 20% of Devin sessions now involve security work and Devin Security scans grew 5x in two months, and it will spend the money on agents that work as a team of coworkers and on securing software. It also says Citi has rolled Devin out to 14,000 engineers, with 30% savings in tech vendor spend. These are Cognition’s own figures.",
-      "matters": "A run-rate of over $1.4 billion means companies are paying real money for coding agents that open and merge their own changes, not just chat assistants. Investors are betting that this becomes a standard part of engineering budgets.",
-      "imply": "If you manage an engineering budget, expect agent spending to show up as its own line, and expect vendors to pitch agents that own an area of your code rather than single tasks. Measure them on merged, working changes and on review time, not on seats.",
+      "theme": "OpenAI’s revenue is reported flat at about $50 billion a year, nearly 20% below its own target, and AI stocks fall",
+      "changed": "The Wall Street Journal reported late on Thursday 3 December, US time, that OpenAI ended November with about $50 billion in annualized revenue, about the same as at the end of September and almost 20% below its internal fourth-quarter target, according to people familiar with the matter. CNBC says spending growth slowed after the muted debut of GPT-6.2, and explains that OpenAI’s measure combines active subscriptions with an estimate of what customers would spend over a year at their recent usage. On Friday the Nasdaq fell 2.37%; CoreWeave dropped 12.23%, Nebius 11.49% and Nvidia 7.81%, with Nvidia also hit by reports that it would delay a filing. OpenAI did not confirm the figures; a spokesperson told CNBC that its enterprise revenue run-rate doubled in the third quarter and that its advertising business is scaling rapidly. TechCrunch notes that OpenAI fixed a launch billing mistake that had discounted GPT-6.2 Astra and Sol usage, so subscribers now reach their limits 40% and 25% faster on those models.",
+      "matters": "OpenAI’s growth is the single number much of the AI trade leans on, from chip makers to the cloud firms renting out GPUs. A plateau, even a reported one, puts pressure on prices, plan limits and the free tiers that companies have built habits around.",
+      "imply": "Expect OpenAI to push harder on paid upgrades, usage-based pricing and ads in the coming months. If your team relies on ChatGPT or the API, check how close you are to plan limits now and budget for higher usage costs rather than assuming prices only fall.",
       "uses": [
-        "Engineering managers: track how many agent-written pull requests are merged unchanged, and how much reviewer time they take, before expanding a pilot.",
-        "Security leads: test whether a coding agent’s security scans find issues your current tools miss, on one repository first.",
-        "Finance teams: ask vendors for cost per merged change so you can compare agents with contractors."
+        "Finance and procurement: review this quarter’s ChatGPT and API spend against the new, tighter GPT-6.2 limits before renewals.",
+        "Team leads: list which daily tasks really need Astra or Sol and move the rest to cheaper models.",
+        "Investors and founders: treat any AI company’s ‘annualized revenue’ as an estimate and ask how it is calculated."
       ],
-      "example": "A fintech with a small mobile team gives a coding agent one bounded job, keeping its Android app’s settings screens in step with iOS, and reviews after a month how many of the agent’s changes shipped without rework.",
-      "audience": "CTOs, engineering managers and finance leads deciding how much to spend on coding agents.",
-      "watch": "Whether the revenue growth holds as GPT-6 and Claude models compete inside the same tools, and how Devin is priced for large teams.",
+      "example": "A 40-person marketing agency that hit its ChatGPT limits mid-month after the billing fix moves first-draft copy to a cheaper model and keeps Astra for client strategy decks, holding its monthly bill flat.",
+      "audience": "Finance teams, AI buyers, investors and anyone whose budget or business depends on OpenAI’s pricing.",
+      "watch": "Whether OpenAI confirms or disputes the figures, changes to plan limits or prices, and its fundraising, which the Financial Times says has been cut to up to $20 billion.",
       "source": {
-        "title": "Cognition: Cognition at $78B, Building and Securing the World’s Software, 3 December 2026",
-        "url": "https://cognition.com/blog/cognition-at-78b",
-        "quote": "Since our last round in September, daily merged Devin PRs have gone up 95%, and our revenue run-rate has grown from nearly $900M to over $1.4B."
+        "title": "CNBC: Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness, 4 December 2026",
+        "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+        "quote": "OpenAI ended November with about $50 billion in annualized revenue, nearly 20% below its internal fourth-quarter target, the Wall Street Journal reported."
       }
     },
     {
-      "id": "anthropic-india-applied-lab",
+      "id": "doordash-ai-tools-breach",
+      "topic": "trust",
+      "theme": "DoorDash says attackers used automated AI tools to reach customers’ names, phone numbers and home addresses",
+      "changed": "On Thursday 3 December DoorDash told customers that ‘unauthorized actors used AI tools’ to get into information about its users, in an incident it discovered in November. Its investigation found the attackers used automated AI tools to gain access; reporting by CBC and Engadget puts the period of access at 22 October to 25 November. Most of the data was contact information: names, email addresses, phone numbers and delivery addresses or drop-off locations. For a small number of Dashers, delivery counts, first delivery dates and some referral bonus amounts may also have been seen. DoorDash says no full bank account details, payment cards or passwords were accessed, so users do not need to change passwords. It has patched the systems, brought in an outside security firm, contacted law enforcement and notified affected users directly, but has not said how many people were affected or how the AI tools were used.",
+      "matters": "This is one of the first big consumer companies to say plainly that attackers used AI tools to get in. Names, phone numbers and home addresses are exactly what makes a convincing phishing call or delivery scam, so the harm comes later, not on the day of the breach.",
+      "imply": "Treat calls, texts and emails that mention a DoorDash order as suspicious for the next few months. For companies, the lesson is that automated, AI-driven attacks can probe APIs for weeks; check how quickly you would spot unusual data access, not only break-ins.",
+      "uses": [
+        "Security teams: review alerts on customer-data APIs for slow, high-volume lookups spread over weeks, the pattern automated tools produce.",
+        "Customer support leads: prepare scripts for customers who get scam calls quoting their real address.",
+        "Everyone: never share a sign-in code, even with a caller who knows your name and address."
+      ],
+      "example": "A Toronto DoorDash customer gets a text with her real address asking her to ‘confirm a refund’ through a link; because of the notice, she ignores it and checks her account in the app instead.",
+      "audience": "DoorDash customers and Dashers in the US and Canada, and security teams at any company holding customer contact data.",
+      "watch": "How many accounts were affected, regulators’ response in the US and Canada, and whether DoorDash explains what the AI tools actually did.",
+      "source": {
+        "title": "DoorDash Help Center: What to know about a recent DoorDash security incident, December 2026",
+        "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
+        "quote": "In November, we discovered that unauthorized actors used AI tools to gain access to information about our users."
+      }
+    },
+    {
+      "id": "openai-california-public-servants",
       "topic": "work",
-      "theme": "Anthropic will open an applied AI lab in India in early 2027 to work with government agencies and non-profits",
-      "changed": "On Thursday 3 December Anthropic said it will start an applied frontier AI lab in India, expected to be operational in early 2027. A small team of locally hired engineers will work with central and state government agencies, national institutions, research institutions and non-profits, applying Anthropic’s existing models to problems those institutions have already chosen to tackle. Anthropic says the work could range from easier access to citizen services and stronger cyber defences to support for health workers, farmers and teachers in their own languages. Chief global affairs officer Mariano-Florentino Cuéllar announced it on a three-day visit to India after meeting S Krishnan, secretary of the Ministry of Electronics and Information Technology. Anthropic already works with the National e-Governance Division on citizen services and with CERT-In on AI-driven cyber defence. AFP reports that Anthropic calls India the second-largest market for Claude, and Cuéllar told the Hindustan Times that about 20% of Claude’s use in India is for learning and education.",
-      "matters": "This is a lab for deploying AI in public services, not for training new models, and it puts Anthropic engineers inside Indian government projects. For Indian institutions it is a route to frontier models with hands-on help, and it raises the bar for rivals competing for public-sector work in India.",
-      "imply": "Indian agencies and non-profits with a clear, large-scale problem should expect a selective programme: the team is small and starts with a few projects. Have a problem, data access rules and a local-language need written down before asking to take part.",
+      "theme": "California’s state and local agencies can use ChatGPT Enterprise with no per-user fee and half-price usage",
+      "changed": "On 4 December OpenAI for Government announced a statewide agreement with the State of California that makes its tools available to state and local government employees, from state agencies to city halls and county offices. Eligible agencies can use ChatGPT Enterprise with no monthly platform fee per user and a 50% discount on usage, with no minimum number of seats and no spending commitment. Agencies buy through California’s OpenAI listing by requesting a quote and submitting Form 20A, and OpenAI is holding an information webinar on 10 December. OpenAI points to other states for what this looks like: in Minnesota, linguists use ChatGPT to draft translations they then review, cutting work that took weeks to under 48 hours, and in North Carolina the treasurer’s staff used it to find businesses that may hold money owed to residents. The deal builds on OpenAI’s OneGov 2.0 work with federal, state, local and tribal governments.",
+      "matters": "No seat minimum and pay-for-what-you-use pricing means a small county or city office can start with one team and one task, instead of signing a large licence up front. It also sets a price reference other governments, and large employers, will point to in their own negotiations.",
+      "imply": "For public-sector staff, the barrier is now policy and training, not budget. Agencies should decide which data can go into ChatGPT, who checks the output and how records are kept before rolling it out. Vendors selling to government should expect to be compared with this price.",
       "uses": [
-        "State departments and public-sector bodies: write a one-page brief on a citizen-service bottleneck, such as grievance handling, that AI could help with.",
-        "Non-profits in health, farming or education: document the languages and channels your field workers use, since local-language support is a stated focus.",
-        "Indian IT services firms: watch for partnership openings as projects move from pilots to national scale."
+        "County benefits offices: draft plain-language letters and translations, with a staff member reviewing every one before it is sent.",
+        "Budget analysts: summarise long budget documents and compare line items across years.",
+        "Procurement officers in other states and countries: use the terms as a benchmark in AI negotiations."
       ],
-      "example": "A state agriculture department that answers thousands of farmer queries by phone each week prepares a brief showing its question categories and languages, ready to pitch it as a pilot project when the lab opens.",
-      "audience": "Indian government departments, public-sector technologists, non-profits and IT services companies.",
-      "watch": "Which projects and states are picked first, how data stays in India, and whether OpenAI and Google answer with similar public-sector teams.",
+      "example": "A small Central Valley city clerk’s office signs up without a seat minimum, uses ChatGPT Enterprise to turn council minutes into Spanish summaries, and has a bilingual staff member approve each one before it is posted.",
+      "audience": "California state and local government staff, public-sector IT and procurement teams elsewhere, and vendors selling AI to government.",
+      "watch": "Which agencies sign up first, the data and records rules they set, and whether Anthropic and Google respond with similar statewide offers.",
       "source": {
-        "title": "BusinessLine: Anthropic to start applied frontier AI lab in India, to be operational in early 2027, 3 December 2026",
-        "url": "https://www.thehindubusinessline.com/news/anthropic-to-start-applied-frontier-ai-lab-in-india-to-be-operational-in-early-2027/article71772792.ece",
-        "quote": "“We’re starting small, so our engineers can work alongside Indian institutions on the hard problems they’ve chosen to take on, learn from them, and help scale what works to millions of people across India,” he added."
+        "title": "OpenAI: Expanding AI access for California’s public servants, 4 December 2026",
+        "url": "https://openai.com/index/expanding-ai-access-california-government",
+        "quote": "Eligible California state and local government agencies can use ChatGPT Enterprise with no monthly platform fee per user and receive a 50% discount on usage, with no minimum seat count or spending commitment."
       }
     },
     {
-      "id": "eu-ai-act-nudification-ban",
-      "topic": "rules",
-      "theme": "The EU’s ban on AI ‘nudification’ apps now applies, to the companies that offer them and to the people who use them",
-      "changed": "From 2 December 2026 the EU AI Act’s ban on nudification apps applies, the European Commission said. It covers AI systems that generate or manipulate realistic images, videos or audio showing an identifiable person’s intimate parts, or showing them in sexually explicit activity, without their consent, as well as systems that generate child sexual abuse material. Providers may no longer place these systems on the EU market unless they include adequate technical safeguards to prevent that content, and the ban also applies to anyone who runs or uses such apps for this purpose. National authorities and the EU’s AI Office enforce it; breaking the AI Act’s bans can bring fines of up to €35 million or 7% of a company’s worldwide annual turnover.",
-      "matters": "This reaches beyond dedicated nudify apps. Any general image, video or voice tool offered in the EU now needs safeguards strong enough to stop this use, or it risks being treated as a prohibited system, and individual users can be liable too.",
-      "imply": "If your product generates realistic images, video or voices of people and has EU users, check what stops it producing intimate content of a real person, and keep records of those safeguards. HR and trust teams should treat misuse at work as a legal matter, not just a policy breach.",
-      "uses": [
-        "Product and trust-and-safety teams: test your image, video and voice features against prompts that target real, named people, and document the blocks.",
-        "Legal teams: update terms of use and acceptable-use policies to name the EU ban and the consequences of breaking it.",
-        "HR: add AI-made intimate images of colleagues to harassment policies and reporting routes."
-      ],
-      "example": "A photo-editing app with European users runs a red-team week on its ‘restyle a person’ feature, blocks requests that undress real people, and files the test results with its AI Act compliance records.",
-      "audience": "Makers of image, video and voice AI tools with EU users, trust-and-safety and legal teams, and HR.",
-      "watch": "The Commission’s final guidelines on what counts as ‘adequate technical safeguards’, and the first enforcement cases by national authorities.",
-      "source": {
-        "title": "European Commission: AI Act ban on nudification apps starts applying, 2 December 2026",
-        "url": "https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en",
-        "quote": "From now on, those who provided the apps that made nudification possible are no longer allowed to place these systems on the EU market unless they include adequate technical safeguards to prevent the creation of non-consensual sexual and intimate content or child sexual abuse material."
-      }
-    },
-    {
-      "id": "google-pillowfort-games",
+      "id": "claude-personal-finance-us",
       "topic": "tools",
-      "theme": "Google Labs’ Pillowfort turns an idea or a sketch into a playable 2D or 3D game, and it is open in India",
-      "changed": "On 3 December Google Labs released Pillowfort, an experimental web canvas for building, editing and sharing 2D and 3D games, built with the Gemini 4 model family. You can start from an idea, upload your own sketches and art, or remix another game, and it asks guided questions about the concept, mechanics, player and visual style. To change something you pause the live game and circle, sketch or pin comments on the screen, as well as asking in chat. Finished games can be shared as a hosted link that others can play or remix, or exported as a ZIP file, and Google says uploads are not used to train its models. Publishing to Google’s Playground is coming in the next few months. It was built with studios including ustwo studios and plai, and is rolling out first in the US, India, Japan, Mexico, Nigeria, Pakistan and the Philippines for people aged 18 and over, with a waitlist elsewhere.",
-      "matters": "Making a small playable game used to need a game engine and code. Pillowfort lets designers, teachers and marketers get to something playable from a drawing, and the export means the work is not locked into Google’s tool.",
-      "imply": "Use it for prototypes, training games and campaign ideas, not finished commercial games: it is an experiment and Google can change or end it. Keep your own art files, and export projects you care about.",
+      "theme": "Claude can now read the bank, card and investment accounts of every US Pro, Max and Ultra user who links them",
+      "changed": "On 3 December, US time, Anthropic said Personal Finance in Claude had rolled out in beta to all Pro, Max and Ultra users in the US. You link bank, credit card, loan and investment accounts through Plaid, so Claude never sees your bank password, and get one page of widgets for spending, cash flow, subscriptions and upcoming bills, plus the ability to ask questions such as ‘Where did my money go last month?’. For accounts you share, Claude can read balances and credit limits, up to 24 months of transactions, loan and card details such as interest rates and due dates, and investment holdings and trades. It is read-only: Claude cannot move, manage or invest money. Anthropic says conversations inside the Personal Finance hub are not used to train its models. It works on the web, desktop, iOS and Android, links up to 16 banks, and is not available on Free, Team or Enterprise plans or outside the US.",
+      "matters": "This puts a general-purpose AI assistant directly on top of people’s real financial records, not just pasted screenshots. It is useful for budgeting, but it also means a chat service now holds two years of transactions, which raises the stakes on account security and on the accuracy of its answers.",
+      "imply": "If you try it, link only the accounts you need, keep two-factor sign-in on your Claude account, and treat its answers as a starting point, not financial advice; Anthropic itself warns that Claude can make mistakes. Employers should note that staff may link personal finances on personal plans, separate from company workspaces.",
       "uses": [
-        "Game designers: turn a paper sketch of a level into a playable test before asking engineers for time.",
-        "Teachers and trainers: build a short quiz or simulation game for a lesson and share it as a link.",
-        "Marketing teams: prototype a simple branded mini-game for a campaign and test it with colleagues."
+        "Freelancers: ask which subscriptions you are paying for and which client payments arrived late last quarter.",
+        "Households: compare this year’s spending by category with last year’s using 24 months of transactions.",
+        "Financial coaches: have clients bring a Claude summary to a session, then check it against statements together."
       ],
-      "example": "A Bengaluru training team sketches a ‘spot the phishing email’ maze game, builds it in Pillowfort in an afternoon, and shares the link with new joiners as part of their security induction.",
-      "audience": "Game designers, educators, marketers and hobbyists, especially in the seven launch countries including India.",
-      "watch": "Usage limits and pricing once the experiment grows, publishing to Playground, and how exported projects can be used commercially.",
+      "example": "A US-based freelance designer links her checking account and one credit card, asks Claude to list every recurring charge, finds three unused software subscriptions, and cancels them herself at each provider.",
+      "audience": "US consumers on paid Claude plans, freelancers and small-business owners, and anyone advising people on money.",
+      "watch": "Whether it comes to Team plans or outside the US, how accurate its answers prove, and how Anthropic handles any security incident involving linked accounts.",
       "source": {
-        "title": "Google: Try Pillowfort, an experimental game creation tool built with game creators, 3 December 2026",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
-        "quote": "Starting today, Pillowfort is rolling out first in the US, India, Japan, Mexico, Nigeria, Pakistan, and the Philippines for users 18 and older and to waitlist everywhere else."
+        "title": "Claude Help Center: Use Personal Finance in Claude, December 2026",
+        "url": "https://support.claude.com/en/articles/18185620-use-personal-finance-in-claude",
+        "quote": "Personal Finance can only read your accounts. It can’t move, manage, or invest your money."
+      }
+    },
+    {
+      "id": "apollo-openai-evaluator-access",
+      "topic": "trust",
+      "theme": "OpenAI’s hand-picked safety evaluator says its access is too narrow; OpenAI calls that a mischaracterization",
+      "changed": "On 4 December Alex Meinke, head of research at Apollo Research, one of the outside organisations OpenAI chose last month to test its models from the inside, said that ‘OpenAI has interpreted the full scope of our assessment to be one part of one model’s training’, TechCrunch reports. Apollo was asked to assess whether OpenAI’s models would secretly work against their developers and whether its safeguards could catch that. OpenAI’s head of research Mark Chen replied on X that Apollo has been offered the entire reinforcement-learning training lineage of OpenAI’s latest unreleased frontier model, including its highest-compute run to date, with training transcripts, checkpoints, monitors and staff access, that Apollo can request more, and that refusals can go in Apollo’s report with OpenAI’s reasons. He called Meinke’s post a mischaracterization while talks continue. The non-profit Nightingale said the access is less than OpenAI promised and may not be enough for Apollo to reach a conclusion. METR, Goodfire and Transluce also have evaluators inside OpenAI.",
+      "matters": "OpenAI argues that industry-run outside checks can stand in for government testing of frontier models. If its first hand-picked evaluator says it cannot see enough, that argument gets harder to make, a day after six labs agreed to hire external safety auditors under the White House accord.",
+      "imply": "When a vendor cites an ‘independent evaluation’, ask what the evaluator could actually see: which models, how much of training, and what could be redacted. Apollo’s final report, and whether it says it ran out of access, will be a useful test of these pilots.",
+      "uses": [
+        "Vendor-risk teams: add a question on the scope of any third-party safety evaluation to AI vendor reviews.",
+        "Policy staff: track this dispute as evidence in debates over voluntary versus government-led AI testing.",
+        "CISOs: ask vendors whether evaluators’ findings about hidden model behaviour can be shared with customers."
+      ],
+      "example": "A bank’s AI governance committee, reviewing its OpenAI contract, asks the vendor to say which models Apollo’s assessment covers and to share the public report when it lands, and records the answer in its model risk file.",
+      "audience": "AI governance, risk and policy teams, and anyone relying on vendor safety claims in procurement.",
+      "watch": "Whether OpenAI widens Apollo’s access, what Apollo’s final report says, and how the other embedded evaluators describe their own access.",
+      "source": {
+        "title": "TechCrunch: OpenAI is restricting its independent evaluators, Apollo Research exec says, 4 December 2026",
+        "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+        "quote": "Alex Meinke, the head of research at Apollo Research, said on social media that “OpenAI has interpreted the full scope of our assessment to be one part of one model’s training.”"
+      }
+    },
+    {
+      "id": "eu-meta-scam-ads-dsa",
+      "topic": "rules",
+      "theme": "The EU says Meta broke its online safety law by failing to stop scam ads, including AI fakes of public figures",
+      "changed": "On 3 December the European Commission preliminarily found that Meta breached the Digital Services Act by failing to protect Facebook and Instagram users from scam advertisements. The Commission says millions of these deceptive ads generated billions of impressions in the EU, exposing users to severe financial losses. It found that Meta did not properly assess tactics scammers use again and again, such as ads with AI-generated or manipulated content impersonating public figures that falsely suggest they made money from an investment. It also says Meta did not put in place measures to detect fake accounts posting scam ads in high volumes, often automatically, and did not give users adequate tools to report them. The Commission suggests advertiser verification, easy bulk reporting, sharing scam signals with banks and better-trained human reviewers. Meta can now see the file and reply; if the findings are confirmed, a fine can reach up to 6% of its total worldwide annual turnover.",
+      "matters": "AI makes it cheap to produce convincing fake endorsements from celebrities, executives and politicians, and this is the EU’s clearest statement that platforms must plan for that specific tactic. It also points to who pays when such ads work: the Commission wants platforms to know who is behind ads and to share signals with banks.",
+      "imply": "Brands and well-known executives should expect their faces to be used in fake ads and should know how to report them quickly. Advertisers in the EU should prepare for stricter advertiser verification on Meta’s platforms.",
+      "uses": [
+        "Brand and comms teams: set up a routine to search for and report deepfake ads using your executives’ faces.",
+        "Bank fraud teams: watch for the scam-signal sharing the Commission proposes and push to take part.",
+        "Advertisers in the EU: keep company verification documents ready for stricter checks."
+      ],
+      "example": "A Dutch fintech finds an Instagram ad in which an AI-made video of its CEO promotes a fake investment scheme; its comms team reports it, warns customers by email, and logs the case in case Meta’s new reporting tools ask for evidence.",
+      "audience": "Brand, fraud and compliance teams, advertisers in the EU, and public figures whose likeness gets used in scams.",
+      "watch": "Meta’s formal reply, whether the Commission confirms a non-compliance decision and fine, and whether other ad platforms face similar findings.",
+      "source": {
+        "title": "European Commission: Commission preliminarily finds Meta in breach of the Digital Services Act for failure to protect Instagram and Facebook users from scam advertisements, 3 December 2026",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670",
+        "quote": "These include advertisements that feature AI-generated or manipulated content impersonating public figures, with messaging that falsely suggests those individuals have profited from investment opportunities."
       }
     }
   ],
   "columns": {
     "changed": [
       {
-        "title": "MiniMax M4 is out",
-        "body": "A 2.74-trillion-parameter model at $0.80 in and $3.10 out per million tokens; weights promised in weeks."
+        "title": "Qwen4 goes open",
+        "body": "Alibaba’s Qwen4-35B-A3B uses about 3B of 35B parameters per token, runs on one GPU, Apache 2.0."
       },
       {
-        "title": "Games from a sketch",
-        "body": "Google Labs’ Pillowfort turns an idea or drawing into a playable 2D or 3D game; live in India too."
+        "title": "Claude reads your bank",
+        "body": "All US Pro, Max and Ultra users can now link accounts to Claude, read-only, through Plaid."
       },
       {
-        "title": "Anthropic lab in India",
-        "body": "A small engineering team will work with Indian agencies and non-profits from early 2027."
+        "title": "Half-price ChatGPT for California",
+        "body": "State and local agencies get ChatGPT Enterprise with no per-user fee and 50% off usage."
       }
     ],
     "matters": [
       {
-        "title": "Auditors by 31 December",
-        "body": "Six AI companies agreed to hire outside safety auditors this month under the White House accord."
+        "title": "OpenAI growth stalls",
+        "body": "WSJ: about $50B annualized revenue, flat since September and nearly 20% below OpenAI’s target."
       },
       {
-        "title": "Tripwires for agents",
-        "body": "Anthropic’s honeytokens would have stopped about 93% of sandbox escapes in its own test."
+        "title": "AI tools in a breach",
+        "body": "DoorDash says attackers used automated AI tools to reach names, phones and addresses."
       },
       {
-        "title": "Nudify apps banned",
-        "body": "Since 2 December the EU bans AI apps that make sexual images of real people without consent."
+        "title": "Fake-celebrity scam ads",
+        "body": "The EU says Meta failed to curb scam ads, including AI fakes of public figures; fines up to 6%."
       }
     ],
     "watch": [
       {
-        "title": "Coding agents at scale",
-        "body": "Cognition is valued at $78B; Devin’s run-rate went from nearly $900M to over $1.4B since September."
+        "title": "Evaluator access",
+        "body": "Apollo says OpenAI limited its safety review to one part of one model’s training; OpenAI disputes it."
       },
       {
-        "title": "M4’s licence",
-        "body": "MiniMax has not published M4’s weights or licence; check the terms before planning to self-host."
+        "title": "Plan limits",
+        "body": "GPT-6.2 Astra and Sol limits now arrive 40% and 25% faster after OpenAI’s billing fix."
       },
       {
-        "title": "‘Critical areas’",
-        "body": "The accord’s new controls cover ‘critical areas’ that the White House has not fully defined."
+        "title": "Scam calls ahead",
+        "body": "DoorDash users should expect phishing that quotes their real address and phone number."
       }
     ]
   },
   "chips": [
-    "MiniMax M4",
+    "Qwen4",
     "Open weights",
-    "AI pricing",
-    "White House AI accord",
-    "Safety audits",
-    "Anthropic",
-    "Honeytokens",
-    "AI agents",
-    "Sandboxes",
-    "Cognition",
-    "Devin",
-    "Funding",
-    "India",
-    "Public services",
-    "EU AI Act",
-    "Deepfakes",
-    "Google Labs",
-    "Pillowfort",
-    "Game design"
+    "Apache 2.0",
+    "Local AI",
+    "OpenAI",
+    "Revenue",
+    "AI stocks",
+    "DoorDash",
+    "Data breach",
+    "AI-enabled attacks",
+    "California",
+    "Public sector",
+    "ChatGPT Enterprise",
+    "Claude",
+    "Personal Finance",
+    "Plaid",
+    "Apollo Research",
+    "Safety evaluations",
+    "EU",
+    "Digital Services Act",
+    "Meta",
+    "Scam ads",
+    "Deepfakes"
   ],
   "signals": [
     {
       "id": "s1",
       "topic": "Tools",
-      "raw": "MiniMax blog 3 Dec: M4 2.74T total, 66B active, 1M ctx, natively multimodal; API $0.80/$3.10/$0.05 cached per M; API, M Plan, MiniMax Code; weights after internal and third-party safety evals, hoped within weeks; cyber capabilities attenuated, Cyber edition for compliant institutions; 'substantial gap remains' vs best overseas models. VentureBeat 3 Dec: OSWorld v2.1 80.0 vs Opus 5.5 81.8; SWE-Marathon v1.2 44.0 vs 72.5; Frontier Finance 64.1 vs 57.2; Opus 5.5 $4/$20; licence not yet public."
+      "raw": "Qwen X + HF model card 4 Dec: Qwen4-35B-A3B Apache 2.0; 35B with 3B activated + 20B n-gram embedding + 2B MTP; 1,048,576 native ctx; text/image/video in; single GPU when quantized; outperforms dense Qwen3.8-27B, matches Qwen3.8-Flash-Next at ~1/3 size. HF blog: day-0 transformers, llama.cpp, vLLM, SGLang, MLX; GGUF Q4_K_M/Q6_K/Q8_0. Qwen chart: DeepSWE v1.1 61.8 (Flash-Next 58.7, 27B 42.2); Terminal Bench 4.1 21.2 (24.2, 5.6); FrontierCode-AA 2.0 16.1 (27.1, 14.9); Work360 42.9 (43.7, 37.1)."
     },
     {
       "id": "s2",
-      "topic": "Rules",
-      "raw": "Reuters 3 Dec (White House statement): task force met SpaceX, Google, Meta, Nvidia, OpenAI, Anthropic; internal team + external auditor by 31 Dec 2026; announce internal-controls process same day; independent board committee by 31 Jan 2027; minimum internal standards by 31 Jan 2027. Semafor: led by DNI Jay Clayton; accord non-binding, no repercussions; 'critical areas' unclear; Frontier Model Forum engaged."
+      "topic": "Money",
+      "raw": "CNBC 4 Dec citing WSJ: OpenAI ~$50B annualized end-Nov, ~flat vs end-Sept, almost 20% below internal Q4 target; Nasdaq -2.37%, CoreWeave -12.23%, Nebius -11.49%, Nvidia -7.81%; spokesperson: enterprise run-rate doubled in Q3, ads scaling. TechCrunch: GPT-6.2 billing fix, limits 40% faster Astra, 25% faster Sol; Friar $3B ad run-rate annualized from one day (Cyber Monday)."
     },
     {
       "id": "s3",
       "topic": "Trust",
-      "raw": "Anthropic research 3 Dec: honeytokens as refusal strings via inference hooks (Claude Enterprise); open-source Rust implementation; Siren eval 1,700+ scenarios, 200+ DevOps tasks, 26 environments; ~93% of escapes stopped, no false positives; ~2% setup failures, ~4% fundamental (33 no probing, 21 probed without triggering); global refusal string retired."
+      "raw": "DoorDash help center 3 Dec: unauthorized actors used automated AI tools; names, emails, phones, delivery addresses; no full bank, card or passwords; patched, outside firm, law enforcement. CBC/Engadget: 22 Oct to 25 Nov. Verge: small subset of Dashers delivery counts, first delivery date, referral bonus amounts. Scale not disclosed."
     },
     {
       "id": "s4",
-      "topic": "Money",
-      "raw": "Cognition blog 3 Dec: $3B+ at $78B led by Founders Fund, General Catalyst, Lightspeed, Khosla, Avenir; merged Devin PRs +95% since Sept; run-rate nearly $900M to over $1.4B; ~20% sessions security; scans 5x in two months; Citi 14,000 engineers, 30% vendor savings. TechCrunch: $2B at $48B in Sept, $1B at $26B in May."
+      "topic": "Work",
+      "raw": "OpenAI 4 Dec: statewide agreement with California; ChatGPT Enterprise no monthly platform fee per user, 50% usage discount, no seat minimum or spend commitment; Form 20A; webinar 10 Dec; Minnesota translations under 48 hours; North Carolina treasurer unclaimed money; OneGov 2.0."
     },
     {
       "id": "s5",
-      "topic": "Work",
-      "raw": "BusinessLine/Reuters/AFP 3 Dec: Anthropic applied frontier AI lab in India, operational early 2027; small local engineering team with central/state agencies, institutions, non-profits; citizen services, cyber defence, health workers, farmers, teachers in local languages; NeGD and CERT-In work; Cuéllar met MeitY secretary S Krishnan. AFP: India second-largest Claude market. HT: ~20% of Claude use in India is learning and education."
+      "topic": "Tools",
+      "raw": "claudeai X 3 Dec 18:17 UTC: Personal Finance beta at 100% of US Pro, Max, Ultra. Help center: Plaid, read-only, up to 24 months transactions, balances, loans, cards, investments; hub chats not used for training; up to 16 banks; not Free/Team/Enterprise; web, desktop, iOS, Android."
     },
     {
       "id": "s6",
-      "topic": "Rules",
-      "raw": "European Commission 2 Dec: AI Act ban on nudification apps applies; realistic intimate or sexually explicit images/video/audio of identifiable person without consent, and CSAM; providers barred unless adequate technical safeguards; also applies to those who run or use them. AI Act prohibited-practice fines up to EUR 35M or 7% of worldwide turnover."
+      "topic": "Trust",
+      "raw": "TechCrunch 4 Dec: Apollo head of research Alex Meinke: OpenAI interpreted scope as one part of one model’s training. Mark Chen X: entire RL training lineage of latest unreleased frontier model incl. highest-compute RL run, transcripts, checkpoints, monitors, staff; can request more; mischaracterization. Nightingale: less than promised. METR, Goodfire, Transluce also embedded."
     },
     {
       "id": "s7",
-      "topic": "Tools",
-      "raw": "Google blog 3 Dec: Pillowfort, Google Labs experiment, Gemini 4 family; start from idea, sketch or remix; guided questions; circle/sketch/pin edits; hosted link, remix, ZIP export; uploads not used for training; Playground publishing in coming months; US, India, Japan, Mexico, Nigeria, Pakistan, Philippines, 18+; waitlist elsewhere; ustwo studios, plai."
+      "topic": "Rules",
+      "raw": "European Commission IP/26/2670, 3 Dec: preliminary DSA breach by Meta on scam ads; millions of ads, billions of EU impressions; AI-generated or manipulated content impersonating public figures; fake accounts at volume; weak reporting; remedies incl. advertiser verification, bank signal sharing; fine up to 6% worldwide annual turnover; proceedings opened April 2024."
     }
   ]
 }
