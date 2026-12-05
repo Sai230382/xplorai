@@ -1,76 +1,76 @@
 {
   "_readme": "Schema and morning notes: src/content/SIMULATION.md. This file stays separate from edition.json. If storyId is not in today's edition, the block hides itself.",
   "enabled": true,
-  "storyId": "minimax-m4-open-weights",
+  "storyId": "qwen4-35b-a3b-open-weights",
   "kicker": "Play with today’s story",
-  "title": "What MiniMax M4 costs and scores next to Claude Opus 5.5",
-  "intro": "Flip between MiniMax’s new M4 and Anthropic’s Claude Opus 5.5 to see the published price per million tokens and the scores on three of the tests in MiniMax’s report: desktop computer use, long software-engineering tasks and institutional finance.",
-  "note": "All figures are as listed by VentureBeat on 3 December 2026. Prices are each company’s standard API list prices per million tokens. The test scores come from MiniMax’s own technical report, not from independent testing, and MiniMax chose which tests to publish; on the two coding tests VentureBeat lists, FrontierCode-AA 2.0 and SWE-Marathon, Opus 5.5 is well ahead. M4’s weights are not yet released and its licence is not published. Nothing here is estimated or added up by us.",
+  "title": "How Alibaba’s new open Qwen4 model scores next to the Qwen3.8-27B it replaces",
+  "intro": "Flip between Qwen4-35B-A3B, released on 4 December, and Qwen3.8-27B, the dense open model many teams run locally today, to see their size and their scores on four work tests in Alibaba’s launch chart: long software tasks, terminal work, hard coding and professional workflows.",
+  "note": "All scores are from Alibaba’s own Qwen4-35B-A3B launch chart on the Hugging Face model card; Alibaba says the Terminal Bench 4.1 and FrontierCode-AA 2.0 scores are cited from Artificial Analysis, and Work360 is Alibaba’s in-house test. None has been independently repeated here. Alibaba chose which tests to publish. The same chart shows the larger Qwen3.8-Flash-Next ahead on FrontierCode-AA 2.0 (27.1) and Terminal Bench 4.1 (24.2). Parameter counts are from the model cards. Nothing here is estimated or added up by us.",
   "sources": [
     {
-      "label": "VentureBeat: MiniMax M4 is here, 3 December 2026",
-      "url": "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come"
+      "label": "Hugging Face: Qwen/Qwen4-35B-A3B model card and benchmark chart, 4 December 2026",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
-      "label": "MiniMax: MiniMax M4 launch post, 3 December 2026",
-      "url": "https://www.minimax.io/blog/m4"
+      "label": "MarkTechPost: Alibaba releases Qwen4-35B-A3B, 4 December 2026",
+      "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/"
     }
   ],
   "widget": {
     "type": "compare",
-    "label": "MiniMax M4 or Claude Opus 5.5",
+    "label": "Qwen4-35B-A3B or Qwen3.8-27B",
     "options": [
       {
-        "id": "m4",
-        "label": "MiniMax M4",
-        "caption": "Released 3 December; open weights promised, not yet out",
+        "id": "qwen4",
+        "label": "Qwen4-35B-A3B",
+        "caption": "Released 4 December; Apache 2.0",
         "stats": [
           {
-            "label": "Price per million input tokens",
-            "value": "$0.80"
+            "label": "Parameters used per token",
+            "value": "3B of 35B"
           },
           {
-            "label": "Price per million output tokens",
-            "value": "$3.10"
+            "label": "DeepSWE v1.1 (long software tasks)",
+            "value": "61.8"
           },
           {
-            "label": "OSWorld v2.1 (desktop computer use)",
-            "value": "80.0"
+            "label": "Terminal Bench 4.1 (terminal work)",
+            "value": "21.2"
           },
           {
-            "label": "SWE-Marathon v1.2 (long software tasks)",
-            "value": "44.0"
+            "label": "FrontierCode-AA 2.0 (hard coding)",
+            "value": "16.1"
           },
           {
-            "label": "Frontier Finance (institutional finance)",
-            "value": "64.1"
+            "label": "Work360 (professional workflows)",
+            "value": "42.9"
           }
         ]
       },
       {
-        "id": "opus",
-        "label": "Claude Opus 5.5",
-        "caption": "Anthropic, closed weights",
+        "id": "qwen38",
+        "label": "Qwen3.8-27B",
+        "caption": "Earlier dense open model; Apache 2.0",
         "stats": [
           {
-            "label": "Price per million input tokens",
-            "value": "$4.00"
+            "label": "Parameters used per token",
+            "value": "27B of 27B (dense)"
           },
           {
-            "label": "Price per million output tokens",
-            "value": "$20.00"
+            "label": "DeepSWE v1.1 (long software tasks)",
+            "value": "42.2"
           },
           {
-            "label": "OSWorld v2.1 (desktop computer use)",
-            "value": "81.8"
+            "label": "Terminal Bench 4.1 (terminal work)",
+            "value": "5.6"
           },
           {
-            "label": "SWE-Marathon v1.2 (long software tasks)",
-            "value": "72.5"
+            "label": "FrontierCode-AA 2.0 (hard coding)",
+            "value": "14.9"
           },
           {
-            "label": "Frontier Finance (institutional finance)",
-            "value": "57.2"
+            "label": "Work360 (professional workflows)",
+            "value": "37.1"
           }
         ]
       }
