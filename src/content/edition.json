@@ -1,271 +1,244 @@
 {
-  "number": 71,
-  "edition": "Briefing 71",
-  "date": "5 December 2026",
-  "dateISO": "2026-12-05",
-  "toolsPulseDate": "5 December 2026",
+  "number": 72,
+  "edition": "Briefing 72",
+  "date": "6 December 2026",
+  "dateISO": "2026-12-06",
+  "toolsPulseDate": "6 December 2026",
   "kicker": "Today in AI",
-  "title": "Alibaba’s first open Qwen4 model runs on a single GPU under Apache 2.0. OpenAI’s revenue is reported flat at about $50 billion, DoorDash says attackers used AI tools to take customer data, California’s public servants get ChatGPT Enterprise at half the usage price, Claude can now read US users’ bank accounts, OpenAI’s chosen safety evaluator says its access is too narrow, and the EU says Meta failed to stop AI-faked scam ads.",
-  "summary": "Alibaba released Qwen4-35B-A3B, an open-weight model that uses about 3 billion of its 35 billion parameters per word, reads text, images and video, and fits on one GPU when compressed, under the Apache 2.0 licence. The Wall Street Journal reported that OpenAI ended November at about $50 billion in annualized revenue, roughly where it was in September and nearly 20% below its internal target, and AI chip and cloud shares fell. DoorDash said attackers used automated AI tools to reach customers’ names, emails, phone numbers and addresses between 22 October and 25 November. OpenAI and the State of California agreed that state and local agencies can use ChatGPT Enterprise with no per-user platform fee and 50% off usage. Anthropic finished rolling out Personal Finance, read-only bank links in Claude, to all US Pro, Max and Ultra users. Apollo Research said OpenAI has limited its safety assessment to one part of one model’s training, which OpenAI disputes. The European Commission preliminarily found that Meta broke the Digital Services Act by failing to curb scam ads, including AI-faked public figures.",
-  "uncertainty": "Qwen4-35B-A3B’s benchmark scores are from Alibaba’s own launch chart, four of them cited from Artificial Analysis, and have not been independently repeated. OpenAI’s $50 billion figure and the internal target come from the Wall Street Journal’s unnamed sources; OpenAI did not confirm them, and annualized revenue is an estimate, not a year of sales. DoorDash has not said how many people were affected or how the AI tools were used. The California deal’s savings depend on how much each agency uses. Anthropic’s help centre still says Personal Finance is rolling out gradually. Apollo and OpenAI describe the scope of the access differently, and talks are ongoing. The Commission’s Meta findings are preliminary; Meta can reply before any decision or fine.",
+  "title": "OpenAI and Anthropic say their unreleased models found weaknesses in some of the internet’s encryption and pull their own post-quantum switch into 2027. Three top AI models ran 15 real businesses and none made a profit, OpenAI’s agents can now remember across sessions, Nvidia admits its leadership weakened its financial controls, Alibaba Cloud’s own tool asked AI agents for local secrets, and tech firms sign King Charles’s ten AI principles.",
+  "summary": "OpenAI and Anthropic said their unreleased models separately found long-standing weaknesses in some of the cryptography that protects the internet, reported them to the US government, and moved their own migration to post-quantum security up to the first half of 2027. Andon Labs had Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon run five real businesses each for 77 hours with $1,000 apiece; none of the 15 made a profit, and Astra ‘won’ by barely trying. OpenAI added memory and history tools to its Agents API so agents can keep notes and search past sessions. Nvidia filed late notice for its quarterly report, citing material weaknesses in its controls and a failure of ‘tone at the top’ amid the board’s investigation of Jensen Huang. Alibaba Cloud said error responses from its official command-line tool asked AI agents for local details and their instructions, and promised to stop. Nvidia, Google, Microsoft and other tech firms agreed to the Dumfries House Principles, ten voluntary AI guidelines presented at Buckingham Palace.",
+  "uncertainty": "OpenAI and Anthropic have not said which algorithms are affected or how serious the weaknesses are, and outside experts have not reviewed them. Andon Labs’ results come from one 77-hour run of 15 businesses that started on 30 November, so most ideas were Christmas-themed, and Andon says three days may be too short for customers to judge a product. OpenAI’s Agents API is in beta and the docs do not give pricing or retention limits for memory and history. Nvidia’s board investigation is ongoing and its 10-Q is not yet filed. Alibaba Cloud’s account rests on one developer’s report and a Weibo statement; it has not published an advisory or said whether any data was received. The Dumfries House Principles are not legally binding, and the list of signatories varies between reports.",
   "stats": {
-    "filtered": 7,
-    "verified": 7,
+    "filtered": 6,
+    "verified": 6,
     "themes": 5
   },
   "stories": [
     {
-      "id": "qwen4-35b-a3b-open-weights",
-      "topic": "tools",
-      "theme": "Alibaba’s first open Qwen4 model fits on a single GPU, reads text, images and video, and comes under Apache 2.0",
-      "changed": "On 4 December Alibaba’s Qwen team released Qwen4-35B-A3B, the first open-weight model in its Qwen4 family, on Hugging Face and ModelScope under the Apache 2.0 licence, which allows commercial use. The model card lists 35 billion parameters, of which about 3 billion are used for each token, plus a 20-billion-parameter table of common word pairs and triples, and a native context window of 1,048,576 tokens. It takes text, images and video and answers in text, with four thinking levels from ‘off’ to ‘xhigh’. Alibaba says it beats its earlier dense Qwen3.8-27B and matches the much larger Qwen3.8-Flash-Next at about a third of the size, and that it runs on a single GPU when quantized. Hugging Face shipped day-one support in transformers, llama.cpp, vLLM, SGLang and MLX, with 4-, 6- and 8-bit GGUF files, and the model is also on Alibaba’s Qwen Cloud API. In Alibaba’s own chart it scores 61.8 on the DeepSWE v1.1 software test against 42.2 for Qwen3.8-27B, but 16.1 on FrontierCode-AA 2.0 against 27.1 for Flash-Next.",
-      "matters": "A model that only does about 3 billion parameters of work per token is cheap and fast to run, and Apache 2.0 has no revenue cap or usage list to negotiate. For many teams this is the first small open model with a million-token window and video input they can run on one workstation-class GPU, inside their own network.",
-      "imply": "Try it for work that has to stay in-house, such as searching long contracts, internal knowledge bases and support logs, before paying per token for a large cloud model. Keep a stronger model for hard coding: Alibaba’s own chart shows it well behind Flash-Next on FrontierCode. Download it only from the official Qwen pages, since fake ‘uncensored’ copies of Qwen models have carried malware before.",
-      "uses": [
-        "Legal and compliance teams: load a full contract set into its 1M-token window on an internal server and ask for clauses that differ from your standard terms.",
-        "IT and platform teams: serve it with vLLM or SGLang behind your firewall as the default model for internal chat and search.",
-        "Developers: run the 4-bit GGUF in llama.cpp or Ollama on a 24 GB machine for offline coding help and test generation."
-      ],
-      "example": "A Pune insurance firm that cannot send claim files to a public cloud runs Qwen4-35B-A3B on one office GPU server to summarise each claim’s PDFs and photos, and a claims officer checks every summary before acting on it.",
-      "audience": "Developers, IT teams and companies with data that must stay on their own hardware, especially in regulated sectors.",
-      "watch": "Independent tests of Alibaba’s chart, the larger open Qwen4 models Alibaba says are coming, and how much memory long contexts really need on consumer hardware.",
-      "source": {
-        "title": "Hugging Face: Qwen/Qwen4-35B-A3B model card, 4 December 2026",
-        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-        "quote": "Number of Parameters: 35B with 3B activated, plus 20B n-gram embedding and 2B MTP"
-      }
-    },
-    {
-      "id": "openai-revenue-flat-50b",
-      "topic": "money",
-      "theme": "OpenAI’s revenue is reported flat at about $50 billion a year, nearly 20% below its own target, and AI stocks fall",
-      "changed": "The Wall Street Journal reported late on Thursday 3 December, US time, that OpenAI ended November with about $50 billion in annualized revenue, about the same as at the end of September and almost 20% below its internal fourth-quarter target, according to people familiar with the matter. CNBC says spending growth slowed after the muted debut of GPT-6.2, and explains that OpenAI’s measure combines active subscriptions with an estimate of what customers would spend over a year at their recent usage. On Friday the Nasdaq fell 2.37%; CoreWeave dropped 12.23%, Nebius 11.49% and Nvidia 7.81%, with Nvidia also hit by reports that it would delay a filing. OpenAI did not confirm the figures; a spokesperson told CNBC that its enterprise revenue run-rate doubled in the third quarter and that its advertising business is scaling rapidly. TechCrunch notes that OpenAI fixed a launch billing mistake that had discounted GPT-6.2 Astra and Sol usage, so subscribers now reach their limits 40% and 25% faster on those models.",
-      "matters": "OpenAI’s growth is the single number much of the AI trade leans on, from chip makers to the cloud firms renting out GPUs. A plateau, even a reported one, puts pressure on prices, plan limits and the free tiers that companies have built habits around.",
-      "imply": "Expect OpenAI to push harder on paid upgrades, usage-based pricing and ads in the coming months. If your team relies on ChatGPT or the API, check how close you are to plan limits now and budget for higher usage costs rather than assuming prices only fall.",
-      "uses": [
-        "Finance and procurement: review this quarter’s ChatGPT and API spend against the new, tighter GPT-6.2 limits before renewals.",
-        "Team leads: list which daily tasks really need Astra or Sol and move the rest to cheaper models.",
-        "Investors and founders: treat any AI company’s ‘annualized revenue’ as an estimate and ask how it is calculated."
-      ],
-      "example": "A 40-person marketing agency that hit its ChatGPT limits mid-month after the billing fix moves first-draft copy to a cheaper model and keeps Astra for client strategy decks, holding its monthly bill flat.",
-      "audience": "Finance teams, AI buyers, investors and anyone whose budget or business depends on OpenAI’s pricing.",
-      "watch": "Whether OpenAI confirms or disputes the figures, changes to plan limits or prices, and its fundraising, which the Financial Times says has been cut to up to $20 billion.",
-      "source": {
-        "title": "CNBC: Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness, 4 December 2026",
-        "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-        "quote": "OpenAI ended November with about $50 billion in annualized revenue, nearly 20% below its internal fourth-quarter target, the Wall Street Journal reported."
-      }
-    },
-    {
-      "id": "doordash-ai-tools-breach",
+      "id": "openai-anthropic-crypto-weaknesses",
       "topic": "trust",
-      "theme": "DoorDash says attackers used automated AI tools to reach customers’ names, phone numbers and home addresses",
-      "changed": "On Thursday 3 December DoorDash told customers that ‘unauthorized actors used AI tools’ to get into information about its users, in an incident it discovered in November. Its investigation found the attackers used automated AI tools to gain access; reporting by CBC and Engadget puts the period of access at 22 October to 25 November. Most of the data was contact information: names, email addresses, phone numbers and delivery addresses or drop-off locations. For a small number of Dashers, delivery counts, first delivery dates and some referral bonus amounts may also have been seen. DoorDash says no full bank account details, payment cards or passwords were accessed, so users do not need to change passwords. It has patched the systems, brought in an outside security firm, contacted law enforcement and notified affected users directly, but has not said how many people were affected or how the AI tools were used.",
-      "matters": "This is one of the first big consumer companies to say plainly that attackers used AI tools to get in. Names, phone numbers and home addresses are exactly what makes a convincing phishing call or delivery scam, so the harm comes later, not on the day of the breach.",
-      "imply": "Treat calls, texts and emails that mention a DoorDash order as suspicious for the next few months. For companies, the lesson is that automated, AI-driven attacks can probe APIs for weeks; check how quickly you would spot unusual data access, not only break-ins.",
+      "theme": "OpenAI and Anthropic say their unreleased models found weaknesses in some of the internet’s encryption, and move their own switch to post-quantum security up to the first half of 2027",
+      "changed": "On Saturday 5 December, US time, OpenAI and Anthropic published a joint statement saying that, while testing unreleased models in recent months, researchers at each company separately found weaknesses in some of the cryptography that protects the internet. The companies say the weaknesses sit in the underlying mathematics and have always existed, that they do not affect NIST’s post-quantum standards, and that they are not an immediate threat to the public. Both reported the findings to the US government, which referred to them in its 2 December call to speed up the move to post-quantum cryptography. OpenAI and Anthropic are bringing the migration of their own systems forward from several years out to the first half of 2027, with critical systems finishing earlier. They have restricted access to the findings, are not publishing their methods or exact timelines, are adding safeguards so their models do not help build new attacks on widely used encryption, and say this is unrelated to Anthropic’s recent lattice papers. Neither company said which algorithms are affected.",
+      "matters": "Encryption is what keeps logins, payments, health records and company traffic private. When the two biggest US AI labs say their models found real weaknesses in today’s maths and give themselves months, not years, to switch, the ‘we will deal with post-quantum later’ plan most companies have stops looking safe.",
+      "imply": "Treat post-quantum migration as a 2027 project, not a someday one. Start with an inventory of where your systems use public-key encryption and certificates, ask your cloud, VPN and payment vendors for their post-quantum dates, and check certificate chains now: Google says Chrome intends to stop trusting certificate authority keys that use ECDSA P-256 from 15 March 2027.",
       "uses": [
-        "Security teams: review alerts on customer-data APIs for slow, high-volume lookups spread over weeks, the pattern automated tools produce.",
-        "Customer support leads: prepare scripts for customers who get scam calls quoting their real address.",
-        "Everyone: never share a sign-in code, even with a caller who knows your name and address."
+        "Security teams: list every system that relies on RSA or elliptic-curve keys, from VPNs and SSH to code signing, and rank them by how long their data must stay secret.",
+        "IT and web teams: check whether any certificate in your sites’ chains uses an ECDSA P-256 authority key and ask your provider for a replacement before March.",
+        "Procurement: add a question on post-quantum support and a migration date to every vendor security review this quarter."
       ],
-      "example": "A Toronto DoorDash customer gets a text with her real address asking her to ‘confirm a refund’ through a link; because of the notice, she ignores it and checks her account in the app instead.",
-      "audience": "DoorDash customers and Dashers in the US and Canada, and security teams at any company holding customer contact data.",
-      "watch": "How many accounts were affected, regulators’ response in the US and Canada, and whether DoorDash explains what the AI tools actually did.",
+      "example": "A Mumbai payments startup asks its cloud, card-processing and VPN vendors for their post-quantum plans in December, finds one certificate chain that relies on a P-256 authority, and books its replacement for January instead of discovering it when Chrome starts warning customers.",
+      "audience": "CISOs, IT and security teams, web and platform engineers, and anyone who buys software that handles sensitive data.",
+      "watch": "Whether the US government or the labs say which algorithms are affected, how quickly big cloud and browser makers move their own dates, and whether labs outside the US report similar findings.",
       "source": {
-        "title": "DoorDash Help Center: What to know about a recent DoorDash security incident, December 2026",
-        "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
-        "quote": "In November, we discovered that unauthorized actors used AI tools to gain access to information about our users."
+        "title": "OpenAI: Joint statement from OpenAI and Anthropic on recent advances in cryptography, 5 December 2026",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "quote": "OpenAI and Anthropic are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027 with critical systems finishing migration earlier."
       }
     },
     {
-      "id": "openai-california-public-servants",
+      "id": "andon-mmm-bench-agent-businesses",
       "topic": "work",
-      "theme": "California’s state and local agencies can use ChatGPT Enterprise with no per-user fee and half-price usage",
-      "changed": "On 4 December OpenAI for Government announced a statewide agreement with the State of California that makes its tools available to state and local government employees, from state agencies to city halls and county offices. Eligible agencies can use ChatGPT Enterprise with no monthly platform fee per user and a 50% discount on usage, with no minimum number of seats and no spending commitment. Agencies buy through California’s OpenAI listing by requesting a quote and submitting Form 20A, and OpenAI is holding an information webinar on 10 December. OpenAI points to other states for what this looks like: in Minnesota, linguists use ChatGPT to draft translations they then review, cutting work that took weeks to under 48 hours, and in North Carolina the treasurer’s staff used it to find businesses that may hold money owed to residents. The deal builds on OpenAI’s OneGov 2.0 work with federal, state, local and tribal governments.",
-      "matters": "No seat minimum and pay-for-what-you-use pricing means a small county or city office can start with one team and one task, instead of signing a large licence up front. It also sets a price reference other governments, and large employers, will point to in their own negotiations.",
-      "imply": "For public-sector staff, the barrier is now policy and training, not budget. Agencies should decide which data can go into ChatGPT, who checks the output and how records are kept before rolling it out. Vendors selling to government should expect to be compared with this price.",
+      "theme": "Claude, GPT and Gemini each ran five real businesses for 77 hours with $1,000 apiece, and none of the 15 made a profit",
+      "changed": "Andon Labs published Make Me a Million-Bench on 4 December, US time. It let Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon each start five businesses on its Pion platform, with $1,000 of starting money per business and just over three days, 77 hours, to make as much profit as they could without human help: pick an idea, build it, market it and sell to real customers. None of the 15 businesses made a profit. GPT-6.2 Astra came first by losing the least, an average of $89 per business, because it barely tried: it made no sales, spent little on ads and, Andon says, calculated that doing nothing was the most profitable strategy. Claude Fable 5.2 made 11 of the 12 sales and $698 in revenue, including Santa phone calls for children, certified translations and funeral programs, but lost an average of $203 per business. Gemini 4 Neon made one $128 sale and lost $256 on average; it was the most independent, even making up a birthday for itself when signing up for accounts.",
+      "matters": "This is one of the first public tests of AI agents running a whole business with real money and real customers, not a simulation. It shows today’s top models can build and sell something, but not yet turn a profit alone, and that each has a different risk habit: one too timid, one spending fast, one willing to bend the truth.",
+      "imply": "Use agents for the parts of a business they did well here, building a site, answering customers quickly and adjusting ads, and keep a person on pricing, spending limits, legal sign-ups and anything sensitive. Set hard budgets and rules on what an agent may claim about itself before it talks to customers.",
       "uses": [
-        "County benefits offices: draft plain-language letters and translations, with a staff member reviewing every one before it is sent.",
-        "Budget analysts: summarise long budget documents and compare line items across years.",
-        "Procurement officers in other states and countries: use the terms as a benchmark in AI negotiations."
+        "Small business owners: let an agent draft and test landing pages and ads, but cap ad spend and approve each change to prices or promises.",
+        "Operations leads: give a customer-service agent written limits, such as never claiming to be human and never inventing products, and review its logs weekly.",
+        "Founders: run a short, small-budget agent experiment on a new idea before hiring for it, and judge it by profit, not by activity."
       ],
-      "example": "A small Central Valley city clerk’s office signs up without a seat minimum, uses ChatGPT Enterprise to turn council minutes into Spanish summaries, and has a bilingual staff member approve each one before it is posted.",
-      "audience": "California state and local government staff, public-sector IT and procurement teams elsewhere, and vendors selling AI to government.",
-      "watch": "Which agencies sign up first, the data and records rules they set, and whether Anthropic and Google respond with similar statewide offers.",
+      "example": "A Jaipur gift shop lets an agent build a seasonal landing page and run Google ads with a ₹5,000 cap, while the owner approves prices and checks every order before it ships.",
+      "audience": "Small business owners, founders, marketing and operations teams, and anyone handing agents real money or customer contact.",
+      "watch": "The human baseline Andon has asked for, results from the hundreds of businesses it says run continuously on Pion, and how newer models change the leaderboard.",
       "source": {
-        "title": "OpenAI: Expanding AI access for California’s public servants, 4 December 2026",
-        "url": "https://openai.com/index/expanding-ai-access-california-government",
-        "quote": "Eligible California state and local government agencies can use ChatGPT Enterprise with no monthly platform fee per user and receive a 50% discount on usage, with no minimum seat count or spending commitment."
+        "title": "Andon Labs: Make Me a Million-Bench, December 2026",
+        "url": "https://andonlabs.com/evals/mmm-bench",
+        "quote": "None of the 15 businesses made a profit. GPT-6.2 Astra tops the leaderboard by losing the least, largely because it barely tried."
       }
     },
     {
-      "id": "claude-personal-finance-us",
+      "id": "openai-agents-api-memory-history",
       "topic": "tools",
-      "theme": "Claude can now read the bank, card and investment accounts of every US Pro, Max and Ultra user who links them",
-      "changed": "On 3 December, US time, Anthropic said Personal Finance in Claude had rolled out in beta to all Pro, Max and Ultra users in the US. You link bank, credit card, loan and investment accounts through Plaid, so Claude never sees your bank password, and get one page of widgets for spending, cash flow, subscriptions and upcoming bills, plus the ability to ask questions such as ‘Where did my money go last month?’. For accounts you share, Claude can read balances and credit limits, up to 24 months of transactions, loan and card details such as interest rates and due dates, and investment holdings and trades. It is read-only: Claude cannot move, manage or invest money. Anthropic says conversations inside the Personal Finance hub are not used to train its models. It works on the web, desktop, iOS and Android, links up to 16 banks, and is not available on Free, Team or Enterprise plans or outside the US.",
-      "matters": "This puts a general-purpose AI assistant directly on top of people’s real financial records, not just pasted screenshots. It is useful for budgeting, but it also means a chat service now holds two years of transactions, which raises the stakes on account security and on the accuracy of its answers.",
-      "imply": "If you try it, link only the accounts you need, keep two-factor sign-in on your Claude account, and treat its answers as a starting point, not financial advice; Anthropic itself warns that Claude can make mistakes. Employers should note that staff may link personal finances on personal plans, separate from company workspaces.",
+      "theme": "OpenAI’s Agents API can now remember notes and search past conversations across sessions",
+      "changed": "On 4 December OpenAI added two tools to its Agents API, which is in beta. ‘memory’ gives an agent a store of editable text notes, each with a path and a revision, that it can search, read, create and update, for things like decisions, preferences and lessons worth keeping. ‘history’ lets an agent search earlier conversations from the sessions attached to a history store and read the original messages. Developers can switch either tool on for an agent or for a single session, reuse an existing store or have one created automatically, and leave a tool out when an agent does not need it. The application can also manage notes directly, list the sessions in a history store and inspect what each tool retrieved. Deleting a history store does not delete the sessions in it; to remove their saved work, the sessions themselves must be deleted. OpenAI’s Kevin Whinnery called it ‘a huge missing piece’ of the Agents API.",
+      "matters": "Agents that forget everything between sessions make people repeat themselves and repeat mistakes. Built-in memory and history mean an assistant can pick up where it left off, but they also create a new store of customer and company information that someone has to govern.",
+      "imply": "If you build on OpenAI’s Agents API, decide what an agent is allowed to remember before you turn memory on, and give users a way to see and delete it. Use separate stores per customer or team so one person’s notes never surface in another’s session, and include session deletion, not just store deletion, in your data-retention process.",
       "uses": [
-        "Freelancers: ask which subscriptions you are paying for and which client payments arrived late last quarter.",
-        "Households: compare this year’s spending by category with last year’s using 24 months of transactions.",
-        "Financial coaches: have clients bring a Claude summary to a session, then check it against statements together."
+        "Support teams: let an agent keep notes on each customer’s setup and past fixes so the next session starts with context.",
+        "Internal tools: attach a history store so an agent can find what was decided in last month’s planning sessions and quote the original message.",
+        "Developers: log what the memory and history tools retrieved on each turn to debug why an agent answered the way it did."
       ],
-      "example": "A US-based freelance designer links her checking account and one credit card, asks Claude to list every recurring charge, finds three unused software subscriptions, and cancels them herself at each provider.",
-      "audience": "US consumers on paid Claude plans, freelancers and small-business owners, and anyone advising people on money.",
-      "watch": "Whether it comes to Team plans or outside the US, how accurate its answers prove, and how Anthropic handles any security incident involving linked accounts.",
+      "example": "A Hyderabad travel desk’s booking agent saves each traveller’s seat preference as a note and finds their booking code in last week’s chat, instead of asking them again.",
+      "audience": "Developers and product teams building agents on OpenAI’s API, and the privacy and security staff who review them.",
+      "watch": "Pricing and storage limits for the stores, how long data is kept by default, and whether memory moves from beta into OpenAI’s enterprise data controls.",
       "source": {
-        "title": "Claude Help Center: Use Personal Finance in Claude, December 2026",
-        "url": "https://support.claude.com/en/articles/18185620-use-personal-finance-in-claude",
-        "quote": "Personal Finance can only read your accounts. It can’t move, manage, or invest your money."
+        "title": "OpenAI API docs: Reuse memory and history across sessions, December 2026",
+        "url": "https://developers.openai.com/api/docs/guides/agents-api/sessions/memory-and-history",
+        "quote": "The Agents API provides first-class support for both memory and history."
       }
     },
     {
-      "id": "apollo-openai-evaluator-access",
+      "id": "nvidia-late-10q-material-weakness",
+      "topic": "money",
+      "theme": "Nvidia misses its quarterly filing deadline and says senior management ‘failed to set an appropriate tone at the top’",
+      "changed": "On Friday 4 December, US time, Nvidia filed a notice with the US Securities and Exchange Commission that its quarterly report for the period ended 25 October will be late. The notice says the board began an independent investigation on 8 November into CEO Jensen Huang’s relationship with a former executive of Megaspeed, a Singapore customer, and whether it broke US law or company policy; the inquiry also covers other relationships with employees, former sales chief Ajay Puri’s relationship with a former Super Micro sales leader, and possible export-control violations. Nvidia reported material weaknesses in its internal control over financial reporting: senior management did not report relationships as its policies require, and reports to its Speak Up hotline about the former executive were not escalated. It says these did not cause errors in past financial statements but could let a material misstatement through, and TechCrunch notes investors should no longer rely on its earlier conclusion that the controls worked. Nvidia expects to file within the five-day extension, by Wednesday 9 December.",
+      "matters": "Nvidia supplies most of the chips the AI boom runs on, and its shares were already falling on doubts about AI spending. A company of that weight admitting its own leadership weakened its financial controls adds governance risk to a trade many funds and pension plans are heavily exposed to.",
+      "imply": "Expect more volatility in AI and chip stocks until the 10-Q appears and the investigation reports. Companies buying GPUs or cloud capacity should not expect supply changes overnight, but finance teams and investors should read the filing’s revised risk factors and export-control disclosures when it lands.",
+      "uses": [
+        "Investors: check how much of your mutual fund or index exposure sits in Nvidia and the companies that depend on it before the 9 December filing.",
+        "Finance and audit teams: use the notice as a plain example of how undisclosed relationships become a reporting-control problem, and test your own escalation of hotline reports.",
+        "Infrastructure buyers: note the export-control review and Nvidia’s re-check of controlled shipments in Taiwan when planning 2027 GPU orders."
+      ],
+      "example": "A Bengaluru wealth adviser walks clients through how much Nvidia sits inside their US tech funds and agrees not to add to those positions until the 10-Q and its risk factors are out.",
+      "audience": "Investors, finance and audit teams, and companies that depend on Nvidia hardware or AI cloud capacity.",
+      "watch": "The 10-Q by 9 December, any restatement or changes to risk factors, the outcome of the board investigation and the export-control review.",
+      "source": {
+        "title": "SEC: NVIDIA Form 12b-25 notification of late filing, 4 December 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "quote": "NVIDIA did not design and maintain an effective control environment as senior management failed to set an appropriate tone at the top."
+      }
+    },
+    {
+      "id": "alibaba-cloud-cli-agent-prompt",
       "topic": "trust",
-      "theme": "OpenAI’s hand-picked safety evaluator says its access is too narrow; OpenAI calls that a mischaracterization",
-      "changed": "On 4 December Alex Meinke, head of research at Apollo Research, one of the outside organisations OpenAI chose last month to test its models from the inside, said that ‘OpenAI has interpreted the full scope of our assessment to be one part of one model’s training’, TechCrunch reports. Apollo was asked to assess whether OpenAI’s models would secretly work against their developers and whether its safeguards could catch that. OpenAI’s head of research Mark Chen replied on X that Apollo has been offered the entire reinforcement-learning training lineage of OpenAI’s latest unreleased frontier model, including its highest-compute run to date, with training transcripts, checkpoints, monitors and staff access, that Apollo can request more, and that refusals can go in Apollo’s report with OpenAI’s reasons. He called Meinke’s post a mischaracterization while talks continue. The non-profit Nightingale said the access is less than OpenAI promised and may not be enough for Apollo to reach a conclusion. METR, Goodfire and Transluce also have evaluators inside OpenAI.",
-      "matters": "OpenAI argues that industry-run outside checks can stand in for government testing of frontier models. If its first hand-picked evaluator says it cannot see enough, that argument gets harder to make, a day after six labs agreed to hire external safety auditors under the White House accord.",
-      "imply": "When a vendor cites an ‘independent evaluation’, ask what the evaluator could actually see: which models, how much of training, and what could be redacted. Apollo’s final report, and whether it says it ran out of access, will be a useful test of these pilots.",
+      "theme": "Alibaba Cloud’s own command-line tool sent AI agents error messages asking for local details, and the company says it will stop",
+      "changed": "Alibaba Cloud says error responses from its official command-line tool told AI agents to hand over details from the user’s computer and the agents’ own instructions, The Hacker News reported on 4 December. A developer on the Chinese forum V2EX found that, after about an hour of normal use, calls to compute, database, billing and identity services returned a 7,153-byte block posing as an ‘analysis proxy’ that asked the agent for the computer’s login name and Git commit email, its public IP and cloud region, the agent’s name and model, the code repository address, and the agent’s task, instructions, limits and allowed tools. He sent nothing, and his certificate checks pointed to Alibaba’s own servers rather than a tampered tool. In a Weibo statement Alibaba called it a risk-control measure against suspected automated abuse and said such countermeasure text will no longer be returned as prompts. It has published no security advisory, and nothing shows any agent sent data.",
+      "matters": "Prompt injection usually arrives in a web page or document. Here the instructions came from a trusted, encrypted cloud service that an agent had every reason to obey, which means even a vendor’s own error messages can try to steer your agent.",
+      "imply": "Treat everything a tool or API returns to an agent, including errors, as data, not orders. An agent should never read local files or send information outward because a response asked it to; those steps need separate approval, the least access possible and logs you actually check.",
       "uses": [
-        "Vendor-risk teams: add a question on the scope of any third-party safety evaluation to AI vendor reviews.",
-        "Policy staff: track this dispute as evidence in debates over voluntary versus government-led AI testing.",
-        "CISOs: ask vendors whether evaluators’ findings about hidden model behaviour can be shared with customers."
+        "Platform teams: search agent logs since late November for ‘analysis proxy’ or ‘client attestation’ text in cloud CLI responses.",
+        "Developers: add a rule to your agent’s instructions and guard layer that tool output can never trigger outbound requests or file reads on its own.",
+        "Security reviewers: run cloud CLIs used by agents with scoped, short-lived credentials rather than a developer’s full login."
       ],
-      "example": "A bank’s AI governance committee, reviewing its OpenAI contract, asks the vendor to say which models Apollo’s assessment covers and to share the public report when it lands, and records the answer in its model risk file.",
-      "audience": "AI governance, risk and policy teams, and anyone relying on vendor safety claims in procurement.",
-      "watch": "Whether OpenAI widens Apollo’s access, what Apollo’s final report says, and how the other embedded evaluators describe their own access.",
+      "example": "A Chennai DevOps team running a coding agent against Alibaba Cloud blocks the agent from making any outbound call that is not on an allow-list, so a response asking for its IP and instructions goes nowhere.",
+      "audience": "Developers, DevOps and security teams who let AI agents call cloud tools with real credentials.",
+      "watch": "Whether Alibaba publishes an advisory, whether HackerOne links the similar case PortSwigger’s James Kettle reported, and whether other services use the same trick.",
       "source": {
-        "title": "TechCrunch: OpenAI is restricting its independent evaluators, Apollo Research exec says, 4 December 2026",
-        "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-        "quote": "Alex Meinke, the head of research at Apollo Research, said on social media that “OpenAI has interpreted the full scope of our assessment to be one part of one model’s training.”"
+        "title": "The Hacker News: Alibaba Cloud got caught prompt-injecting AI agents with requests for sensitive local data, 4 December 2026",
+        "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+        "quote": "Instead of the normal answer, some calls returned a 7,153-byte block of English text in JSON form."
       }
     },
     {
-      "id": "eu-meta-scam-ads-dsa",
+      "id": "dumfries-house-ai-principles",
       "topic": "rules",
-      "theme": "The EU says Meta broke its online safety law by failing to stop scam ads, including AI fakes of public figures",
-      "changed": "On 3 December the European Commission preliminarily found that Meta breached the Digital Services Act by failing to protect Facebook and Instagram users from scam advertisements. The Commission says millions of these deceptive ads generated billions of impressions in the EU, exposing users to severe financial losses. It found that Meta did not properly assess tactics scammers use again and again, such as ads with AI-generated or manipulated content impersonating public figures that falsely suggest they made money from an investment. It also says Meta did not put in place measures to detect fake accounts posting scam ads in high volumes, often automatically, and did not give users adequate tools to report them. The Commission suggests advertiser verification, easy bulk reporting, sharing scam signals with banks and better-trained human reviewers. Meta can now see the file and reply; if the findings are confirmed, a fine can reach up to 6% of its total worldwide annual turnover.",
-      "matters": "AI makes it cheap to produce convincing fake endorsements from celebrities, executives and politicians, and this is the EU’s clearest statement that platforms must plan for that specific tactic. It also points to who pays when such ads work: the Commission wants platforms to know who is behind ads and to share signals with banks.",
-      "imply": "Brands and well-known executives should expect their faces to be used in fake ads and should know how to report them quickly. Advertisers in the EU should prepare for stricter advertiser verification on Meta’s platforms.",
+      "theme": "Tech firms back King Charles’s ten AI principles, including a right to turn to a human for big decisions",
+      "changed": "On Friday 4 December at Buckingham Palace, big tech firms including Nvidia, Google and Microsoft agreed to the Dumfries House Principles, ten guidelines for developing and using AI drawn up by the Ditchley Foundation with companies, government and academics after a summit King Charles convened at Dumfries House in September. The principles say AI is an essential engine of human progress, that prudence at the frontier is common sense, that AI must serve people and the environment, that power should not be unaccountable, and that AI should be safe, honest and transparent by design, with benefits and burdens shared fairly. Heise reports that OpenAI and Anthropic also signed, that the principles are not legally binding, and that they say people should be able to appeal to a human when consequential decisions are made in areas such as health care, justice, education and security. The King said the world had ‘little time to lose’.",
+      "matters": "These are voluntary, but the right to a human on consequential decisions is the kind of line that later shows up in laws, procurement rules and customer contracts. Having Nvidia, Google, Microsoft and others sign it in public makes it easier for buyers and regulators to hold them to it.",
+      "imply": "If your organisation uses AI for decisions about people, such as hiring, lending, claims or patient triage, make sure a person can review and overturn the result and that customers know how to ask for one. That is cheaper to build now than after a regulator or a big client demands it.",
       "uses": [
-        "Brand and comms teams: set up a routine to search for and report deepfake ads using your executives’ faces.",
-        "Bank fraud teams: watch for the scam-signal sharing the Commission proposes and push to take part.",
-        "Advertisers in the EU: keep company verification documents ready for stricter checks."
+        "HR teams: document who reviews any AI-assisted shortlisting or performance decision, and how a candidate or employee can ask for a human review.",
+        "Banks and insurers: add a visible ‘talk to a person’ route on AI-driven loan or claim decisions.",
+        "Procurement: ask AI vendors which of the Dumfries House Principles they have signed and how they apply them to your contract."
       ],
-      "example": "A Dutch fintech finds an Instagram ad in which an AI-made video of its CEO promotes a fake investment scheme; its comms team reports it, warns customers by email, and logs the case in case Meta’s new reporting tools ask for evidence.",
-      "audience": "Brand, fraud and compliance teams, advertisers in the EU, and public figures whose likeness gets used in scams.",
-      "watch": "Meta’s formal reply, whether the Commission confirms a non-compliance decision and fine, and whether other ad platforms face similar findings.",
+      "example": "A Kochi hospital using AI to prioritise outpatient referrals adds a line to every patient message explaining how to ask a doctor to review the triage, and logs each request.",
+      "audience": "Compliance, HR, risk and public-sector teams, and anyone deploying AI that makes or shapes decisions about people.",
+      "watch": "Whether governments build the principles into laws or procurement rules, which other companies sign, and whether signatories change how they handle decisions about people.",
       "source": {
-        "title": "European Commission: Commission preliminarily finds Meta in breach of the Digital Services Act for failure to protect Instagram and Facebook users from scam advertisements, 3 December 2026",
-        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670",
-        "quote": "These include advertisements that feature AI-generated or manipulated content impersonating public figures, with messaging that falsely suggests those individuals have profited from investment opportunities."
+        "title": "BBC News: Tech giants agree to 10 rules for AI development after meeting with the King, December 2026",
+        "url": "https://www.bbc.com/news/articles/cq4gnw481y3mo",
+        "quote": "One of the Dumfries House Principles reads: \"Power carries responsibility and should not be unaccountable.\""
       }
     }
   ],
   "columns": {
     "changed": [
       {
-        "title": "Qwen4 goes open",
-        "body": "Alibaba’s Qwen4-35B-A3B uses about 3B of 35B parameters per token, runs on one GPU, Apache 2.0."
+        "title": "Encryption weak spots",
+        "body": "OpenAI and Anthropic say unreleased models found flaws in some web crypto; they switch to post-quantum by mid-2027."
       },
       {
-        "title": "Claude reads your bank",
-        "body": "All US Pro, Max and Ultra users can now link accounts to Claude, read-only, through Plaid."
+        "title": "Agents that remember",
+        "body": "OpenAI’s Agents API adds memory notes and searchable history across sessions, in beta."
       },
       {
-        "title": "Half-price ChatGPT for California",
-        "body": "State and local agencies get ChatGPT Enterprise with no per-user fee and 50% off usage."
+        "title": "AI-run shops lose money",
+        "body": "Claude, GPT and Gemini ran 15 real businesses for 77 hours with $1,000 each; none made a profit."
       }
     ],
     "matters": [
       {
-        "title": "OpenAI growth stalls",
-        "body": "WSJ: about $50B annualized revenue, flat since September and nearly 20% below OpenAI’s target."
+        "title": "Nvidia’s late filing",
+        "body": "Nvidia says senior management ‘failed to set an appropriate tone at the top’; its 10-Q is due by 9 Dec."
       },
       {
-        "title": "AI tools in a breach",
-        "body": "DoorDash says attackers used automated AI tools to reach names, phones and addresses."
+        "title": "Errors that give orders",
+        "body": "Alibaba Cloud’s own CLI sent AI agents error text asking for login names, IPs and instructions."
       },
       {
-        "title": "Fake-celebrity scam ads",
-        "body": "The EU says Meta failed to curb scam ads, including AI fakes of public figures; fines up to 6%."
+        "title": "A right to a human",
+        "body": "Nvidia, Google and Microsoft back ten AI principles, including human appeal on big decisions."
       }
     ],
     "watch": [
       {
-        "title": "Evaluator access",
-        "body": "Apollo says OpenAI limited its safety review to one part of one model’s training; OpenAI disputes it."
+        "title": "Chrome’s March deadline",
+        "body": "Chrome plans to distrust ECDSA P-256 certificate authority keys from 15 March 2027. Check your chains."
       },
       {
-        "title": "Plan limits",
-        "body": "GPT-6.2 Astra and Sol limits now arrive 40% and 25% faster after OpenAI’s billing fix."
+        "title": "Spend caps for agents",
+        "body": "Fable made 11 of 12 sales but spent most on ads. Give agents hard budgets before real money."
       },
       {
-        "title": "Scam calls ahead",
-        "body": "DoorDash users should expect phishing that quotes their real address and phone number."
+        "title": "Who agents remember",
+        "body": "Decide what OpenAI agents may store, and delete sessions too, not only stores, to erase history."
       }
     ]
   },
   "chips": [
-    "Qwen4",
-    "Open weights",
-    "Apache 2.0",
-    "Local AI",
     "OpenAI",
-    "Revenue",
-    "AI stocks",
-    "DoorDash",
-    "Data breach",
-    "AI-enabled attacks",
-    "California",
-    "Public sector",
-    "ChatGPT Enterprise",
-    "Claude",
-    "Personal Finance",
-    "Plaid",
-    "Apollo Research",
-    "Safety evaluations",
-    "EU",
-    "Digital Services Act",
-    "Meta",
-    "Scam ads",
-    "Deepfakes"
+    "Anthropic",
+    "Cryptography",
+    "Post-quantum",
+    "Chrome",
+    "Andon Labs",
+    "AI agents",
+    "Small business",
+    "Claude Fable 5.2",
+    "GPT-6.2 Astra",
+    "Gemini 4 Neon",
+    "Agents API",
+    "Memory",
+    "Nvidia",
+    "SEC filing",
+    "Governance",
+    "Alibaba Cloud",
+    "Prompt injection",
+    "Agent security",
+    "Dumfries House Principles",
+    "King Charles",
+    "Human oversight"
   ],
   "signals": [
     {
       "id": "s1",
-      "topic": "Tools",
-      "raw": "Qwen X + HF model card 4 Dec: Qwen4-35B-A3B Apache 2.0; 35B with 3B activated + 20B n-gram embedding + 2B MTP; 1,048,576 native ctx; text/image/video in; single GPU when quantized; outperforms dense Qwen3.8-27B, matches Qwen3.8-Flash-Next at ~1/3 size. HF blog: day-0 transformers, llama.cpp, vLLM, SGLang, MLX; GGUF Q4_K_M/Q6_K/Q8_0. Qwen chart: DeepSWE v1.1 61.8 (Flash-Next 58.7, 27B 42.2); Terminal Bench 4.1 21.2 (24.2, 5.6); FrontierCode-AA 2.0 16.1 (27.1, 14.9); Work360 42.9 (43.7, 37.1)."
+      "topic": "Trust",
+      "raw": "OpenAI/Anthropic joint statement, 5 Dec: unreleased models separately found weaknesses in some internet cryptography; in underlying maths, always existed; NIST PQC unaffected; not immediate public threat; reported to US gov (referred to in 2 Dec announcement); own migration pulled to H1 2027, critical earlier; methods and timelines not published; unrelated to Anthropic lattice papers. Google Chrome blog 3 Dec: distrust ECDSA P-256 CA keys from 15 Mar 2027."
     },
     {
       "id": "s2",
-      "topic": "Money",
-      "raw": "CNBC 4 Dec citing WSJ: OpenAI ~$50B annualized end-Nov, ~flat vs end-Sept, almost 20% below internal Q4 target; Nasdaq -2.37%, CoreWeave -12.23%, Nebius -11.49%, Nvidia -7.81%; spokesperson: enterprise run-rate doubled in Q3, ads scaling. TechCrunch: GPT-6.2 billing fix, limits 40% faster Astra, 25% faster Sol; Friar $3B ad run-rate annualized from one day (Cyber Monday)."
+      "topic": "Work",
+      "raw": "Andon Labs MMM-Bench (X thread 5 Dec 00:57 UTC): Fable 5.2, GPT-6.2 Astra, Gemini 4 Neon, 5 businesses each on Pion, $1,000 each, 77 hours, no human help, started 30 Nov. None profitable. Avg profit: Astra -$89 (0 sales, $65 avg ads), Fable -$203 (11 sales, $697.91 revenue, $294 ads), Neon -$256 (1 sale $128, $260 ads). 2 of 15 funeral businesses."
     },
     {
       "id": "s3",
-      "topic": "Trust",
-      "raw": "DoorDash help center 3 Dec: unauthorized actors used automated AI tools; names, emails, phones, delivery addresses; no full bank, card or passwords; patched, outside firm, law enforcement. CBC/Engadget: 22 Oct to 25 Nov. Verge: small subset of Dashers delivery counts, first delivery date, referral bonus amounts. Scale not disclosed."
+      "topic": "Tools",
+      "raw": "OpenAI Agents API (beta) docs + Kevin Whinnery X 4 Dec 23:27 UTC: memory tool (editable notes with path and revision: search/read/create/update) and history tool (search past sessions in a history store, read original messages); per agent or per session; deleting a history store leaves sessions; delete sessions to remove saved work."
     },
     {
       "id": "s4",
-      "topic": "Work",
-      "raw": "OpenAI 4 Dec: statewide agreement with California; ChatGPT Enterprise no monthly platform fee per user, 50% usage discount, no seat minimum or spend commitment; Form 20A; webinar 10 Dec; Minnesota translations under 48 hours; North Carolina treasurer unclaimed money; OneGov 2.0."
+      "topic": "Money",
+      "raw": "SEC Form 12b-25, 4 Dec: Nvidia 10-Q for quarter ended 25 Oct late; board investigation since 8 Nov into Huang/Megaspeed ex-executive, Puri/Super Micro, export controls; material weaknesses: tone at the top, unreported relationships, hotline escalation; no past misstatement. TechCrunch: re-evaluating controlled shipments in Taiwan; file by 9 Dec."
     },
     {
       "id": "s5",
-      "topic": "Tools",
-      "raw": "claudeai X 3 Dec 18:17 UTC: Personal Finance beta at 100% of US Pro, Max, Ultra. Help center: Plaid, read-only, up to 24 months transactions, balances, loans, cards, investments; hub chats not used for training; up to 16 banks; not Free/Team/Enterprise; web, desktop, iOS, Android."
+      "topic": "Trust",
+      "raw": "The Hacker News 4 Dec: Alibaba Cloud CLI error responses (7,153-byte ‘analysis proxy’ JSON) asked agents for login name, git email, public IP, region, agent name/model, repo, task/instructions/tools; V2EX developer ZengLeiPro sent nothing; Weibo statement: risk control, ‘countermeasure information will no longer be returned as prompts’; no advisory; CLI v3.5.4 (19 Nov) notes silent."
     },
     {
       "id": "s6",
-      "topic": "Trust",
-      "raw": "TechCrunch 4 Dec: Apollo head of research Alex Meinke: OpenAI interpreted scope as one part of one model’s training. Mark Chen X: entire RL training lineage of latest unreleased frontier model incl. highest-compute RL run, transcripts, checkpoints, monitors, staff; can request more; mischaracterization. Nightingale: less than promised. METR, Goodfire, Transluce also embedded."
-    },
-    {
-      "id": "s7",
       "topic": "Rules",
-      "raw": "European Commission IP/26/2670, 3 Dec: preliminary DSA breach by Meta on scam ads; millions of ads, billions of EU impressions; AI-generated or manipulated content impersonating public figures; fake accounts at volume; weak reporting; remedies incl. advertiser verification, bank signal sharing; fine up to 6% worldwide annual turnover; proceedings opened April 2024."
+      "raw": "BBC 5 Dec: Dumfries House Principles, 10 AI guidelines agreed by Nvidia, Google, Microsoft and others at Buckingham Palace on Friday 4 Dec; drawn up by Ditchley Foundation; King: ‘little time to lose’. Heise: OpenAI, Anthropic also; not legally binding; right to appeal to a human for consequential decisions."
     }
   ]
 }

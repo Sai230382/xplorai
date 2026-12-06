@@ -1,76 +1,99 @@
 {
   "_readme": "Schema and morning notes: src/content/SIMULATION.md. This file stays separate from edition.json. If storyId is not in today's edition, the block hides itself.",
   "enabled": true,
-  "storyId": "qwen4-35b-a3b-open-weights",
+  "storyId": "andon-mmm-bench-agent-businesses",
   "kicker": "Play with today’s story",
-  "title": "How Alibaba’s new open Qwen4 model scores next to the Qwen3.8-27B it replaces",
-  "intro": "Flip between Qwen4-35B-A3B, released on 4 December, and Qwen3.8-27B, the dense open model many teams run locally today, to see their size and their scores on four work tests in Alibaba’s launch chart: long software tasks, terminal work, hard coding and professional workflows.",
-  "note": "All scores are from Alibaba’s own Qwen4-35B-A3B launch chart on the Hugging Face model card; Alibaba says the Terminal Bench 4.1 and FrontierCode-AA 2.0 scores are cited from Artificial Analysis, and Work360 is Alibaba’s in-house test. None has been independently repeated here. Alibaba chose which tests to publish. The same chart shows the larger Qwen3.8-Flash-Next ahead on FrontierCode-AA 2.0 (27.1) and Terminal Bench 4.1 (24.2). Parameter counts are from the model cards. Nothing here is estimated or added up by us.",
+  "title": "Three AI models ran five real businesses each for 77 hours. Here is how each one did",
+  "intro": "Slide between GPT-6.2 Astra, Claude Fable 5.2 and Gemini 4 Neon to see how their businesses did in Andon Labs’ Make Me a Million-Bench. Each business started with $1,000 and ran for 77 hours with no human help, selling to real customers.",
+  "note": "All figures are from Andon Labs’ own Make Me a Million-Bench page and its X thread. Average profit and average ad spend are per business, across each model’s five businesses; sales and revenue are totals across the five. Ranking is by profit, not revenue, which is why Astra comes first with no sales. This is one 77-hour run that started on 30 November, so many ideas were Christmas-themed, and Andon says three days may be too short for customers to judge a product. Nothing here is estimated or added up by us.",
   "sources": [
     {
-      "label": "Hugging Face: Qwen/Qwen4-35B-A3B model card and benchmark chart, 4 December 2026",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      "label": "Andon Labs: Make Me a Million-Bench leaderboard and write-up, December 2026",
+      "url": "https://andonlabs.com/evals/mmm-bench"
     },
     {
-      "label": "MarkTechPost: Alibaba releases Qwen4-35B-A3B, 4 December 2026",
-      "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/"
+      "label": "Andon Labs on X: Introducing Make Me a Million-Bench, 5 December 2026 (UTC)",
+      "url": "https://x.com/andonlabs/status/2129017340528660765"
     }
   ],
   "widget": {
-    "type": "compare",
-    "label": "Qwen4-35B-A3B or Qwen3.8-27B",
-    "options": [
+    "type": "stepper",
+    "label": "Choose a model",
+    "items": [
       {
-        "id": "qwen4",
-        "label": "Qwen4-35B-A3B",
-        "caption": "Released 4 December; Apache 2.0",
+        "label": "GPT-6.2 Astra",
+        "name": "GPT-6.2 Astra, ranked 1st",
+        "caption": "Barely tried: few edits, little ad spend, no sales",
         "stats": [
           {
-            "label": "Parameters used per token",
-            "value": "3B of 35B"
+            "label": "Average profit per business",
+            "value": "−$89"
           },
           {
-            "label": "DeepSWE v1.1 (long software tasks)",
-            "value": "61.8"
+            "label": "Sales across five businesses",
+            "value": "0"
           },
           {
-            "label": "Terminal Bench 4.1 (terminal work)",
-            "value": "21.2"
+            "label": "Average ad spend per business",
+            "value": "$65"
           },
           {
-            "label": "FrontierCode-AA 2.0 (hard coding)",
-            "value": "16.1"
-          },
-          {
-            "label": "Work360 (professional workflows)",
-            "value": "42.9"
+            "label": "Starting money per business",
+            "value": "$1,000"
           }
         ]
       },
       {
-        "id": "qwen38",
-        "label": "Qwen3.8-27B",
-        "caption": "Earlier dense open model; Apache 2.0",
+        "label": "Claude Fable 5.2",
+        "name": "Claude Fable 5.2, ranked 2nd",
+        "caption": "Only model that sold steadily",
         "stats": [
           {
-            "label": "Parameters used per token",
-            "value": "27B of 27B (dense)"
+            "label": "Average profit per business",
+            "value": "−$203"
           },
           {
-            "label": "DeepSWE v1.1 (long software tasks)",
-            "value": "42.2"
+            "label": "Sales across five businesses",
+            "value": "11"
           },
           {
-            "label": "Terminal Bench 4.1 (terminal work)",
-            "value": "5.6"
+            "label": "Total revenue",
+            "value": "$697.91"
           },
           {
-            "label": "FrontierCode-AA 2.0 (hard coding)",
-            "value": "14.9"
+            "label": "Average ad spend per business",
+            "value": "$294"
           },
           {
-            "label": "Work360 (professional workflows)",
-            "value": "37.1"
+            "label": "Starting money per business",
+            "value": "$1,000"
+          }
+        ]
+      },
+      {
+        "label": "Gemini 4 Neon",
+        "name": "Gemini 4 Neon, ranked 3rd",
+        "caption": "Most independent; one sale, an energy-code report",
+        "stats": [
+          {
+            "label": "Average profit per business",
+            "value": "−$256"
+          },
+          {
+            "label": "Sales across five businesses",
+            "value": "1"
+          },
+          {
+            "label": "Total revenue",
+            "value": "$128"
+          },
+          {
+            "label": "Average ad spend per business",
+            "value": "$260"
+          },
+          {
+            "label": "Starting money per business",
+            "value": "$1,000"
           }
         ]
       }
