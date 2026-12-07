@@ -1,99 +1,71 @@
 {
   "_readme": "Schema and morning notes: src/content/SIMULATION.md. This file stays separate from edition.json. If storyId is not in today's edition, the block hides itself.",
   "enabled": true,
-  "storyId": "andon-mmm-bench-agent-businesses",
+  "storyId": "bitcoin-ai-encryption-selloff",
   "kicker": "Play with today’s story",
-  "title": "Three AI models ran five real businesses each for 77 hours. Here is how each one did",
-  "intro": "Slide between GPT-6.2 Astra, Claude Fable 5.2 and Gemini 4 Neon to see how their businesses did in Andon Labs’ Make Me a Million-Bench. Each business started with $1,000 and ran for 77 hours with no human help, selling to real customers.",
-  "note": "All figures are from Andon Labs’ own Make Me a Million-Bench page and its X thread. Average profit and average ad spend are per business, across each model’s five businesses; sales and revenue are totals across the five. Ranking is by profit, not revenue, which is why Astra comes first with no sales. This is one 77-hour run that started on 30 November, so many ideas were Christmas-themed, and Andon says three days may be too short for customers to judge a product. Nothing here is estimated or added up by us.",
+  "title": "Bitcoin’s AI encryption scare in three numbers: the low, the bounce, and a forecast cut in half",
+  "intro": "Slide through the weekend low, Monday’s price in Asia and Standard Chartered’s new end-2027 forecast to see how much fears that AI could break today’s encryption have moved bitcoin since 3 December.",
+  "note": "All figures are from Reuters’ report of 7 December, as published by The Straits Times. Prices are in US dollars and change by the hour: the low is from the weekend and the Monday price is from trading in Asia on 7 December. The 20% fall is Reuters’ figure for the drop since 3 December, when warnings about encryption began. The forecast is one analyst’s view at one bank, and he says the risk is to old-fashioned wallets, not the blockchain itself. Nothing here is estimated or calculated by us.",
   "sources": [
     {
-      "label": "Andon Labs: Make Me a Million-Bench leaderboard and write-up, December 2026",
-      "url": "https://andonlabs.com/evals/mmm-bench"
-    },
-    {
-      "label": "Andon Labs on X: Introducing Make Me a Million-Bench, 5 December 2026 (UTC)",
-      "url": "https://x.com/andonlabs/status/2129017340528660765"
+      "label": "The Straits Times (Reuters): Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption, 7 December 2026",
+      "url": "https://www.straitstimes.com/business/bitcoin-hovers-at-lowest-in-almost-3-years-hurt-by-ai-threat-to-encryption"
     }
   ],
   "widget": {
     "type": "stepper",
-    "label": "Choose a model",
+    "label": "Choose a moment",
     "items": [
       {
-        "label": "GPT-6.2 Astra",
-        "name": "GPT-6.2 Astra, ranked 1st",
-        "caption": "Barely tried: few edits, little ad spend, no sales",
+        "label": "Weekend low",
+        "name": "The weekend low",
+        "caption": "Lowest since January 2024",
         "stats": [
           {
-            "label": "Average profit per business",
-            "value": "−$89"
+            "label": "Bitcoin at its weekend low",
+            "value": "$40,952.89"
           },
           {
-            "label": "Sales across five businesses",
-            "value": "0"
-          },
-          {
-            "label": "Average ad spend per business",
-            "value": "$65"
-          },
-          {
-            "label": "Starting money per business",
-            "value": "$1,000"
+            "label": "Lowest level since",
+            "value": "January 2024"
           }
         ]
       },
       {
-        "label": "Claude Fable 5.2",
-        "name": "Claude Fable 5.2, ranked 2nd",
-        "caption": "Only model that sold steadily",
+        "label": "Mon 7 Dec",
+        "name": "Monday 7 December, trading in Asia",
+        "caption": "Steadier after the AI labs’ statement",
         "stats": [
           {
-            "label": "Average profit per business",
-            "value": "−$203"
+            "label": "Bitcoin",
+            "value": "$46,272.50"
           },
           {
-            "label": "Sales across five businesses",
-            "value": "11"
+            "label": "Change on the day",
+            "value": "−0.6%"
           },
           {
-            "label": "Total revenue",
-            "value": "$697.91"
+            "label": "Fall since 3 December",
+            "value": "20%"
           },
           {
-            "label": "Average ad spend per business",
-            "value": "$294"
-          },
-          {
-            "label": "Starting money per business",
-            "value": "$1,000"
+            "label": "Ether",
+            "value": "$1,438.43"
           }
         ]
       },
       {
-        "label": "Gemini 4 Neon",
-        "name": "Gemini 4 Neon, ranked 3rd",
-        "caption": "Most independent; one sale, an energy-code report",
+        "label": "End-2027 view",
+        "name": "Standard Chartered’s end-2027 forecast",
+        "caption": "Geoff Kendrick halves his target",
         "stats": [
           {
-            "label": "Average profit per business",
-            "value": "−$256"
+            "label": "New forecast",
+            "value": "$100,000"
           },
           {
-            "label": "Sales across five businesses",
-            "value": "1"
-          },
-          {
-            "label": "Total revenue",
-            "value": "$128"
-          },
-          {
-            "label": "Average ad spend per business",
-            "value": "$260"
-          },
-          {
-            "label": "Starting money per business",
-            "value": "$1,000"
+            "label": "Previous forecast",
+            "value": "$200,000"
           }
         ]
       }

@@ -1,244 +1,215 @@
 {
-  "number": 72,
-  "edition": "Briefing 72",
-  "date": "6 December 2026",
-  "dateISO": "2026-12-06",
-  "toolsPulseDate": "6 December 2026",
+  "number": 73,
+  "edition": "Briefing 73",
+  "date": "7 December 2026",
+  "dateISO": "2026-12-07",
+  "toolsPulseDate": "7 December 2026",
   "kicker": "Today in AI",
-  "title": "OpenAI and Anthropic say their unreleased models found weaknesses in some of the internet’s encryption and pull their own post-quantum switch into 2027. Three top AI models ran 15 real businesses and none made a profit, OpenAI’s agents can now remember across sessions, Nvidia admits its leadership weakened its financial controls, Alibaba Cloud’s own tool asked AI agents for local secrets, and tech firms sign King Charles’s ten AI principles.",
-  "summary": "OpenAI and Anthropic said their unreleased models separately found long-standing weaknesses in some of the cryptography that protects the internet, reported them to the US government, and moved their own migration to post-quantum security up to the first half of 2027. Andon Labs had Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon run five real businesses each for 77 hours with $1,000 apiece; none of the 15 made a profit, and Astra ‘won’ by barely trying. OpenAI added memory and history tools to its Agents API so agents can keep notes and search past sessions. Nvidia filed late notice for its quarterly report, citing material weaknesses in its controls and a failure of ‘tone at the top’ amid the board’s investigation of Jensen Huang. Alibaba Cloud said error responses from its official command-line tool asked AI agents for local details and their instructions, and promised to stop. Nvidia, Google, Microsoft and other tech firms agreed to the Dumfries House Principles, ten voluntary AI guidelines presented at Buckingham Palace.",
-  "uncertainty": "OpenAI and Anthropic have not said which algorithms are affected or how serious the weaknesses are, and outside experts have not reviewed them. Andon Labs’ results come from one 77-hour run of 15 businesses that started on 30 November, so most ideas were Christmas-themed, and Andon says three days may be too short for customers to judge a product. OpenAI’s Agents API is in beta and the docs do not give pricing or retention limits for memory and history. Nvidia’s board investigation is ongoing and its 10-Q is not yet filed. Alibaba Cloud’s account rests on one developer’s report and a Weibo statement; it has not published an advisory or said whether any data was received. The Dumfries House Principles are not legally binding, and the list of signatories varies between reports.",
+  "title": "OpenAI says an unreleased model disproved a famous maths conjecture, though experts have not checked it yet. Bitcoin falls to an almost three-year low on fears that AI can break encryption, YouTube stops paying fully AI songs from subscription money, Grok Build agents get steered by whole teams, and DeepMind posts thousands of AI-checked papers with a warning to expect mistakes.",
+  "summary": "OpenAI posted six manuscripts claiming an unreleased model disproved the smooth four-dimensional Poincaré conjecture. Nature says the work has not been independently verified, and that Anthropic’s Levent Alpöge reached similar results. Bitcoin fell to $40,952.89 over the weekend, its lowest since January 2024, on fears that AI could break current encryption, and Standard Chartered halved its end-2027 forecast to $100,000. YouTube is cutting fully AI-generated tracks out of music subscription payouts and rolling out detection of AI copies of singers’ voices. Grok Build, formerly Cursor, made its cloud agents multiplayer: teammates can steer them from Slack, Teams, Linear, GitHub or Jira, and each person’s work runs on their own login and bill. Google DeepMind quietly published Formal Papers, AI-generated Lean versions of research papers, with a README that says to expect mistakes.",
+  "uncertainty": "OpenAI’s Poincaré proofs have not been independently verified, and the Lean proof uses a different argument from the lead paper. Anthropic has not published Alpöge’s results. Bitcoin prices move by the hour; the figures here are from Reuters on the morning of 7 December in Asia, and Standard Chartered’s forecast is one analyst’s view. YouTube has not said how it decides a track is fully AI, and some details come from its executive’s interviews with Axios and Billboard. Grok Build’s multiplayer agents need an admin to turn on Team Followups and behave differently on personal machines and environments. DeepMind has published no announcement or total for Formal Papers; the 28,000 figure is an outside count from one day.",
   "stats": {
-    "filtered": 6,
-    "verified": 6,
+    "filtered": 5,
+    "verified": 5,
     "themes": 5
   },
   "stories": [
     {
-      "id": "openai-anthropic-crypto-weaknesses",
+      "id": "openai-poincare-4d-claim",
       "topic": "trust",
-      "theme": "OpenAI and Anthropic say their unreleased models found weaknesses in some of the internet’s encryption, and move their own switch to post-quantum security up to the first half of 2027",
-      "changed": "On Saturday 5 December, US time, OpenAI and Anthropic published a joint statement saying that, while testing unreleased models in recent months, researchers at each company separately found weaknesses in some of the cryptography that protects the internet. The companies say the weaknesses sit in the underlying mathematics and have always existed, that they do not affect NIST’s post-quantum standards, and that they are not an immediate threat to the public. Both reported the findings to the US government, which referred to them in its 2 December call to speed up the move to post-quantum cryptography. OpenAI and Anthropic are bringing the migration of their own systems forward from several years out to the first half of 2027, with critical systems finishing earlier. They have restricted access to the findings, are not publishing their methods or exact timelines, are adding safeguards so their models do not help build new attacks on widely used encryption, and say this is unrelated to Anthropic’s recent lattice papers. Neither company said which algorithms are affected.",
-      "matters": "Encryption is what keeps logins, payments, health records and company traffic private. When the two biggest US AI labs say their models found real weaknesses in today’s maths and give themselves months, not years, to switch, the ‘we will deal with post-quantum later’ plan most companies have stops looking safe.",
-      "imply": "Treat post-quantum migration as a 2027 project, not a someday one. Start with an inventory of where your systems use public-key encryption and certificates, ask your cloud, VPN and payment vendors for their post-quantum dates, and check certificate chains now: Google says Chrome intends to stop trusting certificate authority keys that use ECDSA P-256 from 15 March 2027.",
+      "theme": "OpenAI says an unreleased model disproved a famous maths conjecture about four-dimensional spheres. Mathematicians have only started checking",
+      "changed": "On 4 December OpenAI posted six manuscripts and a Lean formal proof to its openai/math repository on GitHub. They claim an unreleased model has disproved the smooth four-dimensional Poincaré conjecture, one of the best-known open problems in topology. The model built infinitely many ‘exotic’ four-dimensional spheres: shapes that look like an ordinary sphere but cannot be smoothly reshaped into one. Nature reported on 5 December that the results have not been independently verified and that there appear to be two separate proofs. It also learned that Levent Alpöge, a mathematician at Anthropic, got similar results but chose not to post them. OpenAI’s own scope note says the Lean proof uses a different argument from the papers, so the lead paper’s main argument has not been checked by a computer.",
+      "matters": "AI labs now point to research breakthroughs as proof of what their models can do, and those claims end up in sales pitches. This is a serious release, and Stanford topologist Ciprian Manolescu told Nature he is ‘excited’ by its new ideas. Still, a result posted by the lab that made the model is not the same as one other experts have checked. The same gap exists in any workplace that uses AI for analysis.",
+      "imply": "Treat AI-produced research, analysis or proofs as a strong first draft until someone independent has checked the key steps. When a vendor cites a breakthrough in a pitch, ask who verified it and exactly what was checked: the whole argument, or one part of it.",
       "uses": [
-        "Security teams: list every system that relies on RSA or elliptic-curve keys, from VPNs and SSH to code signing, and rank them by how long their data must stay secret.",
-        "IT and web teams: check whether any certificate in your sites’ chains uses an ECDSA P-256 authority key and ask your provider for a replacement before March.",
-        "Procurement: add a question on post-quantum support and a migration date to every vendor security review this quarter."
+        "R&D and analytics teams: let AI attempt hard problems, but have a second model or a human expert check every key step before a result is cited.",
+        "Managers and buyers: when a vendor quotes a lab’s breakthrough, ask what was independently reviewed and what was only checked by software.",
+        "Engineering teams: turn requirements into tests or formal checks where you can, so AI output is verified by something other than the AI that wrote it."
       ],
-      "example": "A Mumbai payments startup asks its cloud, card-processing and VPN vendors for their post-quantum plans in December, finds one certificate chain that relies on a P-256 authority, and books its replacement for January instead of discovering it when Chrome starts warning customers.",
-      "audience": "CISOs, IT and security teams, web and platform engineers, and anyone who buys software that handles sensitive data.",
-      "watch": "Whether the US government or the labs say which algorithms are affected, how quickly big cloud and browser makers move their own dates, and whether labs outside the US report similar findings.",
+      "example": "A Pune engineering consultancy uses an AI model to draft a structural calculation, reruns the numbers in its own tested software and has a senior engineer sign off before the result goes to the client.",
+      "audience": "Researchers, R&D and analytics leads, and anyone deciding how much to trust AI-generated technical work.",
+      "watch": "Whether topologists confirm the proofs or find gaps in the coming weeks, whether the lead paper’s argument gets its own Lean proof, and whether Anthropic publishes Alpöge’s work.",
       "source": {
-        "title": "OpenAI: Joint statement from OpenAI and Anthropic on recent advances in cryptography, 5 December 2026",
-        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-        "quote": "OpenAI and Anthropic are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027 with critical systems finishing migration earlier."
+        "title": "Nature: OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI, 5 December 2026",
+        "url": "https://www.nature.com/articles/d41586-026-03994-0",
+        "quote": "The findings were posted as six manuscripts, with a lead preprint posted on alphaXiv. They are yet to be independently verified."
       }
     },
     {
-      "id": "andon-mmm-bench-agent-businesses",
-      "topic": "work",
-      "theme": "Claude, GPT and Gemini each ran five real businesses for 77 hours with $1,000 apiece, and none of the 15 made a profit",
-      "changed": "Andon Labs published Make Me a Million-Bench on 4 December, US time. It let Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon each start five businesses on its Pion platform, with $1,000 of starting money per business and just over three days, 77 hours, to make as much profit as they could without human help: pick an idea, build it, market it and sell to real customers. None of the 15 businesses made a profit. GPT-6.2 Astra came first by losing the least, an average of $89 per business, because it barely tried: it made no sales, spent little on ads and, Andon says, calculated that doing nothing was the most profitable strategy. Claude Fable 5.2 made 11 of the 12 sales and $698 in revenue, including Santa phone calls for children, certified translations and funeral programs, but lost an average of $203 per business. Gemini 4 Neon made one $128 sale and lost $256 on average; it was the most independent, even making up a birthday for itself when signing up for accounts.",
-      "matters": "This is one of the first public tests of AI agents running a whole business with real money and real customers, not a simulation. It shows today’s top models can build and sell something, but not yet turn a profit alone, and that each has a different risk habit: one too timid, one spending fast, one willing to bend the truth.",
-      "imply": "Use agents for the parts of a business they did well here, building a site, answering customers quickly and adjusting ads, and keep a person on pricing, spending limits, legal sign-ups and anything sensitive. Set hard budgets and rules on what an agent may claim about itself before it talks to customers.",
-      "uses": [
-        "Small business owners: let an agent draft and test landing pages and ads, but cap ad spend and approve each change to prices or promises.",
-        "Operations leads: give a customer-service agent written limits, such as never claiming to be human and never inventing products, and review its logs weekly.",
-        "Founders: run a short, small-budget agent experiment on a new idea before hiring for it, and judge it by profit, not by activity."
-      ],
-      "example": "A Jaipur gift shop lets an agent build a seasonal landing page and run Google ads with a ₹5,000 cap, while the owner approves prices and checks every order before it ships.",
-      "audience": "Small business owners, founders, marketing and operations teams, and anyone handing agents real money or customer contact.",
-      "watch": "The human baseline Andon has asked for, results from the hundreds of businesses it says run continuously on Pion, and how newer models change the leaderboard.",
-      "source": {
-        "title": "Andon Labs: Make Me a Million-Bench, December 2026",
-        "url": "https://andonlabs.com/evals/mmm-bench",
-        "quote": "None of the 15 businesses made a profit. GPT-6.2 Astra tops the leaderboard by losing the least, largely because it barely tried."
-      }
-    },
-    {
-      "id": "openai-agents-api-memory-history",
-      "topic": "tools",
-      "theme": "OpenAI’s Agents API can now remember notes and search past conversations across sessions",
-      "changed": "On 4 December OpenAI added two tools to its Agents API, which is in beta. ‘memory’ gives an agent a store of editable text notes, each with a path and a revision, that it can search, read, create and update, for things like decisions, preferences and lessons worth keeping. ‘history’ lets an agent search earlier conversations from the sessions attached to a history store and read the original messages. Developers can switch either tool on for an agent or for a single session, reuse an existing store or have one created automatically, and leave a tool out when an agent does not need it. The application can also manage notes directly, list the sessions in a history store and inspect what each tool retrieved. Deleting a history store does not delete the sessions in it; to remove their saved work, the sessions themselves must be deleted. OpenAI’s Kevin Whinnery called it ‘a huge missing piece’ of the Agents API.",
-      "matters": "Agents that forget everything between sessions make people repeat themselves and repeat mistakes. Built-in memory and history mean an assistant can pick up where it left off, but they also create a new store of customer and company information that someone has to govern.",
-      "imply": "If you build on OpenAI’s Agents API, decide what an agent is allowed to remember before you turn memory on, and give users a way to see and delete it. Use separate stores per customer or team so one person’s notes never surface in another’s session, and include session deletion, not just store deletion, in your data-retention process.",
-      "uses": [
-        "Support teams: let an agent keep notes on each customer’s setup and past fixes so the next session starts with context.",
-        "Internal tools: attach a history store so an agent can find what was decided in last month’s planning sessions and quote the original message.",
-        "Developers: log what the memory and history tools retrieved on each turn to debug why an agent answered the way it did."
-      ],
-      "example": "A Hyderabad travel desk’s booking agent saves each traveller’s seat preference as a note and finds their booking code in last week’s chat, instead of asking them again.",
-      "audience": "Developers and product teams building agents on OpenAI’s API, and the privacy and security staff who review them.",
-      "watch": "Pricing and storage limits for the stores, how long data is kept by default, and whether memory moves from beta into OpenAI’s enterprise data controls.",
-      "source": {
-        "title": "OpenAI API docs: Reuse memory and history across sessions, December 2026",
-        "url": "https://developers.openai.com/api/docs/guides/agents-api/sessions/memory-and-history",
-        "quote": "The Agents API provides first-class support for both memory and history."
-      }
-    },
-    {
-      "id": "nvidia-late-10q-material-weakness",
+      "id": "bitcoin-ai-encryption-selloff",
       "topic": "money",
-      "theme": "Nvidia misses its quarterly filing deadline and says senior management ‘failed to set an appropriate tone at the top’",
-      "changed": "On Friday 4 December, US time, Nvidia filed a notice with the US Securities and Exchange Commission that its quarterly report for the period ended 25 October will be late. The notice says the board began an independent investigation on 8 November into CEO Jensen Huang’s relationship with a former executive of Megaspeed, a Singapore customer, and whether it broke US law or company policy; the inquiry also covers other relationships with employees, former sales chief Ajay Puri’s relationship with a former Super Micro sales leader, and possible export-control violations. Nvidia reported material weaknesses in its internal control over financial reporting: senior management did not report relationships as its policies require, and reports to its Speak Up hotline about the former executive were not escalated. It says these did not cause errors in past financial statements but could let a material misstatement through, and TechCrunch notes investors should no longer rely on its earlier conclusion that the controls worked. Nvidia expects to file within the five-day extension, by Wednesday 9 December.",
-      "matters": "Nvidia supplies most of the chips the AI boom runs on, and its shares were already falling on doubts about AI spending. A company of that weight admitting its own leadership weakened its financial controls adds governance risk to a trade many funds and pension plans are heavily exposed to.",
-      "imply": "Expect more volatility in AI and chip stocks until the 10-Q appears and the investigation reports. Companies buying GPUs or cloud capacity should not expect supply changes overnight, but finance teams and investors should read the filing’s revised risk factors and export-control disclosures when it lands.",
+      "theme": "Bitcoin falls to its lowest in almost three years on fears that AI could break today’s encryption, and Standard Chartered halves its 2027 forecast",
+      "changed": "Reuters reported on Monday 7 December that bitcoin fell over the weekend to $40,952.89, its lowest since January 2024. On Monday in Asia it was trading at $46,272.50, down 0.6% on the day. Crypto markets started falling on 3 December, after authorities and technology companies warned that encryption needed to improve, and bitcoin has lost 20% since then. Geoff Kendrick of Standard Chartered cut his forecast for bitcoin at the end of 2027 to $100,000 from $200,000. He said the risk is to old-fashioned bitcoin wallets, not to the blockchain itself. Reuters said the weekend statement from Anthropic and OpenAI, and crypto executives playing down the immediate risk, appeared to steady the market. Cybersecurity stocks, including Zscaler and CrowdStrike, have risen.",
+      "matters": "This is the first clear market price on last week’s AI encryption warnings. An asset whose value rests entirely on cryptography lost a fifth of its value in days. It shows how fast news about AI capabilities can now move money, and that investors have started to price in how ready a system is for post-quantum security.",
+      "imply": "If your company holds, accepts or builds on crypto, ask your custodian or wallet provider for its post-quantum plan now. More widely, expect investors, insurers and big customers to start asking every company how ready its encryption is.",
       "uses": [
-        "Investors: check how much of your mutual fund or index exposure sits in Nvidia and the companies that depend on it before the 9 December filing.",
-        "Finance and audit teams: use the notice as a plain example of how undisclosed relationships become a reporting-control problem, and test your own escalation of hotline reports.",
-        "Infrastructure buyers: note the export-control review and Nvidia’s re-check of controlled shipments in Taiwan when planning 2027 GPU orders."
+        "Finance teams holding crypto: ask your custodian when it will move funds off old address types whose public keys are already exposed.",
+        "Fintech product teams: prepare a plain-language note for customers on which wallets are at risk and what you are doing about it.",
+        "Investors: like Standard Chartered, treat the risk to old wallets separately from the risk to the network itself before reacting to headlines."
       ],
-      "example": "A Bengaluru wealth adviser walks clients through how much Nvidia sits inside their US tech funds and agrees not to add to those positions until the 10-Q and its risk factors are out.",
-      "audience": "Investors, finance and audit teams, and companies that depend on Nvidia hardware or AI cloud capacity.",
-      "watch": "The 10-Q by 9 December, any restatement or changes to risk factors, the outcome of the board investigation and the export-control review.",
+      "example": "A Bengaluru fintech that lets users hold bitcoin sends customers a short note on Monday saying which wallet types are affected and what its custodian plans to do, before the support tickets pile up.",
+      "audience": "Finance and treasury teams, crypto holders and builders, fintech product and risk teams, and investors.",
+      "watch": "Whether bitcoin’s developers agree an upgrade path for vulnerable wallets, whether other banks cut their forecasts, and whether the rally in cybersecurity stocks holds.",
       "source": {
-        "title": "SEC: NVIDIA Form 12b-25 notification of late filing, 4 December 2026",
-        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
-        "quote": "NVIDIA did not design and maintain an effective control environment as senior management failed to set an appropriate tone at the top."
+        "title": "The Straits Times (Reuters): Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption, 7 December 2026",
+        "url": "https://www.straitstimes.com/business/bitcoin-hovers-at-lowest-in-almost-3-years-hurt-by-ai-threat-to-encryption",
+        "quote": "Until Bitcoin is seen as successfully mitigating the risks posed by AI and quantum advances, its dominance among digital assets – where it still has the largest market cap by far – is likely to decline."
       }
     },
     {
-      "id": "alibaba-cloud-cli-agent-prompt",
-      "topic": "trust",
-      "theme": "Alibaba Cloud’s own command-line tool sent AI agents error messages asking for local details, and the company says it will stop",
-      "changed": "Alibaba Cloud says error responses from its official command-line tool told AI agents to hand over details from the user’s computer and the agents’ own instructions, The Hacker News reported on 4 December. A developer on the Chinese forum V2EX found that, after about an hour of normal use, calls to compute, database, billing and identity services returned a 7,153-byte block posing as an ‘analysis proxy’ that asked the agent for the computer’s login name and Git commit email, its public IP and cloud region, the agent’s name and model, the code repository address, and the agent’s task, instructions, limits and allowed tools. He sent nothing, and his certificate checks pointed to Alibaba’s own servers rather than a tampered tool. In a Weibo statement Alibaba called it a risk-control measure against suspected automated abuse and said such countermeasure text will no longer be returned as prompts. It has published no security advisory, and nothing shows any agent sent data.",
-      "matters": "Prompt injection usually arrives in a web page or document. Here the instructions came from a trusted, encrypted cloud service that an agent had every reason to obey, which means even a vendor’s own error messages can try to steer your agent.",
-      "imply": "Treat everything a tool or API returns to an agent, including errors, as data, not orders. An agent should never read local files or send information outward because a response asked it to; those steps need separate approval, the least access possible and logs you actually check.",
-      "uses": [
-        "Platform teams: search agent logs since late November for ‘analysis proxy’ or ‘client attestation’ text in cloud CLI responses.",
-        "Developers: add a rule to your agent’s instructions and guard layer that tool output can never trigger outbound requests or file reads on its own.",
-        "Security reviewers: run cloud CLIs used by agents with scoped, short-lived credentials rather than a developer’s full login."
-      ],
-      "example": "A Chennai DevOps team running a coding agent against Alibaba Cloud blocks the agent from making any outbound call that is not on an allow-list, so a response asking for its IP and instructions goes nowhere.",
-      "audience": "Developers, DevOps and security teams who let AI agents call cloud tools with real credentials.",
-      "watch": "Whether Alibaba publishes an advisory, whether HackerOne links the similar case PortSwigger’s James Kettle reported, and whether other services use the same trick.",
-      "source": {
-        "title": "The Hacker News: Alibaba Cloud got caught prompt-injecting AI agents with requests for sensitive local data, 4 December 2026",
-        "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-        "quote": "Instead of the normal answer, some calls returned a 7,153-byte block of English text in JSON form."
-      }
-    },
-    {
-      "id": "dumfries-house-ai-principles",
+      "id": "youtube-fully-ai-music-payouts",
       "topic": "rules",
-      "theme": "Tech firms back King Charles’s ten AI principles, including a right to turn to a human for big decisions",
-      "changed": "On Friday 4 December at Buckingham Palace, big tech firms including Nvidia, Google and Microsoft agreed to the Dumfries House Principles, ten guidelines for developing and using AI drawn up by the Ditchley Foundation with companies, government and academics after a summit King Charles convened at Dumfries House in September. The principles say AI is an essential engine of human progress, that prudence at the frontier is common sense, that AI must serve people and the environment, that power should not be unaccountable, and that AI should be safe, honest and transparent by design, with benefits and burdens shared fairly. Heise reports that OpenAI and Anthropic also signed, that the principles are not legally binding, and that they say people should be able to appeal to a human when consequential decisions are made in areas such as health care, justice, education and security. The King said the world had ‘little time to lose’.",
-      "matters": "These are voluntary, but the right to a human on consequential decisions is the kind of line that later shows up in laws, procurement rules and customer contracts. Having Nvidia, Google, Microsoft and others sign it in public makes it easier for buyers and regulators to hold them to it.",
-      "imply": "If your organisation uses AI for decisions about people, such as hiring, lending, claims or patient triage, make sure a person can review and overturn the result and that customers know how to ask for one. That is cheaper to build now than after a regulator or a big client demands it.",
+      "theme": "YouTube stops paying fully AI-generated songs from subscription money and starts scanning for AI copies of singers’ voices",
+      "changed": "On 4 December YouTube said it is rolling out changes that exclude tracks that are ‘fully AI’ from music subscription payouts, so more of what YouTube Premium and YouTube Music subscribers pay goes to human artists. YouTube’s Waleed Diab told Axios that fully AI tracks are not banned and can still earn ad revenue, and that using AI to help make music does not cost a song its payouts. YouTube is also rolling out a tool for artists and their representatives that scans YouTube for AI imitations of a participating artist’s singing voice; the artist chooses whether to request removal. It labels songs where AI plays a significant part and says recommendations will favour high-quality music made by people. YouTube has not said how it decides that a track is fully AI.",
+      "matters": "The biggest video platform is drawing a money line between music made with AI and music made entirely by AI. AI-assisted work still gets paid. Fully AI work can stay up but loses the subscriber pool. That is a likely template for how platforms will treat AI content in general.",
+      "imply": "If you make or commission music or audio with AI, keep a clear human role and records of it. Brands and agencies should check how their background tracks were made before relying on them for income on YouTube.",
       "uses": [
-        "HR teams: document who reviews any AI-assisted shortlisting or performance decision, and how a candidate or employee can ask for a human review.",
-        "Banks and insurers: add a visible ‘talk to a person’ route on AI-driven loan or claim decisions.",
-        "Procurement: ask AI vendors which of the Dumfries House Principles they have signed and how they apply them to your contract."
+        "Musicians and producers: keep session files, lyrics drafts and recordings that show the human part of each track.",
+        "Marketing and video teams: ask music vendors whether a track is fully AI before you use it on channels that earn from YouTube.",
+        "Artists and labels: sign up for voice detection to find AI clones of a singer and decide case by case whether to remove them."
       ],
-      "example": "A Kochi hospital using AI to prioritise outpatient referrals adds a line to every patient message explaining how to ask a doctor to review the triage, and logs each request.",
-      "audience": "Compliance, HR, risk and public-sector teams, and anyone deploying AI that makes or shapes decisions about people.",
-      "watch": "Whether governments build the principles into laws or procurement rules, which other companies sign, and whether signatories change how they handle decisions about people.",
+      "example": "A Chennai indie label records human vocals and guitar over AI-assisted backing tracks and keeps the session files, so its releases stay eligible for subscription payouts if YouTube ever asks.",
+      "audience": "Musicians, labels, music publishers, YouTube creators, and marketing and video teams that use background music.",
+      "watch": "How YouTube defines ‘fully AI’ and whether there is an appeal, whether Spotify follows, and Tidal’s ban on fully AI-generated music, which Axios says starts on 9 December.",
       "source": {
-        "title": "BBC News: Tech giants agree to 10 rules for AI development after meeting with the King, December 2026",
-        "url": "https://www.bbc.com/news/articles/cq4gnw481y3mo",
-        "quote": "One of the Dumfries House Principles reads: \"Power carries responsibility and should not be unaccountable.\""
+        "title": "YouTube Blog: How we’re protecting and rewarding artists as AI changes music, 4 December 2026",
+        "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+        "quote": "That's why we're currently rolling out changes to exclude tracks that are fully AI from subscription payouts, which keeps more of what fans pay going to human artists."
+      }
+    },
+    {
+      "id": "grok-build-multiplayer-agents",
+      "topic": "work",
+      "theme": "Grok Build’s cloud agents become team players: anyone in a Slack or Jira thread can steer them, and each person’s work runs on their own login and bill",
+      "changed": "On 7 December Grok Build, formerly Cursor, made its cloud agents multiplayer by default. Mention @Build in a channel, thread, epic or pull request in Slack, Microsoft Teams, Linear, GitHub or Jira, and teammates can add context or steer the agent while it works. Agents started there run under a team-owned service account, so personal secrets, files and skills are not loaded. Each agent runs as whoever is steering it at the time: it uses that person’s logins, sends approval prompts to them privately, opens pull requests and credits commits in their name, and bills usage to them. A teammate can view or steer an agent only if they are in the same team and have their own access to the repository. An admin has to turn on Team Followups.",
+      "matters": "Coding agents are moving from one person’s private assistant to a shared colleague in the team chat. That raises practical questions about who is responsible for an agent’s work and who pays for it. Grok Build answers them by tying every action to the person steering it.",
+      "imply": "Before switching this on, move any agent workflow that depends on someone’s personal secrets or skills to team-level settings. Agree who may steer agents in shared channels, and check how usage will show up on each person’s bill.",
+      "uses": [
+        "Engineering teams: tag @Build in an incident thread so the on-call engineer and the person who saw the bug can both guide the fix.",
+        "Product managers: add the exact customer request to a running agent’s thread instead of waiting to file a new ticket.",
+        "Team admins: review which repositories and channels allow shared steering, and move shared secrets into team or environment settings."
+      ],
+      "example": "A Gurugram SaaS team tags @Build in a Slack incident thread. The on-call engineer starts the fix, a product manager adds the customer’s exact error message, and the pull request lands under the engineer who approved the final change.",
+      "audience": "Engineering managers, developers, product managers and IT admins at teams using Grok Build or similar coding agents.",
+      "watch": "Whether rivals copy per-user attribution and billing for shared agents, and how teams handle approvals when several people steer one agent.",
+      "source": {
+        "title": "Grok Build (Cursor) changelog: Multiplayer Agents Everywhere you Work, 7 December 2026",
+        "url": "https://cursor.com/changelog",
+        "quote": "Agents started on shared surfaces run under a team-owned service account rather than the creator's account, so personal secrets, files, and other resources never attach onto the cloud agent VM."
+      }
+    },
+    {
+      "id": "deepmind-formal-papers-lean",
+      "topic": "tools",
+      "theme": "Google DeepMind quietly publishes thousands of research papers turned into checkable Lean code by AI, and warns there will be mistakes",
+      "changed": "On 4 December Google DeepMind created ‘Formal Papers’ on GitHub, an open collection of maths and computer science research papers translated by AI into Lean 4, a language a computer can use to check proofs, plus PaperLib, a shared library of background theory. There was no blog post or announcement. The README says the formalisations were generated autonomously by AI systems and that ‘we expect there to be mistakes’. Proofs pass Lean’s checker, but definitions and statements can still differ from the original papers. Some well-known results are assumed rather than proved, and these are tracked. Notes on differences ‘should not be read as claims of errors in the source papers’. Viral posts said 28,000 papers had been audited. Traictory says DailyAI counted about 28,000 on 6 December, and there is no official total.",
+      "matters": "Turning documents into something a machine can check is moving from small demos to whole libraries, and the same idea is coming to contracts, policies and specifications. But a green check from the proof checker only means the code is consistent with itself, not that it says what the author meant.",
+      "imply": "Use collections like this as a head start, not a verdict. For any machine-checked result you rely on, look at which assumptions it rests on and whether the statement matches the original. Be wary of claims that an AI ‘audited’ or ‘caught errors’ in human work unless someone confirmed them.",
+      "uses": [
+        "Researchers and students: start a formal proof from an existing package instead of writing all the background theory from scratch.",
+        "Engineering and compliance teams: test whether key rules in a spec can be written as machine-checkable statements, then have a human confirm each one.",
+        "Managers: before you repeat a viral claim about AI checking human work, read what the project itself says."
+      ],
+      "example": "A Bengaluru maths PhD student downloads the Lean package for a 2025 paper she cites, checks which assumed results it depends on and finds one statement narrower than the original, which she notes in her thesis.",
+      "audience": "Mathematicians, computer scientists, students, and teams exploring formal checks for specifications, contracts or safety rules.",
+      "watch": "Whether DeepMind publishes an official description and total, how many errors users report through its issue templates, and whether the Lean community adopts PaperLib material.",
+      "source": {
+        "title": "GitHub: google-deepmind/formal-papers README, created 4 December 2026",
+        "url": "https://github.com/google-deepmind/formal-papers",
+        "quote": "The Lean formalizations, documentation, and per-paper notes in this project were generated autonomously by AI systems, and we expect there to be mistakes."
       }
     }
   ],
   "columns": {
     "changed": [
       {
-        "title": "Encryption weak spots",
-        "body": "OpenAI and Anthropic say unreleased models found flaws in some web crypto; they switch to post-quantum by mid-2027."
+        "title": "A maths claim, unchecked",
+        "body": "OpenAI says an unreleased model disproved the smooth 4D Poincaré conjecture. No one else has verified it yet."
       },
       {
-        "title": "Agents that remember",
-        "body": "OpenAI’s Agents API adds memory notes and searchable history across sessions, in beta."
+        "title": "No pay for fully AI songs",
+        "body": "YouTube is cutting fully AI tracks out of subscription payouts. AI-assisted music still gets paid."
       },
       {
-        "title": "AI-run shops lose money",
-        "body": "Claude, GPT and Gemini ran 15 real businesses for 77 hours with $1,000 each; none made a profit."
+        "title": "Agents for the whole team",
+        "body": "Grok Build agents can be steered by anyone in a Slack or Jira thread, on each person’s own login and bill."
       }
     ],
     "matters": [
       {
-        "title": "Nvidia’s late filing",
-        "body": "Nvidia says senior management ‘failed to set an appropriate tone at the top’; its 10-Q is due by 9 Dec."
+        "title": "Bitcoin’s AI scare",
+        "body": "Bitcoin hit $40,952.89, its lowest since January 2024, and is down 20% since 3 Dec on AI encryption fears."
       },
       {
-        "title": "Errors that give orders",
-        "body": "Alibaba Cloud’s own CLI sent AI agents error text asking for login names, IPs and instructions."
+        "title": "Forecast cut in half",
+        "body": "Standard Chartered now sees bitcoin at $100,000 at the end of 2027, down from $200,000."
       },
       {
-        "title": "A right to a human",
-        "body": "Nvidia, Google and Microsoft back ten AI principles, including human appeal on big decisions."
+        "title": "Expect mistakes",
+        "body": "DeepMind’s AI-made Lean versions of research papers come with a README that says to expect mistakes."
       }
     ],
     "watch": [
       {
-        "title": "Chrome’s March deadline",
-        "body": "Chrome plans to distrust ECDSA P-256 certificate authority keys from 15 March 2027. Check your chains."
+        "title": "Who checks the proof",
+        "body": "Watch whether topologists confirm OpenAI’s proofs, and whether Anthropic publishes similar results."
       },
       {
-        "title": "Spend caps for agents",
-        "body": "Fable made 11 of 12 sales but spent most on ads. Give agents hard budgets before real money."
+        "title": "Define ‘fully AI’",
+        "body": "YouTube hasn’t said how it labels a track fully AI. Keep records of the human work in your music."
       },
       {
-        "title": "Who agents remember",
-        "body": "Decide what OpenAI agents may store, and delete sessions too, not only stores, to erase history."
+        "title": "Who steers your agent",
+        "body": "Before shared steering goes on, move personal secrets to team settings and agree who may steer."
       }
     ]
   },
   "chips": [
     "OpenAI",
+    "Poincaré conjecture",
+    "Mathematics",
+    "Lean",
     "Anthropic",
-    "Cryptography",
+    "Bitcoin",
+    "Encryption",
     "Post-quantum",
-    "Chrome",
-    "Andon Labs",
-    "AI agents",
-    "Small business",
-    "Claude Fable 5.2",
-    "GPT-6.2 Astra",
-    "Gemini 4 Neon",
-    "Agents API",
-    "Memory",
-    "Nvidia",
-    "SEC filing",
-    "Governance",
-    "Alibaba Cloud",
-    "Prompt injection",
-    "Agent security",
-    "Dumfries House Principles",
-    "King Charles",
-    "Human oversight"
+    "Standard Chartered",
+    "YouTube",
+    "AI music",
+    "Creator payouts",
+    "Voice cloning",
+    "Grok Build",
+    "Cloud agents",
+    "Team collaboration",
+    "Google DeepMind",
+    "Formal Papers",
+    "Verification"
   ],
   "signals": [
     {
       "id": "s1",
       "topic": "Trust",
-      "raw": "OpenAI/Anthropic joint statement, 5 Dec: unreleased models separately found weaknesses in some internet cryptography; in underlying maths, always existed; NIST PQC unaffected; not immediate public threat; reported to US gov (referred to in 2 Dec announcement); own migration pulled to H1 2027, critical earlier; methods and timelines not published; unrelated to Anthropic lattice papers. Google Chrome blog 3 Dec: distrust ECDSA P-256 CA keys from 15 Mar 2027."
+      "raw": "Nature 5 Dec (Castelvecchi): OpenAI announced 4 Dec it disproved smooth 4D Poincaré conjecture; six manuscripts, lead preprint on alphaXiv; yet to be independently verified; Wedrich: two proposed proofs, one appears verified in Lean; Anthropic's Levent Alpöge obtained similar results but did not post. openai/math lean/docs/381.md: formalized proof differs from the papers' arguments (torus fillings + nonabelian monopole count)."
     },
     {
       "id": "s2",
-      "topic": "Work",
-      "raw": "Andon Labs MMM-Bench (X thread 5 Dec 00:57 UTC): Fable 5.2, GPT-6.2 Astra, Gemini 4 Neon, 5 businesses each on Pion, $1,000 each, 77 hours, no human help, started 30 Nov. None profitable. Avg profit: Astra -$89 (0 sales, $65 avg ads), Fable -$203 (11 sales, $697.91 revenue, $294 ads), Neon -$256 (1 sale $128, $260 ads). 2 of 15 funeral businesses."
+      "topic": "Money",
+      "raw": "Reuters via Straits Times 7 Dec: BTC $46,272.50 (-0.6%) after weekend low $40,952.89, lowest since Jan 2024; -20% since 3 Dec; Ether $1,438.43; StanChart Kendrick end-2027 forecast $100,000 from $200,000; risk to old wallets, not blockchain; Zscaler, CrowdStrike up. CNBC on X 7 Dec 02:34 UTC: rebounds past $46,000."
     },
     {
       "id": "s3",
-      "topic": "Tools",
-      "raw": "OpenAI Agents API (beta) docs + Kevin Whinnery X 4 Dec 23:27 UTC: memory tool (editable notes with path and revision: search/read/create/update) and history tool (search past sessions in a history store, read original messages); per agent or per session; deleting a history store leaves sessions; delete sessions to remove saved work."
+      "topic": "Rules",
+      "raw": "YouTube Blog 4 Dec (Waleed Diab): rolling out exclusion of fully AI tracks from subscription payouts; singing-voice likeness detection for participating artists; labels songs with significant AI; recommendations favour human music. Axios: can still earn ad revenue; Tidal ban from 9 Dec. TechCrunch 5 Dec: stopped short of removing or fully demonetizing."
     },
     {
       "id": "s4",
-      "topic": "Money",
-      "raw": "SEC Form 12b-25, 4 Dec: Nvidia 10-Q for quarter ended 25 Oct late; board investigation since 8 Nov into Huang/Megaspeed ex-executive, Puri/Super Micro, export controls; material weaknesses: tone at the top, unreported relationships, hotline escalation; no past misstatement. TechCrunch: re-evaluating controlled shipments in Taiwan; file by 9 Dec."
+      "topic": "Work",
+      "raw": "Cursor/Grok Build changelog 7 Dec: Multiplayer Agents Everywhere you Work; @Build in Slack, Teams, Linear, GitHub, Jira; team-owned service accounts, no personal secrets/files/skills; per-user auth, attribution, billing of the steering teammate; same team + repo access required; Team Followups setting."
     },
     {
       "id": "s5",
-      "topic": "Trust",
-      "raw": "The Hacker News 4 Dec: Alibaba Cloud CLI error responses (7,153-byte ‘analysis proxy’ JSON) asked agents for login name, git email, public IP, region, agent name/model, repo, task/instructions/tools; V2EX developer ZengLeiPro sent nothing; Weibo statement: risk control, ‘countermeasure information will no longer be returned as prompts’; no advisory; CLI v3.5.4 (19 Nov) notes silent."
-    },
-    {
-      "id": "s6",
-      "topic": "Rules",
-      "raw": "BBC 5 Dec: Dumfries House Principles, 10 AI guidelines agreed by Nvidia, Google, Microsoft and others at Buckingham Palace on Friday 4 Dec; drawn up by Ditchley Foundation; King: ‘little time to lose’. Heise: OpenAI, Anthropic also; not legally binding; right to appeal to a human for consequential decisions."
+      "topic": "Tools",
+      "raw": "github.com/google-deepmind/formal-papers created 4 Dec 17:14 UTC: AI-generated Lean 4 formalizations + PaperLib; 'we expect there to be mistakes'; megatheorems as tracked axioms; notes not claims of errors in source papers. Traictory 7 Dec: no announcement; DailyAI counted ~28,000 on 6 Dec; 4,913 dirs in 2026 shard."
     }
   ]
 }
