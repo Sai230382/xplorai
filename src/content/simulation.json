@@ -1,71 +1,113 @@
 {
   "_readme": "Schema and morning notes: src/content/SIMULATION.md. This file stays separate from edition.json. If storyId is not in today's edition, the block hides itself.",
   "enabled": true,
-  "storyId": "bitcoin-ai-encryption-selloff",
+  "storyId": "generative-search-ads-forecast",
   "kicker": "Play with today’s story",
-  "title": "Bitcoin’s AI encryption scare in three numbers: the low, the bounce, and a forecast cut in half",
-  "intro": "Slide through the weekend low, Monday’s price in Asia and Standard Chartered’s new end-2027 forecast to see how much fears that AI could break today’s encryption have moved bitcoin since 3 December.",
-  "note": "All figures are from Reuters’ report of 7 December, as published by The Straits Times. Prices are in US dollars and change by the hour: the low is from the weekend and the Monday price is from trading in Asia on 7 December. The 20% fall is Reuters’ figure for the drop since 3 December, when warnings about encryption began. The forecast is one analyst’s view at one bank, and he says the risk is to old-fashioned wallets, not the blockchain itself. Nothing here is estimated or calculated by us.",
+  "title": "Ads in AI answers against classic search ads, year by year to 2031, in WPP Media’s forecast",
+  "intro": "Slide from 2026 to 2031 to see WPP Media’s forecast for ads shown inside AI answers (generative search) next to classic search ads. Where the sources give no figure for a year, it is left out rather than filled in.",
+  "note": "These are forecasts, not results. Generative search means paid placements in Google’s AI Overviews and AI Mode and in standalone chatbots, and WPP Media says the line between it and classic search is an estimate. Part of the 2026 figure comes from reclassifying some Baidu revenue. The 2026, 2027 and 2030 generative figures are from WPP Media’s release; the 2028 and 2029 generative figures, every classic search figure, and the US and China splits are from Search Engine Land’s report on the forecast. No classic search figure for 2027 or global generative figure for 2031 was published, so none is shown. WPP Media sells services to help brands appear in AI answers. Nothing here is estimated or calculated by us.",
   "sources": [
     {
-      "label": "The Straits Times (Reuters): Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption, 7 December 2026",
-      "url": "https://www.straitstimes.com/business/bitcoin-hovers-at-lowest-in-almost-3-years-hurt-by-ai-threat-to-encryption"
+      "label": "WPP Media: This Year Next Year 2026 end-of-year global advertising forecast, 7 December 2026",
+      "url": "https://www.wppmedia.com/news/report-this-year-next-year-end-of-year-2026"
+    },
+    {
+      "label": "Search Engine Land: AI answer ads forecast to double to $22.9 billion in 2027, 7 December 2026",
+      "url": "https://searchengineland.com/ai-answer-ads-forecast-double-2027-503872"
     }
   ],
   "widget": {
     "type": "stepper",
-    "label": "Choose a moment",
+    "label": "Forecast year",
     "items": [
       {
-        "label": "Weekend low",
-        "name": "The weekend low",
-        "caption": "Lowest since January 2024",
+        "label": "2026",
+        "name": "This year",
+        "caption": "China leads the US in ads inside AI answers.",
         "stats": [
           {
-            "label": "Bitcoin at its weekend low",
-            "value": "$40,952.89"
+            "label": "Ads in AI answers (worldwide)",
+            "value": "$9.8 billion"
           },
           {
-            "label": "Lowest level since",
-            "value": "January 2024"
+            "label": "Classic search ads (worldwide)",
+            "value": "$269.7 billion"
+          },
+          {
+            "label": "AI answer ads in China / US",
+            "value": "$5.1 billion / $3 billion"
           }
         ]
       },
       {
-        "label": "Mon 7 Dec",
-        "name": "Monday 7 December, trading in Asia",
-        "caption": "Steadier after the AI labs’ statement",
+        "label": "2027",
+        "name": "Next year",
+        "caption": "AI answer ads more than double; the US takes the lead.",
         "stats": [
           {
-            "label": "Bitcoin",
-            "value": "$46,272.50"
+            "label": "Ads in AI answers (worldwide)",
+            "value": "$22.9 billion"
           },
           {
-            "label": "Change on the day",
-            "value": "−0.6%"
-          },
-          {
-            "label": "Fall since 3 December",
-            "value": "20%"
-          },
-          {
-            "label": "Ether",
-            "value": "$1,438.43"
+            "label": "AI answer ads in the US",
+            "value": "$10.1 billion (the report’s US section says $10.4 billion)"
           }
         ]
       },
       {
-        "label": "End-2027 view",
-        "name": "Standard Chartered’s end-2027 forecast",
-        "caption": "Geoff Kendrick halves his target",
+        "label": "2028",
+        "name": "Classic search peaks",
         "stats": [
           {
-            "label": "New forecast",
-            "value": "$100,000"
+            "label": "Ads in AI answers (worldwide)",
+            "value": "$42.3 billion"
           },
           {
-            "label": "Previous forecast",
-            "value": "$200,000"
+            "label": "Classic search ads (worldwide)",
+            "value": "$298.6 billion"
+          }
+        ]
+      },
+      {
+        "label": "2029",
+        "name": "Classic search starts to slip",
+        "stats": [
+          {
+            "label": "Ads in AI answers (worldwide)",
+            "value": "$73.5 billion"
+          },
+          {
+            "label": "Classic search ads (worldwide)",
+            "value": "$294.9 billion"
+          }
+        ]
+      },
+      {
+        "label": "2030",
+        "name": "AI answers pass $120 billion",
+        "stats": [
+          {
+            "label": "Ads in AI answers (worldwide)",
+            "value": "More than $120 billion"
+          },
+          {
+            "label": "Classic search ads (worldwide)",
+            "value": "$282.5 billion"
+          }
+        ]
+      },
+      {
+        "label": "2031",
+        "name": "End of the forecast",
+        "caption": "Classic search falls 11.5% in the final year.",
+        "stats": [
+          {
+            "label": "Classic search ads (worldwide)",
+            "value": "$249.9 billion"
+          },
+          {
+            "label": "AI answer ads in the US alone (by 2031)",
+            "value": "More than $100 billion"
           }
         ]
       }

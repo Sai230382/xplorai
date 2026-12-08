@@ -1,215 +1,248 @@
 {
-  "number": 73,
-  "edition": "Briefing 73",
-  "date": "7 December 2026",
-  "dateISO": "2026-12-07",
-  "toolsPulseDate": "7 December 2026",
+  "number": 74,
+  "edition": "Briefing 74",
+  "date": "8 December 2026",
+  "dateISO": "2026-12-08",
+  "toolsPulseDate": "8 December 2026",
   "kicker": "Today in AI",
-  "title": "OpenAI says an unreleased model disproved a famous maths conjecture, though experts have not checked it yet. Bitcoin falls to an almost three-year low on fears that AI can break encryption, YouTube stops paying fully AI songs from subscription money, Grok Build agents get steered by whole teams, and DeepMind posts thousands of AI-checked papers with a warning to expect mistakes.",
-  "summary": "OpenAI posted six manuscripts claiming an unreleased model disproved the smooth four-dimensional Poincaré conjecture. Nature says the work has not been independently verified, and that Anthropic’s Levent Alpöge reached similar results. Bitcoin fell to $40,952.89 over the weekend, its lowest since January 2024, on fears that AI could break current encryption, and Standard Chartered halved its end-2027 forecast to $100,000. YouTube is cutting fully AI-generated tracks out of music subscription payouts and rolling out detection of AI copies of singers’ voices. Grok Build, formerly Cursor, made its cloud agents multiplayer: teammates can steer them from Slack, Teams, Linear, GitHub or Jira, and each person’s work runs on their own login and bill. Google DeepMind quietly published Formal Papers, AI-generated Lean versions of research papers, with a README that says to expect mistakes.",
-  "uncertainty": "OpenAI’s Poincaré proofs have not been independently verified, and the Lean proof uses a different argument from the lead paper. Anthropic has not published Alpöge’s results. Bitcoin prices move by the hour; the figures here are from Reuters on the morning of 7 December in Asia, and Standard Chartered’s forecast is one analyst’s view. YouTube has not said how it decides a track is fully AI, and some details come from its executive’s interviews with Axios and Billboard. Grok Build’s multiplayer agents need an admin to turn on Team Followups and behave differently on personal machines and environments. DeepMind has published no announcement or total for Formal Papers; the 28,000 figure is an outside count from one day.",
+  "title": "OpenAI, Microsoft, Nvidia and Notion promise that what you teach one AI agent will work in another. The NSA weighs curbs on AI code-breaking research, ads in AI answers are forecast to more than double next year, California proposes AI kill switches, India warns banks about payment-stealing agents, and Cohere releases a free speech-to-text model.",
+  "summary": "OpenAI, Microsoft, Nvidia and Notion signed an Interoperable Context letter committing to shared standards so instructions, skills and documents can move between AI agents; Anthropic and Google are not in the group. Reuters says the NSA is weighing security clearances and other curbs on AI-powered cryptography research, and The New York Times says the weakness behind last week’s warnings is in elliptic curve cryptography. WPP Media forecasts ads in AI answers at $9.8 billion this year and $22.9 billion in 2027. California lawmakers opened their session with bills for kill switches, embedded safety evaluators and a temporary moratorium. India’s I4C and CERT-In told banks and fintechs that AI agents could start unauthorised payments within seconds. Cohere released Transcribe 2, an open speech recognition model, and a small Nano version.",
+  "uncertainty": "Interoperable Context is a letter of intent; no new standard has been published yet. The NSA’s proposals come from anonymous sources, and Reuters could not determine whether they will become formal rules; the severity of the elliptic curve weakness is not known. WPP Media’s figures are forecasts by a company that sells AI search services, and part of the 2026 rise comes from reclassifying Baidu revenue. The California bills were only introduced and will change. The I4C advisory is reported by The New Indian Express from the advisory and agency sources. Cohere’s accuracy figures are its own, though the leaderboard is public.",
   "stats": {
-    "filtered": 5,
-    "verified": 5,
-    "themes": 5
+    "filtered": 6,
+    "verified": 6,
+    "themes": 4
   },
   "stories": [
     {
-      "id": "openai-poincare-4d-claim",
-      "topic": "trust",
-      "theme": "OpenAI says an unreleased model disproved a famous maths conjecture about four-dimensional spheres. Mathematicians have only started checking",
-      "changed": "On 4 December OpenAI posted six manuscripts and a Lean formal proof to its openai/math repository on GitHub. They claim an unreleased model has disproved the smooth four-dimensional Poincaré conjecture, one of the best-known open problems in topology. The model built infinitely many ‘exotic’ four-dimensional spheres: shapes that look like an ordinary sphere but cannot be smoothly reshaped into one. Nature reported on 5 December that the results have not been independently verified and that there appear to be two separate proofs. It also learned that Levent Alpöge, a mathematician at Anthropic, got similar results but chose not to post them. OpenAI’s own scope note says the Lean proof uses a different argument from the papers, so the lead paper’s main argument has not been checked by a computer.",
-      "matters": "AI labs now point to research breakthroughs as proof of what their models can do, and those claims end up in sales pitches. This is a serious release, and Stanford topologist Ciprian Manolescu told Nature he is ‘excited’ by its new ideas. Still, a result posted by the lab that made the model is not the same as one other experts have checked. The same gap exists in any workplace that uses AI for analysis.",
-      "imply": "Treat AI-produced research, analysis or proofs as a strong first draft until someone independent has checked the key steps. When a vendor cites a breakthrough in a pitch, ask who verified it and exactly what was checked: the whole argument, or one part of it.",
-      "uses": [
-        "R&D and analytics teams: let AI attempt hard problems, but have a second model or a human expert check every key step before a result is cited.",
-        "Managers and buyers: when a vendor quotes a lab’s breakthrough, ask what was independently reviewed and what was only checked by software.",
-        "Engineering teams: turn requirements into tests or formal checks where you can, so AI output is verified by something other than the AI that wrote it."
-      ],
-      "example": "A Pune engineering consultancy uses an AI model to draft a structural calculation, reruns the numbers in its own tested software and has a senior engineer sign off before the result goes to the client.",
-      "audience": "Researchers, R&D and analytics leads, and anyone deciding how much to trust AI-generated technical work.",
-      "watch": "Whether topologists confirm the proofs or find gaps in the coming weeks, whether the lead paper’s argument gets its own Lean proof, and whether Anthropic publishes Alpöge’s work.",
-      "source": {
-        "title": "Nature: OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI, 5 December 2026",
-        "url": "https://www.nature.com/articles/d41586-026-03994-0",
-        "quote": "The findings were posted as six manuscripts, with a lead preprint posted on alphaXiv. They are yet to be independently verified."
-      }
-    },
-    {
-      "id": "bitcoin-ai-encryption-selloff",
-      "topic": "money",
-      "theme": "Bitcoin falls to its lowest in almost three years on fears that AI could break today’s encryption, and Standard Chartered halves its 2027 forecast",
-      "changed": "Reuters reported on Monday 7 December that bitcoin fell over the weekend to $40,952.89, its lowest since January 2024. On Monday in Asia it was trading at $46,272.50, down 0.6% on the day. Crypto markets started falling on 3 December, after authorities and technology companies warned that encryption needed to improve, and bitcoin has lost 20% since then. Geoff Kendrick of Standard Chartered cut his forecast for bitcoin at the end of 2027 to $100,000 from $200,000. He said the risk is to old-fashioned bitcoin wallets, not to the blockchain itself. Reuters said the weekend statement from Anthropic and OpenAI, and crypto executives playing down the immediate risk, appeared to steady the market. Cybersecurity stocks, including Zscaler and CrowdStrike, have risen.",
-      "matters": "This is the first clear market price on last week’s AI encryption warnings. An asset whose value rests entirely on cryptography lost a fifth of its value in days. It shows how fast news about AI capabilities can now move money, and that investors have started to price in how ready a system is for post-quantum security.",
-      "imply": "If your company holds, accepts or builds on crypto, ask your custodian or wallet provider for its post-quantum plan now. More widely, expect investors, insurers and big customers to start asking every company how ready its encryption is.",
-      "uses": [
-        "Finance teams holding crypto: ask your custodian when it will move funds off old address types whose public keys are already exposed.",
-        "Fintech product teams: prepare a plain-language note for customers on which wallets are at risk and what you are doing about it.",
-        "Investors: like Standard Chartered, treat the risk to old wallets separately from the risk to the network itself before reacting to headlines."
-      ],
-      "example": "A Bengaluru fintech that lets users hold bitcoin sends customers a short note on Monday saying which wallet types are affected and what its custodian plans to do, before the support tickets pile up.",
-      "audience": "Finance and treasury teams, crypto holders and builders, fintech product and risk teams, and investors.",
-      "watch": "Whether bitcoin’s developers agree an upgrade path for vulnerable wallets, whether other banks cut their forecasts, and whether the rally in cybersecurity stocks holds.",
-      "source": {
-        "title": "The Straits Times (Reuters): Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption, 7 December 2026",
-        "url": "https://www.straitstimes.com/business/bitcoin-hovers-at-lowest-in-almost-3-years-hurt-by-ai-threat-to-encryption",
-        "quote": "Until Bitcoin is seen as successfully mitigating the risks posed by AI and quantum advances, its dominance among digital assets – where it still has the largest market cap by far – is likely to decline."
-      }
-    },
-    {
-      "id": "youtube-fully-ai-music-payouts",
-      "topic": "rules",
-      "theme": "YouTube stops paying fully AI-generated songs from subscription money and starts scanning for AI copies of singers’ voices",
-      "changed": "On 4 December YouTube said it is rolling out changes that exclude tracks that are ‘fully AI’ from music subscription payouts, so more of what YouTube Premium and YouTube Music subscribers pay goes to human artists. YouTube’s Waleed Diab told Axios that fully AI tracks are not banned and can still earn ad revenue, and that using AI to help make music does not cost a song its payouts. YouTube is also rolling out a tool for artists and their representatives that scans YouTube for AI imitations of a participating artist’s singing voice; the artist chooses whether to request removal. It labels songs where AI plays a significant part and says recommendations will favour high-quality music made by people. YouTube has not said how it decides that a track is fully AI.",
-      "matters": "The biggest video platform is drawing a money line between music made with AI and music made entirely by AI. AI-assisted work still gets paid. Fully AI work can stay up but loses the subscriber pool. That is a likely template for how platforms will treat AI content in general.",
-      "imply": "If you make or commission music or audio with AI, keep a clear human role and records of it. Brands and agencies should check how their background tracks were made before relying on them for income on YouTube.",
-      "uses": [
-        "Musicians and producers: keep session files, lyrics drafts and recordings that show the human part of each track.",
-        "Marketing and video teams: ask music vendors whether a track is fully AI before you use it on channels that earn from YouTube.",
-        "Artists and labels: sign up for voice detection to find AI clones of a singer and decide case by case whether to remove them."
-      ],
-      "example": "A Chennai indie label records human vocals and guitar over AI-assisted backing tracks and keeps the session files, so its releases stay eligible for subscription payouts if YouTube ever asks.",
-      "audience": "Musicians, labels, music publishers, YouTube creators, and marketing and video teams that use background music.",
-      "watch": "How YouTube defines ‘fully AI’ and whether there is an appeal, whether Spotify follows, and Tidal’s ban on fully AI-generated music, which Axios says starts on 9 December.",
-      "source": {
-        "title": "YouTube Blog: How we’re protecting and rewarding artists as AI changes music, 4 December 2026",
-        "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
-        "quote": "That's why we're currently rolling out changes to exclude tracks that are fully AI from subscription payouts, which keeps more of what fans pay going to human artists."
-      }
-    },
-    {
-      "id": "grok-build-multiplayer-agents",
-      "topic": "work",
-      "theme": "Grok Build’s cloud agents become team players: anyone in a Slack or Jira thread can steer them, and each person’s work runs on their own login and bill",
-      "changed": "On 7 December Grok Build, formerly Cursor, made its cloud agents multiplayer by default. Mention @Build in a channel, thread, epic or pull request in Slack, Microsoft Teams, Linear, GitHub or Jira, and teammates can add context or steer the agent while it works. Agents started there run under a team-owned service account, so personal secrets, files and skills are not loaded. Each agent runs as whoever is steering it at the time: it uses that person’s logins, sends approval prompts to them privately, opens pull requests and credits commits in their name, and bills usage to them. A teammate can view or steer an agent only if they are in the same team and have their own access to the repository. An admin has to turn on Team Followups.",
-      "matters": "Coding agents are moving from one person’s private assistant to a shared colleague in the team chat. That raises practical questions about who is responsible for an agent’s work and who pays for it. Grok Build answers them by tying every action to the person steering it.",
-      "imply": "Before switching this on, move any agent workflow that depends on someone’s personal secrets or skills to team-level settings. Agree who may steer agents in shared channels, and check how usage will show up on each person’s bill.",
-      "uses": [
-        "Engineering teams: tag @Build in an incident thread so the on-call engineer and the person who saw the bug can both guide the fix.",
-        "Product managers: add the exact customer request to a running agent’s thread instead of waiting to file a new ticket.",
-        "Team admins: review which repositories and channels allow shared steering, and move shared secrets into team or environment settings."
-      ],
-      "example": "A Gurugram SaaS team tags @Build in a Slack incident thread. The on-call engineer starts the fix, a product manager adds the customer’s exact error message, and the pull request lands under the engineer who approved the final change.",
-      "audience": "Engineering managers, developers, product managers and IT admins at teams using Grok Build or similar coding agents.",
-      "watch": "Whether rivals copy per-user attribution and billing for shared agents, and how teams handle approvals when several people steer one agent.",
-      "source": {
-        "title": "Grok Build (Cursor) changelog: Multiplayer Agents Everywhere you Work, 7 December 2026",
-        "url": "https://cursor.com/changelog",
-        "quote": "Agents started on shared surfaces run under a team-owned service account rather than the creator's account, so personal secrets, files, and other resources never attach onto the cloud agent VM."
-      }
-    },
-    {
-      "id": "deepmind-formal-papers-lean",
+      "id": "interoperable-context-agent-standards",
       "topic": "tools",
-      "theme": "Google DeepMind quietly publishes thousands of research papers turned into checkable Lean code by AI, and warns there will be mistakes",
-      "changed": "On 4 December Google DeepMind created ‘Formal Papers’ on GitHub, an open collection of maths and computer science research papers translated by AI into Lean 4, a language a computer can use to check proofs, plus PaperLib, a shared library of background theory. There was no blog post or announcement. The README says the formalisations were generated autonomously by AI systems and that ‘we expect there to be mistakes’. Proofs pass Lean’s checker, but definitions and statements can still differ from the original papers. Some well-known results are assumed rather than proved, and these are tracked. Notes on differences ‘should not be read as claims of errors in the source papers’. Viral posts said 28,000 papers had been audited. Traictory says DailyAI counted about 28,000 on 6 December, and there is no official total.",
-      "matters": "Turning documents into something a machine can check is moving from small demos to whole libraries, and the same idea is coming to contracts, policies and specifications. But a green check from the proof checker only means the code is consistent with itself, not that it says what the author meant.",
-      "imply": "Use collections like this as a head start, not a verdict. For any machine-checked result you rely on, look at which assumptions it rests on and whether the statement matches the original. Be wary of claims that an AI ‘audited’ or ‘caught errors’ in human work unless someone confirmed them.",
+      "theme": "OpenAI, Microsoft, Nvidia and Notion promise to make the instructions, skills and documents you give one AI agent work in another",
+      "changed": "On 7 December OpenAI, Microsoft, Nvidia and Notion published a public letter called Interoperable Context. They commit to adopt and extend existing standards such as MCP, AGENTS.md, Agent Skills and Agent Plugins, and to build new ones together where none exist, so that knowledge bases, skills, plugins, instructions and documents made in one AI agent can be reused by another. The letter says conversation histories, memories, personalisation and other internal states may reasonably stay private inside each agent, and that providers may need to protect their own model and system details. Other companies are invited to join the working group. Anthropic, which created MCP and Agent Skills, is not among the four, and Google is not listed either.",
+      "matters": "Most teams now use more than one AI tool, and each one has to be taught the same house rules, style guides and project notes. If the big vendors really adopt shared formats, switching or mixing agents gets cheaper, and the work you put into instructions and skills stops being locked to one product. But a letter is a promise, not a product. The parts users care about most, such as memories and chat history, are the parts it says may stay private.",
+      "imply": "Keep your team’s AI instructions, skills and reference documents in plain files you own, such as AGENTS.md and skill folders in your own repository or drive, rather than only inside one vendor’s settings. Then any agent that supports the shared formats can pick them up.",
       "uses": [
-        "Researchers and students: start a formal proof from an existing package instead of writing all the background theory from scratch.",
-        "Engineering and compliance teams: test whether key rules in a spec can be written as machine-checkable statements, then have a human confirm each one.",
-        "Managers: before you repeat a viral claim about AI checking human work, read what the project itself says."
+        "Engineering teams: keep one AGENTS.md with coding rules in each repository, so Codex, Copilot or any other agent reads the same instructions.",
+        "Marketing and support teams: keep brand voice, product facts and FAQs in a shared knowledge base that several agents can connect to, instead of pasting them into each tool.",
+        "IT and procurement: add ‘supports MCP, AGENTS.md and Agent Skills’ to your checklist when you buy an AI tool, and ask how you would export your settings if you leave."
       ],
-      "example": "A Bengaluru maths PhD student downloads the Lean package for a 2025 paper she cites, checks which assumed results it depends on and finds one statement narrower than the original, which she notes in her thesis.",
-      "audience": "Mathematicians, computer scientists, students, and teams exploring formal checks for specifications, contracts or safety rules.",
-      "watch": "Whether DeepMind publishes an official description and total, how many errors users report through its issue templates, and whether the Lean community adopts PaperLib material.",
+      "example": "A Bengaluru software firm keeps its code-review rules and release checklist as skill files in GitHub. When it trials a second coding agent, the new agent reads the same files on day one, with no retyping.",
+      "audience": "Team leads, IT and procurement managers, and anyone who has set up custom instructions or skills in an AI tool.",
+      "watch": "Whether Anthropic and Google join, which new standards the group actually publishes, and whether memories and chat history ever become portable.",
       "source": {
-        "title": "GitHub: google-deepmind/formal-papers README, created 4 December 2026",
-        "url": "https://github.com/google-deepmind/formal-papers",
-        "quote": "The Lean formalizations, documentation, and per-paper notes in this project were generated autonomously by AI systems, and we expect there to be mistakes."
+        "title": "Interoperable Context: open letter from OpenAI, Microsoft, Nvidia and Notion, 7 December 2026",
+        "url": "https://interoperable-context.org/letter",
+        "quote": "Interoperable context gives customers the freedom to share their information across the AI tools they choose."
+      }
+    },
+    {
+      "id": "nsa-ai-cryptography-curbs",
+      "topic": "trust",
+      "theme": "The NSA weighs curbs on AI-powered code-breaking research, and the weakness behind last week’s warnings is reported to be in elliptic curve cryptography",
+      "changed": "Reuters reported on 6 December that the US National Security Agency is weighing sweeping restrictions on AI-powered cryptography research. The ideas include security clearances for AI-industry staff doing sensitive cryptography work, limits on commercial AI users hunting for weaknesses in encryption, and a first look for the NSA at significant findings. Reuters says Google, OpenAI and Anthropic have already paused this research at the NSA’s request, and that Google’s work has been at a standstill since November. On 7 December The New York Times reported that the weakness behind last week’s warnings is in elliptic curve cryptography, which helps secure web browsing, banking, some messaging apps and Bitcoin. Anthropic found it in October and OpenAI largely replicated it in November. One US official told the Times the NSA does not believe it has legal authority to issue binding rules.",
+      "matters": "Elliptic curve cryptography sits inside a lot of everyday systems, from website certificates to payment apps and hardware devices. The Times says the attack does not need a quantum computer and seems to affect only a weaker version of it, but how severe it is remains unknown. Pausing American research does not stop other countries looking for the same flaw, which is the point OpenAI and Anthropic made in their joint statement.",
+      "imply": "Do not wait for the details. Find out where your organisation relies on elliptic curve cryptography and ask your main vendors for their post-quantum migration plans and dates.",
+      "uses": [
+        "Security teams: list the systems that use elliptic curve keys, such as TLS certificates, VPNs, code signing and payment terminals, and rank them by how long the data must stay secret.",
+        "Product and engineering leads: plan a move to hybrid post-quantum key exchange where your libraries and cloud providers already support it.",
+        "Finance and risk teams: ask banks, payment processors and crypto custodians what they are changing, and by when."
+      ],
+      "example": "A Mumbai payments startup has its security lead list every service that uses elliptic curve keys, then asks its cloud and card-processing vendors for written post-quantum timelines.",
+      "audience": "CISOs, security and infrastructure teams, fintech and crypto firms, and anyone who signs off vendor security reviews.",
+      "watch": "Whether the NSA’s ideas become formal rules and under what law, how severe the elliptic curve weakness turns out to be, and how fast browsers and banks switch.",
+      "source": {
+        "title": "CNBC, citing Reuters: NSA is weighing restrictions on AI-powered cryptography work, 6 December 2026",
+        "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+        "quote": "Google effectively brought its cryptography research to a standstill in November, the sources said."
+      }
+    },
+    {
+      "id": "generative-search-ads-forecast",
+      "topic": "money",
+      "theme": "Ads inside AI answers are forecast to more than double to $22.9 billion next year, and traditional search ads to peak in 2028",
+      "changed": "WPP Media’s year-end This Year Next Year forecast, released on 7 December, puts ads in AI answers, which it calls generative search, at $9.8 billion worldwide in 2026, rising to $22.9 billion in 2027 and more than $120 billion in 2030. It counts paid placements in Google’s AI Overviews and AI Mode and in standalone chatbots. Search Engine Land reports that the forecast has traditional search ad revenue at $269.7 billion this year, peaking at $298.6 billion in 2028 and falling to $249.9 billion in 2031. WPP Media also raised its global advertising growth forecast for 2026 from 8.9% to 11%.",
+      "matters": "This is the first big forecaster to put a number on the shift from search results to AI answers. For any business that depends on Google traffic or search ads, it says the money will keep growing for a few years and then start moving to AI answers. The numbers are estimates. Search Engine Land notes that part of the 2026 jump comes from reclassifying some Baidu revenue, and that advertisers cannot yet buy AI Overview placements on their own.",
+      "imply": "Start measuring how often your brand appears in AI answers, separately from classic search, and run small tests of AI-placement ad formats before budgets shift.",
+      "uses": [
+        "Marketing teams: split AI search and traditional search clicks in reports, using Google Search Console’s new generative AI report.",
+        "Performance marketers: test which campaign types qualify for AI Overviews and AI Mode placements, and judge them on extra sales, not on the forecast.",
+        "Founders and brand leads: invest in being recognised and cited. WPP Media’s report argues that AI agents act on brand recognition built elsewhere, through TV, creators and other channels."
+      ],
+      "example": "A Jaipur handicrafts exporter checks monthly whether ChatGPT and Google’s AI Mode mention it for ‘block-print bedsheets’, and moves a small slice of its search budget into AI-placement tests.",
+      "audience": "Marketers, agency teams, e-commerce founders and anyone who relies on search traffic for leads.",
+      "watch": "Whether Google starts reporting AI search ad revenue separately, and whether other forecasters back WPP Media’s numbers.",
+      "source": {
+        "title": "WPP Media: This Year Next Year 2026 end-of-year global advertising forecast, 7 December 2026",
+        "url": "https://www.wppmedia.com/news/report-this-year-next-year-end-of-year-2026",
+        "quote": "Intelligence (search and generative search) grows 10.8% to $279.5 billion, with generative search rising from $9.8 billion in 2026 to $22.9 billion in 2027 and surpassing $120 billion in 2030."
+      }
+    },
+    {
+      "id": "california-frontier-ai-bills",
+      "topic": "rules",
+      "theme": "California lawmakers open their new session with bills for kill switches, embedded safety evaluators and a temporary AI moratorium",
+      "changed": "On 7 December, the first day of California’s 2027–28 legislative session, lawmakers introduced several AI safety bills. Senator Josh Becker’s bill, co-sponsored by Attorney General Rob Bonta, would let the state’s Office of Emergency Services impose limits on AI development and require quarterly reports from the largest AI developers. Assemblymember Rebecca Bauer-Kahan’s bill would embed independent third-party safety evaluators at each large frontier developer, require a ‘kill switch’ and strengthen whistleblower protections. Senator Jerry McNerney proposed a temporary moratorium on AI technology. The LA Times says the bills would apply only to the biggest developers, such as OpenAI, Anthropic, Google, Meta and SpaceX. Governor Gavin Newsom is expected to unveil another proposal this week.",
+      "matters": "Most leading AI labs are based in California, so its rules tend to shape what those companies do everywhere, including the models Indian and other companies buy. These are bills on day one, not laws, and they will change. They still show the direction: outside checkers inside labs, emergency stop powers and regular public reporting.",
+      "imply": "If you build on frontier models, expect more safety reporting and possible usage limits from your providers over the next year. Keep a fallback model in mind for critical workflows.",
+      "uses": [
+        "Compliance and legal teams: track the Becker and Bauer-Kahan bills, and note which duties could pass through to customers in vendor contracts.",
+        "Product teams: design critical AI features so they can switch to a second model if a provider pauses or restricts one.",
+        "Policy teams outside the US: compare these ideas with your own country’s rules before they are copied elsewhere."
+      ],
+      "example": "A Gurugram SaaS company that runs customer support on a frontier model adds a second provider to its setup, so a pause or ‘kill switch’ at one lab does not stop its service.",
+      "audience": "Compliance, legal and policy teams, and companies whose products depend on one frontier AI provider.",
+      "watch": "Governor Newsom’s proposal this week, which bills survive committee hearings, and how the labs respond.",
+      "source": {
+        "title": "Los Angeles Times: Flurry of new AI safety legislation put forward by California lawmakers at state level, 7 December 2026",
+        "url": "https://www.latimes.com/california/story/2026-12-07/flurry-of-new-ai-safety-legislation-put-forward-by-california-lawmakers-at-state-level",
+        "quote": "require independent third-party safety evaluators to be embedded at each of California’s large frontier developers, require a “kill switch” to prevent critical safety incidents and strengthen legal protections for whistleblowers"
+      }
+    },
+    {
+      "id": "india-ai-agent-payment-fraud-alert",
+      "topic": "trust",
+      "theme": "India’s cybercrime and cyber-security agencies warn banks and fintechs that AI agents could fire off unauthorised payments within seconds",
+      "changed": "The Indian Cybercrime Coordination Centre (I4C), under the Home Ministry, and CERT-In have warned banks, NBFCs and fintech firms that hackers could use AI-powered agents to exploit weaknesses in banking systems and payment APIs, The New Indian Express reported on 7 December. The I4C advisory says attackers could start large volumes of unauthorised transactions within seconds by automating their attacks. Firms are told to tighten API security and authentication, run real-time fraud monitoring and regular vulnerability checks, and follow CERT-In’s May 2026 guidelines on AI-driven vulnerability exploitation. Incidents must be reported to CERT-In within six hours of detection, and banks and NBFCs must also report to the RBI through its DAKSH portal within the same six hours.",
+      "matters": "Payment APIs connect banks, wallets, payment apps and lenders, and an attacking agent can probe them far faster than a person. The warning turns AI-driven fraud from a future worry into a stated government concern with a reporting deadline. Any company that offers or uses payment APIs in India now has an official checklist to measure itself against.",
+      "imply": "Treat machine-speed abuse as a real case in your fraud and API controls: rate limits, stronger authentication on payout endpoints, and alerts for many small test transfers.",
+      "uses": [
+        "Fintech and bank engineering teams: add per-client rate limits and step-up authentication on disbursement and refund APIs.",
+        "Fraud teams: alert on bursts of tiny test transactions from one client or key, followed by larger ones.",
+        "Compliance teams: rehearse the six-hour reporting process to CERT-In and the RBI so it works on a weekend."
+      ],
+      "example": "A Pune lending app caps how many payouts one API key can start per minute and holds any burst of ₹1 test transfers for human review.",
+      "audience": "Banks, NBFCs, fintechs, payment app teams, and anyone running payment or payout APIs in India.",
+      "watch": "Whether the RBI issues its own AI-specific rules, and whether CERT-In publishes cases of agent-led attacks on Indian firms.",
+      "source": {
+        "title": "The New Indian Express: AI agents raise alarm over country’s banking security, agencies warn of mass fraud, 7 December 2026",
+        "url": "https://www.newindianexpress.com/india/2026/Dec/07/ai-agents-raise-alarm-over-countrys-banking-security-agencies-warn-of-mass-fraud",
+        "quote": "Attackers may be able to initiate large volumes of unauthorised financial transactions within seconds by automating malicious activities"
+      }
+    },
+    {
+      "id": "cohere-transcribe-2-open",
+      "topic": "tools",
+      "theme": "Cohere releases Transcribe 2, a free open speech-to-text model, plus a small version that runs on ordinary devices",
+      "changed": "On 7 December Cohere released Transcribe 2, a 2-billion-parameter speech recognition model, and Transcribe 2 Nano, a 450-million-parameter version that can run on consumer devices. Both are free to download under the Apache 2.0 licence. Cohere says Transcribe 2 is the highest-ranked open model on Hugging Face’s Open ASR Leaderboard, with a 4.39% word error rate on seven public English test sets, down 1.87 points from its March model. New features include word-level timestamps, automatic language detection, and a choice of word-for-word or cleaned-up transcripts. It covers 14 languages: nine European, Arabic, Mandarin, Japanese, Korean and Vietnamese. No Indian languages are on the list.",
+      "matters": "Meeting notes, call summaries and dictation are some of the most common AI uses at work, and they usually mean sending audio to a cloud service. A strong open model that runs on your own machine or servers lets teams transcribe sensitive calls without the audio leaving the building, and with a fixed cost.",
+      "imply": "If you transcribe confidential audio in one of the 14 supported languages, test Transcribe 2 or Nano on your own recordings against your current service before your next renewal.",
+      "uses": [
+        "Legal, HR and healthcare teams: transcribe interviews and consultations on your own servers so recordings never go to a third party.",
+        "Developers: add offline dictation or captions to an app with the Nano model, using the timestamps for subtitles.",
+        "Individuals: use it in dictation apps such as Superwhisper or Handy, which Cohere says support it."
+      ],
+      "example": "A Dubai law firm runs Transcribe 2 on an office server to turn client calls in English and Arabic into searchable notes, without sending audio to any outside service.",
+      "audience": "IT teams handling sensitive audio, app developers, and heavy users of meeting notes and dictation.",
+      "watch": "Independent tests on noisy, accented real-world audio, and whether Cohere adds Hindi and other Indian languages.",
+      "source": {
+        "title": "Cohere: Introducing Transcribe 2, 7 December 2026",
+        "url": "https://cohere.com/blog/transcribe-2",
+        "quote": "Transcribe 2 is the most accurate open-weight model on the Open ASR Leaderboard, with leadership extending across diverse real-world speech conditions."
       }
     }
   ],
   "columns": {
     "changed": [
       {
-        "title": "A maths claim, unchecked",
-        "body": "OpenAI says an unreleased model disproved the smooth 4D Poincaré conjecture. No one else has verified it yet."
+        "title": "Take your AI setup with you",
+        "body": "OpenAI, Microsoft, Nvidia and Notion pledge shared standards so agent skills and instructions move between tools."
       },
       {
-        "title": "No pay for fully AI songs",
-        "body": "YouTube is cutting fully AI tracks out of subscription payouts. AI-assisted music still gets paid."
+        "title": "Ads in AI answers",
+        "body": "WPP Media forecasts ads inside AI answers at $9.8B this year and $22.9B in 2027."
       },
       {
-        "title": "Agents for the whole team",
-        "body": "Grok Build agents can be steered by anyone in a Slack or Jira thread, on each person’s own login and bill."
+        "title": "Free speech-to-text",
+        "body": "Cohere’s open Transcribe 2 tops the open-model leaderboard, and a small Nano version runs on ordinary devices."
       }
     ],
     "matters": [
       {
-        "title": "Bitcoin’s AI scare",
-        "body": "Bitcoin hit $40,952.89, its lowest since January 2024, and is down 20% since 3 Dec on AI encryption fears."
+        "title": "Code-breaking under watch",
+        "body": "The NSA weighs clearances for AI cryptography research. Google’s work has been paused since November."
       },
       {
-        "title": "Forecast cut in half",
-        "body": "Standard Chartered now sees bitcoin at $100,000 at the end of 2027, down from $200,000."
+        "title": "Payments at machine speed",
+        "body": "India’s I4C and CERT-In warn AI agents could fire off unauthorised payments in seconds. Report within 6 hours."
       },
       {
-        "title": "Expect mistakes",
-        "body": "DeepMind’s AI-made Lean versions of research papers come with a README that says to expect mistakes."
+        "title": "A kill switch for labs",
+        "body": "A California bill would put outside safety evaluators inside big AI labs and require a kill switch."
       }
     ],
     "watch": [
       {
-        "title": "Who checks the proof",
-        "body": "Watch whether topologists confirm OpenAI’s proofs, and whether Anthropic publishes similar results."
+        "title": "Who joins next",
+        "body": "Watch whether Anthropic and Google sign up, and which shared standards actually ship."
       },
       {
-        "title": "Define ‘fully AI’",
-        "body": "YouTube hasn’t said how it labels a track fully AI. Keep records of the human work in your music."
+        "title": "Check your keys",
+        "body": "List where you use elliptic curve keys and ask vendors for post-quantum dates."
       },
       {
-        "title": "Who steers your agent",
-        "body": "Before shared steering goes on, move personal secrets to team settings and agree who may steer."
+        "title": "Newsom’s turn",
+        "body": "California’s governor is expected to unveil his own AI proposal this week."
       }
     ]
   },
   "chips": [
     "OpenAI",
-    "Poincaré conjecture",
-    "Mathematics",
-    "Lean",
-    "Anthropic",
-    "Bitcoin",
+    "Microsoft",
+    "Nvidia",
+    "Notion",
+    "Interoperable Context",
+    "MCP",
+    "AGENTS.md",
+    "Agent Skills",
+    "NSA",
     "Encryption",
+    "Elliptic curve cryptography",
     "Post-quantum",
-    "Standard Chartered",
-    "YouTube",
-    "AI music",
-    "Creator payouts",
-    "Voice cloning",
-    "Grok Build",
-    "Cloud agents",
-    "Team collaboration",
-    "Google DeepMind",
-    "Formal Papers",
-    "Verification"
+    "WPP Media",
+    "AI search ads",
+    "Google AI Overviews",
+    "California",
+    "AI safety bills",
+    "Kill switch",
+    "CERT-In",
+    "I4C",
+    "Payment APIs",
+    "Fraud",
+    "Cohere",
+    "Transcribe 2",
+    "Speech recognition",
+    "Open weights"
   ],
   "signals": [
     {
       "id": "s1",
-      "topic": "Trust",
-      "raw": "Nature 5 Dec (Castelvecchi): OpenAI announced 4 Dec it disproved smooth 4D Poincaré conjecture; six manuscripts, lead preprint on alphaXiv; yet to be independently verified; Wedrich: two proposed proofs, one appears verified in Lean; Anthropic's Levent Alpöge obtained similar results but did not post. openai/math lean/docs/381.md: formalized proof differs from the papers' arguments (torus fillings + nonabelian monopole count)."
+      "topic": "Tools",
+      "raw": "interoperable-context.org/letter (last updated 7 Dec): OpenAI, Microsoft, Nvidia, Notion; adopt and extend MCP, AGENTS.md, Agent Skills, Agent Plugins; develop new standards; histories, memories, personalization, internal states may stay private; join@interoperable-context.org. SiliconANGLE 7 Dec: Anthropic notably absent. Reuters via Indian Express 8 Dec: letter posted Monday; API route without joining (Bloomberg)."
     },
     {
       "id": "s2",
-      "topic": "Money",
-      "raw": "Reuters via Straits Times 7 Dec: BTC $46,272.50 (-0.6%) after weekend low $40,952.89, lowest since Jan 2024; -20% since 3 Dec; Ether $1,438.43; StanChart Kendrick end-2027 forecast $100,000 from $200,000; risk to old wallets, not blockchain; Zscaler, CrowdStrike up. CNBC on X 7 Dec 02:34 UTC: rebounds past $46,000."
+      "topic": "Trust",
+      "raw": "CNBC/Reuters 6 Dec: NSA weighing clearances for AI-industry cryptography staff, limits on commercial AI users finding weaknesses, first look at findings; Google standstill since Nov, Anthropic holding since Oct; Reuters could not determine if formal rules. NYT 7 Dec (via DNYUZ): weakness in elliptic curve cryptography; Anthropic found Oct, OpenAI largely replicated Nov; appears to affect weaker ECC version; official: NSA does not believe it has authority for binding restrictions."
     },
     {
       "id": "s3",
-      "topic": "Rules",
-      "raw": "YouTube Blog 4 Dec (Waleed Diab): rolling out exclusion of fully AI tracks from subscription payouts; singing-voice likeness detection for participating artists; labels songs with significant AI; recommendations favour human music. Axios: can still earn ad revenue; Tidal ban from 9 Dec. TechCrunch 5 Dec: stopped short of removing or fully demonetizing."
+      "topic": "Money",
+      "raw": "WPP Media TYNY end-of-year 7 Dec: 2026 growth 8.9%→11%, 2027 7.1%→8.5%; Intelligence +10.8% to $279.5B; generative search $9.8B 2026, $22.9B 2027, >$120B 2030. Search Engine Land 7 Dec: traditional search $269.7B 2026, peak $298.6B 2028, $294.9B 2029, $282.5B 2030, $249.9B 2031; generative $42.3B 2028, $73.5B 2029; China $5.1B vs US $3B in 2026; Baidu reclassification."
     },
     {
       "id": "s4",
-      "topic": "Work",
-      "raw": "Cursor/Grok Build changelog 7 Dec: Multiplayer Agents Everywhere you Work; @Build in Slack, Teams, Linear, GitHub, Jira; team-owned service accounts, no personal secrets/files/skills; per-user auth, attribution, billing of the steering teammate; same team + repo access required; Team Followups setting."
+      "topic": "Rules",
+      "raw": "LA Times 7 Dec: start of 2027-28 session; Becker bill (Bonta co-sponsor) lets Cal OES impose limits, quarterly reports; Bauer-Kahan bill: embedded third-party evaluators, kill switch, whistleblowers; McNerney temporary moratorium; applies to largest developers; Newsom proposal expected this week."
     },
     {
       "id": "s5",
+      "topic": "Trust",
+      "raw": "New Indian Express 7 Dec: I4C (MHA) and CERT-In alert to banks, NBFCs, fintechs on AI agents exploiting payment APIs; 'large volumes of unauthorised financial transactions within seconds'; API security, authentication, real-time fraud monitoring; CERT-In May 2026 guidelines; report to CERT-In within 6 hours, RBI DAKSH same window."
+    },
+    {
+      "id": "s6",
       "topic": "Tools",
-      "raw": "github.com/google-deepmind/formal-papers created 4 Dec 17:14 UTC: AI-generated Lean 4 formalizations + PaperLib; 'we expect there to be mistakes'; megatheorems as tracked axioms; notes not claims of errors in source papers. Traictory 7 Dec: no announcement; DailyAI counted ~28,000 on 6 Dec; 4,913 dirs in 2026 shard."
+      "raw": "Cohere blog 7 Dec: Transcribe 2 (2B) and Nano (450M), Apache 2.0, HF weights; top open model on Open ASR Leaderboard; English 7-dataset WER 4.39% (-1.87 pts vs 03-2026); Nano 5.22%; 14 languages (EN FR DE IT ES PT EL NL PL, Arabic, ZH JA KO VI); word timestamps, language detection, verbatim/clean. TechCrunch 7 Dec confirms sizes."
     }
   ]
 }
