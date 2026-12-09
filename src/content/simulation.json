@@ -1,71 +1,80 @@
 {
   "_readme": "Schema and morning notes: src/content/SIMULATION.md. This file stays separate from edition.json. If storyId is not in today's edition, the block hides itself.",
   "enabled": true,
-  "storyId": "bitcoin-ai-encryption-selloff",
+  "storyId": "openrouter-state-of-ai-2026",
   "kicker": "Play with today’s story",
-  "title": "Bitcoin’s AI encryption scare in three numbers: the low, the bounce, and a forecast cut in half",
-  "intro": "Slide through the weekend low, Monday’s price in Asia and Standard Chartered’s new end-2027 forecast to see how much fears that AI could break today’s encryption have moved bitcoin since 3 December.",
-  "note": "All figures are from Reuters’ report of 7 December, as published by The Straits Times. Prices are in US dollars and change by the hour: the low is from the weekend and the Monday price is from trading in Asia on 7 December. The 20% fall is Reuters’ figure for the drop since 3 December, when warnings about encryption began. The forecast is one analyst’s view at one bank, and he says the risk is to old-fashioned wallets, not the blockchain itself. Nothing here is estimated or calculated by us.",
+  "title": "How AI use on OpenRouter changed in a year, as agents took over",
+  "intro": "Switch between the start of OpenRouter’s report year and its end to see how much of the traffic came from agents, how much was read from cache, how much went to open-weight models, and what a million tokens cost.",
+  "note": "All figures are from OpenRouter’s State of AI 2026 report and cover only traffic on OpenRouter, not the whole AI market. ‘Agents’ means API keys whose behaviour OpenRouter’s classifier scores as agentic, not a confirmed count of software agents. The report measures different figures over slightly different weeks, so each one shows its own period; the price figure starts in January 2026 because that is where the report starts it. Nothing here is estimated or calculated by us.",
   "sources": [
     {
-      "label": "The Straits Times (Reuters): Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption, 7 December 2026",
-      "url": "https://www.straitstimes.com/business/bitcoin-hovers-at-lowest-in-almost-3-years-hurt-by-ai-threat-to-encryption"
+      "label": "OpenRouter: State of AI 2026, 8 December 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026"
     }
   ],
   "widget": {
-    "type": "stepper",
-    "label": "Choose a moment",
-    "items": [
+    "type": "compare",
+    "label": "Start of the year or end of the year",
+    "options": [
       {
-        "label": "Weekend low",
-        "name": "The weekend low",
-        "caption": "Lowest since January 2024",
+        "id": "before",
+        "label": "A year ago",
+        "caption": "December 2025 (price: January 2026)",
         "stats": [
           {
-            "label": "Bitcoin at its weekend low",
-            "value": "$40,952.89"
+            "label": "Share of tokens sent by agents",
+            "value": "19% (December 2025)"
           },
           {
-            "label": "Lowest level since",
-            "value": "January 2024"
+            "label": "Share of spend from agents",
+            "value": "About a fifth (December 2025)"
+          },
+          {
+            "label": "Agents’ input read from cache",
+            "value": "55% (week of 1 December 2025)"
+          },
+          {
+            "label": "Share of tokens on open-weight models",
+            "value": "31% (week of 1 December 2025)"
+          },
+          {
+            "label": "Tokens processed in a week",
+            "value": "5.4 trillion (week of 1 December 2025)"
+          },
+          {
+            "label": "Average price per million paid tokens",
+            "value": "$0.88 (first full week of January 2026)"
           }
         ]
       },
       {
-        "label": "Mon 7 Dec",
-        "name": "Monday 7 December, trading in Asia",
-        "caption": "Steadier after the AI labs’ statement",
+        "id": "after",
+        "label": "Now",
+        "caption": "November 2026",
         "stats": [
           {
-            "label": "Bitcoin",
-            "value": "$46,272.50"
+            "label": "Share of tokens sent by agents",
+            "value": "79% (November 2026)"
           },
           {
-            "label": "Change on the day",
-            "value": "−0.6%"
+            "label": "Share of spend from agents",
+            "value": "54% (November 2026)"
           },
           {
-            "label": "Fall since 3 December",
-            "value": "20%"
+            "label": "Agents’ input read from cache",
+            "value": "91% (week of 9 November 2026)"
           },
           {
-            "label": "Ether",
-            "value": "$1,438.43"
-          }
-        ]
-      },
-      {
-        "label": "End-2027 view",
-        "name": "Standard Chartered’s end-2027 forecast",
-        "caption": "Geoff Kendrick halves his target",
-        "stats": [
-          {
-            "label": "New forecast",
-            "value": "$100,000"
+            "label": "Share of tokens on open-weight models",
+            "value": "73% (week of 9 November 2026)"
           },
           {
-            "label": "Previous forecast",
-            "value": "$200,000"
+            "label": "Tokens processed in a week",
+            "value": "250 trillion (last full week of November 2026)"
+          },
+          {
+            "label": "Average price per million paid tokens",
+            "value": "$0.14 (week of 23 November 2026)"
           }
         ]
       }
