@@ -1,113 +1,80 @@
 {
   "_readme": "Schema and morning notes: src/content/SIMULATION.md. This file stays separate from edition.json. If storyId is not in today's edition, the block hides itself.",
   "enabled": true,
-  "storyId": "generative-search-ads-forecast",
+  "storyId": "openrouter-state-of-ai-2026",
   "kicker": "Play with today’s story",
-  "title": "Ads in AI answers against classic search ads, year by year to 2031, in WPP Media’s forecast",
-  "intro": "Slide from 2026 to 2031 to see WPP Media’s forecast for ads shown inside AI answers (generative search) next to classic search ads. Where the sources give no figure for a year, it is left out rather than filled in.",
-  "note": "These are forecasts, not results. Generative search means paid placements in Google’s AI Overviews and AI Mode and in standalone chatbots, and WPP Media says the line between it and classic search is an estimate. Part of the 2026 figure comes from reclassifying some Baidu revenue. The 2026, 2027 and 2030 generative figures are from WPP Media’s release; the 2028 and 2029 generative figures, every classic search figure, and the US and China splits are from Search Engine Land’s report on the forecast. No classic search figure for 2027 or global generative figure for 2031 was published, so none is shown. WPP Media sells services to help brands appear in AI answers. Nothing here is estimated or calculated by us.",
+  "title": "How AI use on OpenRouter changed in a year, as agents took over",
+  "intro": "Switch between the start of OpenRouter’s report year and its end to see how much of the traffic came from agents, how much was read from cache, how much went to open-weight models, and what a million tokens cost.",
+  "note": "All figures are from OpenRouter’s State of AI 2026 report and cover only traffic on OpenRouter, not the whole AI market. ‘Agents’ means API keys whose behaviour OpenRouter’s classifier scores as agentic, not a confirmed count of software agents. The report measures different figures over slightly different weeks, so each one shows its own period; the price figure starts in January 2026 because that is where the report starts it. Nothing here is estimated or calculated by us.",
   "sources": [
     {
-      "label": "WPP Media: This Year Next Year 2026 end-of-year global advertising forecast, 7 December 2026",
-      "url": "https://www.wppmedia.com/news/report-this-year-next-year-end-of-year-2026"
-    },
-    {
-      "label": "Search Engine Land: AI answer ads forecast to double to $22.9 billion in 2027, 7 December 2026",
-      "url": "https://searchengineland.com/ai-answer-ads-forecast-double-2027-503872"
+      "label": "OpenRouter: State of AI 2026, 8 December 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026"
     }
   ],
   "widget": {
-    "type": "stepper",
-    "label": "Forecast year",
-    "items": [
+    "type": "compare",
+    "label": "Start of the year or end of the year",
+    "options": [
       {
-        "label": "2026",
-        "name": "This year",
-        "caption": "China leads the US in ads inside AI answers.",
+        "id": "before",
+        "label": "A year ago",
+        "caption": "December 2025 (price: January 2026)",
         "stats": [
           {
-            "label": "Ads in AI answers (worldwide)",
-            "value": "$9.8 billion"
+            "label": "Share of tokens sent by agents",
+            "value": "19% (December 2025)"
           },
           {
-            "label": "Classic search ads (worldwide)",
-            "value": "$269.7 billion"
+            "label": "Share of spend from agents",
+            "value": "About a fifth (December 2025)"
           },
           {
-            "label": "AI answer ads in China / US",
-            "value": "$5.1 billion / $3 billion"
+            "label": "Agents’ input read from cache",
+            "value": "55% (week of 1 December 2025)"
+          },
+          {
+            "label": "Share of tokens on open-weight models",
+            "value": "31% (week of 1 December 2025)"
+          },
+          {
+            "label": "Tokens processed in a week",
+            "value": "5.4 trillion (week of 1 December 2025)"
+          },
+          {
+            "label": "Average price per million paid tokens",
+            "value": "$0.88 (first full week of January 2026)"
           }
         ]
       },
       {
-        "label": "2027",
-        "name": "Next year",
-        "caption": "AI answer ads more than double; the US takes the lead.",
+        "id": "after",
+        "label": "Now",
+        "caption": "November 2026",
         "stats": [
           {
-            "label": "Ads in AI answers (worldwide)",
-            "value": "$22.9 billion"
+            "label": "Share of tokens sent by agents",
+            "value": "79% (November 2026)"
           },
           {
-            "label": "AI answer ads in the US",
-            "value": "$10.1 billion (the report’s US section says $10.4 billion)"
-          }
-        ]
-      },
-      {
-        "label": "2028",
-        "name": "Classic search peaks",
-        "stats": [
-          {
-            "label": "Ads in AI answers (worldwide)",
-            "value": "$42.3 billion"
+            "label": "Share of spend from agents",
+            "value": "54% (November 2026)"
           },
           {
-            "label": "Classic search ads (worldwide)",
-            "value": "$298.6 billion"
-          }
-        ]
-      },
-      {
-        "label": "2029",
-        "name": "Classic search starts to slip",
-        "stats": [
-          {
-            "label": "Ads in AI answers (worldwide)",
-            "value": "$73.5 billion"
+            "label": "Agents’ input read from cache",
+            "value": "91% (week of 9 November 2026)"
           },
           {
-            "label": "Classic search ads (worldwide)",
-            "value": "$294.9 billion"
-          }
-        ]
-      },
-      {
-        "label": "2030",
-        "name": "AI answers pass $120 billion",
-        "stats": [
-          {
-            "label": "Ads in AI answers (worldwide)",
-            "value": "More than $120 billion"
+            "label": "Share of tokens on open-weight models",
+            "value": "73% (week of 9 November 2026)"
           },
           {
-            "label": "Classic search ads (worldwide)",
-            "value": "$282.5 billion"
-          }
-        ]
-      },
-      {
-        "label": "2031",
-        "name": "End of the forecast",
-        "caption": "Classic search falls 11.5% in the final year.",
-        "stats": [
-          {
-            "label": "Classic search ads (worldwide)",
-            "value": "$249.9 billion"
+            "label": "Tokens processed in a week",
+            "value": "250 trillion (last full week of November 2026)"
           },
           {
-            "label": "AI answer ads in the US alone (by 2031)",
-            "value": "More than $100 billion"
+            "label": "Average price per million paid tokens",
+            "value": "$0.14 (week of 23 November 2026)"
           }
         ]
       }

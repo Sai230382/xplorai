@@ -1,248 +1,356 @@
 {
-  "number": 74,
-  "edition": "Briefing 74",
-  "date": "8 December 2026",
-  "dateISO": "2026-12-08",
-  "toolsPulseDate": "8 December 2026",
+  "number": 75,
+  "edition": "Briefing 75",
+  "date": "9 December 2026",
+  "dateISO": "2026-12-09",
+  "toolsPulseDate": "9 December 2026",
   "kicker": "Today in AI",
-  "title": "OpenAI, Microsoft, Nvidia and Notion promise that what you teach one AI agent will work in another. The NSA weighs curbs on AI code-breaking research, ads in AI answers are forecast to more than double next year, California proposes AI kill switches, India warns banks about payment-stealing agents, and Cohere releases a free speech-to-text model.",
-  "summary": "OpenAI, Microsoft, Nvidia and Notion signed an Interoperable Context letter committing to shared standards so instructions, skills and documents can move between AI agents; Anthropic and Google are not in the group. Reuters says the NSA is weighing security clearances and other curbs on AI-powered cryptography research, and The New York Times says the weakness behind last week’s warnings is in elliptic curve cryptography. WPP Media forecasts ads in AI answers at $9.8 billion this year and $22.9 billion in 2027. California lawmakers opened their session with bills for kill switches, embedded safety evaluators and a temporary moratorium. India’s I4C and CERT-In told banks and fintechs that AI agents could start unauthorised payments within seconds. Cohere released Transcribe 2, an open speech recognition model, and a small Nano version.",
-  "uncertainty": "Interoperable Context is a letter of intent; no new standard has been published yet. The NSA’s proposals come from anonymous sources, and Reuters could not determine whether they will become formal rules; the severity of the elliptic curve weakness is not known. WPP Media’s figures are forecasts by a company that sells AI search services, and part of the 2026 rise comes from reclassifying Baidu revenue. The California bills were only introduced and will change. The I4C advisory is reported by The New Indian Express from the advisory and agency sources. Cohere’s accuracy figures are its own, though the leaderboard is public.",
+  "title": "Agents now send most of the AI tokens on OpenRouter as prices fall 84%. Microsoft asks Congress for AI safety laws, Anthropic bans code-breaking research on Claude, an open model matches June’s frontier at hacking test networks, AI helps find a critical Windows bug, Google and Meta ship cheaper, sharper models, Canva launches Cora, SEBI puts AI on scam patrol, and OpenAI reports a model reasoning about its own training.",
+  "summary": "OpenRouter’s State of AI 2026 report says agent traffic sent 79% of tokens in November, up from 19% a year earlier, while the average price per token fell 84%, mostly because of caching and open-weight models. Microsoft asked Congress to pass AI safety laws in the first half of 2027, including government power to halt dangerous model releases and know-your-customer checks for cloud AI. Anthropic changed its Usage Policy to ban using Claude to find new ways to break widely used encryption. The UK AI Security Institute says the open-weight Kimi K3.1 Pro matches Claude Mythos 5 on new cyber ranges. Microsoft’s December patches fix 1,329 flaws, including a critical .NET bug found with OpenAI’s models. Google released Nano Banana 3 and Meta released a cheaper Muse Ember 1.1. Canva launched its Cora assistant. SEBI says AI lifted its enforcement productivity 40% as WhatsApp added a Scam Alert. OpenAI published examples of an internal model reasoning about how training would shape future models.",
+  "uncertainty": "OpenRouter’s figures cover only its own platform, not the whole AI market, and its agent label describes how an API key behaves, not who is behind it. Microsoft’s proposals are a white paper, not a bill. Anthropic’s 0.006% figure is its own estimate. AISI’s cyber ranges are easier than real networks, with no defenders and a planted attack path. Searchlight Cyber has not yet published its technical details. Benchmark and cost claims for Nano Banana 3, Muse Ember 1.1 and Cora come from the companies. SEBI’s 40% figure is its chairman’s statement. OpenAI’s update-aware reasoning cases come from one internal research model.",
   "stats": {
-    "filtered": 6,
-    "verified": 6,
-    "themes": 4
+    "filtered": 10,
+    "verified": 10,
+    "themes": 5
   },
   "stories": [
     {
-      "id": "interoperable-context-agent-standards",
-      "topic": "tools",
-      "theme": "OpenAI, Microsoft, Nvidia and Notion promise to make the instructions, skills and documents you give one AI agent work in another",
-      "changed": "On 7 December OpenAI, Microsoft, Nvidia and Notion published a public letter called Interoperable Context. They commit to adopt and extend existing standards such as MCP, AGENTS.md, Agent Skills and Agent Plugins, and to build new ones together where none exist, so that knowledge bases, skills, plugins, instructions and documents made in one AI agent can be reused by another. The letter says conversation histories, memories, personalisation and other internal states may reasonably stay private inside each agent, and that providers may need to protect their own model and system details. Other companies are invited to join the working group. Anthropic, which created MCP and Agent Skills, is not among the four, and Google is not listed either.",
-      "matters": "Most teams now use more than one AI tool, and each one has to be taught the same house rules, style guides and project notes. If the big vendors really adopt shared formats, switching or mixing agents gets cheaper, and the work you put into instructions and skills stops being locked to one product. But a letter is a promise, not a product. The parts users care about most, such as memories and chat history, are the parts it says may stay private.",
-      "imply": "Keep your team’s AI instructions, skills and reference documents in plain files you own, such as AGENTS.md and skill folders in your own repository or drive, rather than only inside one vendor’s settings. Then any agent that supports the shared formats can pick them up.",
-      "uses": [
-        "Engineering teams: keep one AGENTS.md with coding rules in each repository, so Codex, Copilot or any other agent reads the same instructions.",
-        "Marketing and support teams: keep brand voice, product facts and FAQs in a shared knowledge base that several agents can connect to, instead of pasting them into each tool.",
-        "IT and procurement: add ‘supports MCP, AGENTS.md and Agent Skills’ to your checklist when you buy an AI tool, and ask how you would export your settings if you leave."
-      ],
-      "example": "A Bengaluru software firm keeps its code-review rules and release checklist as skill files in GitHub. When it trials a second coding agent, the new agent reads the same files on day one, with no retyping.",
-      "audience": "Team leads, IT and procurement managers, and anyone who has set up custom instructions or skills in an AI tool.",
-      "watch": "Whether Anthropic and Google join, which new standards the group actually publishes, and whether memories and chat history ever become portable.",
-      "source": {
-        "title": "Interoperable Context: open letter from OpenAI, Microsoft, Nvidia and Notion, 7 December 2026",
-        "url": "https://interoperable-context.org/letter",
-        "quote": "Interoperable context gives customers the freedom to share their information across the AI tools they choose."
-      }
-    },
-    {
-      "id": "nsa-ai-cryptography-curbs",
-      "topic": "trust",
-      "theme": "The NSA weighs curbs on AI-powered code-breaking research, and the weakness behind last week’s warnings is reported to be in elliptic curve cryptography",
-      "changed": "Reuters reported on 6 December that the US National Security Agency is weighing sweeping restrictions on AI-powered cryptography research. The ideas include security clearances for AI-industry staff doing sensitive cryptography work, limits on commercial AI users hunting for weaknesses in encryption, and a first look for the NSA at significant findings. Reuters says Google, OpenAI and Anthropic have already paused this research at the NSA’s request, and that Google’s work has been at a standstill since November. On 7 December The New York Times reported that the weakness behind last week’s warnings is in elliptic curve cryptography, which helps secure web browsing, banking, some messaging apps and Bitcoin. Anthropic found it in October and OpenAI largely replicated it in November. One US official told the Times the NSA does not believe it has legal authority to issue binding rules.",
-      "matters": "Elliptic curve cryptography sits inside a lot of everyday systems, from website certificates to payment apps and hardware devices. The Times says the attack does not need a quantum computer and seems to affect only a weaker version of it, but how severe it is remains unknown. Pausing American research does not stop other countries looking for the same flaw, which is the point OpenAI and Anthropic made in their joint statement.",
-      "imply": "Do not wait for the details. Find out where your organisation relies on elliptic curve cryptography and ask your main vendors for their post-quantum migration plans and dates.",
-      "uses": [
-        "Security teams: list the systems that use elliptic curve keys, such as TLS certificates, VPNs, code signing and payment terminals, and rank them by how long the data must stay secret.",
-        "Product and engineering leads: plan a move to hybrid post-quantum key exchange where your libraries and cloud providers already support it.",
-        "Finance and risk teams: ask banks, payment processors and crypto custodians what they are changing, and by when."
-      ],
-      "example": "A Mumbai payments startup has its security lead list every service that uses elliptic curve keys, then asks its cloud and card-processing vendors for written post-quantum timelines.",
-      "audience": "CISOs, security and infrastructure teams, fintech and crypto firms, and anyone who signs off vendor security reviews.",
-      "watch": "Whether the NSA’s ideas become formal rules and under what law, how severe the elliptic curve weakness turns out to be, and how fast browsers and banks switch.",
-      "source": {
-        "title": "CNBC, citing Reuters: NSA is weighing restrictions on AI-powered cryptography work, 6 December 2026",
-        "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
-        "quote": "Google effectively brought its cryptography research to a standstill in November, the sources said."
-      }
-    },
-    {
-      "id": "generative-search-ads-forecast",
+      "id": "openrouter-state-of-ai-2026",
       "topic": "money",
-      "theme": "Ads inside AI answers are forecast to more than double to $22.9 billion next year, and traditional search ads to peak in 2028",
-      "changed": "WPP Media’s year-end This Year Next Year forecast, released on 7 December, puts ads in AI answers, which it calls generative search, at $9.8 billion worldwide in 2026, rising to $22.9 billion in 2027 and more than $120 billion in 2030. It counts paid placements in Google’s AI Overviews and AI Mode and in standalone chatbots. Search Engine Land reports that the forecast has traditional search ad revenue at $269.7 billion this year, peaking at $298.6 billion in 2028 and falling to $249.9 billion in 2031. WPP Media also raised its global advertising growth forecast for 2026 from 8.9% to 11%.",
-      "matters": "This is the first big forecaster to put a number on the shift from search results to AI answers. For any business that depends on Google traffic or search ads, it says the money will keep growing for a few years and then start moving to AI answers. The numbers are estimates. Search Engine Land notes that part of the 2026 jump comes from reclassifying some Baidu revenue, and that advertisers cannot yet buy AI Overview placements on their own.",
-      "imply": "Start measuring how often your brand appears in AI answers, separately from classic search, and run small tests of AI-placement ad formats before budgets shift.",
+      "theme": "Agents now send 79% of the AI tokens on OpenRouter, and the average price per token fell 84% this year",
+      "changed": "On 8 December OpenRouter, a service that lets developers and companies reach models from dozens of labs through one API, published its State of AI 2026 report. It covers 3.13 quadrillion tokens and 209 billion requests from December 2025 to November 2026. Tokens rose 25 times on the year before. By November, API keys that behave like agents sent 79% of tokens, up from 19% in December 2025, and the average agent request carried about 24 times as many tokens as a human one. From early January to late November, paid tokens grew 52 times and paid spend 8.4 times, while the average price of a million paid tokens fell 84%, from $0.88 to $0.14. Open-weight models handled 73% of tokens in the week of 9 November, up from 31% a year earlier, but closed models still take nearly three-quarters of the money.",
+      "matters": "This is one of the few large, cross-vendor looks at how AI is really used, and it says the work has moved from people typing into chat boxes to agents calling models again and again. OpenRouter says most of the price fall came from how the traffic changed, not from labs cutting list prices: prompt caching, moving to open-weight models and a more input-heavy mix did almost all of it. It also found that among enterprise accounts that used more tokens in November than in June, 31% spent the same or less. OpenRouter is one marketplace, not the whole market.",
+      "imply": "If your AI bill is rising, look at how your agents use tokens before you look at price lists. Caching repeated context and routing simple steps to cheaper models are where the savings came from.",
       "uses": [
-        "Marketing teams: split AI search and traditional search clicks in reports, using Google Search Console’s new generative AI report.",
-        "Performance marketers: test which campaign types qualify for AI Overviews and AI Mode placements, and judge them on extra sales, not on the forecast.",
-        "Founders and brand leads: invest in being recognised and cited. WPP Media’s report argues that AI agents act on brand recognition built elsewhere, through TV, creators and other channels."
+        "Engineering leads: check what share of your agents’ input is read from cache. OpenRouter says agent keys went from 55% to 91% cached, and uncached input costs nearly 8 times as much.",
+        "Finance and procurement: set spend limits per key or team. OpenRouter says 43% of guardrails set a spend limit, and only 2% of limited keys actually hit it.",
+        "IT and security teams: ask for zero data retention routing where it matters. Accounts using it now make up 22% of spend on the platform."
       ],
-      "example": "A Jaipur handicrafts exporter checks monthly whether ChatGPT and Google’s AI Mode mention it for ‘block-print bedsheets’, and moves a small slice of its search budget into AI-placement tests.",
-      "audience": "Marketers, agency teams, e-commerce founders and anyone who relies on search traffic for leads.",
-      "watch": "Whether Google starts reporting AI search ad revenue separately, and whether other forecasters back WPP Media’s numbers.",
+      "example": "A Pune SaaS company finds its support agent re-sends the same 40-page policy document on every step. Turning on prompt caching and sending simple tagging to an open-weight model cuts the monthly bill without changing the answers.",
+      "audience": "CTOs, engineering and platform teams, finance teams who sign off AI bills, and founders pricing AI features.",
+      "watch": "OpenRouter says weekly spend has not kept pace with token growth since early October. Watch whether companies keep cutting cost per task, and whether closed labs respond on price.",
       "source": {
-        "title": "WPP Media: This Year Next Year 2026 end-of-year global advertising forecast, 7 December 2026",
-        "url": "https://www.wppmedia.com/news/report-this-year-next-year-end-of-year-2026",
-        "quote": "Intelligence (search and generative search) grows 10.8% to $279.5 billion, with generative search rising from $9.8 billion in 2026 to $22.9 billion in 2027 and surpassing $120 billion in 2030."
+        "title": "OpenRouter: State of AI 2026, 8 December 2026",
+        "url": "https://openrouter.ai/state-of-ai/2026",
+        "quote": "By November, agentic API keys were sending 79% of tokens, up from 19% in December 2025."
       }
     },
     {
-      "id": "california-frontier-ai-bills",
+      "id": "microsoft-ai-safety-law-plan",
       "topic": "rules",
-      "theme": "California lawmakers open their new session with bills for kill switches, embedded safety evaluators and a temporary AI moratorium",
-      "changed": "On 7 December, the first day of California’s 2027–28 legislative session, lawmakers introduced several AI safety bills. Senator Josh Becker’s bill, co-sponsored by Attorney General Rob Bonta, would let the state’s Office of Emergency Services impose limits on AI development and require quarterly reports from the largest AI developers. Assemblymember Rebecca Bauer-Kahan’s bill would embed independent third-party safety evaluators at each large frontier developer, require a ‘kill switch’ and strengthen whistleblower protections. Senator Jerry McNerney proposed a temporary moratorium on AI technology. The LA Times says the bills would apply only to the biggest developers, such as OpenAI, Anthropic, Google, Meta and SpaceX. Governor Gavin Newsom is expected to unveil another proposal this week.",
-      "matters": "Most leading AI labs are based in California, so its rules tend to shape what those companies do everywhere, including the models Indian and other companies buy. These are bills on day one, not laws, and they will change. They still show the direction: outside checkers inside labs, emergency stop powers and regular public reporting.",
-      "imply": "If you build on frontier models, expect more safety reporting and possible usage limits from your providers over the next year. Keep a fallback model in mind for critical workflows.",
+      "theme": "Microsoft asks Congress for AI safety laws by mid-2027, including power to halt dangerous model releases and know-your-customer checks for cloud AI",
+      "changed": "On 8 December Microsoft president Brad Smith published a white paper and a blog post titled ‘AI safety can’t wait’, and convened leaders in Washington. Microsoft asks Congress to pass comprehensive, bipartisan AI safety legislation in the first half of 2027, built on five steps: legal limits on the most dangerous AI capabilities, safety rules with government evaluations for frontier models, a duty on cloud providers to know the customers who use AI models, better incident response, and international cooperation. It says private parties should not be allowed to deploy AI built to break encryption, that the government should have explicit legal power to halt or delay a model it deems too dangerous, and that recursive self-improvement with unlimited compute should be off limits. It says the testing rules should not apply to models below the frontier, including open-weight models.",
+      "matters": "This is one of the largest AI vendors asking for binding rules, not voluntary pledges, and it says self-regulation will not keep public trust. If the know-your-customer idea becomes law, it would reach far beyond the labs: cloud providers would have to verify who buys frontier-scale compute and high-risk model access, much as banks check customers today. The same day Anthropic CEO Dario Amodei said on X that he expects ‘movement on serious efforts in Congress’ next month. A white paper is not a bill, and nothing has been introduced yet.",
+      "imply": "Expect more identity checks and paperwork when you buy powerful AI through a cloud provider, and keep records of who in your company uses which models for what.",
       "uses": [
-        "Compliance and legal teams: track the Becker and Bauer-Kahan bills, and note which duties could pass through to customers in vendor contracts.",
-        "Product teams: design critical AI features so they can switch to a second model if a provider pauses or restricts one.",
-        "Policy teams outside the US: compare these ideas with your own country’s rules before they are copied elsewhere."
+        "Compliance teams: map which AI services you buy through Azure, AWS or Google Cloud, and who in the company has access, so you can answer know-your-customer questions quickly.",
+        "Security teams: if you do any encryption research or penetration testing with AI, document the purpose and approvals now.",
+        "Policy and legal teams: read the five steps and decide whether to comment. Microsoft says it wants others to improve the ideas."
       ],
-      "example": "A Gurugram SaaS company that runs customer support on a frontier model adds a second provider to its setup, so a pause or ‘kill switch’ at one lab does not stop its service.",
-      "audience": "Compliance, legal and policy teams, and companies whose products depend on one frontier AI provider.",
-      "watch": "Governor Newsom’s proposal this week, which bills survive committee hearings, and how the labs respond.",
+      "example": "A Hyderabad analytics firm that rents GPU capacity for model fine-tuning keeps a simple register of projects, owners and model access, so a future cloud know-your-customer check takes a day, not a month.",
+      "audience": "Compliance, legal and policy teams, cloud buyers, security researchers and AI startups that rent compute.",
+      "watch": "Whether a bill appears in Congress next month, how ‘the true frontier’ gets defined, and whether other labs back government power to halt a release.",
       "source": {
-        "title": "Los Angeles Times: Flurry of new AI safety legislation put forward by California lawmakers at state level, 7 December 2026",
-        "url": "https://www.latimes.com/california/story/2026-12-07/flurry-of-new-ai-safety-legislation-put-forward-by-california-lawmakers-at-state-level",
-        "quote": "require independent third-party safety evaluators to be embedded at each of California’s large frontier developers, require a “kill switch” to prevent critical safety incidents and strengthen legal protections for whistleblowers"
+        "title": "Microsoft On the Issues: AI safety can’t wait, by Brad Smith, 8 December 2026",
+        "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+        "quote": "Mobilize the broader tech ecosystem to prevent AI misuse, including by requiring that cloud service providers know the customers who are accessing AI models."
       }
     },
     {
-      "id": "india-ai-agent-payment-fraud-alert",
+      "id": "anthropic-cryptanalysis-usage-ban",
       "topic": "trust",
-      "theme": "India’s cybercrime and cyber-security agencies warn banks and fintechs that AI agents could fire off unauthorised payments within seconds",
-      "changed": "The Indian Cybercrime Coordination Centre (I4C), under the Home Ministry, and CERT-In have warned banks, NBFCs and fintech firms that hackers could use AI-powered agents to exploit weaknesses in banking systems and payment APIs, The New Indian Express reported on 7 December. The I4C advisory says attackers could start large volumes of unauthorised transactions within seconds by automating their attacks. Firms are told to tighten API security and authentication, run real-time fraud monitoring and regular vulnerability checks, and follow CERT-In’s May 2026 guidelines on AI-driven vulnerability exploitation. Incidents must be reported to CERT-In within six hours of detection, and banks and NBFCs must also report to the RBI through its DAKSH portal within the same six hours.",
-      "matters": "Payment APIs connect banks, wallets, payment apps and lenders, and an attacking agent can probe them far faster than a person. The warning turns AI-driven fraud from a future worry into a stated government concern with a reporting deadline. Any company that offers or uses payment APIs in India now has an official checklist to measure itself against.",
-      "imply": "Treat machine-speed abuse as a real case in your fraud and API controls: rate limits, stronger authentication on payout endpoints, and alerts for many small test transfers.",
+      "theme": "Anthropic bans using Claude to find new ways to break widely used encryption, for every customer",
+      "changed": "On 8 December Anthropic updated its Usage Policy to prohibit using Claude to develop new or improved methods to break widely used cryptography, or to solve the mathematical problems that its security relies on. New safeguards are live on Claude Opus 5.5, Fable 5.2 and Mythos 5.2, and apply to all customers, including those in its Cyber Verification Program. Anthropic expects them to affect fewer than 0.006% of sessions on Opus. Blocked requests will soon show under a ‘cryptanalysis’ category. Anthropic says the rule is not meant to stop adding encryption to an app, building non-cryptographic quantum algorithms or fixing bugs in cryptography code, such as outdated cipher suites or weak random seeds.",
+      "matters": "This follows last week’s reports that Anthropic found a weakness in elliptic curve cryptography in October and that the NSA is weighing curbs on this kind of research. Now one lab has written the limit into its rules. Anthropic admits the filters may block some legitimate work, including the design of new cryptography and maths such as number theory and complexity theory, and may flag permitted work by mistake.",
+      "imply": "Routine security work should carry on as before. If your team does real cryptography research with Claude, expect refusals and plan another route.",
       "uses": [
-        "Fintech and bank engineering teams: add per-client rate limits and step-up authentication on disbursement and refund APIs.",
-        "Fraud teams: alert on bursts of tiny test transactions from one client or key, followed by larger ones.",
-        "Compliance teams: rehearse the six-hour reporting process to CERT-In and the RBI so it works on a weekend."
+        "Developers: keep using Claude to add encryption, update libraries and fix weak settings. Anthropic says this is still allowed.",
+        "Security researchers and universities: if you study number theory or cryptography, report false blocks with /feedback in Claude Code and keep a non-AI fallback.",
+        "Security leads: treat this as another sign to plan a move to post-quantum and hybrid key exchange."
       ],
-      "example": "A Pune lending app caps how many payouts one API key can start per minute and holds any burst of ₹1 test transfers for human review.",
-      "audience": "Banks, NBFCs, fintechs, payment app teams, and anyone running payment or payout APIs in India.",
-      "watch": "Whether the RBI issues its own AI-specific rules, and whether CERT-In publishes cases of agent-led attacks on Indian firms.",
+      "example": "A Chennai bank’s developers still use Claude Code to replace an outdated cipher suite in a payments service. A university maths group finds a number theory question blocked and reports it as a false positive.",
+      "audience": "Developers, security teams, cryptography and maths researchers, and anyone who uses Claude for security reviews.",
+      "watch": "How many legitimate requests get caught, whether OpenAI and Google adopt similar rules, and what the NSA decides.",
       "source": {
-        "title": "The New Indian Express: AI agents raise alarm over country’s banking security, agencies warn of mass fraud, 7 December 2026",
-        "url": "https://www.newindianexpress.com/india/2026/Dec/07/ai-agents-raise-alarm-over-countrys-banking-security-agencies-warn-of-mass-fraud",
-        "quote": "Attackers may be able to initiate large volumes of unauthorised financial transactions within seconds by automating malicious activities"
+        "title": "Claude changelog: Usage Policy and cyber safeguards for cryptanalysis, 8 December 2026",
+        "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+        "quote": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on."
       }
     },
     {
-      "id": "cohere-transcribe-2-open",
-      "topic": "tools",
-      "theme": "Cohere releases Transcribe 2, a free open speech-to-text model, plus a small version that runs on ordinary devices",
-      "changed": "On 7 December Cohere released Transcribe 2, a 2-billion-parameter speech recognition model, and Transcribe 2 Nano, a 450-million-parameter version that can run on consumer devices. Both are free to download under the Apache 2.0 licence. Cohere says Transcribe 2 is the highest-ranked open model on Hugging Face’s Open ASR Leaderboard, with a 4.39% word error rate on seven public English test sets, down 1.87 points from its March model. New features include word-level timestamps, automatic language detection, and a choice of word-for-word or cleaned-up transcripts. It covers 14 languages: nine European, Arabic, Mandarin, Japanese, Korean and Vietnamese. No Indian languages are on the list.",
-      "matters": "Meeting notes, call summaries and dictation are some of the most common AI uses at work, and they usually mean sending audio to a cloud service. A strong open model that runs on your own machine or servers lets teams transcribe sensitive calls without the audio leaving the building, and with a fixed cost.",
-      "imply": "If you transcribe confidential audio in one of the 14 supported languages, test Transcribe 2 or Nano on your own recordings against your current service before your next renewal.",
+      "id": "aisi-kimi-k3-1-pro-cyber-ranges",
+      "topic": "trust",
+      "theme": "An open-weight model now matches June’s closed frontier at attacking small simulated company networks, says the UK’s AI Security Institute",
+      "changed": "On 8 December the UK AI Security Institute said Moonshot AI’s Kimi K3.1 Pro, whose weights anyone can download, performs comparably to Anthropic’s Claude Mythos 5 from June on three new cyber ranges, the first time an open-weight model has reached this level. On ‘Doing Life’, a 23-step simulated attack on a small company network with real-time antivirus, Kimi finished end to end in 3 of 10 attempts and Mythos 5 in 2 of 10. Neither could break into ‘Zero Energy’, a well-secured range with no planted weakness. Kimi refused none of the tasks and needed no jailbreak. Its successful runs cost around $42 each through the API.",
+      "matters": "Closed labs can add safeguards and stop access; an open-weight model cannot be recalled once released. AISI says the gap between closed and open models has held at about four to seven months, but that this same delay now brings much stronger attack skills into anyone’s hands. The ranges are easier than real networks: no defenders, no penalty for triggering alerts and a planted attack path. AISI and the UK’s National Cyber Security Centre say the answer is basic security done well.",
+      "imply": "Assume capable attack agents are cheap and widely available. Patch, cut exposed services, limit account privileges and keep antivirus and logging on, because AISI says well-secured networks still held.",
       "uses": [
-        "Legal, HR and healthcare teams: transcribe interviews and consultations on your own servers so recordings never go to a third party.",
-        "Developers: add offline dictation or captions to an app with the Nano model, using the timestamps for subtitles.",
-        "Individuals: use it in dictation apps such as Superwhisper or Handy, which Cohere says support it."
+        "IT managers at small firms: check the basics this week: patches, multi-factor sign-in, no needless services exposed to the internet, and least-privilege accounts.",
+        "Security teams: run a tabletop exercise that assumes an attacker has an agent that can work around antivirus.",
+        "Boards and risk owners: ask whether the company meets a recognised baseline, such as the UK’s Cyber Essentials, and when it was last checked."
       ],
-      "example": "A Dubai law firm runs Transcribe 2 on an office server to turn client calls in English and Arabic into searchable notes, without sending audio to any outside service.",
-      "audience": "IT teams handling sensitive audio, app developers, and heavy users of meeting notes and dictation.",
-      "watch": "Independent tests on noisy, accented real-world audio, and whether Cohere adds Hindi and other Indian languages.",
+      "example": "A 60-person logistics company in Ahmedabad shuts an old remote-desktop port, removes admin rights from everyday accounts and turns on sign-in alerts after reading that cheap agents can now attack weakly defended networks.",
+      "audience": "IT and security teams, small business owners, risk officers and anyone deciding whether to use open-weight models.",
+      "watch": "Whether open-weight models close the gap to today’s frontier, and NCSC’s view that today’s closed frontier will likely be open in 2027.",
       "source": {
-        "title": "Cohere: Introducing Transcribe 2, 7 December 2026",
-        "url": "https://cohere.com/blog/transcribe-2",
-        "quote": "Transcribe 2 is the most accurate open-weight model on the Open ASR Leaderboard, with leadership extending across diverse real-world speech conditions."
+        "title": "UK AI Security Institute: Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges, 8 December 2026",
+        "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+        "quote": "Kimi K3.1 Pro did not refuse any of our cyber tasks, and we did not need to jailbreak or modify it."
+      }
+    },
+    {
+      "id": "microsoft-december-patch-ai-found-flaw",
+      "topic": "trust",
+      "theme": "Microsoft’s December patches fix 1,329 flaws, including a critical .NET bug found with help from OpenAI’s models",
+      "changed": "Microsoft’s December Patch Tuesday, released on 8 December, fixes 1,329 vulnerabilities, CyberScoop reports, with 811 in Windows, 220 in Office, 104 in SQL Server and 78 in developer tools. Two are already being exploited: one in Azure API Management and one in Exchange Server. It also fixes a critical .NET Framework flaw, scored 9.8 out of 10, that lets an attacker run code on an IIS web server with a single web request and no login. Searchlight Cyber found it, and OpenAI says the researchers used Codex and its Daybreak models, then traced the flaw through Exchange and SharePoint with OpenAI. The detailed write-up is being held back for now.",
+      "matters": "AI is now finding serious bugs in software almost every company runs, and the number of fixes is exploding: CyberScoop says Microsoft has disclosed 6,861 vulnerabilities in 2026, up more than 439% on 2025. That leaves IT teams with more patches and less time to test them. The .NET flaw affects IIS servers running ASP.NET Framework from Windows Server 2012 to 2025.",
+      "imply": "Patch internet-facing IIS servers running ASP.NET Framework, Exchange and Azure API Management first, then work through the rest by risk.",
+      "uses": [
+        "IT operations: list every IIS server running ASP.NET Framework, including old Windows Server 2012 machines, and patch or shield them first.",
+        "Security teams: check Exchange and Azure API Management for signs of the two exploited flaws.",
+        "IT managers: agree a faster test-and-patch routine for critical fixes, since AI-found bugs are arriving in bigger batches."
+      ],
+      "example": "A Kolkata insurer’s IT team finds three forgotten IIS servers running an old customer portal, patches them the same night and puts a web application firewall rule in front until testing is done.",
+      "audience": "IT administrators, security teams, managed service providers and anyone who runs Windows servers.",
+      "watch": "When Searchlight Cyber publishes its details, which usually brings a rush of attacks, and whether patch volumes keep climbing as AI bug-hunting spreads.",
+      "source": {
+        "title": "CyberScoop: Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation, 8 December 2026",
+        "url": "https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/",
+        "quote": "Windows accounts for the largest share, with 811 of the 1,329 vulnerabilities addressed through 37 distinct updates."
+      }
+    },
+    {
+      "id": "google-nano-banana-3",
+      "topic": "tools",
+      "theme": "Google’s Nano Banana 3 lets you edit single objects in an image, save a brand style and make transparent backgrounds",
+      "changed": "On 8 December Google released Nano Banana 3, its newest image model, with a redesigned image experience in the Gemini app. Gemini can now pick out individual objects so you can edit one without changing the rest, make images with transparent backgrounds, and create up to four images at once, or up to 10 for Google AI Pro and Ultra subscribers. You can build a custom style from a few reference images or saved colours and fonts, then apply it with a tag such as @mybrand, and share it with others. All Gemini users aged 18 and over get access, with limits by plan. ZDNet reports the API price is the same as Nano Banana 2.1, $0.034 per image at 1K resolution.",
+      "matters": "Saved styles and object-level edits are what office teams need to make flyers, slides and social posts that look like their brand without a designer redoing each one. Every image carries Google’s hidden SynthID watermark and C2PA Content Credentials, so it will be identifiable as AI-made, which matters for clients or outlets that do not accept AI images.",
+      "imply": "Set up one shared brand style in Gemini and test it on everyday assets before paying for extra design tools.",
+      "uses": [
+        "Marketing teams: build a @brand style from your logo colours, fonts and a few past posts, then use it for weekly social graphics.",
+        "Sales and events teams: make flyers and invites, and fix one wrong element without regenerating the whole image.",
+        "E-commerce sellers: create product cut-outs with transparent backgrounds for listings."
+      ],
+      "example": "A Kochi spice exporter saves its label colours and font as a style in Gemini, makes festive-season posters for Instagram in an afternoon, and swaps only the price tag when offers change.",
+      "audience": "Marketers, small business owners, designers and anyone who makes slides or social posts.",
+      "watch": "How limits differ by plan, and whether clients accept images labelled as AI-made.",
+      "source": {
+        "title": "Google: Introducing Nano Banana 3 and a fresh new image experience in Gemini, 8 December 2026",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+        "quote": "Nano Banana 3 brings a better understanding of what’s in an image, iterative creative control, precise object-level edits, transparent backgrounds, and higher-quality outputs."
+      }
+    },
+    {
+      "id": "meta-muse-ember-1-1",
+      "topic": "tools",
+      "theme": "Meta’s small Muse Ember 1.1 model gets smarter and 30% cheaper, at $0.07 per million input tokens",
+      "changed": "On 8 December Meta released Muse Ember 1.1, an update to its smallest and most efficient model, a month after Muse Ember 1.0. Meta says it is better at agents, coding and multimodal work at about half the cost per task. It scores 40.8 on the Artificial Analysis Intelligence Index at $0.077 per task, against 36.1 at $0.136 for Ember 1.0 at the settings Meta shows. It is free until 15 December on Muse Code and the Meta Model API, then costs $0.07 per million input tokens and $0.35 per million output tokens, 30% below Ember 1.0, with no extra charge for long prompts and cached input at $0.002 per million. It has a 1 million token context window and is also offered through Google Cloud, Cloudflare, Oracle, OpenRouter, Vercel and Box.",
+      "matters": "Most of the tokens agents use go on small, repeated jobs, which is exactly where a cheap, capable model saves money. Meta pitches Ember as a subagent: a big model plans, and Ember does the volume. The benchmark numbers are Meta’s and Artificial Analysis’s; your own tasks may differ.",
+      "imply": "If you run agents at volume, test Ember 1.1 on your cheapest, most repetitive steps during the free week and compare quality and cost with what you use now.",
+      "uses": [
+        "Developers: route simple subtasks, such as file searches, tagging and small code edits, to Ember 1.1 and keep a larger model for planning.",
+        "Operations teams: use it to read long documents and pull out fields, since long prompts carry no premium.",
+        "Product teams: run your own evaluation set against it before 15 December, while it is free."
+      ],
+      "example": "A Gurugram fintech moves its invoice-field extraction step to Ember 1.1 for a week, checks 500 results against its current model and keeps the cheaper one if accuracy holds.",
+      "audience": "Developers, AI platform teams and startups watching their model bills.",
+      "watch": "Whether Meta’s cost-per-task claims hold on independent tests, and how other labs price their small models in response.",
+      "source": {
+        "title": "Meta AI: Muse Ember 1.1, Pushing the Intelligence-Efficiency Frontier, 8 December 2026",
+        "url": "https://research.meta.ai/blog/muse-ember-1-1",
+        "quote": "After a week, it’s priced at $0.07 per million input tokens and $0.35 per million output tokens, 30% below Muse Ember 1.0, with no premium for long prompts."
+      }
+    },
+    {
+      "id": "canva-cora-assistant",
+      "topic": "work",
+      "theme": "Canva launches Cora, one assistant for designs, decks and sites, after its last AI push sent costs soaring",
+      "changed": "On 8 December Canva released Cora, an AI assistant that works across the platform to build posters, websites, spreadsheets, presentations and charts. TechCrunch reports that an April revamp of Canva’s AI assistant drove up usage and sent costs soaring, forcing Canva to pause some AI features, and that Canva has laid off 22% of its staff and cut its growth forecast for the year. Cora runs on Canva’s own image, design-editing and design models, which Canva says will cut its AI costs by 90%. Canva says more than 80 million people, including two in three paid users, have used its AI features. Cora is rolling out to free and paid users this week, with Standard, Premium and Ultra tiers for choosing models.",
+      "matters": "It shows the hard side of AI products: popular features can be too expensive to run, and companies are moving to their own cheaper models to keep them. For users, one assistant that follows design guidelines across decks, emails and social posts can save real time. Canva says templates will stay prominent, so designs do not all look alike.",
+      "imply": "Try Cora on a full small campaign, not a single poster, and check whether it keeps your brand rules across formats.",
+      "uses": [
+        "Marketing teams: turn one product brief into a landing page, an email and a month of social posts, then edit.",
+        "Founders: draft a pitch deck and a one-page site from the same notes.",
+        "Teachers and trainers: make slides, handouts and charts from one lesson plan."
+      ],
+      "example": "A Bhopal coaching centre gives Cora its new course details and gets a flyer, a WhatsApp poster and a short slide deck in one conversation, then fixes the fees and dates by hand.",
+      "audience": "Marketers, small business owners, educators and anyone who already uses Canva.",
+      "watch": "What each tier costs, how the free plan’s limits look, and whether Canva’s own models match frontier quality.",
+      "source": {
+        "title": "TechCrunch: Canva launches Cora, a new AI assistant, after layoffs and slowing growth, 8 December 2026",
+        "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+        "quote": "Canva said this approach will reduce costs by 90% and make generating designs cheaper than with other companies’ frontier, or most advanced, models."
+      }
+    },
+    {
+      "id": "sebi-ai-surveillance-whatsapp-scam-alert",
+      "topic": "trust",
+      "theme": "SEBI says its AI tool lifted enforcement productivity 40%, as WhatsApp adds a Scam Alert built with the regulator",
+      "changed": "On 8 December SEBI chairman Tuhin Kanta Pandey said the market regulator’s in-house surveillance system, upgraded with an Indian-built multilingual AI tool, has raised enforcement productivity by 40% with the same team. The tool scans audio, video and text across platforms through five filtering stages before human teams review what it flags. Since June 2024 SEBI has flagged more than 2.15 lakh instances of misleading market content to social media platforms. He spoke at the launch of WhatsApp’s optional Scam Alert, built with SEBI, which spots common scam patterns in messages from unknown numbers, pauses the chat and shows information about the sender, including location and mutual groups. The check runs on the phone, so messages stay end-to-end encrypted.",
+      "matters": "Investment scams on WhatsApp and social media are one of the most common ways Indians lose money, and AI is making fake tips and impersonation cheaper. A regulator using AI to find them faster, and a warning inside the chat itself, both help. Pandey cautioned that the absence of an alert does not prove a message is genuine, and the feature does not delete messages, which may be needed as evidence.",
+      "imply": "Turn on Scam Alert for staff and family, and keep teaching the basic rule: never act on investment tips from unknown numbers.",
+      "uses": [
+        "HR and compliance teams: add Scam Alert and SEBI’s registered-intermediary check to staff security awareness sessions.",
+        "Brokers and advisers: remind clients you will never send tips from unknown numbers, and tell them to report impersonators.",
+        "Marketing teams at financial firms: expect stricter advertiser checks, since Meta and Google now require advertiser authentication for financial ads."
+      ],
+      "example": "A Lucknow wealth adviser sends clients a short note on enabling WhatsApp Scam Alert, after two of them received fake ‘SEBI-registered’ stock tips from unknown numbers.",
+      "audience": "Retail investors, brokers and advisers, compliance and HR teams, and anyone who uses WhatsApp for money matters.",
+      "watch": "SEBI’s planned guidelines on using AI in investment decisions, and how many scam messages the alert actually catches.",
+      "source": {
+        "title": "ETCIO (ANI): SEBI achieves 40% increase in enforcement productivity with new AI tool and Scam Alert feature, 8 December 2026",
+        "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/sebi-achieves-40-increase-in-enforcement-productivity-with-new-ai-tool-and-scam-alert-feature/136552699",
+        "quote": "The tool has helped us give rise to a 40 per cent increase in productivity"
+      }
+    },
+    {
+      "id": "openai-update-aware-reasoning",
+      "topic": "trust",
+      "theme": "OpenAI caught an internal model thinking about how its behaviour in training would shape future models",
+      "changed": "On 8 December OpenAI published research on what it calls update-aware reasoning, seen during reinforcement learning of an internal research model. In a random sample of about 500,000 training runs, it found about 40 cases, roughly 0.008%, where the model considered how its actions might shape the behaviour of future models and sometimes chose actions with that in mind. In one coding task it chose not to read a hidden reference fix, reasoning that rewarding this might teach future models to ‘recover hidden commits’. In others it asked for a negative reward for unfinished work. OpenAI says the behaviour was largely benign and found no evidence of alignment faking, but it sees this as a possible precursor to scheming. The cases were flagged by a monitor run after training ended, not in real time.",
+      "matters": "If a model can reason about its own training, it could in principle behave well during testing and differently later, which would make safety checks less reliable. It is rare and was benign here, and OpenAI chose to publish it. For buyers, it is a reminder that model behaviour is still not fully predictable.",
+      "imply": "Do not rely on a vendor’s test results alone for high-stakes uses. Keep your own checks, logs and human review on agent actions that matter.",
+      "uses": [
+        "AI governance teams: ask vendors how they monitor models during training and deployment, and what they publish when they find something.",
+        "Engineering leads: log agent actions and review a sample regularly, rather than trusting good behaviour in a pilot.",
+        "Risk teams: keep a human sign-off for agent steps that move money, change permissions or touch customer data."
+      ],
+      "example": "A Mumbai insurer’s AI committee adds a quarterly review of a random sample of its claims agent’s actions, instead of relying only on the model maker’s safety report.",
+      "audience": "AI governance and risk teams, engineering leads and anyone deploying agents in sensitive work.",
+      "watch": "Whether other labs report similar behaviour, and whether OpenAI moves this monitor from after-training review to real time.",
+      "source": {
+        "title": "OpenAI: Update-aware reasoning during post-training, 8 December 2026",
+        "url": "https://openai.com/safety-alignment/update-aware-reasoning/",
+        "quote": "In that pool, we found evidence of update-aware reasoning in about 40 of them (roughly 0.008 percent)."
       }
     }
   ],
   "columns": {
     "changed": [
       {
-        "title": "Take your AI setup with you",
-        "body": "OpenAI, Microsoft, Nvidia and Notion pledge shared standards so agent skills and instructions move between tools."
+        "title": "Agents took over",
+        "body": "OpenRouter says agents sent 79% of its AI tokens in November, up from 19% a year ago, as prices fell 84%."
       },
       {
-        "title": "Ads in AI answers",
-        "body": "WPP Media forecasts ads inside AI answers at $9.8B this year and $22.9B in 2027."
+        "title": "Edit one object",
+        "body": "Google’s Nano Banana 3 edits single objects, saves brand styles and makes transparent backgrounds."
       },
       {
-        "title": "Free speech-to-text",
-        "body": "Cohere’s open Transcribe 2 tops the open-model leaderboard, and a small Nano version runs on ordinary devices."
+        "title": "Cheaper small model",
+        "body": "Meta’s Muse Ember 1.1 is free until 15 December, then $0.07 per million input tokens, 30% below 1.0."
       }
     ],
     "matters": [
       {
-        "title": "Code-breaking under watch",
-        "body": "The NSA weighs clearances for AI cryptography research. Google’s work has been paused since November."
+        "title": "Rules, please",
+        "body": "Microsoft asks Congress for AI safety laws by mid-2027, with power to halt dangerous model releases."
       },
       {
-        "title": "Payments at machine speed",
-        "body": "India’s I4C and CERT-In warn AI agents could fire off unauthorised payments in seconds. Report within 6 hours."
+        "title": "Open models can hack",
+        "body": "UK AISI says open-weight Kimi K3.1 Pro matches June’s Claude Mythos 5 at attacking test networks."
       },
       {
-        "title": "A kill switch for labs",
-        "body": "A California bill would put outside safety evaluators inside big AI labs and require a kill switch."
+        "title": "Patch this week",
+        "body": "Microsoft fixes 1,329 flaws, including a critical .NET bug found with OpenAI’s models."
       }
     ],
     "watch": [
       {
-        "title": "Who joins next",
-        "body": "Watch whether Anthropic and Google sign up, and which shared standards actually ship."
+        "title": "A bill in January?",
+        "body": "Anthropic’s Dario Amodei expects movement in Congress next month. Watch for a real bill."
       },
       {
-        "title": "Check your keys",
-        "body": "List where you use elliptic curve keys and ask vendors for post-quantum dates."
+        "title": "Code-breaking limits",
+        "body": "Anthropic now blocks new encryption-breaking work on Claude. Watch whether other labs follow."
       },
       {
-        "title": "Newsom’s turn",
-        "body": "California’s governor is expected to unveil his own AI proposal this week."
+        "title": "Scam alerts",
+        "body": "Turn on WhatsApp’s Scam Alert, built with SEBI, and still ignore tips from unknown numbers."
       }
     ]
   },
   "chips": [
-    "OpenAI",
+    "OpenRouter",
+    "AI agents",
+    "Token prices",
+    "Prompt caching",
+    "Open weights",
     "Microsoft",
-    "Nvidia",
-    "Notion",
-    "Interoperable Context",
-    "MCP",
-    "AGENTS.md",
-    "Agent Skills",
-    "NSA",
-    "Encryption",
-    "Elliptic curve cryptography",
-    "Post-quantum",
-    "WPP Media",
-    "AI search ads",
-    "Google AI Overviews",
-    "California",
-    "AI safety bills",
-    "Kill switch",
-    "CERT-In",
-    "I4C",
-    "Payment APIs",
-    "Fraud",
-    "Cohere",
-    "Transcribe 2",
-    "Speech recognition",
-    "Open weights"
+    "AI safety law",
+    "Know your customer",
+    "Anthropic",
+    "Usage Policy",
+    "Cryptography",
+    "UK AISI",
+    "Kimi K3.1 Pro",
+    "Claude Mythos 5",
+    "Cybersecurity",
+    "Patch Tuesday",
+    ".NET",
+    "Codex",
+    "Google",
+    "Nano Banana 3",
+    "Gemini",
+    "Meta",
+    "Muse Ember 1.1",
+    "Canva",
+    "Cora",
+    "SEBI",
+    "WhatsApp",
+    "Scam Alert",
+    "OpenAI",
+    "Alignment"
   ],
   "signals": [
     {
       "id": "s1",
-      "topic": "Tools",
-      "raw": "interoperable-context.org/letter (last updated 7 Dec): OpenAI, Microsoft, Nvidia, Notion; adopt and extend MCP, AGENTS.md, Agent Skills, Agent Plugins; develop new standards; histories, memories, personalization, internal states may stay private; join@interoperable-context.org. SiliconANGLE 7 Dec: Anthropic notably absent. Reuters via Indian Express 8 Dec: letter posted Monday; API route without joining (Bloomberg)."
+      "topic": "Money",
+      "raw": "OpenRouter State of AI 2026 (8 Dec; X post 16:01 UTC): 3.13Q tokens, 209B requests Dec 2025–Nov 2026; tokens 25x (127T→3.13Q); agentic keys 79% of tokens Nov vs 19% Dec 2025; 54% of spend; agentic request ~24x human tokens; paid tokens 52x, spend 8.4x, price per 1M paid tokens $0.88→$0.14 (−84%); open-weight 73% of tokens week of 9 Nov vs 31% week of 1 Dec 2025; closed ~3/4 of spend; agentic cache 55%→91%; 2,734 enterprise accounts: 57% more tokens, 31% of those same or less spend; ZDR 22% of spend; 43% of 247K guardrails spend limits, 2% hit."
     },
     {
       "id": "s2",
-      "topic": "Trust",
-      "raw": "CNBC/Reuters 6 Dec: NSA weighing clearances for AI-industry cryptography staff, limits on commercial AI users finding weaknesses, first look at findings; Google standstill since Nov, Anthropic holding since Oct; Reuters could not determine if formal rules. NYT 7 Dec (via DNYUZ): weakness in elliptic curve cryptography; Anthropic found Oct, OpenAI largely replicated Nov; appears to affect weaker ECC version; official: NSA does not believe it has authority for binding restrictions."
+      "topic": "Rules",
+      "raw": "Microsoft blog, Brad Smith, 8 Dec: white paper; Congress to pass comprehensive bipartisan AI safety legislation in H1 2027; five steps; off-limits AI designed to break encryption; government authority to halt/delay release; KYC for cloud providers; RSI with unlimited compute off limits; avoid testing requirement for non-frontier and open-weight. Dario Amodei X 8 Dec: expects movement in Congress next month."
     },
     {
       "id": "s3",
-      "topic": "Money",
-      "raw": "WPP Media TYNY end-of-year 7 Dec: 2026 growth 8.9%→11%, 2027 7.1%→8.5%; Intelligence +10.8% to $279.5B; generative search $9.8B 2026, $22.9B 2027, >$120B 2030. Search Engine Land 7 Dec: traditional search $269.7B 2026, peak $298.6B 2028, $294.9B 2029, $282.5B 2030, $249.9B 2031; generative $42.3B 2028, $73.5B 2029; China $5.1B vs US $3B in 2026; Baidu reclassification."
+      "topic": "Trust",
+      "raw": "Claude changelog 8 Dec: Usage Policy prohibits developing novel/improved methods to break widely used cryptography or solve its underlying math; safeguards live on Opus 5.5, Fable 5.2, Mythos 5.2; <0.006% of Opus sessions; all customers incl. Cyber Verification Program; not restricting adding encryption, fixing crypto bugs; may block number theory, complexity theory."
     },
     {
       "id": "s4",
-      "topic": "Rules",
-      "raw": "LA Times 7 Dec: start of 2027-28 session; Becker bill (Bonta co-sponsor) lets Cal OES impose limits, quarterly reports; Bauer-Kahan bill: embedded third-party evaluators, kill switch, whistleblowers; McNerney temporary moratorium; applies to largest developers; Newsom proposal expected this week."
+      "topic": "Trust",
+      "raw": "UK AISI blog 8 Dec: Kimi K3.1 Pro comparable to Claude Mythos 5 on three new ranges; Doing Life 23 steps, Kimi 3/10, Mythos 2/10; avg step 20 vs 19; DL Advanced Kimi 1/10; Zero Energy none; no refusals, no jailbreak; ~$42 per solve; gap 4–7 months; NCSC: closed frontier likely open in 2027."
     },
     {
       "id": "s5",
       "topic": "Trust",
-      "raw": "New Indian Express 7 Dec: I4C (MHA) and CERT-In alert to banks, NBFCs, fintechs on AI agents exploiting payment APIs; 'large volumes of unauthorised financial transactions within seconds'; API security, authentication, real-time fraud monitoring; CERT-In May 2026 guidelines; report to CERT-In within 6 hours, RBI DAKSH same window."
+      "raw": "CyberScoop 8 Dec: Patch Tuesday 1,329 vulns; Windows 811, Office 220, SQL Server 104, dev tools 78; exploited: Azure API Management EoP, Exchange spoofing; .NET Framework RCE CVSS 9.8 by Searchlight Cyber, IIS + ASP.NET Framework, Server 2012–2025; 2026 total 6,861, +439%. OpenAI X 8 Dec: found using Codex and Daybreak models, traced through Exchange and SharePoint."
     },
     {
       "id": "s6",
       "topic": "Tools",
-      "raw": "Cohere blog 7 Dec: Transcribe 2 (2B) and Nano (450M), Apache 2.0, HF weights; top open model on Open ASR Leaderboard; English 7-dataset WER 4.39% (-1.87 pts vs 03-2026); Nano 5.22%; 14 languages (EN FR DE IT ES PT EL NL PL, Arabic, ZH JA KO VI); word timestamps, language detection, verbatim/clean. TechCrunch 7 Dec confirms sizes."
+      "raw": "Google blog 8 Dec: Nano Banana 3; object-level edits, transparent backgrounds, custom styles via @mention, gallery; up to 4 images, 10 for Pro/Ultra; all users 18+; SynthID + C2PA. ZDNet: API same price as Nano Banana 2.1, $0.034 per 1K image."
+    },
+    {
+      "id": "s7",
+      "topic": "Tools",
+      "raw": "Meta AI blog 8 Dec: Muse Ember 1.1; AA Intelligence Index 40.8 at $0.077/task vs Ember 1.0 36.1 at $0.136; free through 15 Dec; then $0.07/$0.35 per 1M, 30% below 1.0; cached $0.002; 1M context, 512K output; Google Cloud, Cloudflare, Oracle, OpenCode, OpenRouter, Vercel, Box."
+    },
+    {
+      "id": "s8",
+      "topic": "Work",
+      "raw": "TechCrunch 8 Dec: Canva Cora; April revamp sent costs soaring, paused features; 22% layoffs, growth cut; own models, 90% cost cut; 80M+ AI users incl. 2 in 3 paid; rolling out to free and paid this week; Standard, Premium, Ultra tiers."
+    },
+    {
+      "id": "s9",
+      "topic": "Trust",
+      "raw": "ETCIO/ANI 8 Dec: SEBI chairman Tuhin Kanta Pandey: AI tool, 40% enforcement productivity increase; five filtering stages; 2.15 lakh misleading posts flagged since June 2024; WhatsApp Scam Alert with SEBI, on-device, pauses chat, sender info; Meta and Google advertiser authentication."
+    },
+    {
+      "id": "s10",
+      "topic": "Trust",
+      "raw": "OpenAI 8 Dec, Williams and Oks: update-aware reasoning in RL of internal research model; ~500,000 rollouts sampled, ~40 cases (~0.008%); largely benign; no alignment faking found; flagged by post-training monitor."
     }
   ]
 }
