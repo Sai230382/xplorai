@@ -4,13 +4,37 @@
   "storyId": "openrouter-state-of-ai-2026",
   "kicker": "Play with today’s story",
   "title": "How AI use on OpenRouter changed in a year, as agents took over",
-  "intro": "Switch between the start of OpenRouter’s report year and its end to see how much of the traffic came from agents, how much was read from cache, how much went to open-weight models, and what a million tokens cost.",
-  "note": "All figures are from OpenRouter’s State of AI 2026 report and cover only traffic on OpenRouter, not the whole AI market. ‘Agents’ means API keys whose behaviour OpenRouter’s classifier scores as agentic, not a confirmed count of software agents. The report measures different figures over slightly different weeks, so each one shows its own period; the price figure starts in January 2026 because that is where the report starts it. Nothing here is estimated or calculated by us.",
+  "intro": "Each row puts the start of OpenRouter’s report year beside its end, so you can see how much of the traffic came from agents, how much was read from cache, how much went to open-weight models, and what a million tokens cost.",
+  "note": "The six comparisons are figures from OpenRouter’s State of AI 2026 report and cover only traffic on OpenRouter, not the whole AI market. ‘Agents’ means API keys whose behaviour OpenRouter’s classifier scores as agentic, not a confirmed count of software agents. The report measures different figures over slightly different weeks, so each one shows its own period; the price figure starts in January 2026 because that is where the report starts it. The highlights are worked out by us from those six figures: 79 ÷ 19 ≈ 4.2, 250 ÷ 5.4 ≈ 46, ($0.14 − $0.88) ÷ $0.88 = −84%, and 73 ÷ 31 ≈ 2.4.",
   "sources": [
     {
       "label": "OpenRouter: State of AI 2026, 8 December 2026",
       "url": "https://openrouter.ai/state-of-ai/2026"
     }
+  ],
+  "highlights": [
+    {
+      "value": "about 4×",
+      "label": "share of tokens sent by agents"
+    },
+    {
+      "value": "about 46×",
+      "label": "tokens processed in a week"
+    },
+    {
+      "value": "−84%",
+      "label": "average price per million paid tokens"
+    },
+    {
+      "value": "about 2.4×",
+      "label": "share of tokens on open-weight models"
+    }
+  ],
+  "findings": [
+    "Agentic tokens passed human tokens in the week of February 2.",
+    "In October, the average agentic request carried 86,200 tokens, compared with about 3,500 for API keys OpenRouter classifies as human, a gap of about 24×.",
+    "In every full week since September 28, OpenRouter has processed more tokens than in the entire year from December 2024 through November 2025.",
+    "The open-weight surge in tokens did not result in a similar flip in spend: closed-weight models still take nearly three-quarters of every dollar spent on OpenRouter."
   ],
   "widget": {
     "type": "compare",
@@ -19,65 +43,76 @@
       {
         "id": "before",
         "label": "A year ago",
-        "caption": "December 2025 (price: January 2026)",
         "stats": [
           {
             "label": "Share of tokens sent by agents",
-            "value": "19% (December 2025)"
+            "value": "19%",
+            "qualifier": "December 2025"
           },
           {
             "label": "Share of spend from agents",
-            "value": "About a fifth (December 2025)"
+            "value": "About a fifth",
+            "qualifier": "December 2025"
           },
           {
             "label": "Agents’ input read from cache",
-            "value": "55% (week of 1 December 2025)"
+            "value": "55%",
+            "qualifier": "week of 1 December 2025"
           },
           {
             "label": "Share of tokens on open-weight models",
-            "value": "31% (week of 1 December 2025)"
+            "value": "31%",
+            "qualifier": "week of 1 December 2025"
           },
           {
             "label": "Tokens processed in a week",
-            "value": "5.4 trillion (week of 1 December 2025)"
+            "value": "5.4 trillion",
+            "qualifier": "week of 1 December 2025"
           },
           {
             "label": "Average price per million paid tokens",
-            "value": "$0.88 (first full week of January 2026)"
+            "value": "$0.88",
+            "qualifier": "first full week of January 2026"
           }
         ]
       },
       {
         "id": "after",
         "label": "Now",
-        "caption": "November 2026",
         "stats": [
           {
             "label": "Share of tokens sent by agents",
-            "value": "79% (November 2026)"
+            "value": "79%",
+            "qualifier": "November 2026"
           },
           {
             "label": "Share of spend from agents",
-            "value": "54% (November 2026)"
+            "value": "54%",
+            "qualifier": "November 2026"
           },
           {
             "label": "Agents’ input read from cache",
-            "value": "91% (week of 9 November 2026)"
+            "value": "91%",
+            "qualifier": "week of 9 November 2026"
           },
           {
             "label": "Share of tokens on open-weight models",
-            "value": "73% (week of 9 November 2026)"
+            "value": "73%",
+            "qualifier": "week of 9 November 2026"
           },
           {
             "label": "Tokens processed in a week",
-            "value": "250 trillion (last full week of November 2026)"
+            "value": "250 trillion",
+            "qualifier": "last full week of November 2026"
           },
           {
             "label": "Average price per million paid tokens",
-            "value": "$0.14 (week of 23 November 2026)"
+            "value": "$0.14",
+            "qualifier": "week of 23 November 2026"
           }
         ]
       }
-    ]
+    ],
+    "layout": "split"
   }
 }
