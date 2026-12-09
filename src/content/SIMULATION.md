@@ -120,16 +120,18 @@ Exactly two options. A before/after or A-versus-B toggle. Each option has 1–6 
 
 The live edition uses this type for Anthropic’s S-1: first-half revenue of $16.28 billion (about $13.1 billion, roughly 80%, from usage) set against compute commitments of at least $475 billion.
 
-### Side-by-side compare (new layout)
+### Side-by-side compare (split layout)
 
-By default a `compare` widget now shows both options next to each other on every row (stats are paired by matching `label`, falling back to position) and the toggle is gone. Set `"display": "toggle"` on the widget to keep the old one-option-at-a-time switch.
+A `compare` widget now shows both options next to each other on every row (stats are paired by matching `label`, falling back to position) and the toggle is gone. Set `"display": "toggle"` on the widget to keep the old one-option-at-a-time switch.
+
+**Compare widgets should use the split layout** (the default): title, description, highlights and key findings on the left; the six side-by-side comparisons on the right, with the note and the "Full story and action steps" link under them. Fill in `highlights`, `findings` and a `qualifier` on each stat. `"layout": "stacked"` is the alternative full-width version kept from the mockup.
 
 | Field | Where | Notes |
 | --- | --- | --- |
 | `widget.display` | widget | `"sideBySide"` (default) or `"toggle"`. |
-| `widget.layout` | widget | `"stacked"` (default, Variant A: full-width grid, 2 columns of rows on desktop, 1 on mobile) or `"split"` (Variant B: title, highlights and findings on the left, the rows on the right). For local previews, `?simLayout=stacked` or `?simLayout=split` in the URL overrides it. |
-| `qualifier` | each stat | Optional small muted line under the value, e.g. a date such as `"week of 9 November 2026"`. |
-| `highlights` | top level | Optional, 1–4 items of `{ "value", "label" }`, e.g. `{ "value": "about 4×", "label": "share of tokens sent by agents" }`. Shown only for side-by-side compare widgets. |
-| `findings` | top level | Optional, 1–6 short strings quoted or closely paraphrased from the source. Shown with the `sources` links under a "Key findings from the report" heading; the bottom source list is then omitted to avoid repeating it. |
+| `widget.layout` | widget | `"split"` (default) or `"stacked"`. For local previews, `?simLayout=stacked` or `?simLayout=split` in the URL overrides it. |
+| `qualifier` | each stat | Small muted line under the value, e.g. a date such as `"week of 9 November 2026"`. Compare widgets should use it instead of putting the date in brackets inside `value`. |
+| `highlights` | top level | 1–4 items of `{ "value", "label" }`, e.g. `{ "value": "about 4×", "label": "share of tokens sent by agents" }`. Worked out only from figures in the source; say so in the `note` and show the arithmetic. Shown only for side-by-side compare widgets. |
+| `findings` | top level | 1–6 short strings quoted or closely paraphrased from the source. Shown with the `sources` links under a "Key findings from the report" heading; the bottom source list is then omitted to avoid repeating it. |
 
 Invalid `highlights` or `findings` are ignored; they never hide the block.

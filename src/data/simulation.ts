@@ -327,7 +327,7 @@ function compare(widget: Record<string, unknown>): CompareWidget | null {
     options.push(caption ? { id, label: optionLabel, caption, stats: optionStats } : { id, label: optionLabel, stats: optionStats })
   }
   const display: CompareDisplay = widget.display === "toggle" ? "toggle" : "sideBySide"
-  const layout: CompareLayout = widget.layout === "split" ? "split" : "stacked"
+  const layout: CompareLayout = widget.layout === "stacked" ? "stacked" : "split"
   return { type: "compare", label, options: [options[0], options[1]], display, layout }
 }
 

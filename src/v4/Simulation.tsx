@@ -397,9 +397,9 @@ export function StorySimulation({ onOpenStory }: Props) {
           </div>
           <div className="v4-sim-split-right">
             <SideBySide widget={widget} columns={1} />
+            <div className="v4-sim-split-right-foot">{footer}</div>
           </div>
         </div>
-        {footer}
       </section>
     )
   }
