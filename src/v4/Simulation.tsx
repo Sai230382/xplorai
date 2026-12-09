@@ -6,6 +6,7 @@ import {
   formatResultWithUnit,
   type CalcInput,
   type CalculatorWidget,
+  type CompareLayout,
   type CompareWidget,
   type SimulationWidget,
   type StepperWidget,
@@ -193,6 +194,111 @@ function Calculator({ widget }: { widget: CalculatorWidget }) {
   )
 }
 
+type Pair = {
+  label: string
+  before: { value: string; qualifier?: string }
+  after: { value: string; qualifier?: string }
+}
+
+/** Pairs the two options' stats by matching label, falling back to position. */
+function pairStats(widget: CompareWidget): Pair[] {
+  const [before, after] = widget.options
+  const used = new Set<number>()
+  const pairs: Pair[] = before.stats.map((stat, index) => {
+    let matchIndex = after.stats.findIndex((other, i) => !used.has(i) && other.label === stat.label)
+    if (matchIndex === -1 && after.stats[index] && !used.has(index)) matchIndex = index
+    if (matchIndex >= 0) used.add(matchIndex)
+    return {
+      label: stat.label,
+      before: stat,
+      after: matchIndex >= 0 ? after.stats[matchIndex] : { value: "—" },
+    }
+  })
+  after.stats.forEach((stat, i) => {
+    if (!used.has(i)) pairs.push({ label: stat.label, before: { value: "—" }, after: stat })
+  })
+  return pairs
+}
+
+function SideBySide({ widget, columns }: { widget: CompareWidget; columns: 1 | 2 }) {
+  const [before, after] = widget.options
+  const pairs = pairStats(widget)
+  const summary = pairs
+    .map((pair) => `${pair.label}: ${before.label} ${pair.before.value}, ${after.label} ${pair.after.value}`)
+    .join(". ")
+
+  return (
+    <div className={`v4-sim-pairs${columns === 2 ? " v4-sim-pairs-2col" : ""}`}>
+      <p className="sr-only">{summary}.</p>
+      {before.caption || after.caption ? (
+        <div className="v4-sim-pairs-captions" aria-hidden="true">
+          <span className="v4-sim-pair-option-caption">{before.caption ?? ""}</span>
+          <span />
+          <span className="v4-sim-pair-option-caption">{after.caption ?? ""}</span>
+        </div>
+      ) : null}
+      <ul className="v4-sim-pair-list">
+        {pairs.map((pair) => (
+          <li className="v4-sim-pair" key={pair.label}>
+            <p className="v4-sim-pair-label">{pair.label}</p>
+            <div className="v4-sim-pair-values">
+              <span className="v4-sim-pair-when">{before.label}</span>
+              <span aria-hidden="true" />
+              <span className="v4-sim-pair-when v4-sim-pair-when-after">{after.label}</span>
+              <span className="v4-sim-pair-value v4-sim-pair-before">{pair.before.value}</span>
+              <span className="v4-sim-pair-arrow" aria-hidden="true">
+                →
+              </span>
+              <span className="v4-sim-pair-value v4-sim-pair-after">{pair.after.value}</span>
+              <span className="v4-sim-pair-qualifier">{pair.before.qualifier ?? ""}</span>
+              <span aria-hidden="true" />
+              <span className="v4-sim-pair-qualifier">{pair.after.qualifier ?? ""}</span>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )
+}
+
+function Highlights({ items }: { items: { value: string; label: string }[] }) {
+  return (
+    <div className="v4-sim-highlights-block">
+      <p className="v4-sim-subhead">Highlights</p>
+      <ul className="v4-sim-highlights">
+        {items.map((item) => (
+          <li key={`${item.value}-${item.label}`}>
+            <strong>{item.value}</strong>
+            <span>{item.label}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )
+}
+
+function Findings({ items, sources }: { items: string[]; sources: { label: string; url: string }[] }) {
+  return (
+    <div className="v4-sim-findings">
+      <p className="v4-sim-subhead">Key findings from the report</p>
+      <ul>
+        {items.map((item) => (
+          <li key={item}>{item}</li>
+        ))}
+      </ul>
+      <ul className="v4-sim-findings-sources">
+        {sources.map((source) => (
+          <li key={source.url}>
+            <a href={source.url} target="_blank" rel="noreferrer">
+              {source.label} <span aria-hidden="true">↗</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )
+}
+
 function Compare({ widget }: { widget: CompareWidget }) {
   const name = useId()
   const [selected, setSelected] = useState(widget.options[0].id)
@@ -224,7 +330,18 @@ function Compare({ widget }: { widget: CompareWidget }) {
 function Widget({ widget }: { widget: SimulationWidget }) {
   if (widget.type === "stepper") return <Stepper widget={widget} />
   if (widget.type === "calculator") return <Calculator widget={widget} />
+  if (widget.display === "sideBySide") return <SideBySide widget={widget} columns={2} />
   return <Compare widget={widget} />
+}
+
+/**
+ * Mockup only: `?simLayout=stacked` or `?simLayout=split` previews a layout
+ * without editing the JSON. The JSON `widget.layout` is used otherwise.
+ */
+function layoutOverride(): CompareLayout | null {
+  if (typeof window === "undefined") return null
+  const value = new URLSearchParams(window.location.search).get("simLayout")
+  return value === "split" || value === "stacked" ? value : null
 }
 
 /** Interactive lead for one story in today's edition. Renders nothing when the file does not apply. */
@@ -232,26 +349,72 @@ export function StorySimulation({ onOpenStory }: Props) {
   const active = activeSimulation()
   if (!active) return null
   const { simulation, story } = active
+  const widget = simulation.widget
+  const redesigned = widget.type === "compare" && widget.display === "sideBySide"
+  const layout: CompareLayout = redesigned ? (layoutOverride() ?? widget.layout) : "stacked"
+  const highlights = simulation.highlights
+  const findings = simulation.findings
 
-  return (
-    <section className="v4-sim" aria-labelledby="v4-sim-title" data-sim-widget={simulation.widget.type}>
+  const heading = (
+    <>
       <p className="v4-cap">{simulation.kicker}</p>
       <h3 id="v4-sim-title">{simulation.title}</h3>
       <p className="v4-sim-intro">{simulation.intro}</p>
-      <Widget widget={simulation.widget} />
+    </>
+  )
+  const footer = (
+    <>
       <p className="v4-sim-note">{simulation.note}</p>
-      <ul className="v4-sim-sources">
-        {simulation.sources.map((source) => (
-          <li key={source.url}>
-            <a href={source.url} target="_blank" rel="noreferrer">
-              {source.label} <span aria-hidden="true">↗</span>
-            </a>
-          </li>
-        ))}
-      </ul>
+      {findings && redesigned ? null : (
+        <ul className="v4-sim-sources">
+          {simulation.sources.map((source) => (
+            <li key={source.url}>
+              <a href={source.url} target="_blank" rel="noreferrer">
+                {source.label} <span aria-hidden="true">↗</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      )}
       <button type="button" className="v4-text-link" onClick={() => onOpenStory(story)}>
         Full story and action steps <span aria-hidden="true">→</span>
       </button>
+    </>
+  )
+
+  if (redesigned && layout === "split") {
+    return (
+      <section
+        className="v4-sim v4-sim-redesign v4-sim-layout-split"
+        aria-labelledby="v4-sim-title"
+        data-sim-widget={widget.type}
+      >
+        <div className="v4-sim-split">
+          <div className="v4-sim-split-left">
+            {heading}
+            {highlights ? <Highlights items={highlights} /> : null}
+            {findings ? <Findings items={findings} sources={simulation.sources} /> : null}
+          </div>
+          <div className="v4-sim-split-right">
+            <SideBySide widget={widget} columns={1} />
+          </div>
+        </div>
+        {footer}
+      </section>
+    )
+  }
+
+  return (
+    <section
+      className={`v4-sim${redesigned ? " v4-sim-redesign v4-sim-layout-stacked" : ""}`}
+      aria-labelledby="v4-sim-title"
+      data-sim-widget={widget.type}
+    >
+      {heading}
+      {redesigned && highlights ? <Highlights items={highlights} /> : null}
+      <Widget widget={widget} />
+      {redesigned && findings ? <Findings items={findings} sources={simulation.sources} /> : null}
+      {footer}
     </section>
   )
 }

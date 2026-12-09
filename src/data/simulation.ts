@@ -15,6 +15,8 @@ import { currentEdition, type EditionStory } from "./edition"
 export type SimStat = {
   label: string
   value: string
+  /** Optional small date or period line under the value, e.g. "week of 9 November 2026". */
+  qualifier?: string
 }
 
 export type SimSource = {
@@ -83,10 +85,25 @@ export type CompareOption = {
   stats: SimStat[]
 }
 
+/**
+ * "sideBySide" (default) shows both options next to each other on every row and
+ * drops the toggle. "toggle" keeps the older one-option-at-a-time switch.
+ */
+export type CompareDisplay = "sideBySide" | "toggle"
+export type CompareLayout = "stacked" | "split"
+
 export type CompareWidget = {
   type: "compare"
   label: string
   options: [CompareOption, CompareOption]
+  display: CompareDisplay
+  layout: CompareLayout
+}
+
+/** Big headline callout, e.g. { value: "about 4×", label: "share of tokens sent by agents" }. */
+export type SimHighlight = {
+  value: string
+  label: string
 }
 
 export type SimulationWidget = StepperWidget | CalculatorWidget | CompareWidget
@@ -100,6 +117,8 @@ export type Simulation = {
   note: string
   sources: SimSource[]
   widget: SimulationWidget
+  highlights?: SimHighlight[]
+  findings?: string[]
 }
 
 export type ActiveSimulation = {
@@ -139,7 +158,34 @@ function stats(value: unknown): SimStat[] | null {
     const label = text(item.label)
     const statValue = text(item.value)
     if (!label || !statValue) return null
-    out.push({ label, value: statValue })
+    const qualifier = optionalCaption(item.qualifier)
+    out.push(qualifier ? { label, value: statValue, qualifier } : { label, value: statValue })
+  }
+  return out
+}
+
+function highlights(value: unknown): SimHighlight[] | undefined {
+  if (value === undefined || value === null) return undefined
+  if (!Array.isArray(value) || value.length < 1 || value.length > 4) return undefined
+  const out: SimHighlight[] = []
+  for (const item of value) {
+    if (!isRecord(item)) return undefined
+    const highlightValue = text(item.value)
+    const label = text(item.label)
+    if (!highlightValue || !label) return undefined
+    out.push({ value: highlightValue, label })
+  }
+  return out
+}
+
+function findings(value: unknown): string[] | undefined {
+  if (value === undefined || value === null) return undefined
+  if (!Array.isArray(value) || value.length < 1 || value.length > 6) return undefined
+  const out: string[] = []
+  for (const item of value) {
+    const line = text(item)
+    if (!line) return undefined
+    out.push(line)
   }
   return out
 }
@@ -280,7 +326,9 @@ function compare(widget: Record<string, unknown>): CompareWidget | null {
     const caption = optionalCaption(item.caption)
     options.push(caption ? { id, label: optionLabel, caption, stats: optionStats } : { id, label: optionLabel, stats: optionStats })
   }
-  return { type: "compare", label, options: [options[0], options[1]] }
+  const display: CompareDisplay = widget.display === "toggle" ? "toggle" : "sideBySide"
+  const layout: CompareLayout = widget.layout === "split" ? "split" : "stacked"
+  return { type: "compare", label, options: [options[0], options[1]], display, layout }
 }
 
 function widgetOf(value: unknown): SimulationWidget | null {
@@ -326,6 +374,8 @@ export function loadSimulation(stories: readonly EditionStory[]): LoadResult {
   const note = text(raw.note)
   const parsedSources = sources(raw.sources)
   const widget = widgetOf(raw.widget)
+  const parsedHighlights = highlights(raw.highlights)
+  const parsedFindings = findings(raw.findings)
   if (!kicker || !title || !intro || !note || !parsedSources || !widget) {
     return { ok: false, warn: true, reason: "simulation.json failed validation, so the block is hidden." }
   }
@@ -342,6 +392,8 @@ export function loadSimulation(stories: readonly EditionStory[]): LoadResult {
         note,
         sources: parsedSources,
         widget,
+        ...(parsedHighlights ? { highlights: parsedHighlights } : {}),
+        ...(parsedFindings ? { findings: parsedFindings } : {}),
       },
     },
   }
