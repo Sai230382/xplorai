@@ -1,114 +1,110 @@
 {
   "_readme": "Schema and morning notes: src/content/SIMULATION.md. This file stays separate from edition.json. If storyId is not in today's edition, the block hides itself.",
   "enabled": true,
-  "storyId": "openrouter-state-of-ai-2026",
+  "storyId": "openai-query-energy-water",
   "kicker": "Play with today’s story",
-  "title": "How AI use on OpenRouter changed in a year, as agents took over",
-  "intro": "Each row puts the start of OpenRouter’s report year beside its end, so you can see how much of the traffic came from agents, how much was read from cache, how much went to open-weight models, and what a million tokens cost.",
-  "note": "The six comparisons are figures from OpenRouter’s State of AI 2026 report and cover only traffic on OpenRouter, not the whole AI market. ‘Agents’ means API keys whose behaviour OpenRouter’s classifier scores as agentic, not a confirmed count of software agents. The report measures different figures over slightly different weeks, so each one shows its own period; the price figure starts in January 2026 because that is where the report starts it. The highlights are worked out by us from those six figures: 79 ÷ 19 ≈ 4.2, 250 ÷ 5.4 ≈ 46, ($0.14 − $0.88) ÷ $0.88 = −84%, and 73 ÷ 31 ≈ 2.4.",
+  "title": "What one ChatGPT or Codex question used in July: the typical one beside the average",
+  "intro": "Each row puts OpenAI’s median query, the typical one, beside its average query for the same measure. The average is far higher because a small share of long, demanding agent jobs uses much more than an everyday chat.",
+  "note": "All twelve figures are OpenAI’s own estimates for ChatGPT and Codex queries in July 2026, from data centres covering just over a quarter of its inference capacity. Water used to make the electricity, and emissions, cover US sites only, and emissions follow the local grid without counting clean-energy purchases. The study leaves out training, API traffic, building data centres and making chips, and OpenAI did not publish its total number of queries, so these figures cannot give its overall footprint. OpenAI says medians for different measures should not be added together. The highlights are worked out by us from figures in the report: 2.9 ÷ 0.33 ≈ 8.8, shown as about 9×; 11 ÷ 0.91 ≈ 12.1, shown as about 12×; and 1.5 ÷ 0.15 = 10, shown as about 10× because both figures are rounded.",
   "sources": [
     {
-      "label": "OpenRouter: State of AI 2026, 8 December 2026",
-      "url": "https://openrouter.ai/state-of-ai/2026"
+      "label": "OpenAI: How much water and electricity does AI use?, 9 December 2026",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
     }
   ],
   "highlights": [
     {
-      "value": "about 4×",
-      "label": "share of tokens sent by agents"
+      "value": "about 9×",
+      "label": "electricity per query, average against median"
     },
     {
-      "value": "about 46×",
-      "label": "tokens processed in a week"
+      "value": "about 12×",
+      "label": "water used to make the electricity, average against median"
     },
     {
-      "value": "−84%",
-      "label": "average price per million paid tokens"
-    },
-    {
-      "value": "about 2.4×",
-      "label": "share of tokens on open-weight models"
+      "value": "about 10×",
+      "label": "emissions per query, average against median"
     }
   ],
   "findings": [
-    "Agentic tokens passed human tokens in the week of February 2.",
-    "In October, the average agentic request carried 86,200 tokens, compared with about 3,500 for API keys OpenRouter classifies as human, a gap of about 24×.",
-    "In every full week since September 28, OpenRouter has processed more tokens than in the entire year from December 2024 through November 2025.",
-    "The open-weight surge in tokens did not result in a similar flip in spend: closed-weight models still take nearly three-quarters of every dollar spent on OpenRouter."
+    "A small share of long, demanding jobs, like asking Codex to select a leading drug candidate based on lab data, uses far more power than a typical query, which lifts the average, in some cases above the 90th percentile.",
+    "From March to July, average electricity per query fell 27% and average water at the data center fell 49%, even though the average query used more tokens.",
+    "A hypothetical one billion queries, with the same mix as the study, would use less than 3% of the electricity that TVs in US homes use on an average day.",
+    "The data covers just over a quarter of OpenAI’s inference capacity, and the headline numbers leave out training, API traffic, building data centers and manufacturing chips."
   ],
   "widget": {
     "type": "compare",
-    "label": "Start of the year or end of the year",
+    "label": "Typical query or average query",
     "options": [
       {
-        "id": "before",
-        "label": "A year ago",
+        "id": "median",
+        "label": "Typical query (median)",
         "stats": [
           {
-            "label": "Share of tokens sent by agents",
-            "value": "19%",
-            "qualifier": "December 2025"
+            "label": "Electricity per query",
+            "value": "0.33 Wh",
+            "qualifier": "July 2026"
           },
           {
-            "label": "Share of spend from agents",
-            "value": "About a fifth",
-            "qualifier": "December 2025"
+            "label": "Water used at the data centre",
+            "value": "0.002 ml",
+            "qualifier": "July 2026"
           },
           {
-            "label": "Agents’ input read from cache",
-            "value": "55%",
-            "qualifier": "week of 1 December 2025"
+            "label": "Water used to make the electricity",
+            "value": "0.91 ml",
+            "qualifier": "July 2026, US sites only"
           },
           {
-            "label": "Share of tokens on open-weight models",
-            "value": "31%",
-            "qualifier": "week of 1 December 2025"
+            "label": "Emissions per query",
+            "value": "0.15 g CO₂e",
+            "qualifier": "July 2026, US sites only"
           },
           {
-            "label": "Tokens processed in a week",
-            "value": "5.4 trillion",
-            "qualifier": "week of 1 December 2025"
+            "label": "Queries to match a microwave running one minute",
+            "value": "51",
+            "qualifier": "July 2026"
           },
           {
-            "label": "Average price per million paid tokens",
-            "value": "$0.88",
-            "qualifier": "first full week of January 2026"
+            "label": "Queries to match brewing a pot of coffee",
+            "value": "364",
+            "qualifier": "July 2026"
           }
         ]
       },
       {
-        "id": "after",
-        "label": "Now",
+        "id": "average",
+        "label": "Average query",
         "stats": [
           {
-            "label": "Share of tokens sent by agents",
-            "value": "79%",
-            "qualifier": "November 2026"
+            "label": "Electricity per query",
+            "value": "2.9 Wh",
+            "qualifier": "July 2026"
           },
           {
-            "label": "Share of spend from agents",
-            "value": "54%",
-            "qualifier": "November 2026"
+            "label": "Water used at the data centre",
+            "value": "0.97 ml",
+            "qualifier": "July 2026"
           },
           {
-            "label": "Agents’ input read from cache",
-            "value": "91%",
-            "qualifier": "week of 9 November 2026"
+            "label": "Water used to make the electricity",
+            "value": "11 ml",
+            "qualifier": "July 2026, US sites only"
           },
           {
-            "label": "Share of tokens on open-weight models",
-            "value": "73%",
-            "qualifier": "week of 9 November 2026"
+            "label": "Emissions per query",
+            "value": "1.5 g CO₂e",
+            "qualifier": "July 2026, US sites only"
           },
           {
-            "label": "Tokens processed in a week",
-            "value": "250 trillion",
-            "qualifier": "last full week of November 2026"
+            "label": "Queries to match a microwave running one minute",
+            "value": "About 6",
+            "qualifier": "July 2026"
           },
           {
-            "label": "Average price per million paid tokens",
-            "value": "$0.14",
-            "qualifier": "week of 23 November 2026"
+            "label": "Queries to match brewing a pot of coffee",
+            "value": "About 40",
+            "qualifier": "July 2026"
           }
         ]
       }
