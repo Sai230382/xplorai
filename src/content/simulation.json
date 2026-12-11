@@ -1,110 +1,100 @@
 {
   "_readme": "Schema and morning notes: src/content/SIMULATION.md. This file stays separate from edition.json. If storyId is not in today's edition, the block hides itself.",
   "enabled": true,
-  "storyId": "openai-query-energy-water",
+  "storyId": "anthropic-490k-ai-interviews",
   "kicker": "Play with today’s story",
-  "title": "What one ChatGPT or Codex question used in July: the typical one beside the average",
-  "intro": "Each row puts OpenAI’s median query, the typical one, beside its average query for the same measure. The average is far higher because a small share of long, demanding agent jobs uses much more than an everyday chat.",
-  "note": "All twelve figures are OpenAI’s own estimates for ChatGPT and Codex queries in July 2026, from data centres covering just over a quarter of its inference capacity. Water used to make the electricity, and emissions, cover US sites only, and emissions follow the local grid without counting clean-energy purchases. The study leaves out training, API traffic, building data centres and making chips, and OpenAI did not publish its total number of queries, so these figures cannot give its overall footprint. OpenAI says medians for different measures should not be added together. The highlights are worked out by us from figures in the report: 2.9 ÷ 0.33 ≈ 8.8, shown as about 9×; 11 ÷ 0.91 ≈ 12.1, shown as about 12×; and 1.5 ÷ 0.15 = 10, shown as about 10× because both figures are rounded.",
+  "title": "How people describe AI’s effect on themselves, beside its effect on everyone else",
+  "intro": "Each row comes from Anthropic’s interviews with 490,074 people in 180 countries. The left column counts stories people told about their own life or their own AI use; the right column counts stories about people around them, other people’s AI use, or AI in general.",
+  "note": "All figures are from the Anthropic Institute’s report. The interviews were with people using Claude who chose to take part, so they lean towards people who already use AI, and the percentages are shares of stories (anecdotes), not of people. The first three rows cover stories about money and jobs: 22,285 about the person’s own finances and 9,062 about people around them. The last two rows cover all stories in which AI made something better (394,655) or worse (338,388), split by whose AI use they were about. The highlights are worked out by us from figures in the report: 76 ÷ 18 ≈ 4.2, shown as about 4×; 82 ÷ 24 ≈ 3.4, shown as about 3.4×; and 24 ÷ 4 = 6, which the report itself describes as six times.",
   "sources": [
     {
-      "label": "OpenAI: How much water and electricity does AI use?, 9 December 2026",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+      "label": "The Anthropic Institute: What half a million people want from AI, 10 December 2026",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
     }
   ],
   "highlights": [
     {
-      "value": "about 9×",
-      "label": "electricity per query, average against median"
+      "value": "about 4×",
+      "label": "share of money stories where AI helped: about themselves against about others"
     },
     {
-      "value": "about 12×",
-      "label": "water used to make the electricity, average against median"
+      "value": "about 3.4×",
+      "label": "share of money stories where AI hurt: about others against about themselves"
     },
     {
-      "value": "about 10×",
-      "label": "emissions per query, average against median"
+      "value": "6×",
+      "label": "share of ‘AI made things worse’ stories about other people’s AI, against ‘made things better’ stories"
     }
   ],
   "findings": [
-    "A small share of long, demanding jobs, like asking Codex to select a leading drug candidate based on lab data, uses far more power than a typical query, which lifts the average, in some cases above the 90th percentile.",
-    "From March to July, average electricity per query fell 27% and average water at the data center fell 49%, even though the average query used more tokens.",
-    "A hypothetical one billion queries, with the same mix as the study, would use less than 3% of the electricity that TVs in US homes use on an average day.",
-    "The data covers just over a quarter of OpenAI’s inference capacity, and the headline numbers leave out training, API traffic, building data centers and manufacturing chips."
+    "Overall, three-quarters of the anecdotes featured AI improving economic outcomes.",
+    "Workers who started in manual and service jobs reported the most upward mobility from AI; people in creative industries were more likely to say it cost them jobs or clients.",
+    "Although people were mostly positive about AI’s economic impact on their own lives, they described its effects on those around them as negative over 80% of the time.",
+    "In higher-income countries people most often asked for safer AI; in lower-income countries they more often asked for cheaper, more accessible AI."
   ],
   "widget": {
     "type": "compare",
-    "label": "Typical query or average query",
+    "label": "Stories about themselves or about others",
     "options": [
       {
-        "id": "median",
-        "label": "Typical query (median)",
+        "id": "self",
+        "label": "About themselves",
         "stats": [
           {
-            "label": "Electricity per query",
-            "value": "0.33 Wh",
-            "qualifier": "July 2026"
+            "label": "Stories about AI and their finances",
+            "value": "22,285",
+            "qualifier": "Interviews, 29 Sep–7 Oct 2026"
           },
           {
-            "label": "Water used at the data centre",
-            "value": "0.002 ml",
-            "qualifier": "July 2026"
+            "label": "Share saying AI helped",
+            "value": "76%",
+            "qualifier": "Interviews, 29 Sep–7 Oct 2026, money stories"
           },
           {
-            "label": "Water used to make the electricity",
-            "value": "0.91 ml",
-            "qualifier": "July 2026, US sites only"
+            "label": "Share saying AI hurt",
+            "value": "24%",
+            "qualifier": "Interviews, 29 Sep–7 Oct 2026, money stories"
           },
           {
-            "label": "Emissions per query",
-            "value": "0.15 g CO₂e",
-            "qualifier": "July 2026, US sites only"
+            "label": "Share of ‘AI made things better’ stories",
+            "value": "96%",
+            "qualifier": "Own AI use, of 394,655 such stories"
           },
           {
-            "label": "Queries to match a microwave running one minute",
-            "value": "51",
-            "qualifier": "July 2026"
-          },
-          {
-            "label": "Queries to match brewing a pot of coffee",
-            "value": "364",
-            "qualifier": "July 2026"
+            "label": "Share of ‘AI made things worse’ stories",
+            "value": "76%",
+            "qualifier": "Own AI use, of 338,388 such stories"
           }
         ]
       },
       {
-        "id": "average",
-        "label": "Average query",
+        "id": "others",
+        "label": "About others",
         "stats": [
           {
-            "label": "Electricity per query",
-            "value": "2.9 Wh",
-            "qualifier": "July 2026"
+            "label": "Stories about AI and their finances",
+            "value": "9,062",
+            "qualifier": "Interviews, 29 Sep–7 Oct 2026, people around them"
           },
           {
-            "label": "Water used at the data centre",
-            "value": "0.97 ml",
-            "qualifier": "July 2026"
+            "label": "Share saying AI helped",
+            "value": "18%",
+            "qualifier": "Interviews, 29 Sep–7 Oct 2026, money stories"
           },
           {
-            "label": "Water used to make the electricity",
-            "value": "11 ml",
-            "qualifier": "July 2026, US sites only"
+            "label": "Share saying AI hurt",
+            "value": "82%",
+            "qualifier": "Interviews, 29 Sep–7 Oct 2026, money stories"
           },
           {
-            "label": "Emissions per query",
-            "value": "1.5 g CO₂e",
-            "qualifier": "July 2026, US sites only"
+            "label": "Share of ‘AI made things better’ stories",
+            "value": "4%",
+            "qualifier": "Others’ AI use or AI in general"
           },
           {
-            "label": "Queries to match a microwave running one minute",
-            "value": "About 6",
-            "qualifier": "July 2026"
-          },
-          {
-            "label": "Queries to match brewing a pot of coffee",
-            "value": "About 40",
-            "qualifier": "July 2026"
+            "label": "Share of ‘AI made things worse’ stories",
+            "value": "24%",
+            "qualifier": "Others’ AI use or AI in general"
           }
         ]
       }
