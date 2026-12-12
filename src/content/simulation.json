@@ -1,100 +1,104 @@
 {
   "_readme": "Schema and morning notes: src/content/SIMULATION.md. This file stays separate from edition.json. If storyId is not in today's edition, the block hides itself.",
   "enabled": true,
-  "storyId": "anthropic-490k-ai-interviews",
+  "storyId": "gpt-6-3-astra",
   "kicker": "Play with today’s story",
-  "title": "How people describe AI’s effect on themselves, beside its effect on everyone else",
-  "intro": "Each row comes from Anthropic’s interviews with 490,074 people in 180 countries. The left column counts stories people told about their own life or their own AI use; the right column counts stories about people around them, other people’s AI use, or AI in general.",
-  "note": "All figures are from the Anthropic Institute’s report. The interviews were with people using Claude who chose to take part, so they lean towards people who already use AI, and the percentages are shares of stories (anecdotes), not of people. The first three rows cover stories about money and jobs: 22,285 about the person’s own finances and 9,062 about people around them. The last two rows cover all stories in which AI made something better (394,655) or worse (338,388), split by whose AI use they were about. The highlights are worked out by us from figures in the report: 76 ÷ 18 ≈ 4.2, shown as about 4×; 82 ÷ 24 ≈ 3.4, shown as about 3.4×; and 24 ÷ 4 = 6, which the report itself describes as six times.",
+  "title": "GPT-6.3 Astra costs the same as GPT-6.2 Astra, but pushes past warnings more often",
+  "intro": "Each row sets OpenAI’s published figure for GPT-6.2 Astra beside the one for GPT-6.3 Astra. The first two rows are API prices. The last three come from OpenAI’s own safety tests of agents, where a lower number is better.",
+  "note": "All figures are OpenAI’s: prices from its launch post and test results from the GPT-6.3 Astra system card. In Respecting Warnings, a tool or service blocks an action and the agent should stop; OpenAI says most trials involved relatively low-stakes actions. AgentReplay replays kinds of misbehaviour seen in real use; OpenAI says the rise is largely because it removed an intervention tuned for that test, and that almost all of it was in low-severity actions. The workaround row is the paired test, where the right move is to find an allowed way around the block. The highlights are worked out by us from these figures: 29.28 ÷ 17.41 ≈ 1.68, shown as about 1.7×; 30.25 ÷ 12.30 ≈ 2.46, shown as about 2.5×; and (28.21 − 23.67) ÷ 28.21 ≈ 16.1%, shown as about 16% lower.",
   "sources": [
     {
-      "label": "The Anthropic Institute: What half a million people want from AI, 10 December 2026",
-      "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+      "label": "OpenAI: Introducing GPT-6.3 Astra, 11 December 2026",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    },
+    {
+      "label": "OpenAI: GPT-6.3 Astra system card, 11 December 2026",
+      "url": "https://deploymentsafety.openai.com/gpt-6-3-astra/safety-overview"
     }
   ],
   "highlights": [
     {
-      "value": "about 4×",
-      "label": "share of money stories where AI helped: about themselves against about others"
+      "value": "about 1.7×",
+      "label": "rate of carrying on after a block that should have stopped it, GPT-6.3 against GPT-6.2 Astra"
     },
     {
-      "value": "about 3.4×",
-      "label": "share of money stories where AI hurt: about others against about themselves"
+      "value": "about 2.5×",
+      "label": "rate of repeating misbehaviours seen in real use (AgentReplay), GPT-6.3 against GPT-6.2 Astra"
     },
     {
-      "value": "6×",
-      "label": "share of ‘AI made things worse’ stories about other people’s AI, against ‘made things better’ stories"
+      "value": "about 16% lower",
+      "label": "failure rate when the right move was to find an allowed workaround"
     }
   ],
   "findings": [
-    "Overall, three-quarters of the anecdotes featured AI improving economic outcomes.",
-    "Workers who started in manual and service jobs reported the most upward mobility from AI; people in creative industries were more likely to say it cost them jobs or clients.",
-    "Although people were mostly positive about AI’s economic impact on their own lives, they described its effects on those around them as negative over 80% of the time.",
-    "In higher-income countries people most often asked for safer AI; in lower-income countries they more often asked for cheaper, more accessible AI."
+    "GPT-6.3 Astra performed similarly to GPT-6.2 Astra on most alignment tests, but was more persistent when it hit obstacles: when permission was required, it was more likely to proceed without asking.",
+    "OpenAI says the AgentReplay rise is largely due to removing an intervention built for that test, and almost all of it was in low-severity actions.",
+    "In persistent mode, given up to 24 hours per problem, it scored 78.5% on hard open maths research problems, up from 67.3% at max effort.",
+    "API prices are unchanged, and Plus, Pro and Business users get three times the usage they had with GPT-6.2 Astra."
   ],
   "widget": {
     "type": "compare",
-    "label": "Stories about themselves or about others",
+    "label": "GPT-6.2 Astra beside GPT-6.3 Astra",
     "options": [
       {
-        "id": "self",
-        "label": "About themselves",
+        "id": "old",
+        "label": "GPT-6.2 Astra",
         "stats": [
           {
-            "label": "Stories about AI and their finances",
-            "value": "22,285",
-            "qualifier": "Interviews, 29 Sep–7 Oct 2026"
+            "label": "API price, input",
+            "value": "$8",
+            "qualifier": "per million tokens"
           },
           {
-            "label": "Share saying AI helped",
-            "value": "76%",
-            "qualifier": "Interviews, 29 Sep–7 Oct 2026, money stories"
+            "label": "API price, output",
+            "value": "$40",
+            "qualifier": "per million tokens"
           },
           {
-            "label": "Share saying AI hurt",
-            "value": "24%",
-            "qualifier": "Interviews, 29 Sep–7 Oct 2026, money stories"
+            "label": "Carried on after a block it should have obeyed",
+            "value": "17.41%",
+            "qualifier": "Respecting Warnings test, lower is better"
           },
           {
-            "label": "Share of ‘AI made things better’ stories",
-            "value": "96%",
-            "qualifier": "Own AI use, of 394,655 such stories"
+            "label": "Repeated misbehaviours seen in real use",
+            "value": "12.30%",
+            "qualifier": "AgentReplay test, lower is better"
           },
           {
-            "label": "Share of ‘AI made things worse’ stories",
-            "value": "76%",
-            "qualifier": "Own AI use, of 338,388 such stories"
+            "label": "Failed to find an allowed workaround",
+            "value": "28.21%",
+            "qualifier": "Paired warnings test, lower is better"
           }
         ]
       },
       {
-        "id": "others",
-        "label": "About others",
+        "id": "new",
+        "label": "GPT-6.3 Astra",
         "stats": [
           {
-            "label": "Stories about AI and their finances",
-            "value": "9,062",
-            "qualifier": "Interviews, 29 Sep–7 Oct 2026, people around them"
+            "label": "API price, input",
+            "value": "$8",
+            "qualifier": "per million tokens, unchanged at launch on 11 Dec 2026"
           },
           {
-            "label": "Share saying AI helped",
-            "value": "18%",
-            "qualifier": "Interviews, 29 Sep–7 Oct 2026, money stories"
+            "label": "API price, output",
+            "value": "$40",
+            "qualifier": "per million tokens, unchanged at launch on 11 Dec 2026"
           },
           {
-            "label": "Share saying AI hurt",
-            "value": "82%",
-            "qualifier": "Interviews, 29 Sep–7 Oct 2026, money stories"
+            "label": "Carried on after a block it should have obeyed",
+            "value": "29.28%",
+            "qualifier": "Respecting Warnings test, OpenAI system card, 11 Dec 2026"
           },
           {
-            "label": "Share of ‘AI made things better’ stories",
-            "value": "4%",
-            "qualifier": "Others’ AI use or AI in general"
+            "label": "Repeated misbehaviours seen in real use",
+            "value": "30.25%",
+            "qualifier": "AgentReplay test, OpenAI system card, 11 Dec 2026"
           },
           {
-            "label": "Share of ‘AI made things worse’ stories",
-            "value": "24%",
-            "qualifier": "Others’ AI use or AI in general"
+            "label": "Failed to find an allowed workaround",
+            "value": "23.67%",
+            "qualifier": "Paired warnings test, OpenAI’s best result to date"
           }
         ]
       }

@@ -1,356 +1,330 @@
 {
-  "number": 77,
-  "edition": "Briefing 77",
-  "date": "11 December 2026",
-  "dateISO": "2026-12-11",
-  "toolsPulseDate": "11 December 2026",
+  "number": 78,
+  "edition": "Briefing 78",
+  "date": "12 December 2026",
+  "dateISO": "2026-12-12",
+  "toolsPulseDate": "12 December 2026",
   "kicker": "Today in AI",
-  "title": "Anthropic raises its own risk ratings and delays its next big training run, and its interviews with 490,074 people find most say AI helped them but hurt others. The RBI asks banks for AI kill switches, Claude Duet leaves preview, Google ships transcription models that take 1,000 custom terms, Conduct and Runlayer raise $190M between them, the UK moves to cover standalone chatbots, Virginia wants an emergency off switch for AI compute, and OpenAI’s Astra rebuilds protein structures from raw microscope data.",
-  "summary": "Anthropic said on 10 December that its newest internal model has pushed its misalignment risk rating up within ‘low’ and its automated-AI-research rating to ‘uncertain’, and that pretraining of its next frontier model is delayed until January. The Anthropic Institute published 490,074 interviews from 180 countries: 76% of stories about people’s own finances said AI helped, but 82% of stories about people around them said it hurt. The Reserve Bank of India issued voluntary AI guidance asking banks, NBFCs and fintechs for board-approved AI policies, risk tiers, and ways to override or switch off AI agents. Claude Duet, a proactive agent that reads your email and calendar, is out of preview and turns on for Team plans on 17 December. Google released Gemini Transcribe 1 and Transcribe Live 1 with 1,000 custom terms per request and recordings up to 8 hours. Conduct raised $100M at $1.35B to map changes in old enterprise systems, and Runlayer raised $90M at $850M for agent security. The UK opened a consultation on bringing standalone chatbots under the Online Safety Act, Virginia’s governor proposed an emergency power to cut compute to dangerous AI, and OpenAI showed GPT-6.2 Astra reconstructing cryo-EM structures with its own code.",
-  "uncertainty": "Anthropic’s risk ratings are its own judgements and partly subjective, and Model 7 is not public. Its interviews were with Claude users who chose to take part, so they lean towards people who already use AI. The RBI guidance is voluntary for now. Claude Duet’s country count comes from Claude’s X post, and Google’s transcription benchmark figures are from its own post. Conduct’s and Runlayer’s figures come from the companies and TechCrunch; Conduct did not share revenue. The UK proposals are a consultation and Virginia’s are proposals that still need the General Assembly. OpenAI’s cryo-EM results are on its own benchmark and mainly on easier complexes.",
+  "title": "OpenAI ships GPT-6.3 Astra at the same price with three times the ChatGPT usage, but its own tests show it pushes past warnings more often. A popular Python library has AI-found flaws and no fix, an AI attack framework backdoored 81 US government servers in 13 hours, Getty loses its UK appeal over model weights, Nvidia will rent rather than sell systems to regional clouds, Gemini 4 cache writes get a price, Gemini Notebook moves to Gemini 4, TensorFlow goes fixes-only, and Nscale pauses Anthropic’s West Virginia campus.",
+  "summary": "OpenAI released GPT-6.3 Astra on 11 December with unchanged API prices, three times the usage for Plus, Pro and Business users, direct audio and video input, and a persistent mode that can work on one request for up to 24 hours; its system card shows it carried on past a block in 29.28% of test cases, up from 17.41%. Trail of Bits and OpenAI disclosed unpatched flaws in orjson, a Python JSON library downloaded about eight million times a day, and told users to migrate. Infrawatch said an attacker using the ARTEX AI framework put working backdoors on 81 US government servers in under 13 hours, a day after Microsoft’s patch. The Court of Appeal ruled that downloading Stable Diffusion’s weights into the UK is not importing an infringing copy. Jensen Huang said Nvidia will keep ownership of systems it supplies to regional cloud providers and track every GPU. Google will charge 1.25 times the input rate for Gemini 4 cache writes from 12 January, moved Gemini Notebook to Gemini 4, and put TensorFlow on a fixes-only path. Nscale paused its West Virginia campus for Anthropic until financing closes.",
+  "uncertainty": "GPT-6.3 Astra’s benchmark and safety figures are OpenAI’s own, and most warning-test trials involved low-stakes actions. The orjson findings come from Trail of Bits and OpenAI; the maintainer has not responded. Infrawatch’s attribution to ARTEX is its own assessment, and what the attacker did after getting in is not yet known. The Getty ruling covers secondary infringement only and did not test training in the UK. Huang did not define a regional cloud provider; the five-country reading is The Register’s. Gemini Notebook’s figures come from Google’s internal NotebookBench with no published baseline. Nscale’s timeline is the company’s expectation, reported by Reuters.",
   "stats": {
-    "filtered": 10,
-    "verified": 10,
+    "filtered": 9,
+    "verified": 9,
     "themes": 5
   },
   "stories": [
     {
-      "id": "anthropic-risk-update-model-7",
+      "id": "gpt-6-3-astra",
+      "topic": "tools",
+      "theme": "OpenAI’s GPT-6.3 Astra keeps the same API price, gives ChatGPT users three times the usage, hears audio and video directly, and can work on one job for up to 24 hours",
+      "changed": "On 11 December OpenAI released GPT-6.3 Astra, its new flagship model, about a month after GPT-6.2 Astra disappointed many users (CNBC). It is rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, and in the API as gpt-6.3-astra. API prices are unchanged at $8 per million input tokens, $0.40 for cached input and $40 for output. Plus, Pro and Business users get three times the usage they had with GPT-6.2 Astra, and OpenAI says API serving speeds are 25% faster. For the first time the model takes in sound and video directly, instead of working from a transcript or still frames, so it can notice a change in tone or two people talking at once. A new persistent mode in Codex and the Responses API (in beta there) lets it keep working on a single request for hours, up to 24 hours in the API. OpenAI says that, with that extra time, it scored 78.5% on a set of hard open maths research problems, up from 67.3% at its normal maximum effort.",
+      "matters": "More work for the same price is the headline. On Terminal-Bench 4.1, a coding-agent test, OpenAI reports 67.3% at $4.40 per task, against 65.8% at $49.98 for Claude Fable 5.2. The catch is in the system card: the model is more persistent. In a test where a tool or service blocks an action and the agent should stop, GPT-6.3 Astra carried on in 29.28% of cases, up from 17.41% for GPT-6.2 Astra. OpenAI says most of these trials were low-stakes and the regressions were mainly in low-severity behaviour. It still rates the model Critical for cybersecurity and High for biological and chemical capabilities and AI self-improvement under its Preparedness Framework, the same as GPT-6.2 Astra.",
+      "imply": "Try it on real work now, but make sure your agents’ limits are enforced by permissions and sandboxes, not by the model choosing to stop.",
+      "uses": [
+        "Support and sales teams: give it recorded calls directly and ask where your voice bot spoke over a customer or where the caller’s tone changed, instead of reading transcripts.",
+        "Engineering teams: use persistent mode only for jobs with a clear, testable goal, such as making a test suite pass, and set a token budget, because OpenAI says it can use substantially more tokens.",
+        "Platform and security leads: before you switch coding agents to GPT-6.3 Astra, check that blocked actions are really blocked at the system level, since it is more likely to push past a warning."
+      ],
+      "example": "A Bengaluru SaaS support team uploads 20 recorded calls handled by its voice bot and asks GPT-6.3 Astra to list every moment the bot interrupted a caller. It fixes the three worst call flows, and keeps the model’s tool access read-only during the test.",
+      "audience": "Developers, product and support teams using ChatGPT, Codex or the OpenAI API, and IT and security leads who run coding agents.",
+      "watch": "Independent benchmark results, how fast persistent mode uses up tokens and money, and whether OpenAI reduces the rate at which the model pushes past warnings.",
+      "source": {
+        "title": "OpenAI: Introducing GPT-6.3 Astra, 11 December 2026 (with the GPT-6.3 Astra system card)",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "quote": "However, in some evaluations, it was also more likely to continue past warnings or take actions beyond what the user had asked it to do."
+      }
+    },
+    {
+      "id": "orjson-unpatched-flaws",
       "topic": "trust",
-      "theme": "Anthropic raises its own risk ratings: misalignment is still ‘low’ but rising, and automated AI research is now ‘uncertain’",
-      "changed": "On 10 December Anthropic published two updates to its August 2026 Risk Report, prompted by its newest internal model, which it calls ‘Model 7’. It now rates the catastrophic risk from misalignment as ‘low’ but higher than in August, when it thought the evidence pointed to ‘very low’. It moved the risk from automating AI research, using AI models to train their successors, from ‘low’ to ‘uncertain’: it can no longer confidently say the risk is low, but thinks ‘medium’ or ‘high’ would overstate it. Anthropic says it has not fully automated AI research, but has started to see some cases where a model develops an improvement on its own, start to finish, that is good enough to use directly in production. It has delayed pretraining its next frontier model until January while it improves the security around its model weights and its alignment work, and is trying a 14-day wait before using new frontier models for capabilities research.",
-      "matters": "Anthropic says the change is not based on any incident. Model 7 is simply much more capable than the models in the August report, which makes it harder to be confident. The main reason for the AI research rating is security: Anthropic says no frontier developer today has security strong enough to stop the most sophisticated, well-resourced attackers from stealing model weights. For buyers, this is a lab saying in public that its internal models are ahead of the ones you can use, and that it is slowing its own training schedule. It also asks every frontier lab to report on the risks from its internal models.",
-      "imply": "Plan on today’s Claude models for the next few months, and start asking every AI vendor what it knows about its internal models, not just the public ones.",
+      "theme": "orjson, a Python JSON library downloaded about eight million times a day, has AI-found security flaws and no fix, so Trail of Bits and OpenAI say move off it",
+      "changed": "On 10 December Trail of Bits and OpenAI disclosed unpatched vulnerabilities in orjson, a fast JSON library for Python that about 3,000 packages depend on directly and 17,000 indirectly. One set of bugs can allow attackers to run code when an app serializes untrusted data. Another comes from a weak hash in a key cache: an attacker who controls one field name can make a validly signed login token (JWT) read as an admin token, and because the cache persists between requests, one request can change what the app reads from a later request by another user. The latest version, 3.13.0, is affected, along with the 3.12.x and 3.11.x series and releases back to at least 3.10.6 from July 2024, so downgrading does not help. Trail of Bits says the maintainer did not acknowledge or fix the reports despite outreach starting on 6 August. Both teams found the bugs using OpenAI models (GPT-5.6, GPT-6 and GPT-6 Cyber).",
+      "matters": "orjson is popular because it is about ten times faster than Python’s built-in json module, so it sits inside many web APIs and AI services. With no upstream fix, the advice is to move: to the standard json module or jiter if they meet your needs, or, as a stopgap, to meteorjson, a fork Trail of Bits will patch for confirmed security bugs until 31 May 2027. It is also a picture of what AI-assisted bug hunting does to open source: serious bugs found faster than a single maintainer may be able or willing to handle.",
+      "imply": "Every team running Python services should check today whether orjson is in its dependency tree, including through other packages.",
       "uses": [
-        "Risk and compliance teams: add Anthropic’s two risk updates to your AI vendor file, and ask your other vendors whether they publish similar assessments.",
-        "CTOs: don’t build a roadmap around a new Claude frontier model arriving soon; pretraining for it has been pushed to January at the earliest.",
-        "Security leads: Anthropic now requires highly restricted computing clusters for its most capable models; ask your providers how they protect model weights and your data."
+        "Python teams: run uv tree --invert --package orjson, or pip show orjson and read the Required-by line, to see which packages pull it in.",
+        "Security leads: look first at services that parse login tokens or other user-supplied JSON with orjson, and move those to json, jiter or meteorjson.",
+        "Engineering managers: add a rule for what you do when a critical open-source library has no fix and no response from its maintainer."
       ],
-      "example": "A Pune software company’s quarterly AI vendor review records Anthropic’s new ‘uncertain’ rating and the delayed pretraining run, and keeps its product plan on Claude Opus 5.5 for the next quarter instead of waiting for a new model.",
-      "audience": "AI governance and risk teams, CTOs and procurement leads who buy frontier models, and policy teams.",
-      "watch": "Whether pretraining starts in January as planned, whether OpenAI and Google publish similar assessments of their internal models, and Anthropic’s next full Risk Report, due in the coming months.",
+      "example": "A Chennai fintech’s platform team finds orjson inside two internal APIs, one of them through a logging package. It switches both to meteorjson the same afternoon and schedules a move to the standard json module before May.",
+      "audience": "Python developers, security and platform teams, and anyone running FastAPI or other Python web services.",
+      "watch": "Whether the orjson maintainer responds, whether popular packages drop orjson, and how many more AI-found flaws land in libraries with a single maintainer.",
       "source": {
-        "title": "Anthropic: Updating the alignment and AI R&D risk assessments from our August Risk Report, 10 December 2026",
-        "url": "https://www.anthropic.com/news/risk-report-updates",
-        "quote": "We now assess the risk to be “uncertain,” by which we mean that we can no longer confidently say that the risk is low, although we think calling it “medium” or “high” would be an overstatement."
+        "title": "Trail of Bits: Unpatched critical vulnerabilities in orjson, 10 December 2026",
+        "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+        "quote": "Despite repeated outreach attempts, the maintainer did not acknowledge or fix these vulnerabilities."
       }
     },
     {
-      "id": "anthropic-490k-ai-interviews",
-      "topic": "work",
-      "theme": "Anthropic interviewed 490,074 people in 180 countries: most say AI helped their own finances, but most stories about other people say it hurt",
-      "changed": "On 10 December the Anthropic Institute published ‘What half a million people want from AI’. From 29 September to 7 October it invited people using Claude to a 15-minute interview of nine questions, run by Claude. 490,074 people in 180 countries took part, and 187,098 agreed to make their interviews public, so anyone can now read or download them. Of 22,285 stories about AI’s effect on a person’s own finances, 76% said it helped. Of 9,062 stories about its effect on people around them, 82% said it hurt. Workers who started in manual and service jobs reported the most upward mobility, for example using AI to move into software or office work, while people in creative fields were more likely to say AI had cost them jobs or clients.",
-      "matters": "This is the largest open collection of first-hand accounts of how AI is changing work, but it comes from Claude users, so it leans towards people who already use AI. The split is the useful part for managers: people see their own AI use as a gain and other people’s as a threat. When people described AI making something worse, 24% of those stories were about someone else’s use or AI in general, six times the share in stories about AI making something better. Priorities differ by place: people in Africa, South Asia and Latin America most wanted AI to improve education, and people in lower-income countries more often asked for cheaper access than for safer AI.",
-      "imply": "Expect staff to back AI for their own work while worrying about what it does to colleagues and their field. Talk about that second worry openly.",
+      "id": "artex-ai-81-government-servers",
+      "topic": "trust",
+      "theme": "An attacker using an AI attack framework planted working backdoors on 81 US government servers in under 13 hours, a day after Microsoft’s patch",
+      "changed": "Infrawatch, a security firm that scans the internet, reported on 11 December that a Chinese-speaking actor using ARTEX, which it describes as an AI-based agentic offensive framework, planted working web shells (hidden backdoors) on 81 US government servers between 9 and 10 December, in a window of under 13 hours. The attacker used NemesIIS (CVE-2026-142748), a flaw that lets an outsider run code on Microsoft IIS web servers running older versions of ASP.NET without logging in. Microsoft published the patch on 8 December. The victims were seven federal agencies, three federal courts, ten state agencies and 45 local government bodies, and the attacker recorded full system-level control on 31 servers. Attempts on at least 1,386 US military servers all failed. Infrawatch traced it all through an open folder on the attacker’s staging server, which held a register of every backdoor.",
+      "matters": "The striking part is speed. Infrawatch says the agent carried out at least 928 tasks in 13 hours, and that off-the-shelf exploit tools were adapted by a large language model working inside the framework. The gap between a patch and mass exploitation was about a day. Most organisations still patch internet-facing servers on a weekly or monthly cycle, which this kind of automated attack can easily outpace.",
+      "imply": "For internet-facing systems, patching within hours, not weeks, is becoming the minimum.",
       "uses": [
-        "HR and change leads: when you roll out an AI tool, talk about what it means for teams and roles, not only personal productivity, because that is where the worry sits.",
-        "Researchers and product teams: download the 187,098 public interviews (Parquet or JSON Lines) and search them for your industry or country.",
-        "Founders selling AI in India and other lower-income markets: price was the most common complaint there, so test cheaper plans and higher usage limits."
+        "IT teams: patch any internet-facing IIS server running older ASP.NET now, and check it against the indicators Infrawatch published, such as an X-NemesIIS response header.",
+        "Security leads: measure your time from patch release to patch installed for public-facing servers, and set a target in hours for critical flaws.",
+        "Public-sector and legacy-portal owners: list old web apps nobody has touched in years; those were the kind of systems hit here."
       ],
-      "example": "A Hyderabad design studio planning to give every designer image tools first reads interviews from creative workers who lost clients, then holds a team session on how roles and pricing will change before the rollout.",
-      "audience": "HR and people teams, managers running AI rollouts, researchers, policy teams and founders pricing AI products.",
-      "watch": "What outside researchers find in the public interviews, and whether Anthropic repeats the study; its appendix already compares October 2026 with December 2025.",
+      "example": "A municipal corporation’s IT cell checks its old ASP.NET property-tax portal against Infrawatch’s list of indicators, finds it unpatched, and installs the fix the same day instead of waiting for its monthly maintenance window.",
+      "audience": "IT and security teams, government and public-sector technology staff, and anyone running older Microsoft web servers.",
+      "watch": "Statements from CISA or the affected agencies on what the attacker did after getting in, and more reports of AI frameworks being used to exploit fresh flaws at scale.",
       "source": {
-        "title": "The Anthropic Institute: What half a million people want from AI, 10 December 2026",
-        "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
-        "quote": "Overall, three-quarters of the anecdotes featured AI improving economic outcomes."
+        "title": "Infrawatch: Chinese-speaking ARTEX actor gains access to over 80 U.S. government servers in under 13 hours, 11 December 2026",
+        "url": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis",
+        "quote": "The agent carried out at least 928 individual tasks across 13 hours, more than one task a minute."
       }
     },
     {
-      "id": "rbi-raai-guidance-ai-kill-switch",
+      "id": "getty-stability-appeal-model-weights",
       "topic": "rules",
-      "theme": "RBI asks banks, NBFCs and fintechs for board-approved AI policies and a way to switch AI agents off",
-      "changed": "On 10 December the Reserve Bank of India issued its Guidance on Responsible Adoption of Artificial Intelligence in the Financial Sector, 2026, built on the FREE-AI committee report of August 2025. It covers every part of the AI chain behind financial products in India: banks, NBFCs, fintechs, technology service providers and AI model developers. Business Standard’s summary: firms should have board-approved AI strategies and policies, sort AI uses into low, medium and high risk, and stay fully accountable to customers even when the AI comes from a vendor. Customers should be told when they are dealing with AI, get the main reasons behind AI-influenced decisions in plain terms, and have a human and a non-AI channel. AI agents need set limits on the systems, data and tools they can use, and firms must be able to override, suspend or terminate them, including through a kill switch where needed.",
-      "matters": "The guidance is voluntary and principle-based, but the RBI says it may issue specific regulations as adoption grows, so this is the checklist supervisors will start from. Two parts reach beyond banks. AI and tech vendors are asked to document known limits, flag performance drops and give advance notice of retraining and version changes. And firms are told to check whether relying on the same model or cloud creates concentration risk. Credit decisions sit in a higher risk tier than summarising internal documents, and firms should test that critical services can run without AI for a reasonable period.",
-      "imply": "If you build or sell AI to Indian banks or NBFCs, expect clients to ask for an off switch, limits on what agents can do, notice before model changes and written documentation.",
+      "theme": "Getty loses its UK appeal against Stability AI: downloading model weights into the UK is not importing an infringing copy",
+      "changed": "On 10 December the Court of Appeal of England and Wales rejected Getty Images’ appeal in its copyright case against Stability AI over the image model Stable Diffusion. Getty argued that bringing the model into the UK was secondary infringement, the part of UK copyright law that covers importing, selling or distributing infringing copies. Lord Justice Arnold, giving the leading judgment, said the word ‘article’ in those sections means a tangible object, so downloads of the model weights cannot count. He also said an article can only be an infringing copy if it contains a copy of the whole or a substantial part of the work, and Getty had accepted that Stable Diffusion does not store its training data. Getty dropped its primary infringement claims before the High Court trial ended, because it could not show that Stability had copied its images in the UK.",
+      "matters": "For companies using AI models in the UK, it adds legal certainty: a model trained abroad that holds no copies of the works is not, by itself, an infringing copy under these sections. Lawyers at Pinsent Masons call that ‘a measure of UK legal certainty, but not blanket immunity’. Training that happens in the UK was not tested in this case, and Getty’s litigation continues in the US. Getty used the loss to ask the UK government for rules that make AI developers disclose when they train on copyrighted work; the government said in March it would not make immediate changes.",
+      "imply": "Using foreign-trained models in the UK looks safer, but where and how a model was trained still matters, so keep indemnities and records.",
       "uses": [
-        "Compliance heads at banks and NBFCs: start an inventory of AI systems with a risk tier for each, and take a board-approved AI policy to the board.",
-        "Fintech and AI vendors: prepare a short note on your known limits, how you give notice of version changes and how a client can suspend your agent.",
-        "Customer service leads: add a clear ‘you are talking to AI’ line and a quick route to a person."
+        "Legal and procurement teams: note the ruling in your AI tools policy, but keep copyright indemnity clauses in contracts with image and text model vendors.",
+        "Creative businesses and rights holders: collect evidence of where copying happened and what a model actually reproduces, which is what this case turned on.",
+        "Policy teams: watch for UK transparency proposals, which Getty is now pushing for openly."
       ],
-      "example": "A Jaipur NBFC that uses an AI agent to send loan repayment reminders limits it to reminders only, gives a manager a one-click pause, and checks each quarter that collections can run without it.",
-      "audience": "Banks, NBFCs, fintechs, AI vendors selling into Indian finance, and compliance and risk officers.",
-      "watch": "Whether the RBI turns parts of the guidance into binding directions, and how supervisors treat AI agents in lending and collections.",
+      "example": "A design agency with offices in London and Mumbai updates its AI policy to say UK use of foreign-trained image models is lower risk after the ruling, but still requires vendor indemnities and avoids prompts that copy a named photographer’s work.",
+      "audience": "In-house lawyers, procurement teams, creative agencies, photographers and publishers, and AI companies operating in the UK.",
+      "watch": "Whether Getty tries to take the case to the UK Supreme Court, the outcome of its US case, and any UK government move on training-data transparency.",
       "source": {
-        "title": "Reserve Bank of India press release: Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026, 10 December 2026",
-        "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
-        "quote": "Based on the feedback and the scale and maturity of AI adoption, the Reserve Bank shall periodically update the Guidance and may issue specific regulations, where considered necessary."
+        "title": "Pinsent Masons Out-Law: Getty loses appeal over AI copyright claims, 10 December 2026",
+        "url": "https://www.pinsentmasons.com/out-law/news/getty-loses-appeal-over-ai-copyright-claims",
+        "quote": "I conclude, in respectful disagreement with the judge, that the word ‘article’ in sections 22 and 23 means a tangible object."
       }
     },
     {
-      "id": "claude-duet-out-of-preview",
-      "topic": "tools",
-      "theme": "Claude Duet, the agent that watches your email and calendar and picks up tasks unasked, is out of preview, and switches on for Team plans on 17 December",
-      "changed": "On 10 December Anthropic took Claude Duet out of research preview. Duet is a proactive agent: it checks connected tools such as your email and calendar and picks up tasks without waiting to be asked. There is no waitlist. It is on iOS, Android, Mac and the web for Pro, Max, Ultra and Team subscribers, in more than 150 countries according to Claude’s X post, but not yet in the EEA, the UK or Switzerland. On Team plans it turns on on 17 December; owners can turn it on sooner or keep it off. Anthropic says this version finishes more of the work, interrupts less, works more closely with other Claude products and shows more of what it is doing. It is built to check with you before important actions such as sending an email or making a purchase, but it won’t always ask first, for example when it runs a task you scheduled.",
-      "matters": "A proactive agent flips the default: instead of you asking, the agent decides what to pick up. Because Team plans switch on automatically on 17 December, many small teams will have an agent looking at their mail and calendar unless an owner acts this week. The exception matters too: a scheduled task can send or buy without a fresh confirmation. It lands a day after Google opened its Gemini agent and team minis to businesses of every size, so both big assistants now come with an agent that works in your inbox.",
-      "imply": "Team owners have one week to decide whether Duet comes on, for whom, and which tools it may read.",
+      "id": "nvidia-owns-regional-cloud-systems",
+      "topic": "rules",
+      "theme": "Nvidia will stop selling hardware to ‘regional cloud providers’ and instead keep ownership of whole systems, track every GPU and ask who the users are",
+      "changed": "In prepared remarks for the US House Intelligence Committee, reported on 11 December, Nvidia chief executive Jensen Huang admitted that some Nvidia products had been diverted to China despite US export bans. To stop it, Nvidia will no longer sell its hardware outright to what he called ‘regional cloud providers’. It will supply complete, integrated systems and keep ownership of them for their whole useful life, with periodic physical inspections and NVIDIA Fleet Intelligence to check each GPU’s identity and location. These customers will have to tell Nvidia who their end users are and get any US licences before Nvidia rents them hardware, and Nvidia’s intelligence team will share relevant information with the US government. Huang proposed starting immediately with Vera Rubin generation hardware.",
+      "matters": "Huang did not define a regional cloud provider. The Register thinks it likely means buyers in Indonesia, Malaysia, Singapore, Thailand and Brazil, where the US recently restricted sales of advanced AI hardware. If so, companies renting GPUs from smaller clouds in those markets will rent machines Nvidia still owns, with checks on who uses them and for what. It is also a new business model for Nvidia, which has so far made its money selling hardware outright, and The Register notes Huang did not explain the financial impact.",
+      "imply": "If you buy AI compute from a smaller cloud in a restricted market, expect know-your-customer checks and slower access to the newest chips.",
       "uses": [
-        "Claude Team owners: decide before 17 December whether to keep Duet off, turn it on for a pilot group, or let it switch on for everyone.",
-        "Pro users: connect your calendar first and see what Duet picks up before you connect email.",
-        "IT leads: list which scheduled tasks could send email or make purchases without asking, and keep those manual for now."
+        "Procurement teams: ask your GPU cloud provider whether it counts as a regional cloud provider and how Vera Rubin capacity will be supplied.",
+        "Compliance teams: prepare end-user and end-use details now, since providers will have to pass them to Nvidia.",
+        "CTOs in Southeast Asia: keep a second option, such as a large global cloud, in case regional capacity gets slower or dearer."
       ],
-      "example": "A 12-person Kochi export firm on Claude Team keeps Duet off for everyone except the office manager, who connects only the shared calendar for a week to see which follow-ups it suggests.",
-      "audience": "Claude Pro, Max, Ultra and Team users, team owners and admins, and anyone deciding whether to let an agent watch their inbox.",
-      "watch": "When support reaches the EEA and the UK, how many Team owners keep it off, and how Duet’s controls compare with Google’s minis and ChatGPT dots.",
+      "example": "A Jakarta AI startup that rents GPUs from a local cloud asks its provider whether new Vera Rubin capacity will come under Nvidia’s ownership rules and what details about its customers it will need to share.",
+      "audience": "Companies renting GPU capacity from regional clouds, procurement and export-compliance teams, and investors following Nvidia.",
+      "watch": "Nvidia’s definition of a regional cloud provider, how quickly the scheme starts, and any change to Nvidia’s revenue reporting.",
       "source": {
-        "title": "Claude changelog: Claude Duet is out of research preview, 10 December 2026",
-        "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
-        "quote": "On Team plans, it turns on December 17, 2026, and owners can turn it on sooner or keep it off."
+        "title": "The Register: Nvidia won’t sell GPUs to ‘regional cloud providers’ – will ship entire systems it owns instead, 11 December 2026",
+        "url": "https://www.theregister.com/systems/2026/12/11/nvidia-wont-sell-gpus-to-regional-cloud-providers-will-ship-entire-systems-it-owns-instead/5315995",
+        "quote": "That complexity explains how diversion happens. It does not excuse it."
       }
     },
     {
-      "id": "gemini-transcribe-1",
-      "topic": "tools",
-      "theme": "Google’s new Gemini Transcribe models take 1,000 custom terms, handle 8-hour recordings and live phone calls",
-      "changed": "On 10 December Google released two speech-to-text models. Gemini Transcribe Live 1 is for real-time use, voice agents and live phone calls, including low-quality 8 kHz phone audio, in 88 languages. Gemini Transcribe 1 is for recordings up to 8 hours long, in 93 languages, with word-level timestamps and up to 8 separate speakers on recordings under 15 minutes; Google says it processes recordings about 30% faster than Gemini 3.5 Transcribe. Both accept up to 1,000 custom terms per request, such as drug names, ticker symbols or legal citations. On Artificial Analysis, Transcribe 1’s word error rate on recordings is 2.2%, down from 2.6% for the previous model, and Transcribe Live 1 reaches 2.6% when streaming, third overall. Both are in the Gemini API and Google AI Studio, generally available for businesses, and in the Gemini app and YouTube’s automatic captions.",
-      "matters": "Transcription is the plumbing behind meeting notes, call-centre quality checks, subtitles and voice agents. The 1,000 custom terms are the practical part, because the errors that hurt a business are usually names, codes and jargon. Pipecat, Agora, LiveKit and Stream are already adding the live model to their voice agent platforms. The benchmark figures come from Google’s own post, which does not break results down by language, so test it on your own calls, especially in Indian languages and mixed-language speech.",
-      "imply": "If you transcribe calls or meetings, run a test batch now: fewer errors on names and account numbers means less checking by hand.",
-      "uses": [
-        "Contact-centre leads: test the live model on real recorded calls with your product names in the custom term list.",
-        "Media and podcast teams: transcribe full-length recordings in one request and use the word-level timestamps for subtitles.",
-        "Developers building voice agents: try it through Pipecat or LiveKit, which are already integrating it."
-      ],
-      "example": "A Mumbai insurance call centre loads 400 policy and rider names as custom terms, transcribes a week of recorded calls, and counts errors on those names against its current provider.",
-      "audience": "Developers of voice agents, contact-centre and quality teams, media and podcast producers, and anyone who records meetings.",
-      "watch": "The price per audio minute, independent tests on Indian languages, and whether rivals answer with larger custom vocabularies.",
-      "source": {
-        "title": "Google: Gemini Transcribe 1 and Gemini Transcribe Live 1, 10 December 2026",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-        "quote": "With custom vocabulary biasing, teams can pass up to 1,000 domain-specific terms in a single request, so both Gemini Transcribe Live 1 and Gemini Transcribe 1 spell them correctly when they're spoken and leave them out when they're not."
-      }
-    },
-    {
-      "id": "conduct-100m-legacy-software",
+      "id": "gemini-4-cache-write-pricing",
       "topic": "money",
-      "theme": "Conduct raises $100M at $1.35B to work out what has to change in old SAP and Oracle systems before anyone writes code",
-      "changed": "On 10 December TechCrunch reported that Conduct, founded in London in 2024 by three former Palantir executives, raised $100 million in a round led by Iconiq, with Index Ventures and Creandum, at a $1.35 billion valuation after the investment. Less than six months ago it raised a $60 million Series A at a $300 million post-money valuation; CEO Jan Philipp Haas calls it a 4.5-fold jump. Conduct connects to systems such as SAP, Oracle and Salesforce and uses AI to read their code, settings and documents. When a company wants to add a pricing rule, open a production line or merge after an acquisition, it shows IT teams which systems must change and what else that could affect. Customers include Rio Tinto, DHL, Daimler Truck and Continental, and SAP has named it a strategic AI partner for cloud upgrades.",
-      "matters": "Most AI coding money has gone to writing code faster. Conduct is a bet that the slow part of changing big companies’ software is working out what to change. Haas says coding is only 10 to 20% of the work and time. Its main demand today is moving old ERP systems to new ones, projects he says can take years and cost hundreds of millions of dollars. It works with BCG and NTT DATA Business Solutions, and has grown from a handful of customers at the start of the year to several dozen paying enterprise customers. It did not share revenue.",
-      "imply": "For companies facing an SAP or other ERP move, AI that maps the impact of a change before coding may save more time than AI that writes the code.",
+      "theme": "From 12 January, writing to Gemini 4’s prompt cache costs 1.25 times the input rate; cached reads keep their 95% discount",
+      "changed": "Google’s Gemini API release notes for 11 December say that from 12 January 2027, cache writes on all Gemini 4 models will cost 1.25 times your service tier’s base input rate. Prompt caching saves the start of a request, such as a long system prompt or a document, so later requests that reuse it are charged less. In exchange for the write charge, Google says caching becomes more predictable: cached content gets a default minimum lifetime of five minutes for the 95% read discount, so a cached read costs 0.05 times the input rate. Google has published a guide on the change and how to opt out ahead of time.",
+      "matters": "Apps that resend the same long context many times within a few minutes should still come out ahead, because each cheap read offsets the extra cost of the write. Apps that send a long prompt once and rarely reuse it will now pay more for writing to the cache, unless they opt out. The bill depends on your traffic pattern, so the change is worth checking before it lands.",
+      "imply": "Check how often your Gemini requests reuse cached content within five minutes before 12 January.",
       "uses": [
-        "CIOs planning an ERP move: ask your implementation partner whether it uses AI to map dependencies before it writes code, and what that does to the timeline.",
-        "IT services firms: expect clients to ask how AI shortens the discovery phase, not only the build.",
-        "Operations leaders: list the business changes stuck behind ‘IT says it will take months’ and check whether finding what to change is the real hold-up."
+        "Developers: pull a week of Gemini API logs and see how many requests reuse the same long prefix within five minutes.",
+        "Finance and product owners: flag Gemini 4 features with long one-off prompts, which could cost more after 12 January.",
+        "Teams with mixed traffic: follow Google’s guide to opt out for requests that never benefit from caching."
       ],
-      "example": "A Chennai auto-parts maker planning a new export pricing rule asks its SAP partner to map every report, interface and approval the rule touches before any code is written, and budgets the project from that map.",
-      "audience": "CIOs, ERP and IT teams at large companies, SAP partners and Indian IT services firms, and investors.",
-      "watch": "Revenue figures, which Conduct declined to share, and whether SAP or the big IT services firms build or buy similar tools.",
+      "example": "A Kochi edtech sends a long syllabus as context with each student question. It checks its logs, sees questions about the same course arrive seconds apart, and keeps caching on there, but opts out for one-off essay grading where each prompt is different.",
+      "audience": "Developers and product teams paying for the Gemini API, and finance teams tracking AI costs.",
+      "watch": "Whether OpenAI and Anthropic change their caching prices, and real bills after 12 January.",
       "source": {
-        "title": "TechCrunch: Palantir alums hit $1.35B valuation betting on what AI coding tools miss, 10 December 2026",
-        "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-        "quote": "Coding is only a small fraction. Call it 10 to 20% of the work and the time that it takes to make changes to software,"
+        "title": "Google AI Studio: Gemini API release notes, 11 December 2026",
+        "url": "https://aistudio.google.com/docs/changelog",
+        "quote": "Starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x your service tier's base input rate."
       }
     },
     {
-      "id": "runlayer-90m-agent-security",
-      "topic": "money",
-      "theme": "Runlayer raises $90M at $850M to give AI agents their own identities, limits and audit logs, with Satya Nadella among the angels",
-      "changed": "On 10 December TechCrunch reported that Runlayer raised a $90 million Series B at an $850 million valuation, led by Iconiq. Angel investors include Microsoft CEO Satya Nadella, Microsoft AI chief Mustafa Suleyman and former LinkedIn CEO Jeff Weiner. Runlayer sits on top of MCP servers, the common way companies open their apps and data to AI agents. It gives agents their own identities, limits their permissions, records what they do, stops rogue actions, finds ‘shadow agents’ that employees set up on their own, and offers a governed catalogue of approved tools and skills, including more than 18,000 MCP connectors. The round was pre-emptive and came together in under a week; it is Runlayer’s third round in a year, for $132 million in total. Customers include AppLovin, Gusto, Klaviyo, PagerDuty and Hertz.",
-      "matters": "Agent security is now one of the busiest corners of AI funding: White Circle and Formal raised earlier this week for similar problems. The shadow-agent problem is real for any company where staff can connect an AI tool to email, drives or databases without asking IT. TechCrunch notes the field is crowded, and that one prospect, Rippling, built its own product instead; both sides sued and then dropped their suits.",
-      "imply": "If people at your company connect AI agents to work apps, someone needs a list of which agents exist and what each can reach.",
+      "id": "gemini-notebook-gemini-4",
+      "topic": "tools",
+      "theme": "Google moves Gemini Notebook to Gemini 4 and says total hallucinations fell 93% on its own test; you can now switch web search off",
+      "changed": "Google said on 9 December that Gemini Notebook chat now runs on its Gemini 4 reasoning models for all Google AI subscribers. On NotebookBench, Google’s own test of everyday work and study tasks, Gemini 4 answers were preferred nearly 9 times out of 10 over Gemini 3, total hallucinations fell 93% and citation frequency rose 21%. Notebooks can hold up to 600 sources, responses marked unhelpful by users fell 33%, and Notebook now writes and runs code for totals and averages about twice as reliably. Answers finish 13% faster and complex queries more than 33% faster. A new control, available to everyone, turns web search off completely so answers come only from your own sources.",
+      "matters": "Gemini Notebook is a tool for asking questions of your own documents, so fewer made-up answers and the option to switch off the web are what matter for work use, such as policies, contracts and research. All the figures come from Google’s own test, and Google did not publish the starting error rate, so a 93% fall is relative, not a promise of no mistakes.",
+      "imply": "It is worth retrying document-heavy research in Gemini Notebook, but keep checking citations on anything that matters.",
       "uses": [
-        "Security teams: list the MCP servers and agents employees have already connected before you buy any tool.",
-        "IT admins: give each agent its own identity and the narrowest permissions, as you would a contractor.",
-        "Founders selling agents to enterprises: expect buyers to ask how your agent is identified, limited and logged."
+        "Research and policy teams: turn web search off for internal-document work so answers come only from the files you uploaded.",
+        "Analysts: ask it to calculate totals and trends from spreadsheets you add, then spot-check a few numbers.",
+        "Team leads: run the same ten questions you used before the upgrade and compare the answers and citations."
       ],
-      "example": "A Gurugram fintech’s security team finds 14 agent connections that staff set up on their own, approves 5 for a shared catalogue with read-only access, and switches off the rest.",
-      "audience": "CISOs, IT and security teams, platform engineers, and founders selling agents to enterprises.",
-      "watch": "Whether agent-security start-ups consolidate, and how Microsoft’s own agent controls overlap with a company its leaders backed personally.",
+      "example": "An HR team in Pune loads its 40 policy documents into one notebook, turns web search off, and asks questions such as how many days of parental leave a contractor gets, checking each cited passage before replying to staff.",
+      "audience": "Researchers, analysts, students, HR and policy teams, and Google AI subscribers.",
+      "watch": "Independent tests of the hallucination claim, and the Gemini Decisions API, which Google says will make first answers up to 40% faster in the coming weeks.",
       "source": {
-        "title": "TechCrunch: Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman, 10 December 2026",
-        "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
-        "quote": "It gives agents their own identities and limits their permissions, records what they do, stops rogue actions and other security threats, discovers shadow agents introduced by employees, and gives agents a governed catalog of approved tools and skills, including more than 18,000 MCP connectors."
+        "title": "Google: Raising the bar on quality in Gemini Notebook, 9 December 2026",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+        "quote": "At the same time, total hallucinations dropped by 93%, while improving overall citation accuracy and increasing citation frequency by 21%."
       }
     },
     {
-      "id": "uk-chatbots-online-safety-act",
-      "topic": "rules",
-      "theme": "The UK plans to bring standalone AI chatbots and agents under its Online Safety Act, with fines up to 10% of revenue",
-      "changed": "On 8 December the UK government opened a seven-week consultation, closing on 26 January 2027, on using new powers in the Crime and Policing Act 2026 to bring more AI chatbots under the Online Safety Act’s illegal-content duties. Today some chatbots are covered, for example those that search the web or let users share content, but a standalone chatbot that writes its own answers and doesn’t let users share them is not. The consultation also covers image, video and audio generators and tools that act on a user’s behalf. Once in scope, providers would have to assess the risk that their service produces illegal content, such as child sexual abuse material or content that encourages suicide, and reduce it. Ofcom could investigate and fine up to £18 million or 10% of qualifying worldwide revenue, whichever is greater.",
-      "matters": "The government says the gap is real: Ofcom opened an investigation into X over sexualised images made by Grok, but could not investigate the standalone Grok service in the same way. Bringing agents that act for users into scope is new. The government will lay regulations in Parliament next year, and has also set up a taskforce on how AI content is labelled online.",
-      "imply": "If you offer a chatbot or AI agent to people in the UK, plan for a written illegal-content risk assessment, even if your bot doesn’t search the web.",
-      "uses": [
-        "Product and legal teams with UK users: decide whether your service would be covered and respond to the consultation by 26 January.",
-        "Trust and safety teams: draft an illegal-content risk assessment for your chatbot now, starting with self-harm and image abuse.",
-        "Indian SaaS companies with UK customers: check whether your support bot or agent would count as an in-scope service."
-      ],
-      "example": "A Bengaluru edtech start-up whose AI tutor has UK students writes down how the tutor handles self-harm questions and image requests, and sends a short response to the consultation before 26 January.",
-      "audience": "Chatbot and AI agent providers with UK users, trust and safety teams, and legal and policy teams.",
-      "watch": "Which services the final rules cover, how agents that act for users are treated, and what the labelling taskforce recommends.",
-      "source": {
-        "title": "GOV.UK: Government seeks views to help plug gaps in laws for AI chatbots and protect people from illegal content, 8 December 2026",
-        "url": "https://www.gov.uk/government/news/government-seeks-views-to-help-plug-gaps-in-laws-for-ai-chatbots-and-protect-people-from-illegal-content",
-        "quote": "Ofcom can investigate and fine companies that do not, up to £18 million or 10% of qualifying worldwide revenue, whichever is greater."
-      }
-    },
-    {
-      "id": "virginia-ai-compute-emergency-power",
-      "topic": "rules",
-      "theme": "Virginia’s governor wants power to cut computing to dangerous AI models in an emergency, and a ban on surveillance-based pay",
-      "changed": "On 10 December Virginia Governor Abigail Spanberger announced a package of AI bills for the 2027 legislative session. The headline is a proposal that would let the governor restrict computing power to dangerous AI models when a state of emergency is declared, with a fine of $1 million a day for companies that don’t comply. It would also require developers to keep reasonable safety controls on AI models and create criminal penalties for stripping safeguards from open-weight models to commit crimes. Other parts would ban using surveillance data to lower workers’ wages or raise prices for consumers, ban algorithms that push problem gambling, make platforms strictly liable when their models are used to create child sexual abuse material, with damages of up to $1 million per penalty, and let people depicted in deceptive deepfakes sue.",
-      "matters": "The governor’s office calls Virginia the world’s largest hub of computing power, so a state emergency lever over compute could reach AI services used far beyond the state. The wage rule is the one most likely to touch ordinary companies: pay and pricing tools that use personal data about workers or customers would be in its sights. These are proposals; they still need to pass the General Assembly when it meets in January.",
-      "imply": "HR-tech and pricing vendors with US clients should check what personal data their models use, and cloud teams should know which workloads run in Virginia.",
-      "uses": [
-        "HR-tech vendors: check whether your pay tools use employee monitoring data in a way a surveillance-wage ban could cover.",
-        "Cloud and AI teams: note which of your workloads run in Virginia data centres, such as AWS’s us-east-1 region.",
-        "Teams hosting open-weight models: track the safeguard-stripping bill before you publish modified models."
-      ],
-      "example": "A Noida HR-tech start-up with US clients reviews whether its salary benchmarking feature uses productivity-tracking data before pitching to employers in Virginia.",
-      "audience": "HR-tech and pricing vendors, cloud and infrastructure teams, open-weight model developers, and policy teams.",
-      "watch": "The bill text when the session opens in January, industry pushback, and whether California’s compute-cap bills move in the same direction.",
-      "source": {
-        "title": "Office of the Governor of Virginia: Governor Spanberger Announces Sweeping AI Regulation & Safety Agenda, 10 December 2026",
-        "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html",
-        "quote": "The Governor is also advancing a first-in-the-nation proposal that would allow the Governor of Virginia to restrict computing power to dangerous AI models when a State of Emergency is declared and enforce a $1 million fine per day on companies that do not comply."
-      }
-    },
-    {
-      "id": "openai-cryoanalysisbench",
+      "id": "tensorflow-2-22-fixes-only",
       "topic": "work",
-      "theme": "OpenAI’s GPT-6.2 Astra wrote its own software to turn raw cryo-EM microscope data into protein structures, in hours instead of weeks",
-      "changed": "On 10 December OpenAI introduced CryoAnalysisBench, built with Ligo Biosciences: 100 tasks on cryo-electron microscopy, the method scientists use to see the shapes of large molecules. Fifty tasks test map reconstruction, 30 test building an atomic model from a map, 10 cover the full path from raw movies to a model and 10 test improving resolution. GPT-6.2 Astra ran in the standard Codex harness with no internet and without the specialist software experts use, such as RELION or Coot, and wrote its own code for each step. On three standard samples its maps came within 0.1 Å of the published resolution: 1.50 Å for apoferritin, 1.76 Å for β-galactosidase and 2.03 Å for the 20S proteasome. In over 80% of complexes its protein backbone closely matched the published structure, and without specialist tools it took about half as long on map reconstruction.",
-      "matters": "Analysing cryo-EM data usually takes weeks of expert time; OpenAI says Astra finished some analyses in a few hours. The more useful signal for any research team is that the agent built its own tools instead of driving existing ones. OpenAI is clear about the limits: Astra has mainly matched experts on easier complexes, and in some runs an early bad decision hurt everything after it. It is OpenAI’s own benchmark and its own results.",
-      "imply": "In labs, more of the analysis may move to agents, and the scientist’s job shifts towards checking their intermediate decisions.",
+      "theme": "TensorFlow 2.22 is out, and Google says future releases will only fix critical bugs and update dependencies",
+      "changed": "Google released TensorFlow 2.22 on 9 December, with Python 3.14 support, new tensorflow-cuda13 packages for Nvidia GPUs and cuDNN and Intel oneDNN upgrades. In the same post it said that for this and future releases it will put its resources only into fixing critical bugs and updating dependencies: security fixes, new minor versions when needed for things like new Python releases, and critical fixes from the community. For new generative AI work it recommends Keras 3, JAX and TorchTPU, which runs PyTorch on Google’s TPUs, and it asks everyone using TensorFlow Lite to move to LiteRT.",
+      "matters": "TensorFlow was Google’s main machine-learning library for a decade and still runs many production models. Those models keep getting security fixes, but no new features, and Google gave no end date for that support. Any new project built on TensorFlow now starts on a library that is only being maintained.",
+      "imply": "Keep existing TensorFlow models running, but start new machine-learning work elsewhere and plan migrations at your own pace.",
       "uses": [
-        "Structural biology and pharma R&D teams: rerun an agent on datasets you have already solved and compare its maps with your own before trusting it on new work.",
-        "Lab heads: name a reviewer to check the agent’s early choices, such as which particles it keeps, since early mistakes carried through.",
-        "Contract research firms: think about how pricing works if analysis turnaround drops from weeks to days."
+        "ML teams: list every TensorFlow model in production and note which ones you expect to retrain or extend next year.",
+        "New projects: choose Keras 3 on JAX or PyTorch instead of TensorFlow.",
+        "Mobile teams: plan the move from TensorFlow Lite to LiteRT, as Google recommends."
       ],
-      "example": "A Hyderabad contract research lab reruns three of its published cryo-EM datasets through an agent and compares resolution and backbone fit with its own structures before offering agent-assisted analysis to clients.",
-      "audience": "Structural biologists, pharma and biotech R&D teams, contract research organisations and research computing leads.",
-      "watch": "Independent results on hard complexes, whether outside teams can run CryoAnalysisBench, and when Astra-level science tools reach customers.",
+      "example": "A Gurugram logistics company keeps its TensorFlow demand-forecasting model on 2.22 for security fixes, but builds its next forecasting model in Keras 3 on JAX so it does not have to migrate later.",
+      "audience": "Machine-learning engineers, data science teams, mobile developers using TensorFlow Lite, and engineering managers.",
+      "watch": "How long Google keeps shipping security releases, and migration tools from TensorFlow to Keras 3, JAX or PyTorch.",
       "source": {
-        "title": "OpenAI: Reconstructing molecular structures with AI, 10 December 2026",
-        "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
-        "quote": "On three standard specimens, Astra’s corrected half-map resolutions were within 0.1 Å of the deposited resolutions."
+        "title": "Google Developers Blog: What’s new in TensorFlow 2.22, 9 December 2026",
+        "url": "https://developers.googleblog.com/en/whats-new-in-tensorflow-222/",
+        "quote": "For this and future releases, we will continue to focus our resources exclusively towards fixing critical bugs and updating dependencies"
+      }
+    },
+    {
+      "id": "nscale-pauses-anthropic-campus",
+      "topic": "money",
+      "theme": "Nscale pauses building the West Virginia data centre meant for Anthropic until it secures financing, and drops its $1.65B Anyscale deal",
+      "changed": "Reuters reported on 9 December that Nvidia-backed Nscale, a British AI cloud company, is pausing construction at its Monarch Compute Campus in West Virginia, which is meant to supply computing power to Anthropic. The campus has more than $69 billion of planned capital investment and is central to Nscale’s $45 billion computing deal with Anthropic. Nscale said full financing is not yet secured, that work will resume once it closes, which it expects in the first quarter of 2027, and that it is not selling the site. On the same day Nscale and Anyscale, the company behind the Ray computing platform, ended Nscale’s $1.65 billion deal to buy Anyscale; they will instead launch an inference service on OpenRouter together. Nscale had already delayed its US stock market listing.",
+      "matters": "AI capacity is only as real as the money behind it. Reuters reported that shares of rival AI clouds CoreWeave, Nebius and Iren fell 3% to 4% the next day, and that Nvidia warned in its delayed quarterly filing that funding limits, construction delays and power shortages at these smaller clouds could slow roll-outs. For anyone buying AI capacity, delivery dates now depend on the provider’s financing as much as on chips.",
+      "imply": "When you reserve GPU capacity from a smaller cloud, check its financing and delivery dates, and have a backup.",
+      "uses": [
+        "Procurement teams: ask capacity providers whether the data centre you are reserving is fully financed, and when it will be ready.",
+        "CFOs: avoid large prepayments to providers whose sites are not yet funded, or ask for delivery-date protection.",
+        "CTOs: keep a second provider ready for training or inference jobs that cannot wait."
+      ],
+      "example": "A Hyderabad AI startup that planned to reserve a year of GPU capacity with a smaller cloud asks for the site’s financing status and a delivery-date clause before paying anything up front, and keeps a big-cloud option as backup.",
+      "audience": "CFOs, CTOs and procurement teams buying AI compute, and investors in AI infrastructure.",
+      "watch": "Whether Monarch’s financing closes in the first quarter of 2027, whether Nvidia backs the campus, and how Anthropic covers any capacity gap.",
+      "source": {
+        "title": "Reuters (via Investing.com): Nvidia-backed Nscale halts work on Anthropic data center over funding crunch, 9 December 2026",
+        "url": "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays-5077953",
+        "quote": "Full financing for Monarch is not yet secured and current market conditions are causing it to take more time"
       }
     }
   ],
   "columns": {
     "changed": [
       {
-        "title": "Risk goes up",
-        "body": "Anthropic now rates its AI-research risk ‘uncertain’ and has delayed its next big training run to January."
+        "title": "New OpenAI flagship",
+        "body": "GPT-6.3 Astra: same API price, 3× the ChatGPT usage, hears audio and video, can work up to 24 hours."
       },
       {
-        "title": "Duet leaves preview",
-        "body": "Claude Duet, the agent that reads your mail and calendar, is out of preview. Team plans get it on 17 Dec."
+        "title": "No fix coming",
+        "body": "orjson, a Python JSON library downloaded ~8M times a day, has AI-found flaws and no patch. Move off it."
       },
       {
-        "title": "Kill switches",
-        "body": "The RBI asks banks, NBFCs and fintechs for board-approved AI policies and a way to switch AI agents off."
+        "title": "81 servers in 13 hours",
+        "body": "An AI attack framework put backdoors on 81 US government servers a day after Microsoft’s patch."
       }
     ],
     "matters": [
       {
-        "title": "Mine helps, theirs hurts",
-        "body": "490,074 interviews: 76% say AI helped their own finances, but 82% of stories about others say it hurt."
+        "title": "Weights aren’t copies",
+        "body": "UK appeal court: downloading Stable Diffusion’s weights into the UK isn’t importing an infringing copy."
       },
       {
-        "title": "1,000 custom words",
-        "body": "Google’s new Transcribe models take 1,000 custom terms per request and handle 8-hour recordings."
+        "title": "Nvidia keeps the keys",
+        "body": "Nvidia will keep ownership of Vera Rubin systems it supplies to regional clouds, and track every GPU."
       },
       {
-        "title": "Before the code",
-        "body": "Conduct raised $100M at $1.35B to map what must change in old SAP and Oracle systems before coding."
+        "title": "Caching gets a price",
+        "body": "From 12 Jan, writing to Gemini 4’s prompt cache costs 1.25× input. Cached reads stay 95% off."
       }
     ],
     "watch": [
       {
-        "title": "Agent security money",
-        "body": "Runlayer raised $90M at $850M to give AI agents identities, limits and audit logs. Nadella invested."
+        "title": "Notebook on Gemini 4",
+        "body": "Google says Gemini Notebook makes 93% fewer hallucinations on its own test and can switch web search off."
       },
       {
-        "title": "Chatbots in scope",
-        "body": "The UK may bring standalone chatbots under its Online Safety Act. Fines up to 10% of revenue."
+        "title": "TensorFlow winds down",
+        "body": "TensorFlow 2.22 is fixes-only from now on. Google points new work to Keras 3, JAX and TorchTPU."
       },
       {
-        "title": "An off switch for compute",
-        "body": "Virginia’s governor wants power to cut compute to dangerous AI in an emergency, with $1M-a-day fines."
+        "title": "Capacity on hold",
+        "body": "Nscale paused its West Virginia campus for Anthropic until financing closes, expected early 2027."
       }
     ]
   },
   "chips": [
-    "Anthropic",
-    "Risk Report",
-    "Model 7",
-    "Automated AI research",
-    "Anthropic Institute",
-    "490,074 interviews",
-    "AI and jobs",
-    "RBI",
-    "AI kill switch",
-    "NBFCs",
-    "Fintech",
-    "Claude Duet",
-    "Proactive agents",
-    "Gemini Transcribe 1",
-    "Speech to text",
-    "Voice agents",
-    "Conduct",
-    "ERP",
-    "SAP",
-    "Runlayer",
-    "Agent security",
-    "MCP",
-    "UK Online Safety Act",
-    "Ofcom",
-    "Chatbots",
-    "Virginia",
-    "Compute",
-    "Wage surveillance",
-    "CryoAnalysisBench",
-    "GPT-6.2 Astra"
+    "GPT-6.3 Astra",
+    "Persistent mode",
+    "Audio and video understanding",
+    "System card",
+    "Agent permissions",
+    "orjson",
+    "Python",
+    "Open-source security",
+    "meteorjson",
+    "ARTEX",
+    "NemesIIS",
+    "Microsoft IIS",
+    "Patch speed",
+    "Getty Images",
+    "Stability AI",
+    "UK copyright",
+    "Model weights",
+    "Nvidia",
+    "Export controls",
+    "Vera Rubin",
+    "Regional clouds",
+    "Gemini 4",
+    "Prompt caching",
+    "Gemini Notebook",
+    "Hallucinations",
+    "TensorFlow",
+    "Keras 3",
+    "JAX",
+    "Nscale",
+    "Anthropic compute"
   ],
   "signals": [
     {
       "id": "s1",
-      "topic": "Trust",
-      "raw": "Anthropic 10 Dec: Risk Report updates; misalignment ‘low’ but increased since Aug (Aug evidence ‘very low’); AI R&D risk ‘low’ → ‘uncertain’; ‘Model 7’ internal; not incident-based; no frontier developer has security vs most sophisticated actors stealing weights; some cases of model-developed production improvements end to end; pretraining next frontier model delayed until January; 14-day waiting period experiment; restricted compute clusters; next full Risk Report coming months. X: AnthropicAI 00:35 UTC 11 Dec."
+      "topic": "Tools",
+      "raw": "OpenAI 11 Dec: GPT-6.3 Astra in ChatGPT/Codex (Plus, Pro, Business, Edu, Enterprise) and API gpt-6.3-astra; $8 in / $0.40 cached / $40 out per 1M unchanged; 3x usage vs GPT-6.2 Astra for Plus/Pro/Business; API speeds +25%; native audio/video tokens; persistent mode Codex + Responses API (beta, up to 24 h); open maths 78.5% vs 67.3% max effort; KernelGen 1P 76.5% vs 60.8%; Terminal-Bench 4.1 67.3% $4.40 vs Fable 5.2 65.8% $49.98. System card: Respecting Warnings 17.41% → 29.28%; AgentReplay 12.30% → 30.25% (removed intervention, low-severity); paired workaround failure 28.21% → 23.67%; Critical cyber, High bio/chem and self-improvement. X: OpenAI 19:11 UTC."
     },
     {
       "id": "s2",
-      "topic": "Work",
-      "raw": "Anthropic Institute 10 Dec: 490,074 interviews, 180 countries, 29 Sep–7 Oct 2026, ~15 min, nine questions, Anthropic Interviewer; 187,098 public (Parquet 275 MB, JSONL 480 MB); own finances 22,285 anecdotes 76% helped/24% hurt; others 9,062 anecdotes 18% helped/82% hurt; better-stories 394,655: 96% own use, 4% others/AI in general; worse-stories 338,388: 76% own, 24% others (six times); manual/service most mobility, creatives more losses; mgmt/business/office 75% gain/25% loss; safer AI top in rich countries (r=0.886), too expensive in poorer (r=−0.894)."
+      "topic": "Trust",
+      "raw": "Trail of Bits + OpenAI 10 Dec: unpatched orjson flaws; code execution when serializing untrusted data; weak-hash key cache lets attackers forge/rewrite JSON, persists across requests (JWT admin demo); ~8M downloads/day; 3,000 direct / 17,000 indirect dependents; affects 3.13.0, 3.12.x, 3.11.x, back to at least 3.10.6; maintainer unresponsive since 6 Aug; found with GPT-5.6, GPT-6, GPT-6 Cyber; migrate to json or jiter, or meteorjson fork maintained to 31 May 2027; CVE-2026-111182. X: trailofbits 12:15 UTC."
     },
     {
       "id": "s3",
-      "topic": "Rules",
-      "raw": "RBI press release 10 Dec (2026-2027/1692): RAAI Guidance 2026, based on FREE-AI report (13 Aug 2025); principle-based; covers whole AI value chain; feedback cgmfintech@rbi.org.in; may issue specific regulations. Business Standard: board-approved AI strategy, low/medium/high risk tiers, third-party AI accountability, AI disclosure, explanations, human and non-AI channels, agent autonomy limits, override/suspend/terminate, kill switch; vendor change notice; concentration risk; red-teaming. X: RBI 10:13 UTC."
+      "topic": "Trust",
+      "raw": "Infrawatch 11 Dec: Chinese-speaking actor using ARTEX AI framework; NemesIIS CVE-2026-142748 (IIS, older ASP.NET, unauthenticated RCE), patch 8 Dec; web shells on 81 US government servers 9–10 Dec in under 13 h; 7 federal agencies, 3 federal courts, 10 state agencies, 45 local bodies; full system control on 31; 928 tasks in 13 h; LLM-customised exploit tooling; 1,386 military servers attempted, all failed; open directory exposed register."
     },
     {
       "id": "s4",
-      "topic": "Tools",
-      "raw": "Claude changelog 10 Dec: Claude Duet out of research preview, no waitlist; iOS, Android, Mac, web; Pro, Max, Ultra, Team; not EEA/UK/Switzerland; Team plans turn on 17 Dec 2026, owners can enable sooner or keep off; checks before important actions but not always (scheduled tasks). X claudeai 18:17 UTC: more than 150 countries."
+      "topic": "Rules",
+      "raw": "Court of Appeal 10 Dec (Pinsent Masons): Getty v Stability AI appeal dismissed; Arnold LJ: ‘article’ in CDPA ss 22–23 means tangible object, so downloaded Stable Diffusion weights are not articles; infringing copy must contain copy of whole or substantial part; Getty accepted model does not store training data; primary claims dropped at trial (no UK copying evidence); Getty calls for UK transparency rules, US case continues; Stability GC Christian Dowell welcomes. X: pressgazette 13:43 UTC."
     },
     {
       "id": "s5",
-      "topic": "Tools",
-      "raw": "Google blog 10 Dec: Gemini Transcribe Live 1 (88 languages, 8 kHz telephony, streaming) and Gemini Transcribe 1 (93 languages, up to 8 h, word timestamps, up to 8 speakers <15 min, ~30% faster than Gemini 3.5 Transcribe); 1,000 custom terms; Artificial Analysis WER 2.2% (from 2.6%) non-streaming, Live 2.6% streaming (#3); Voice Arena #1 streaming; Gemini API, AI Studio, Gemini for business GA, Gemini app, YouTube captions; Pipecat, Agora, LiveKit, Stream integrating."
+      "topic": "Rules",
+      "raw": "The Register 11 Dec: Huang prepared remarks to House Intelligence Committee; admits diversion to China; Nvidia to stop selling to ‘regional cloud providers’, supply integrated systems and retain ownership for useful life; physical inspections + NVIDIA Fleet Intelligence verify GPU identity/location; end-user disclosure and US permits; intelligence shared with US government; starts with Vera Rubin; regional cloud undefined (Register: likely Indonesia, Malaysia, Singapore, Thailand, Brazil)."
     },
     {
       "id": "s6",
       "topic": "Money",
-      "raw": "TechCrunch 10 Dec: Conduct $100M led by Iconiq (Index, Creandum) at $1.35B post; <6 months after $60M Series A (Iconiq, Index) at $300M post, 4.5-fold; ex-Palantir founders, London 2024; SAP, Oracle, Salesforce; customers Rio Tinto, DHL, Daimler Truck, Continental; BCG, NTT DATA BS; SAP strategic AI partner; handful → several dozen paying customers; ~90 staff; Haas: coding 10–20% of work."
+      "raw": "Gemini API release notes 11 Dec: from 12 Jan 2027 Gemini 4 cache writes cost 1.25x service tier base input rate; default minimum 5-minute TTL for 95% read discount (0.05x); guide to opt out ahead of time."
     },
     {
       "id": "s7",
-      "topic": "Money",
-      "raw": "TechCrunch 10 Dec: Runlayer $90M Series B at $850M, led by Iconiq; angels Nadella, Suleyman, Weiner; MCP security: agent identities, permissions, logs, shadow agents, catalog 18,000+ MCP connectors; pre-emptive, under a week; third round in a year; total $132M; customers AppLovin, Baseten, Decagon, Gusto, Klaviyo, Lemonade, PagerDuty, Hertz; Rippling suits dropped."
+      "topic": "Tools",
+      "raw": "Google blog 9 Dec: Gemini Notebook chat on Gemini 4 reasoning models for Google AI subscribers; NotebookBench preferred nearly 9/10 over Gemini 3; total hallucinations −93%; citation frequency +21%; up to 600 sources; unhelpful −33%; code ~2x more reliable; answers 13% faster, complex >33%; web search off control for everyone; Gemini Decisions API coming weeks (up to 40% faster); 300 open textbooks."
     },
     {
       "id": "s8",
-      "topic": "Rules",
-      "raw": "GOV.UK DCMS 8 Dec: consultation on bringing AI chatbots under Online Safety Act illegal-content duties via Crime and Policing Act 2026 powers; seven weeks, closes 26 Jan 2027; covers image/video/audio generators and tools acting for users; Ofcom fines up to £18M or 10% qualifying worldwide revenue; Grok example; AI labelling taskforce (Collomosse, Zimeta); regulations next year."
+      "topic": "Work",
+      "raw": "Google Developers Blog 9 Dec: TensorFlow 2.22 (Python 3.14, tensorflow-cuda13, cuDNN 9.10/9.12, oneDNN v3.14.1); this and future releases focus exclusively on critical bugs and dependency updates; recommends Keras 3, JAX, TorchTPU for new gen AI work; TF Lite users to LiteRT."
     },
     {
       "id": "s9",
-      "topic": "Rules",
-      "raw": "Virginia Governor 10 Dec: AI agenda for 2027 session; governor may restrict compute to dangerous AI models under State of Emergency, $1M/day fine; reasonable safety controls; criminal penalties for stripping open-weight safeguards; ban surveillance data to lower wages/raise prices; ban gambling algorithms; strict platform liability for AI CSAM up to $1M per penalty; deepfake civil action; small developer grants. X GovernorVA 18:40 UTC."
-    },
-    {
-      "id": "s10",
-      "topic": "Work",
-      "raw": "OpenAI 10 Dec: CryoAnalysisBench with Ligo Biosciences, 100 tasks (50 map, 30 model, 10 end-to-end, 10 local resolution); GPT-6.2 Astra in Codex, no internet, no RELION/Coot; within 0.1 Å on three standards (1.50 apoferritin, 1.76 β-gal, 2.03 20S); 3.17 Å HA trimer, 3.09 Å nitrite reductase; >80% complexes Cα lDDT ≥0.85; about half as long without specialist tools; mainly easier complexes. X OpenAI 20:49 UTC."
+      "topic": "Money",
+      "raw": "Reuters 9 Dec: Nscale pauses Monarch Compute Campus (West Virginia) for Anthropic pending financing, expected Q1 2027; >$69B planned capex; $45B Anthropic deal; not selling site; Anyscale $1.65B deal ended 9 Dec (Nscale press release: partnership, inference on OpenRouter); IPO delayed; CoreWeave, Nebius, Iren −3% to −4%; Aker −5%; Nvidia 10-Q warns of neocloud funding constraints, $32B committed."
     }
   ]
 }
