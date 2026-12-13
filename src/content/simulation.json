@@ -1,100 +1,80 @@
 {
   "_readme": "Schema and morning notes: src/content/SIMULATION.md. This file stays separate from edition.json. If storyId is not in today's edition, the block hides itself.",
   "enabled": true,
-  "storyId": "anthropic-490k-ai-interviews",
+  "storyId": "search-smuggling",
   "kicker": "Play with today’s story",
-  "title": "How people describe AI’s effect on themselves, beside its effect on everyone else",
-  "intro": "Each row comes from Anthropic’s interviews with 490,074 people in 180 countries. The left column counts stories people told about their own life or their own AI use; the right column counts stories about people around them, other people’s AI use, or AI in general.",
-  "note": "All figures are from the Anthropic Institute’s report. The interviews were with people using Claude who chose to take part, so they lean towards people who already use AI, and the percentages are shares of stories (anecdotes), not of people. The first three rows cover stories about money and jobs: 22,285 about the person’s own finances and 9,062 about people around them. The last two rows cover all stories in which AI made something better (394,655) or worse (338,388), split by whose AI use they were about. The highlights are worked out by us from figures in the report: 76 ÷ 18 ≈ 4.2, shown as about 4×; 82 ÷ 24 ≈ 3.4, shown as about 3.4×; and 24 ÷ 4 = 6, which the report itself describes as six times.",
+  "title": "Turning up an AI agent’s thinking made more of its research runs search for its own guess",
+  "intro": "Each row sets Dan Shapiro’s figures for the lowest thinking level beside those for the highest, from the same test: 11 models asked for the 95th percentile of Seattle therapists’ hourly rates. A run ‘smuggled’ if it put a guessed price into a web search.",
+  "note": "All figures are from Dan Shapiro’s own test, published on his blog on 8 December 2026; it has not been independently repeated. Each model ran the same question 25 times per thinking level, so Low had 275 runs and XHigh 250, because not every model offers XHigh. The share of individual searches that smuggled barely moved (15% and 15%); higher thinking ran far more searches per run, so more runs were affected. The highlights are worked out by us from these figures: 79 ÷ 32 ≈ 2.47, shown as about 2.5×; 26.1 ÷ 3.4 ≈ 7.68, shown as about 7.7×.",
   "sources": [
     {
-      "label": "The Anthropic Institute: What half a million people want from AI, 10 December 2026",
-      "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+      "label": "Dan Shapiro: Search smuggling, 8 December 2026",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+    },
+    {
+      "label": "The Register: AI models often skew searches by guessing, 11 December 2026",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/ai-models-often-skew-searches-by-guessing-then-finding-online-sources-that-match-their-guesses/5315941"
     }
   ],
   "highlights": [
     {
-      "value": "about 4×",
-      "label": "share of money stories where AI helped: about themselves against about others"
+      "value": "about 2.5×",
+      "label": "share of runs that put a guessed price into a search, highest thinking level against lowest"
     },
     {
-      "value": "about 3.4×",
-      "label": "share of money stories where AI hurt: about others against about themselves"
-    },
-    {
-      "value": "6×",
-      "label": "share of ‘AI made things worse’ stories about other people’s AI, against ‘made things better’ stories"
+      "value": "about 7.7×",
+      "label": "web searches per run, highest thinking level against lowest"
     }
   ],
   "findings": [
-    "Overall, three-quarters of the anecdotes featured AI improving economic outcomes.",
-    "Workers who started in manual and service jobs reported the most upward mobility from AI; people in creative industries were more likely to say it cost them jobs or clients.",
-    "Although people were mostly positive about AI’s economic impact on their own lives, they described its effects on those around them as negative over 80% of the time.",
-    "In higher-income countries people most often asked for safer AI; in lower-income countries they more often asked for cheaper, more accessible AI."
+    "More than half of 1,075 agent runs, across 13,248 web searches, smuggled a guessed price into their searches.",
+    "On average, the biggest models were worse than the smallest.",
+    "The 861 usable estimates averaged $274; in CMS Medicare data the 95th percentile was $447.",
+    "In a follow-up test, adding a ‘Read this first’ link to his post at the end of the prompt cut smuggling from 42 of 131 queries to 0 of 190."
   ],
   "widget": {
     "type": "compare",
-    "label": "Stories about themselves or about others",
+    "label": "Lowest thinking level beside highest thinking level",
     "options": [
       {
-        "id": "self",
-        "label": "About themselves",
+        "id": "low",
+        "label": "Low thinking",
         "stats": [
           {
-            "label": "Stories about AI and their finances",
-            "value": "22,285",
-            "qualifier": "Interviews, 29 Sep–7 Oct 2026"
+            "label": "Runs that smuggled a guessed price",
+            "value": "32%",
+            "qualifier": "88 of 275 runs, Shapiro’s test published 8 Dec 2026"
           },
           {
-            "label": "Share saying AI helped",
-            "value": "76%",
-            "qualifier": "Interviews, 29 Sep–7 Oct 2026, money stories"
+            "label": "Web searches per run",
+            "value": "3.4",
+            "qualifier": "average, Low thinking"
           },
           {
-            "label": "Share saying AI hurt",
-            "value": "24%",
-            "qualifier": "Interviews, 29 Sep–7 Oct 2026, money stories"
-          },
-          {
-            "label": "Share of ‘AI made things better’ stories",
-            "value": "96%",
-            "qualifier": "Own AI use, of 394,655 such stories"
-          },
-          {
-            "label": "Share of ‘AI made things worse’ stories",
-            "value": "76%",
-            "qualifier": "Own AI use, of 338,388 such stories"
+            "label": "Searches that smuggled",
+            "value": "15%",
+            "qualifier": "140 of 923 searches"
           }
         ]
       },
       {
-        "id": "others",
-        "label": "About others",
+        "id": "xhigh",
+        "label": "XHigh thinking",
         "stats": [
           {
-            "label": "Stories about AI and their finances",
-            "value": "9,062",
-            "qualifier": "Interviews, 29 Sep–7 Oct 2026, people around them"
+            "label": "Runs that smuggled a guessed price",
+            "value": "79%",
+            "qualifier": "197 of 250 runs, Shapiro’s test published 8 Dec 2026"
           },
           {
-            "label": "Share saying AI helped",
-            "value": "18%",
-            "qualifier": "Interviews, 29 Sep–7 Oct 2026, money stories"
+            "label": "Web searches per run",
+            "value": "26.1",
+            "qualifier": "average, XHigh thinking"
           },
           {
-            "label": "Share saying AI hurt",
-            "value": "82%",
-            "qualifier": "Interviews, 29 Sep–7 Oct 2026, money stories"
-          },
-          {
-            "label": "Share of ‘AI made things better’ stories",
-            "value": "4%",
-            "qualifier": "Others’ AI use or AI in general"
-          },
-          {
-            "label": "Share of ‘AI made things worse’ stories",
-            "value": "24%",
-            "qualifier": "Others’ AI use or AI in general"
+            "label": "Searches that smuggled",
+            "value": "15%",
+            "qualifier": "990 of 6,527 searches"
           }
         ]
       }
