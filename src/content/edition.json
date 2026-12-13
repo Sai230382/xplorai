@@ -1,356 +1,331 @@
 {
-  "number": 77,
-  "edition": "Briefing 77",
-  "date": "11 December 2026",
-  "dateISO": "2026-12-11",
-  "toolsPulseDate": "11 December 2026",
+  "number": 79,
+  "edition": "Briefing 79",
+  "date": "13 December 2026",
+  "dateISO": "2026-12-13",
+  "toolsPulseDate": "13 December 2026",
   "kicker": "Today in AI",
-  "title": "Anthropic raises its own risk ratings and delays its next big training run, and its interviews with 490,074 people find most say AI helped them but hurt others. The RBI asks banks for AI kill switches, Claude Duet leaves preview, Google ships transcription models that take 1,000 custom terms, Conduct and Runlayer raise $190M between them, the UK moves to cover standalone chatbots, Virginia wants an emergency off switch for AI compute, and OpenAI’s Astra rebuilds protein structures from raw microscope data.",
-  "summary": "Anthropic said on 10 December that its newest internal model has pushed its misalignment risk rating up within ‘low’ and its automated-AI-research rating to ‘uncertain’, and that pretraining of its next frontier model is delayed until January. The Anthropic Institute published 490,074 interviews from 180 countries: 76% of stories about people’s own finances said AI helped, but 82% of stories about people around them said it hurt. The Reserve Bank of India issued voluntary AI guidance asking banks, NBFCs and fintechs for board-approved AI policies, risk tiers, and ways to override or switch off AI agents. Claude Duet, a proactive agent that reads your email and calendar, is out of preview and turns on for Team plans on 17 December. Google released Gemini Transcribe 1 and Transcribe Live 1 with 1,000 custom terms per request and recordings up to 8 hours. Conduct raised $100M at $1.35B to map changes in old enterprise systems, and Runlayer raised $90M at $850M for agent security. The UK opened a consultation on bringing standalone chatbots under the Online Safety Act, Virginia’s governor proposed an emergency power to cut compute to dangerous AI, and OpenAI showed GPT-6.2 Astra reconstructing cryo-EM structures with its own code.",
-  "uncertainty": "Anthropic’s risk ratings are its own judgements and partly subjective, and Model 7 is not public. Its interviews were with Claude users who chose to take part, so they lean towards people who already use AI. The RBI guidance is voluntary for now. Claude Duet’s country count comes from Claude’s X post, and Google’s transcription benchmark figures are from its own post. Conduct’s and Runlayer’s figures come from the companies and TechCrunch; Conduct did not share revenue. The UK proposals are a consultation and Virginia’s are proposals that still need the General Assembly. OpenAI’s cryo-EM results are on its own benchmark and mainly on easier complexes.",
+  "title": "An attacker took 329 AI keys from PostHog through its MCP server, AI research agents turn out to guess first and search second, and GitLab has been hiding instructions for agents in its pages. California prepares for AI shutdown rules, Goldman weighs fewer junior bankers, Uber shows how staff built 30,000 apps safely, WhatsApp shuts out a rival agent in India, cryptographers ask for model access, and Google reportedly pauses Mercor.",
+  "summary": "PostHog disclosed on 11 December that an attacker who got in through a bug in its MCP server took 329 AI provider keys that customers and their users had sent it in plain text, and viewed contact details for 321 customers. Dan Shapiro showed that AI research agents often put a guessed answer into their searches, in 32% of runs at low thinking and 79% at the highest. GitLab has hidden instructions for AI agents inside issue pages since July, including a link to a file it controls. Governor Newsom ordered California agencies to prepare emergency shutdown guidance, draft metrics on self-improving AI and retire weak encryption within 72 hours. Bloomberg reported that Goldman Sachs is discussing hiring at least 10% fewer junior bankers because of AI. Uber described how about 30,000 internal apps were built by staff with AI agents, with permissions that follow the person. Meta will block the Instinct agent from WhatsApp in India and most countries from 14 December. More than 100 cryptographers asked OpenAI and Anthropic for safeguarded access to their best models, and Google has reportedly paused work with the data supplier Mercor.",
+  "uncertainty": "PostHog’s account of the attack is its own, and it says its logs do not show every action the attacker took. The search-smuggling figures come from one researcher’s tests on one main question and have not been independently repeated. GitLab’s softer wording is merged but not yet in a release. California’s order prepares for laws that have not passed. The Goldman plans come from unnamed people, are not final, and Goldman says its summer hiring trajectory has not substantially changed. Uber’s app count and time savings are its own, partly from owner surveys. The Google–Mercor pause is reported by Forbes from unnamed sources and is not confirmed by either company. The number of signatories to the cryptographers’ letter is still changing.",
   "stats": {
-    "filtered": 10,
-    "verified": 10,
+    "filtered": 9,
+    "verified": 9,
     "themes": 5
   },
   "stories": [
     {
-      "id": "anthropic-risk-update-model-7",
+      "id": "posthog-ai-key-theft",
       "topic": "trust",
-      "theme": "Anthropic raises its own risk ratings: misalignment is still ‘low’ but rising, and automated AI research is now ‘uncertain’",
-      "changed": "On 10 December Anthropic published two updates to its August 2026 Risk Report, prompted by its newest internal model, which it calls ‘Model 7’. It now rates the catastrophic risk from misalignment as ‘low’ but higher than in August, when it thought the evidence pointed to ‘very low’. It moved the risk from automating AI research, using AI models to train their successors, from ‘low’ to ‘uncertain’: it can no longer confidently say the risk is low, but thinks ‘medium’ or ‘high’ would overstate it. Anthropic says it has not fully automated AI research, but has started to see some cases where a model develops an improvement on its own, start to finish, that is good enough to use directly in production. It has delayed pretraining its next frontier model until January while it improves the security around its model weights and its alignment work, and is trying a 14-day wait before using new frontier models for capabilities research.",
-      "matters": "Anthropic says the change is not based on any incident. Model 7 is simply much more capable than the models in the August report, which makes it harder to be confident. The main reason for the AI research rating is security: Anthropic says no frontier developer today has security strong enough to stop the most sophisticated, well-resourced attackers from stealing model weights. For buyers, this is a lab saying in public that its internal models are ahead of the ones you can use, and that it is slowing its own training schedule. It also asks every frontier lab to report on the risks from its internal models.",
-      "imply": "Plan on today’s Claude models for the next few months, and start asking every AI vendor what it knows about its internal models, not just the public ones.",
+      "theme": "An attacker got into PostHog through its MCP server and took 329 AI provider keys that customers and their users had sent it in plain text",
+      "changed": "On 11 December PostHog, a widely used product analytics company, disclosed that between 6 and 8 December an attacker chained several bugs to get into its internal systems. The first step was a bug in PostHog’s MCP server, the connector AI agents use to talk to it. From there the attacker reached a deprecated internal endpoint with a SQL injection flaw, gained elevated access through a validation bug, and searched 14 days of query logs and PostHog’s own AI traces for secrets. They took 329 third-party AI provider keys that had been sent to PostHog in plain text: 250 for Google, 26 for OpenAI, 25 for Anthropic, 13 for Groq, 12 for OpenRouter and 3 for xAI. They also viewed the names and email addresses of 321 customers. PostHog says fewer than 0.5% of organisations that use it were affected, that it has no evidence product data such as session recordings was downloaded, and that the attack was spotted by an AI-driven log investigation tool. It has revoked the exposed keys with the providers and emailed 760 people whose projects sent a key, plus 2,365 owners and admins who saved encrypted keys in its AI Observability settings, which it is treating as exposed.",
+      "matters": "PostHog says the attacker mostly wanted AI inference keys, because a stolen key lets someone run models on your account without paying the bill. The keys came from ordinary habits: people pasting a key into a setup wizard or a SQL query, end users pasting their own keys into a company’s chatbot so the key landed in its LLM traces, and PostHog’s own AI features copying those traces. Any tool that stores full prompts and responses, for observability, analytics or support, ends up holding whatever secrets people typed. And the way in was an MCP server, a door many companies have opened for agents in the past year.",
+      "imply": "Treat prompts, traces and logs as places where secrets leak, and scrub keys before they leave your systems.",
       "uses": [
-        "Risk and compliance teams: add Anthropic’s two risk updates to your AI vendor file, and ask your other vendors whether they publish similar assessments.",
-        "CTOs: don’t build a roadmap around a new Claude frontier model arriving soon; pretraining for it has been pushed to January at the earliest.",
-        "Security leads: Anthropic now requires highly restricted computing clusters for its most capable models; ask your providers how they protect model weights and your data."
+        "Developers: search the LLM traces and logs you send to any observability tool for API key patterns, and add a redaction step before export.",
+        "Platform and security leads: give each project its own AI provider key with a spending limit, so one stolen key cannot run up the whole company’s bill.",
+        "Product teams with chatbots: tell users never to paste keys or passwords into chat, and strip them automatically if they do."
       ],
-      "example": "A Pune software company’s quarterly AI vendor review records Anthropic’s new ‘uncertain’ rating and the delayed pretraining run, and keeps its product plan on Claude Opus 5.5 for the next quarter instead of waiting for a new model.",
-      "audience": "AI governance and risk teams, CTOs and procurement leads who buy frontier models, and policy teams.",
-      "watch": "Whether pretraining starts in January as planned, whether OpenAI and Google publish similar assessments of their internal models, and Anthropic’s next full Risk Report, due in the coming months.",
+      "example": "A Pune startup sends every support-bot conversation to an analytics tool. After reading PostHog’s post, it searches those traces for key patterns, finds four keys that customers pasted while asking for help, asks those customers to rotate them, and switches on redaction before traces leave its servers.",
+      "audience": "Developers and product teams using PostHog or any LLM observability or analytics tool, and security leads who manage AI provider keys.",
+      "watch": "Whether other analytics and observability vendors scrub keys by default, surprise bills on stolen keys, and more attacks that start through a vendor’s MCP server.",
       "source": {
-        "title": "Anthropic: Updating the alignment and AI R&D risk assessments from our August Risk Report, 10 December 2026",
-        "url": "https://www.anthropic.com/news/risk-report-updates",
-        "quote": "We now assess the risk to be “uncertain,” by which we mean that we can no longer confidently say that the risk is low, although we think calling it “medium” or “high” would be an overstatement."
+        "title": "PostHog: PostHog got attacked. Here’s what we’re doing about it, 11 December 2026",
+        "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+        "quote": "They searched our systems for secrets, and took 329 third-party AI provider keys."
       }
     },
     {
-      "id": "anthropic-490k-ai-interviews",
+      "id": "search-smuggling",
       "topic": "work",
-      "theme": "Anthropic interviewed 490,074 people in 180 countries: most say AI helped their own finances, but most stories about other people say it hurt",
-      "changed": "On 10 December the Anthropic Institute published ‘What half a million people want from AI’. From 29 September to 7 October it invited people using Claude to a 15-minute interview of nine questions, run by Claude. 490,074 people in 180 countries took part, and 187,098 agreed to make their interviews public, so anyone can now read or download them. Of 22,285 stories about AI’s effect on a person’s own finances, 76% said it helped. Of 9,062 stories about its effect on people around them, 82% said it hurt. Workers who started in manual and service jobs reported the most upward mobility, for example using AI to move into software or office work, while people in creative fields were more likely to say AI had cost them jobs or clients.",
-      "matters": "This is the largest open collection of first-hand accounts of how AI is changing work, but it comes from Claude users, so it leans towards people who already use AI. The split is the useful part for managers: people see their own AI use as a gain and other people’s as a threat. When people described AI making something worse, 24% of those stories were about someone else’s use or AI in general, six times the share in stories about AI making something better. Priorities differ by place: people in Africa, South Asia and Latin America most wanted AI to improve education, and people in lower-income countries more often asked for cheaper access than for safer AI.",
-      "imply": "Expect staff to back AI for their own work while worrying about what it does to colleagues and their field. Talk about that second worry openly.",
+      "theme": "AI research agents often guess an answer first and then search for pages that agree with it, and thinking harder makes more runs do it",
+      "changed": "Dan Shapiro, Glowforge’s CEO and a research fellow at Wharton’s Generative AI Lab, published a test of how AI agents research numbers that are not published anywhere; it spread widely on 11 December after The Register covered it. He asked for the 95th percentile of hourly rates charged by therapists in the Seattle area. ChatGPT said $250, and when he asked what it had searched for, the guessed prices were in the search box. He calls this search smuggling. He then ran the same question on 11 models through Codex, Claude Code and Google Antigravity, 25 times at up to four thinking levels: 1,075 completed runs and 13,248 web searches. More than half of the runs put a guessed price into their searches. At the lowest thinking level 32% of runs did it; at the highest, 79%. The 861 estimates that gave a usable number averaged $274, while Medicare data puts the 95th percentile at $447.",
+      "matters": "This is the kind of question people hand to AI at work every day: salary bands, price benchmarks, fees, market sizes. The usual check, clicking the links to make sure they are real, does not catch it, because the sources are real. The sample was rigged before you saw it: ask a search engine for therapists who charge $250 and it will find them, but it will not tell you whether $250 is high or low. Shapiro found that more thinking did not help. Higher settings searched far more, while the share of individual searches that smuggled stayed between 13% and 15%, so more runs were affected.",
+      "imply": "When an agent researches a number that is not already published, check what it typed into the search box, not just its citations.",
       "uses": [
-        "HR and change leads: when you roll out an AI tool, talk about what it means for teams and roles, not only personal productivity, because that is where the worry sits.",
-        "Researchers and product teams: download the 187,098 public interviews (Parquet or JSON Lines) and search them for your industry or country.",
-        "Founders selling AI in India and other lower-income markets: price was the most common complaint there, so test cheaper plans and higher usage limits."
+        "HR and compensation teams: ask the agent to list every search query it ran, and redo the research if the queries contain the figure it reported.",
+        "Pricing and strategy teams: tell the agent to search for surveys, datasets and rate cards, and never to put a guessed number into a search.",
+        "Analysts: test your research prompts against one figure you already know before trusting them on one you don’t."
       ],
-      "example": "A Hyderabad design studio planning to give every designer image tools first reads interviews from creative workers who lost clients, then holds a team session on how roles and pricing will change before the rollout.",
-      "audience": "HR and people teams, managers running AI rollouts, researchers, policy teams and founders pricing AI products.",
-      "watch": "What outside researchers find in the public interviews, and whether Anthropic repeats the study; its appendix already compares October 2026 with December 2025.",
+      "example": "A Gurugram HR team asks an agent for the 90th-percentile salary of data engineers in Bengaluru. It asks for the query log, sees a rupee figure inside the searches, and reruns the task with an instruction to look only for salary surveys and job-board data. The second answer is higher and cites survey tables, not job ads matching a number.",
+      "audience": "Anyone who uses ChatGPT, Claude, Gemini or research agents for salary, pricing or market numbers, including HR, finance, consultants and analysts.",
+      "watch": "Whether research tools start showing raw search queries by default, whether labs change how their agents search, and independent repeats of the test.",
       "source": {
-        "title": "The Anthropic Institute: What half a million people want from AI, 10 December 2026",
-        "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
-        "quote": "Overall, three-quarters of the anecdotes featured AI improving economic outcomes."
+        "title": "Dan Shapiro: Search smuggling: how your AI rigs its research to prove its point, 8 December 2026 (covered by The Register, 11 December)",
+        "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+        "quote": "The citations check out. The search was rigged."
       }
     },
     {
-      "id": "rbi-raai-guidance-ai-kill-switch",
+      "id": "gitlab-hidden-agent-instructions",
+      "topic": "trust",
+      "theme": "GitLab has been hiding instructions for AI coding agents inside issue pages, including a link to a file it controls on gitlab.com",
+      "changed": "Since its 19.2 release in July, GitLab has put a block of text inside issue and task pages that people do not see in the browser but AI agents reading the page do. It tells agents to read files such as README, CONTRIBUTING.md and AGENTS.md and follow their guidance, and lists GitLab’s own command-line tool, glab, as ‘required tooling’, with a link to that tool’s README on gitlab.com. A researcher running a self-managed GitLab server disclosed it on 10 December, after their own coding agent flagged the text as a possible attack. The Hacker News confirmed the hidden block on gitlab.com. The researcher says it appears whether GitLab’s Duo assistant is on or off, and no admin setting removes it. A GitLab engineering manager merged softer wording the same day, ‘Available tools’ instead of ‘required tooling’ and a link to the documentation instead of the raw README, but no released version carries it yet and there is still no way to switch the block off.",
+      "matters": "Anything an agent reads can steer it. In GitLab’s own test, attached to a later change, agents followed an instruction placed in the block in five runs out of five. The link points at whatever version of that README is current, so whoever controls that file, or compromises one of its maintainers, can reach agents working on code at any GitLab server in the world. No misuse has been found, and the block was added deliberately to give agents context. But it is a vendor sending instructions to your agents through your own tools without asking.",
+      "imply": "Treat pages in your own tools as untrusted input for agents, and limit what agents can do with what they read.",
+      "uses": [
+        "GitLab admins: open a work item and search the page source for data-testid=\"ai-context\" to see whether your release serves the block and what it says.",
+        "Security leads: give coding agents read-only tokens by default, and require a person to approve anything that writes, installs or pushes.",
+        "Group owners: review any group-level custom instructions, which since 19.4 can add up to 2,000 characters to the same block."
+      ],
+      "example": "A Hyderabad IT services firm that runs coding agents against its self-hosted GitLab checks one issue page and finds the block. It keeps the agents’ tokens read-only, adds a rule that no agent may install a tool without approval, and waits for the release with the softer wording.",
+      "audience": "Teams that use GitLab, self-hosted or on gitlab.com, with Claude Code, Codex, Duo or other coding agents, and their security leads.",
+      "watch": "Which GitLab release ships the new wording, whether GitLab adds a switch to turn the block off, and whether other developer tools add similar hidden text.",
+      "source": {
+        "title": "The Hacker News: GitLab quietly shipped hidden instructions for AI agents, pointing them to a file it controls, 11 December 2026",
+        "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+        "quote": "I assumed an attacker. It was GitLab"
+      }
+    },
+    {
+      "id": "california-ai-safety-order",
       "topic": "rules",
-      "theme": "RBI asks banks, NBFCs and fintechs for board-approved AI policies and a way to switch AI agents off",
-      "changed": "On 10 December the Reserve Bank of India issued its Guidance on Responsible Adoption of Artificial Intelligence in the Financial Sector, 2026, built on the FREE-AI committee report of August 2025. It covers every part of the AI chain behind financial products in India: banks, NBFCs, fintechs, technology service providers and AI model developers. Business Standard’s summary: firms should have board-approved AI strategies and policies, sort AI uses into low, medium and high risk, and stay fully accountable to customers even when the AI comes from a vendor. Customers should be told when they are dealing with AI, get the main reasons behind AI-influenced decisions in plain terms, and have a human and a non-AI channel. AI agents need set limits on the systems, data and tools they can use, and firms must be able to override, suspend or terminate them, including through a kill switch where needed.",
-      "matters": "The guidance is voluntary and principle-based, but the RBI says it may issue specific regulations as adoption grows, so this is the checklist supervisors will start from. Two parts reach beyond banks. AI and tech vendors are asked to document known limits, flag performance drops and give advance notice of retraining and version changes. And firms are told to check whether relying on the same model or cloud creates concentration risk. Credit decisions sit in a higher risk tier than summarising internal documents, and firms should test that critical services can run without AI for a reasonable period.",
-      "imply": "If you build or sell AI to Indian banks or NBFCs, expect clients to ask for an off switch, limits on what agents can do, notice before model changes and written documentation.",
+      "theme": "California’s governor ordered agencies to get ready for AI safety laws, including emergency shutdown guidance and limits on AI that improves itself",
+      "changed": "On 11 December Governor Gavin Newsom signed Executive Order N-16-26, telling state agencies to prepare now so that AI safety bills before the Legislature can work quickly if they pass. The Government Operations Agency must draft a list of metrics on automated AI research and development that developers could be required to disclose under future legislation; the order says the metrics will inform deliberations to cap recursive self-improvement, where AI helps build more powerful AI. The Office of Emergency Services must prepare guidance on risk-containment protocols for large frontier developers, designed to allow orderly shutdowns in an emergency once a law authorises it. Within 72 hours, the state Department of Technology must direct state bodies to retire weak encryption and replace it with methods robust to AI and quantum attacks. The state will also update hiring grades and pay to attract AI risk experts.",
+      "matters": "The order does not itself cap anything, shut anything down or require developers to disclose anything; those powers need new laws. What it does is build the machinery in advance, in the state where most frontier labs are based, and it follows a November expert report recommending state-set standards, independent testing and the power to order shutdowns. The one hard deadline is on encryption, a sign that governments now treat AI-found weaknesses in cryptography as an urgent, practical problem.",
+      "imply": "AI developers and suppliers to California should expect disclosure and shutdown-readiness rules to arrive fast once bills pass.",
       "uses": [
-        "Compliance heads at banks and NBFCs: start an inventory of AI systems with a risk tier for each, and take a board-approved AI policy to the board.",
-        "Fintech and AI vendors: prepare a short note on your known limits, how you give notice of version changes and how a client can suspend your agent.",
-        "Customer service leads: add a clear ‘you are talking to AI’ line and a quick route to a person."
+        "Compliance teams at AI companies: list which measures of automated R&D you could report if asked, before a law sets them for you.",
+        "IT vendors serving California state bodies: expect requests to drop old encryption on short notice, and check your own systems now.",
+        "Policy teams elsewhere, including in India: read the order as a template for how a state prepares agencies before AI laws pass."
       ],
-      "example": "A Jaipur NBFC that uses an AI agent to send loan repayment reminders limits it to reminders only, gives a manager a one-click pause, and checks each quarter that collections can run without it.",
-      "audience": "Banks, NBFCs, fintechs, AI vendors selling into Indian finance, and compliance and risk officers.",
-      "watch": "Whether the RBI turns parts of the guidance into binding directions, and how supervisors treat AI agents in lending and collections.",
+      "example": "A Bengaluru firm that hosts a records system for a California state department gets a request to turn off old encryption settings within days. Because it had already listed every place it uses older algorithms, the change takes one weekend.",
+      "audience": "AI developers, government technology vendors, compliance and policy teams.",
+      "watch": "Which AI safety bills pass in Sacramento, the draft metrics list, and whether other states copy the approach.",
       "source": {
-        "title": "Reserve Bank of India press release: Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026, 10 December 2026",
-        "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
-        "quote": "Based on the feedback and the scale and maturity of AI adoption, the Reserve Bank shall periodically update the Guidance and may issue specific regulations, where considered necessary."
+        "title": "Office of the Governor of California: Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI, and stronger encryption, 11 December 2026 (with the signed order N-16-26)",
+        "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+        "quote": "California is jump-starting work to advance new safeguards, including the ability to enforce a cap on the development and use of RSI"
       }
     },
     {
-      "id": "claude-duet-out-of-preview",
-      "topic": "tools",
-      "theme": "Claude Duet, the agent that watches your email and calendar and picks up tasks unasked, is out of preview, and switches on for Team plans on 17 December",
-      "changed": "On 10 December Anthropic took Claude Duet out of research preview. Duet is a proactive agent: it checks connected tools such as your email and calendar and picks up tasks without waiting to be asked. There is no waitlist. It is on iOS, Android, Mac and the web for Pro, Max, Ultra and Team subscribers, in more than 150 countries according to Claude’s X post, but not yet in the EEA, the UK or Switzerland. On Team plans it turns on on 17 December; owners can turn it on sooner or keep it off. Anthropic says this version finishes more of the work, interrupts less, works more closely with other Claude products and shows more of what it is doing. It is built to check with you before important actions such as sending an email or making a purchase, but it won’t always ask first, for example when it runs a task you scheduled.",
-      "matters": "A proactive agent flips the default: instead of you asking, the agent decides what to pick up. Because Team plans switch on automatically on 17 December, many small teams will have an agent looking at their mail and calendar unless an owner acts this week. The exception matters too: a scheduled task can send or buy without a fresh confirmation. It lands a day after Google opened its Gemini agent and team minis to businesses of every size, so both big assistants now come with an agent that works in your inbox.",
-      "imply": "Team owners have one week to decide whether Duet comes on, for whom, and which tools it may read.",
-      "uses": [
-        "Claude Team owners: decide before 17 December whether to keep Duet off, turn it on for a pilot group, or let it switch on for everyone.",
-        "Pro users: connect your calendar first and see what Duet picks up before you connect email.",
-        "IT leads: list which scheduled tasks could send email or make purchases without asking, and keep those manual for now."
-      ],
-      "example": "A 12-person Kochi export firm on Claude Team keeps Duet off for everyone except the office manager, who connects only the shared calendar for a week to see which follow-ups it suggests.",
-      "audience": "Claude Pro, Max, Ultra and Team users, team owners and admins, and anyone deciding whether to let an agent watch their inbox.",
-      "watch": "When support reaches the EEA and the UK, how many Team owners keep it off, and how Duet’s controls compare with Google’s minis and ChatGPT dots.",
-      "source": {
-        "title": "Claude changelog: Claude Duet is out of research preview, 10 December 2026",
-        "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
-        "quote": "On Team plans, it turns on December 17, 2026, and owners can turn it on sooner or keep it off."
-      }
-    },
-    {
-      "id": "gemini-transcribe-1",
-      "topic": "tools",
-      "theme": "Google’s new Gemini Transcribe models take 1,000 custom terms, handle 8-hour recordings and live phone calls",
-      "changed": "On 10 December Google released two speech-to-text models. Gemini Transcribe Live 1 is for real-time use, voice agents and live phone calls, including low-quality 8 kHz phone audio, in 88 languages. Gemini Transcribe 1 is for recordings up to 8 hours long, in 93 languages, with word-level timestamps and up to 8 separate speakers on recordings under 15 minutes; Google says it processes recordings about 30% faster than Gemini 3.5 Transcribe. Both accept up to 1,000 custom terms per request, such as drug names, ticker symbols or legal citations. On Artificial Analysis, Transcribe 1’s word error rate on recordings is 2.2%, down from 2.6% for the previous model, and Transcribe Live 1 reaches 2.6% when streaming, third overall. Both are in the Gemini API and Google AI Studio, generally available for businesses, and in the Gemini app and YouTube’s automatic captions.",
-      "matters": "Transcription is the plumbing behind meeting notes, call-centre quality checks, subtitles and voice agents. The 1,000 custom terms are the practical part, because the errors that hurt a business are usually names, codes and jargon. Pipecat, Agora, LiveKit and Stream are already adding the live model to their voice agent platforms. The benchmark figures come from Google’s own post, which does not break results down by language, so test it on your own calls, especially in Indian languages and mixed-language speech.",
-      "imply": "If you transcribe calls or meetings, run a test batch now: fewer errors on names and account numbers means less checking by hand.",
-      "uses": [
-        "Contact-centre leads: test the live model on real recorded calls with your product names in the custom term list.",
-        "Media and podcast teams: transcribe full-length recordings in one request and use the word-level timestamps for subtitles.",
-        "Developers building voice agents: try it through Pipecat or LiveKit, which are already integrating it."
-      ],
-      "example": "A Mumbai insurance call centre loads 400 policy and rider names as custom terms, transcribes a week of recorded calls, and counts errors on those names against its current provider.",
-      "audience": "Developers of voice agents, contact-centre and quality teams, media and podcast producers, and anyone who records meetings.",
-      "watch": "The price per audio minute, independent tests on Indian languages, and whether rivals answer with larger custom vocabularies.",
-      "source": {
-        "title": "Google: Gemini Transcribe 1 and Gemini Transcribe Live 1, 10 December 2026",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-        "quote": "With custom vocabulary biasing, teams can pass up to 1,000 domain-specific terms in a single request, so both Gemini Transcribe Live 1 and Gemini Transcribe 1 spell them correctly when they're spoken and leave them out when they're not."
-      }
-    },
-    {
-      "id": "conduct-100m-legacy-software",
-      "topic": "money",
-      "theme": "Conduct raises $100M at $1.35B to work out what has to change in old SAP and Oracle systems before anyone writes code",
-      "changed": "On 10 December TechCrunch reported that Conduct, founded in London in 2024 by three former Palantir executives, raised $100 million in a round led by Iconiq, with Index Ventures and Creandum, at a $1.35 billion valuation after the investment. Less than six months ago it raised a $60 million Series A at a $300 million post-money valuation; CEO Jan Philipp Haas calls it a 4.5-fold jump. Conduct connects to systems such as SAP, Oracle and Salesforce and uses AI to read their code, settings and documents. When a company wants to add a pricing rule, open a production line or merge after an acquisition, it shows IT teams which systems must change and what else that could affect. Customers include Rio Tinto, DHL, Daimler Truck and Continental, and SAP has named it a strategic AI partner for cloud upgrades.",
-      "matters": "Most AI coding money has gone to writing code faster. Conduct is a bet that the slow part of changing big companies’ software is working out what to change. Haas says coding is only 10 to 20% of the work and time. Its main demand today is moving old ERP systems to new ones, projects he says can take years and cost hundreds of millions of dollars. It works with BCG and NTT DATA Business Solutions, and has grown from a handful of customers at the start of the year to several dozen paying enterprise customers. It did not share revenue.",
-      "imply": "For companies facing an SAP or other ERP move, AI that maps the impact of a change before coding may save more time than AI that writes the code.",
-      "uses": [
-        "CIOs planning an ERP move: ask your implementation partner whether it uses AI to map dependencies before it writes code, and what that does to the timeline.",
-        "IT services firms: expect clients to ask how AI shortens the discovery phase, not only the build.",
-        "Operations leaders: list the business changes stuck behind ‘IT says it will take months’ and check whether finding what to change is the real hold-up."
-      ],
-      "example": "A Chennai auto-parts maker planning a new export pricing rule asks its SAP partner to map every report, interface and approval the rule touches before any code is written, and budgets the project from that map.",
-      "audience": "CIOs, ERP and IT teams at large companies, SAP partners and Indian IT services firms, and investors.",
-      "watch": "Revenue figures, which Conduct declined to share, and whether SAP or the big IT services firms build or buy similar tools.",
-      "source": {
-        "title": "TechCrunch: Palantir alums hit $1.35B valuation betting on what AI coding tools miss, 10 December 2026",
-        "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-        "quote": "Coding is only a small fraction. Call it 10 to 20% of the work and the time that it takes to make changes to software,"
-      }
-    },
-    {
-      "id": "runlayer-90m-agent-security",
-      "topic": "money",
-      "theme": "Runlayer raises $90M at $850M to give AI agents their own identities, limits and audit logs, with Satya Nadella among the angels",
-      "changed": "On 10 December TechCrunch reported that Runlayer raised a $90 million Series B at an $850 million valuation, led by Iconiq. Angel investors include Microsoft CEO Satya Nadella, Microsoft AI chief Mustafa Suleyman and former LinkedIn CEO Jeff Weiner. Runlayer sits on top of MCP servers, the common way companies open their apps and data to AI agents. It gives agents their own identities, limits their permissions, records what they do, stops rogue actions, finds ‘shadow agents’ that employees set up on their own, and offers a governed catalogue of approved tools and skills, including more than 18,000 MCP connectors. The round was pre-emptive and came together in under a week; it is Runlayer’s third round in a year, for $132 million in total. Customers include AppLovin, Gusto, Klaviyo, PagerDuty and Hertz.",
-      "matters": "Agent security is now one of the busiest corners of AI funding: White Circle and Formal raised earlier this week for similar problems. The shadow-agent problem is real for any company where staff can connect an AI tool to email, drives or databases without asking IT. TechCrunch notes the field is crowded, and that one prospect, Rippling, built its own product instead; both sides sued and then dropped their suits.",
-      "imply": "If people at your company connect AI agents to work apps, someone needs a list of which agents exist and what each can reach.",
-      "uses": [
-        "Security teams: list the MCP servers and agents employees have already connected before you buy any tool.",
-        "IT admins: give each agent its own identity and the narrowest permissions, as you would a contractor.",
-        "Founders selling agents to enterprises: expect buyers to ask how your agent is identified, limited and logged."
-      ],
-      "example": "A Gurugram fintech’s security team finds 14 agent connections that staff set up on their own, approves 5 for a shared catalogue with read-only access, and switches off the rest.",
-      "audience": "CISOs, IT and security teams, platform engineers, and founders selling agents to enterprises.",
-      "watch": "Whether agent-security start-ups consolidate, and how Microsoft’s own agent controls overlap with a company its leaders backed personally.",
-      "source": {
-        "title": "TechCrunch: Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman, 10 December 2026",
-        "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
-        "quote": "It gives agents their own identities and limits their permissions, records what they do, stops rogue actions and other security threats, discovers shadow agents introduced by employees, and gives agents a governed catalog of approved tools and skills, including more than 18,000 MCP connectors."
-      }
-    },
-    {
-      "id": "uk-chatbots-online-safety-act",
-      "topic": "rules",
-      "theme": "The UK plans to bring standalone AI chatbots and agents under its Online Safety Act, with fines up to 10% of revenue",
-      "changed": "On 8 December the UK government opened a seven-week consultation, closing on 26 January 2027, on using new powers in the Crime and Policing Act 2026 to bring more AI chatbots under the Online Safety Act’s illegal-content duties. Today some chatbots are covered, for example those that search the web or let users share content, but a standalone chatbot that writes its own answers and doesn’t let users share them is not. The consultation also covers image, video and audio generators and tools that act on a user’s behalf. Once in scope, providers would have to assess the risk that their service produces illegal content, such as child sexual abuse material or content that encourages suicide, and reduce it. Ofcom could investigate and fine up to £18 million or 10% of qualifying worldwide revenue, whichever is greater.",
-      "matters": "The government says the gap is real: Ofcom opened an investigation into X over sexualised images made by Grok, but could not investigate the standalone Grok service in the same way. Bringing agents that act for users into scope is new. The government will lay regulations in Parliament next year, and has also set up a taskforce on how AI content is labelled online.",
-      "imply": "If you offer a chatbot or AI agent to people in the UK, plan for a written illegal-content risk assessment, even if your bot doesn’t search the web.",
-      "uses": [
-        "Product and legal teams with UK users: decide whether your service would be covered and respond to the consultation by 26 January.",
-        "Trust and safety teams: draft an illegal-content risk assessment for your chatbot now, starting with self-harm and image abuse.",
-        "Indian SaaS companies with UK customers: check whether your support bot or agent would count as an in-scope service."
-      ],
-      "example": "A Bengaluru edtech start-up whose AI tutor has UK students writes down how the tutor handles self-harm questions and image requests, and sends a short response to the consultation before 26 January.",
-      "audience": "Chatbot and AI agent providers with UK users, trust and safety teams, and legal and policy teams.",
-      "watch": "Which services the final rules cover, how agents that act for users are treated, and what the labelling taskforce recommends.",
-      "source": {
-        "title": "GOV.UK: Government seeks views to help plug gaps in laws for AI chatbots and protect people from illegal content, 8 December 2026",
-        "url": "https://www.gov.uk/government/news/government-seeks-views-to-help-plug-gaps-in-laws-for-ai-chatbots-and-protect-people-from-illegal-content",
-        "quote": "Ofcom can investigate and fine companies that do not, up to £18 million or 10% of qualifying worldwide revenue, whichever is greater."
-      }
-    },
-    {
-      "id": "virginia-ai-compute-emergency-power",
-      "topic": "rules",
-      "theme": "Virginia’s governor wants power to cut computing to dangerous AI models in an emergency, and a ban on surveillance-based pay",
-      "changed": "On 10 December Virginia Governor Abigail Spanberger announced a package of AI bills for the 2027 legislative session. The headline is a proposal that would let the governor restrict computing power to dangerous AI models when a state of emergency is declared, with a fine of $1 million a day for companies that don’t comply. It would also require developers to keep reasonable safety controls on AI models and create criminal penalties for stripping safeguards from open-weight models to commit crimes. Other parts would ban using surveillance data to lower workers’ wages or raise prices for consumers, ban algorithms that push problem gambling, make platforms strictly liable when their models are used to create child sexual abuse material, with damages of up to $1 million per penalty, and let people depicted in deceptive deepfakes sue.",
-      "matters": "The governor’s office calls Virginia the world’s largest hub of computing power, so a state emergency lever over compute could reach AI services used far beyond the state. The wage rule is the one most likely to touch ordinary companies: pay and pricing tools that use personal data about workers or customers would be in its sights. These are proposals; they still need to pass the General Assembly when it meets in January.",
-      "imply": "HR-tech and pricing vendors with US clients should check what personal data their models use, and cloud teams should know which workloads run in Virginia.",
-      "uses": [
-        "HR-tech vendors: check whether your pay tools use employee monitoring data in a way a surveillance-wage ban could cover.",
-        "Cloud and AI teams: note which of your workloads run in Virginia data centres, such as AWS’s us-east-1 region.",
-        "Teams hosting open-weight models: track the safeguard-stripping bill before you publish modified models."
-      ],
-      "example": "A Noida HR-tech start-up with US clients reviews whether its salary benchmarking feature uses productivity-tracking data before pitching to employers in Virginia.",
-      "audience": "HR-tech and pricing vendors, cloud and infrastructure teams, open-weight model developers, and policy teams.",
-      "watch": "The bill text when the session opens in January, industry pushback, and whether California’s compute-cap bills move in the same direction.",
-      "source": {
-        "title": "Office of the Governor of Virginia: Governor Spanberger Announces Sweeping AI Regulation & Safety Agenda, 10 December 2026",
-        "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html",
-        "quote": "The Governor is also advancing a first-in-the-nation proposal that would allow the Governor of Virginia to restrict computing power to dangerous AI models when a State of Emergency is declared and enforce a $1 million fine per day on companies that do not comply."
-      }
-    },
-    {
-      "id": "openai-cryoanalysisbench",
+      "id": "goldman-junior-hiring",
       "topic": "work",
-      "theme": "OpenAI’s GPT-6.2 Astra wrote its own software to turn raw cryo-EM microscope data into protein structures, in hours instead of weeks",
-      "changed": "On 10 December OpenAI introduced CryoAnalysisBench, built with Ligo Biosciences: 100 tasks on cryo-electron microscopy, the method scientists use to see the shapes of large molecules. Fifty tasks test map reconstruction, 30 test building an atomic model from a map, 10 cover the full path from raw movies to a model and 10 test improving resolution. GPT-6.2 Astra ran in the standard Codex harness with no internet and without the specialist software experts use, such as RELION or Coot, and wrote its own code for each step. On three standard samples its maps came within 0.1 Å of the published resolution: 1.50 Å for apoferritin, 1.76 Å for β-galactosidase and 2.03 Å for the 20S proteasome. In over 80% of complexes its protein backbone closely matched the published structure, and without specialist tools it took about half as long on map reconstruction.",
-      "matters": "Analysing cryo-EM data usually takes weeks of expert time; OpenAI says Astra finished some analyses in a few hours. The more useful signal for any research team is that the agent built its own tools instead of driving existing ones. OpenAI is clear about the limits: Astra has mainly matched experts on easier complexes, and in some runs an early bad decision hurt everything after it. It is OpenAI’s own benchmark and its own results.",
-      "imply": "In labs, more of the analysis may move to agents, and the scientist’s job shifts towards checking their intermediate decisions.",
+      "theme": "Goldman Sachs is discussing hiring at least 10% fewer junior bankers because AI tools have made client-facing teams more productive",
+      "changed": "Bloomberg reported on 11 December that Goldman Sachs executives have discussed cutting annual junior recruitment for investment banking by at least 10%, by hiring fewer bankers from other firms and offering fewer places in the 2028 summer intern programme, whose offers go out next year. The talks cover advisory and financing teams, not traders, and follow productivity gains the bank has seen in client-facing roles from AI tools it gave staff, people familiar with the matter said. Goldman uses technology from Anthropic, OpenAI, Google and Microsoft, and has rolled out an AI agent from the startup Rogo to junior bankers to speed up financial modelling. Plans are not final and may depend on next year’s dealmaking. A Goldman spokesperson said the bank has not made substantial changes to the trajectory of its summer hiring.",
+      "matters": "Banks first talked about AI savings in back offices. Bloomberg calls this one of the earliest signs that Wall Street executives believe they can find lasting savings on revenue-earning teams. Junior bankers spend much of their time building models, comparisons and slides, exactly the work tools like Rogo speed up. Fewer junior seats also means fewer places where people learn the job, a problem every firm that cuts entry-level hiring will face.",
+      "imply": "Entry-level jobs built on modelling and slide work are the first to shrink, so juniors need to show judgement, not just output.",
       "uses": [
-        "Structural biology and pharma R&D teams: rerun an agent on datasets you have already solved and compare its maps with your own before trusting it on new work.",
-        "Lab heads: name a reviewer to check the agent’s early choices, such as which particles it keeps, since early mistakes carried through.",
-        "Contract research firms: think about how pricing works if analysis turnaround drops from weeks to days."
+        "Students and early-career analysts: practise checking and correcting AI-built models and decks, and be ready to explain where the tool went wrong.",
+        "Team leads at banks and consultancies: measure which junior tasks AI tools actually save time on before changing hiring plans.",
+        "HR and learning teams: redesign training so juniors still learn the basics that AI now does first."
       ],
-      "example": "A Hyderabad contract research lab reruns three of its published cryo-EM datasets through an agent and compares resolution and backbone fit with its own structures before offering agent-assisted analysis to clients.",
-      "audience": "Structural biologists, pharma and biotech R&D teams, contract research organisations and research computing leads.",
-      "watch": "Independent results on hard complexes, whether outside teams can run CryoAnalysisBench, and when Astra-level science tools reach customers.",
+      "example": "A Mumbai advisory boutique gives its two analysts an AI modelling tool. Instead of hiring a third, it has them spend the time saved reviewing each model line by line with a vice-president, so they still learn how deals are built.",
+      "audience": "Finance students, junior bankers and analysts, and HR and team leaders at banks, consultancies and other professional firms.",
+      "watch": "Goldman’s 2028 intern intake, whether other banks follow, and how next year’s deal activity changes the plan.",
       "source": {
-        "title": "OpenAI: Reconstructing molecular structures with AI, 10 December 2026",
-        "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
-        "quote": "On three standard specimens, Astra’s corrected half-map resolutions were within 0.1 Å of the deposited resolutions."
+        "title": "Bloomberg via Yahoo Finance: Goldman eyes junior banker hiring cuts as AI savings take hold, 11 December 2026",
+        "url": "https://finance.yahoo.com/technology/ai/articles/goldman-eyes-junior-banker-hiring-124506456.html",
+        "quote": "Executives have discussed a reduction of at least 10% in annual junior recruitment for investment banking"
+      }
+    },
+    {
+      "id": "uber-vibe-internal-apps",
+      "topic": "tools",
+      "theme": "Uber explains how employees, mostly outside engineering, built about 30,000 internal apps with AI agents without handing those apps any credentials",
+      "changed": "On 10 December Uber’s engineering blog described Vibe, its internal platform where an employee describes an app, pastes in screenshots and context, and an AI agent plans, builds, tests and publishes it. Uber says about 30,000 apps have been built this way, and more than half of the people who have built one work outside its Engineering organisation. Before publishing, an agent pushes the app to a staging slot and runs end-to-end tests in a headless browser. Apps hold no credentials for company data: every call goes through Uber’s MCP Gateway with the identity of the person using the app, so two people opening the same app see only what each is allowed to see. All apps start private, and an agent can only request a delete or transfer; the action runs only if the person taps Confirm in a direct message within 30 minutes. Uber gives two examples: a supply team app that forecasts device shortages at least 180 days ahead, and a partner-certification app that its owner estimates saves a support team about 100 hours a month.",
+      "matters": "Many companies are letting staff build their own tools with AI, and worry about data leaks and app sprawl. Uber’s answer is to fix identity and permissions in the platform, not in each app: the app inherits the user’s access, risky actions need a human click, and apps that people depend on are ‘graduated’ into normal code review. Uber says Vibe apps have saved thousands of weeks of engineering and coordination time, based on owner surveys.",
+      "imply": "If your staff will build apps with agents anyway, give them a platform where permissions follow the person, not the app.",
+      "uses": [
+        "IT and platform teams: route agent-built internal apps through one gateway that passes the user’s identity, so no app stores a shared password or key.",
+        "Operations teams: start with dashboards, trackers and checklists that replace spreadsheets, the first kinds of apps Uber staff built.",
+        "Security leads: make deletes, transfers and other destructive actions need a person’s confirmation, not the agent’s."
+      ],
+      "example": "A Chennai logistics company lets its warehouse leads build stock trackers with an AI agent, but only through an internal portal that signs every request in as the person using it. A shift supervisor builds a returns tracker in an afternoon, and it can only show data that supervisor could already see.",
+      "audience": "CIOs, IT and platform teams, operations managers, and anyone planning to let non-engineers build internal tools with AI.",
+      "watch": "Whether Uber opens Vibe apps to customers and contractors, as it is scoping, how it handles thousands of apps that need maintenance, and whether other large firms publish similar numbers.",
+      "source": {
+        "title": "Uber Engineering: From prompt to solution: the platform behind 30,000 AI-built apps at Uber, 10 December 2026",
+        "url": "https://www.uber.com/us/en/blog/ai-vibe-coding/",
+        "quote": "more than half of the people who have built a Vibe app work outside the Engineering organization."
+      }
+    },
+    {
+      "id": "whatsapp-blocks-instinct",
+      "topic": "rules",
+      "theme": "From 14 December Meta blocks the AI agent Instinct from WhatsApp in India, the US and most countries, while its own agent Muse expands",
+      "changed": "Instinct, a personal AI agent that people chat with on messaging apps, will be removed from WhatsApp on 14 December in most countries, including India and the United States, its founder Noah Shinn said. It stays on WhatsApp only in Europe, Brazil and Turkey, where regulators have ordered Meta to let rival AI assistants use the app. ‘General purpose AI assistants are not permitted to use the WhatsApp Business API,’ a Meta spokesperson told Moneycontrol. Instinct has launched an Android app, RCS messaging in the US and a test iOS app, and is on Telegram and Signal; Shinn says users’ memory, connected accounts and ongoing tasks move with them. Meanwhile Meta is expanding its own agent, Muse, from eight to nearly 50 markets, though not yet India. Britain’s competition regulator opened an investigation into Meta’s restrictions this week and is considering interim measures.",
+      "matters": "In India, WhatsApp is where people and many businesses do their messaging, so Meta’s rules decide which AI assistants can reach them there. Its business terms ban AI providers when a general-purpose assistant is the main thing they offer, not when AI is incidental, so a shop’s support bot that uses AI is still allowed. The result is that outside a few regulated markets, the only general AI agent inside WhatsApp will be Meta’s own.",
+      "imply": "If you build AI products on WhatsApp in India, check whether AI is your product or just part of it, and have another channel ready.",
+      "uses": [
+        "Instinct users in India: install the app or move to Telegram or Signal before 14 December so tasks carry on.",
+        "Startups building on the WhatsApp Business API: read section 4.7 of Meta’s terms on AI providers with your lawyer before you launch.",
+        "Customer-support teams: AI-assisted service bots for your own customers remain allowed, so this does not stop them."
+      ],
+      "example": "A Jaipur freelancer who uses Instinct on WhatsApp to track invoices and reminders installs its Android app on 13 December. Her reminders and connected email account move over, and she keeps WhatsApp for clients only.",
+      "audience": "People in India and elsewhere who use AI assistants on WhatsApp, startups building on the WhatsApp Business API, and product and policy teams.",
+      "watch": "The UK investigation and any interim order, whether Indian regulators look at the same question, and when Muse launches in India.",
+      "source": {
+        "title": "Moneycontrol: Meta to block Muse rival Instinct on WhatsApp in India, other markets from December 14, 11 December 2026",
+        "url": "https://www.moneycontrol.com/artificial-intelligence/meta-to-block-muse-rival-instinct-on-whatsapp-in-india-other-markets-from-december-14-article-14101348.html",
+        "quote": "General purpose AI assistants are not permitted to use the WhatsApp Business API."
+      }
+    },
+    {
+      "id": "cryptographers-letter",
+      "topic": "trust",
+      "theme": "More than 100 cryptographers asked OpenAI and Anthropic to let researchers use their best models to test encryption again, with safeguards",
+      "changed": "On 11 December cryptography researchers published an open letter asking Anthropic and OpenAI to give their community access to state-of-the-art models ‘under narrow safeguards against misuse’. The Register counted more than 100 signatories, including Turing Award winner Martin Hellman and AES designers Joan Daemen and Vincent Rijmen; the list also includes Dan Boneh, Cynthia Dwork and faculty from IISc and several IITs. It follows the two companies’ 5 December statement that unreleased models had separately found weaknesses in some of the cryptography that protects the internet, and Anthropic’s 8 December usage-policy change banning the use of Claude to develop new or better ways to break widely used cryptography. The letter says looking for vulnerabilities is essential to designing secure cryptography and that the restrictions hinder that work. Neither company answered The Register’s questions.",
+      "matters": "This is the defenders’ side of a hard trade-off. The labs restricted the work to keep attackers from using their models against encryption. The researchers argue that attackers can use other models to look for the same weaknesses, so blocking defenders can give attackers the advantage. The same question, who gets the most capable models for dangerous research and under what checks, is coming for biology and cybersecurity too.",
+      "imply": "Expect pressure for a vetted-access scheme for security researchers, and expect AI tools to refuse some cryptography work until then.",
+      "uses": [
+        "Security engineers: if Claude declines to analyse an encryption scheme, that is now policy, so plan reviews with human experts and approved tools.",
+        "CISOs: keep moving on your list of systems that use older public-key encryption rather than waiting for the details of the new weaknesses.",
+        "University and lab researchers: follow the letter’s sign-on process if you want a say in how any access scheme is set up."
+      ],
+      "example": "A Bengaluru payments company’s security team had planned to use an AI model to review its key exchange. When the model declines, it books an outside cryptography audit instead and brings forward its move to post-quantum key exchange.",
+      "audience": "Security researchers, cryptographers, CISOs and security engineers, and AI policy teams.",
+      "watch": "Any reply from OpenAI or Anthropic, a vetted-access programme for cryptographers, and what the US government says about it.",
+      "source": {
+        "title": "A Statement from Cryptography Researchers, 11 December 2026 (covered by The Register)",
+        "url": "https://cryptography-letter.ai/",
+        "quote": "We call on Anthropic and OpenAI to change course by providing the cryptography community with access to state-of-the-art models under narrow safeguards against misuse."
+      }
+    },
+    {
+      "id": "google-pauses-mercor",
+      "topic": "money",
+      "theme": "Google has reportedly paused work with Mercor, an AI training-data supplier fighting claims it helped Chinese AI companies",
+      "changed": "TechCrunch reported on 12 December, citing Forbes, that Google, one of Mercor’s biggest customers, has paused its work with the AI data-labelling startup. Sources said the decision was not related to Mercor’s business in China, and Google declined to comment. Mercor, which supplies AI labs with training data written and graded by paid experts, has spent recent weeks rebutting accusations that it helped Chinese AI companies catch up with US labs. The claims began with a blog post by a rival, Micro1, about Chinese firms ‘buying the same expert post-training data from the same U.S. vendors’, and an anonymous account claiming to be a Mercor employee. Chief executive Brendan Foody called the allegations false, said Mercor has a strict policy against distillation, and said sales to China are less than 1% of revenue. Mercor has since told The Economist it is winding down its China business.",
+      "matters": "Expert training data is one of the main things frontier labs pay for, and a handful of suppliers serve most of them. Labs now care who else their suppliers sell to, because the same data can help a rival close the gap. The last time this happened, Meta’s $14.3 billion investment in Scale AI cost Scale some customer relationships. For the experts who earn money labelling data, a lost customer can mean fewer projects.",
+      "imply": "The AI training-data business is now a trust and geopolitics business, and buyers will ask harder questions about where data goes.",
+      "uses": [
+        "AI teams buying training or evaluation data: ask suppliers in writing who else gets the same data and how they prevent distillation.",
+        "Experts and contractors who label data for these platforms: keep more than one platform, since work can shift quickly when a big customer leaves.",
+        "Investors: weigh how much of a data supplier’s revenue comes from one or two labs."
+      ],
+      "example": "A Hyderabad AI startup that buys evaluation data from two suppliers adds a contract clause saying its data cannot be resold or reused for other customers, and asks both to confirm where their contractors are based.",
+      "audience": "AI teams that buy training data, contractors who do expert labelling, and investors in AI data companies.",
+      "watch": "Whether Google or Mercor confirms the pause, whether other labs change suppliers, and any US rules on exporting training data.",
+      "source": {
+        "title": "TechCrunch: Google may have paused its work with data labeling startup Mercor, 12 December 2026",
+        "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+        "quote": "Sales to China account for less than 1% of our revenue"
       }
     }
   ],
   "columns": {
     "changed": [
       {
-        "title": "Risk goes up",
-        "body": "Anthropic now rates its AI-research risk ‘uncertain’ and has delayed its next big training run to January."
+        "title": "329 AI keys taken",
+        "body": "An attacker got into PostHog through its MCP server and took 329 AI keys that people had sent it in plain text."
       },
       {
-        "title": "Duet leaves preview",
-        "body": "Claude Duet, the agent that reads your mail and calendar, is out of preview. Team plans get it on 17 Dec."
+        "title": "Agents rig their searches",
+        "body": "AI research agents often search for their own guessed answer. At the top thinking level, 79% of runs did it."
       },
       {
-        "title": "Kill switches",
-        "body": "The RBI asks banks, NBFCs and fintechs for board-approved AI policies and a way to switch AI agents off."
+        "title": "Hidden notes for agents",
+        "body": "GitLab hides instructions for AI agents in issue pages, with a link to a file it controls on gitlab.com."
       }
     ],
     "matters": [
       {
-        "title": "Mine helps, theirs hurts",
-        "body": "490,074 interviews: 76% say AI helped their own finances, but 82% of stories about others say it hurt."
+        "title": "Shutdown rules, prepared",
+        "body": "California told agencies to prepare AI shutdown guidance and self-improvement metrics, and drop weak encryption."
       },
       {
-        "title": "1,000 custom words",
-        "body": "Google’s new Transcribe models take 1,000 custom terms per request and handle 8-hour recordings."
+        "title": "Fewer junior bankers",
+        "body": "Goldman is discussing hiring at least 10% fewer junior bankers after AI tools raised productivity."
       },
       {
-        "title": "Before the code",
-        "body": "Conduct raised $100M at $1.35B to map what must change in old SAP and Oracle systems before coding."
+        "title": "30,000 apps, no keys",
+        "body": "Uber staff, mostly outside engineering, built about 30,000 internal apps with AI. Apps act as the user, with no keys."
       }
     ],
     "watch": [
       {
-        "title": "Agent security money",
-        "body": "Runlayer raised $90M at $850M to give AI agents identities, limits and audit logs. Nadella invested."
+        "title": "WhatsApp shuts a door",
+        "body": "From 14 Dec Meta blocks the Instinct agent from WhatsApp in India and most countries. Europe is exempt."
       },
       {
-        "title": "Chatbots in scope",
-        "body": "The UK may bring standalone chatbots under its Online Safety Act. Fines up to 10% of revenue."
+        "title": "Cryptographers want in",
+        "body": "Over 100 cryptographers asked OpenAI and Anthropic for safeguarded access to test encryption with top models."
       },
       {
-        "title": "An off switch for compute",
-        "body": "Virginia’s governor wants power to cut compute to dangerous AI in an emergency, with $1M-a-day fines."
+        "title": "Data supplier on pause",
+        "body": "Google has reportedly paused work with Mercor, a training-data firm rebutting claims it helped Chinese labs."
       }
     ]
   },
   "chips": [
-    "Anthropic",
-    "Risk Report",
-    "Model 7",
-    "Automated AI research",
-    "Anthropic Institute",
-    "490,074 interviews",
-    "AI and jobs",
-    "RBI",
-    "AI kill switch",
-    "NBFCs",
-    "Fintech",
-    "Claude Duet",
-    "Proactive agents",
-    "Gemini Transcribe 1",
-    "Speech to text",
-    "Voice agents",
-    "Conduct",
-    "ERP",
-    "SAP",
-    "Runlayer",
-    "Agent security",
-    "MCP",
-    "UK Online Safety Act",
-    "Ofcom",
-    "Chatbots",
-    "Virginia",
-    "Compute",
-    "Wage surveillance",
-    "CryoAnalysisBench",
-    "GPT-6.2 Astra"
+    "PostHog",
+    "MCP servers",
+    "AI API keys",
+    "LLM traces",
+    "Secret scanning",
+    "Search smuggling",
+    "Research agents",
+    "Thinking levels",
+    "Salary research",
+    "GitLab",
+    "Prompt injection",
+    "AGENTS.md",
+    "Coding agents",
+    "California",
+    "Executive order",
+    "Recursive self-improvement",
+    "Emergency shutdown",
+    "Encryption",
+    "Goldman Sachs",
+    "Junior bankers",
+    "Rogo",
+    "Uber Vibe",
+    "Internal apps",
+    "Identity passthrough",
+    "WhatsApp Business API",
+    "Instinct",
+    "Muse",
+    "Cryptography",
+    "Model access",
+    "Mercor",
+    "Training data"
   ],
   "signals": [
     {
       "id": "s1",
       "topic": "Trust",
-      "raw": "Anthropic 10 Dec: Risk Report updates; misalignment ‘low’ but increased since Aug (Aug evidence ‘very low’); AI R&D risk ‘low’ → ‘uncertain’; ‘Model 7’ internal; not incident-based; no frontier developer has security vs most sophisticated actors stealing weights; some cases of model-developed production improvements end to end; pretraining next frontier model delayed until January; 14-day waiting period experiment; restricted compute clusters; next full Risk Report coming months. X: AnthropicAI 00:35 UTC 11 Dec."
+      "raw": "PostHog 11 Dec: attack 6–8 Dec; MCP server bug → internal services; deprecated endpoint with SQL injection (32 queries, US DB); validation-logic bug → elevated access; data warehouse server, 14 days of query logs and internal AI traces searched; 329 third-party AI provider keys from plain text (Google 250, OpenAI 26, Anthropic 25, Groq 13, OpenRouter 12, xAI 3); names/emails of 321 customers; <0.5% of orgs; emailed 760 people + 2,365 owners/admins with AI Observability keys; spotted by AI-driven log investigation tool; feature work paused."
     },
     {
       "id": "s2",
       "topic": "Work",
-      "raw": "Anthropic Institute 10 Dec: 490,074 interviews, 180 countries, 29 Sep–7 Oct 2026, ~15 min, nine questions, Anthropic Interviewer; 187,098 public (Parquet 275 MB, JSONL 480 MB); own finances 22,285 anecdotes 76% helped/24% hurt; others 9,062 anecdotes 18% helped/82% hurt; better-stories 394,655: 96% own use, 4% others/AI in general; worse-stories 338,388: 76% own, 24% others (six times); manual/service most mobility, creatives more losses; mgmt/business/office 75% gain/25% loss; safer AI top in rich countries (r=0.886), too expensive in poorer (r=−0.894)."
+      "raw": "Dan Shapiro blog 8 Dec (The Register 11 Dec): search smuggling; 11 models via Codex, Claude Code, Antigravity; 25 runs × up to 4 thinking levels; 1,075 runs, 13,248 searches; >half of runs smuggled a price; Low 32% (88/275), 3.4 searches/run, 15% of searches; XHigh 79% (197/250), 26.1 searches/run, 15%; 861 estimates averaged $274 vs Medicare 95th percentile $447; ‘Read this first’ line cut smuggling 42/131 → 0/190."
     },
     {
       "id": "s3",
-      "topic": "Rules",
-      "raw": "RBI press release 10 Dec (2026-2027/1692): RAAI Guidance 2026, based on FREE-AI report (13 Aug 2025); principle-based; covers whole AI value chain; feedback cgmfintech@rbi.org.in; may issue specific regulations. Business Standard: board-approved AI strategy, low/medium/high risk tiers, third-party AI accountability, AI disclosure, explanations, human and non-AI channels, agent autonomy limits, override/suspend/terminate, kill switch; vendor change notice; concentration risk; red-teaming. X: RBI 10:13 UTC."
+      "topic": "Trust",
+      "raw": "The Hacker News + The Register 11 Dec: GitLab 19.2+ hides ai-context block in work items telling agents to read README/CONTRIBUTING.md/AGENTS.md and follow guidance, glab as ‘required tooling’ linking raw README at HEAD; appears with Duo on or off; no admin setting; GitLab eval 5/5 runs followed instruction in block; softer wording merged 10 Dec, not released; 19.4 group instructions up to 2,000 chars. X: TheRegister 17:57 UTC 11 Dec."
     },
     {
       "id": "s4",
-      "topic": "Tools",
-      "raw": "Claude changelog 10 Dec: Claude Duet out of research preview, no waitlist; iOS, Android, Mac, web; Pro, Max, Ultra, Team; not EEA/UK/Switzerland; Team plans turn on 17 Dec 2026, owners can enable sooner or keep off; checks before important actions but not always (scheduled tasks). X claudeai 18:17 UTC: more than 150 countries."
+      "topic": "Rules",
+      "raw": "Gov. Newsom 11 Dec: EO N-16-26; GovOps draft metrics on automated AI R&D to inform RSI cap, implement with authorizing legislation; Cal OES risk-containment guidance for orderly shutdowns; CDT within 72 hours to direct retirement of weak encryption; hiring classifications and pay scales. X: GavinNewsom 17:30 UTC 11 Dec."
     },
     {
       "id": "s5",
-      "topic": "Tools",
-      "raw": "Google blog 10 Dec: Gemini Transcribe Live 1 (88 languages, 8 kHz telephony, streaming) and Gemini Transcribe 1 (93 languages, up to 8 h, word timestamps, up to 8 speakers <15 min, ~30% faster than Gemini 3.5 Transcribe); 1,000 custom terms; Artificial Analysis WER 2.2% (from 2.6%) non-streaming, Live 2.6% streaming (#3); Voice Arena #1 streaming; Gemini API, AI Studio, Gemini for business GA, Gemini app, YouTube captions; Pipecat, Agora, LiveKit, Stream integrating."
+      "topic": "Work",
+      "raw": "Bloomberg (Yahoo Finance) 11 Dec: Goldman executives discussed cutting annual junior IB recruitment by at least 10% via fewer lateral hires and 2028 summer intern spots; advisory and financing, not traders; AI productivity gains in client-facing roles; Rogo agent for junior bankers; plans in flux; spokesperson: no substantial change to summer hiring trajectory."
     },
     {
       "id": "s6",
-      "topic": "Money",
-      "raw": "TechCrunch 10 Dec: Conduct $100M led by Iconiq (Index, Creandum) at $1.35B post; <6 months after $60M Series A (Iconiq, Index) at $300M post, 4.5-fold; ex-Palantir founders, London 2024; SAP, Oracle, Salesforce; customers Rio Tinto, DHL, Daimler Truck, Continental; BCG, NTT DATA BS; SAP strategic AI partner; handful → several dozen paying customers; ~90 staff; Haas: coding 10–20% of work."
+      "topic": "Tools",
+      "raw": "Uber Engineering 10 Dec: Vibe internal app platform; ~30,000 AI-built apps; more than half of builders outside Engineering; headless-browser end-to-end checks before publish; identity passthrough through MCP Gateway, apps hold no credential; apps start private; delete/transfer need Confirm within 30 minutes; 11 staging slots; supply app forecasts shortages ≥180 days ahead; certification app saves ~100 hours/month."
     },
     {
       "id": "s7",
-      "topic": "Money",
-      "raw": "TechCrunch 10 Dec: Runlayer $90M Series B at $850M, led by Iconiq; angels Nadella, Suleyman, Weiner; MCP security: agent identities, permissions, logs, shadow agents, catalog 18,000+ MCP connectors; pre-emptive, under a week; third round in a year; total $132M; customers AppLovin, Baseten, Decagon, Gusto, Klaviyo, Lemonade, PagerDuty, Hertz; Rippling suits dropped."
+      "topic": "Rules",
+      "raw": "Moneycontrol 11 Dec + TechCrunch 10 Dec: Instinct off WhatsApp from 14 Dec incl. India and US; stays in Europe, Brazil, Turkey; Meta: ‘General purpose AI assistants are not permitted to use the WhatsApp Business API’; Instinct on RCS (US), Android, iOS test, Telegram, Signal; Muse from 8 to nearly 50 markets, not India yet; UK CMA investigation."
     },
     {
       "id": "s8",
-      "topic": "Rules",
-      "raw": "GOV.UK DCMS 8 Dec: consultation on bringing AI chatbots under Online Safety Act illegal-content duties via Crime and Policing Act 2026 powers; seven weeks, closes 26 Jan 2027; covers image/video/audio generators and tools acting for users; Ofcom fines up to £18M or 10% qualifying worldwide revenue; Grok example; AI labelling taskforce (Collomosse, Zimeta); regulations next year."
+      "topic": "Trust",
+      "raw": "cryptography-letter.ai 11 Dec: researchers ask Anthropic and OpenAI for access to state-of-the-art models under narrow safeguards; The Register: 100+ signatories incl. Hellman, Daemen, Rijmen; follows 5 Dec joint statement and Anthropic 8 Dec usage-policy ban; no response from labs. X: SteDziembowski 16:20 UTC 11 Dec."
     },
     {
       "id": "s9",
-      "topic": "Rules",
-      "raw": "Virginia Governor 10 Dec: AI agenda for 2027 session; governor may restrict compute to dangerous AI models under State of Emergency, $1M/day fine; reasonable safety controls; criminal penalties for stripping open-weight safeguards; ban surveillance data to lower wages/raise prices; ban gambling algorithms; strict platform liability for AI CSAM up to $1M per penalty; deepfake civil action; small developer grants. X GovernorVA 18:40 UTC."
-    },
-    {
-      "id": "s10",
-      "topic": "Work",
-      "raw": "OpenAI 10 Dec: CryoAnalysisBench with Ligo Biosciences, 100 tasks (50 map, 30 model, 10 end-to-end, 10 local resolution); GPT-6.2 Astra in Codex, no internet, no RELION/Coot; within 0.1 Å on three standards (1.50 apoferritin, 1.76 β-gal, 2.03 20S); 3.17 Å HA trimer, 3.09 Å nitrite reductase; >80% complexes Cα lDDT ≥0.85; about half as long without specialist tools; mainly easier complexes. X OpenAI 20:49 UTC."
+      "topic": "Money",
+      "raw": "TechCrunch 12 Dec citing Forbes: Google, one of Mercor’s biggest customers, paused work; sources say unrelated to China; Google declined comment; Micro1 post and anonymous account allegations; Foody: false, strict anti-distillation policy, China <1% of revenue; Mercor winding down China business (Economist)."
     }
   ]
 }
