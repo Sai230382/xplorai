@@ -1,67 +1,87 @@
 {
   "_readme": "Schema and morning notes: src/content/SIMULATION.md. This file stays separate from edition.json. If storyId is not in today's edition, the block hides itself.",
   "enabled": true,
-  "storyId": "group-ib-ai-agent-bank-heists",
+  "storyId": "openai-skydive-voice-computer-use",
   "kicker": "Play with today’s story",
-  "title": "AI-driven break-ins at financial firms jumped from one in the first half of 2026 to 54 since August",
-  "intro": "Each row sets Group-IB’s earlier count beside its latest one, from its Heist on Autopilot report on AI-driven attacks on banks and payment companies. The period for each figure is under the number.",
-  "note": "All figures are Group-IB’s own counts, published on 10 December 2026, and most of the evidence comes from attacker servers and records it recovered. ‘Reaching’ an organisation includes confirmed compromises, partial access such as stolen API keys, access recorded in attackers’ files but not independently verified, and access through a compromised partner. The two periods in the first row are not the same length: the first half of 2026 is six months, August to early December about four. Not every server in the second row belongs to an attacker, because several of these tools are also used for legitimate penetration testing. The highlights are worked out by us from these figures: 54 ÷ 1 = 54, shown as 54×; (12,491 − 6,728) ÷ 6,728 ≈ 0.857, shown as about 86% more, which matches Group-IB’s own +86%.",
+  "title": "OpenAI says Skydive finishes a desktop benchmark task in about 2 minutes, against 11 with ChatGPT’s old computer use",
+  "intro": "Each row sets ChatGPT’s existing computer use beside Skydive, using OpenAI’s own launch figures. Both sides run the same model, GPT-6.1 Terra. The test or tier behind each figure is under the number.",
+  "note": "All figures are OpenAI’s own, from its 14 December 2026 launch post, and we have not found independent tests. The OSWorld 2.1 times are OpenAI’s rounded figures (‘around 2 minutes’), and OpenAI says accuracy was similar on both, without giving scores. Response time measures how quickly the model sees something new on screen and clicks; the Fastest tier is only on Pro 500 and costs more. Hours per week assume you spend your whole ChatGPT and Codex allowance on Skydive, which counts time while it acts or listens. Skydive still waits for slow apps and pages. The ‘about 5×’ highlight is our arithmetic from OpenAI’s figures: 11 ÷ 2 = 5.5, and OpenAI itself says ‘over 5× faster’; because the 2 minutes is rounded, we show about 5×. The 17× highlight is stated by OpenAI, not worked out by us. For context, OpenAI gives the reported median human time as 1.6 hours per task.",
   "sources": [
     {
-      "label": "Group-IB: Group-IB recovers logs of an AI agent that spent 54 hours inside a financial company, reaching 15.6 million records, 10 December 2026",
-      "url": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/"
+      "label": "OpenAI: Meet Skydive, 14 December 2026",
+      "url": "https://openai.com/index/meet-skydive/"
     }
   ],
   "highlights": [
     {
-      "value": "54×",
-      "label": "financial organisations reached by AI-driven intrusions, August to early December against the first half of 2026"
+      "value": "about 5×",
+      "label": "faster per OSWorld 2.1 desktop task: about 2 minutes with Skydive against 11 minutes before"
     },
     {
-      "value": "about 86% more",
-      "label": "internet-facing servers running AI attack frameworks, 6 December against 5 November 2026"
+      "value": "17×",
+      "label": "faster response time on the Default tier than the same model in existing computer use (26× on Fastest)"
     }
   ],
   "findings": [
-    "An AI agent spent 54 hours inside a financial company, writing more than 2,000 attack templates and about 400 scripts and reaching 15.6 million records.",
-    "Since September 2026, AI-agent intrusions reached 10 banks and 16 payment companies; six banks and nine payment companies were confirmed compromised.",
-    "In one case, an operator attacked ten companies in two weeks for $700 to $1,500 in computing costs.",
-    "AI has not invented a new attack technique. It has removed the effort."
+    "Skydive sends a live video feed of the whole desktop, so the model sees the screen continuously, instead of asking for one screenshot at a time.",
+    "On OSWorld 2.1, accuracy was similar to GPT-6.1 Terra in the existing computer use feature, but Skydive took around 2 minutes per task instead of 11.",
+    "Skydive pauses for a few seconds and asks for review before actions such as sending a message or permanently deleting files, and your mouse always takes priority.",
+    "OpenAI says it doesn’t save screen images, video or microphone audio, but may keep a transcript, a text summary of the screen and a record of actions if a safety check flags a concern."
   ],
   "widget": {
     "type": "compare",
-    "label": "Group-IB’s earlier count beside its latest count",
+    "label": "ChatGPT’s existing computer use beside Skydive",
     "layout": "split",
     "options": [
       {
         "id": "before",
-        "label": "Earlier",
+        "label": "Existing computer use",
         "stats": [
           {
-            "label": "Financial organisations reached by AI-driven intrusions",
-            "value": "1",
-            "qualifier": "first half of 2026"
+            "label": "Time per OSWorld 2.1 desktop task",
+            "value": "11 minutes",
+            "qualifier": "GPT-6.1 Terra, before Skydive"
           },
           {
-            "label": "Internet-facing servers running AI attack frameworks",
-            "value": "6,728",
-            "qualifier": "detected by 5 November 2026"
+            "label": "Accuracy on OSWorld 2.1",
+            "value": "Baseline",
+            "qualifier": "GPT-6.1 Terra; OpenAI gives no score"
+          },
+          {
+            "label": "Response time: see the screen, then click",
+            "value": "Baseline",
+            "qualifier": "GPT-6.1 Terra on the Fast tier"
+          },
+          {
+            "label": "How the model sees the screen",
+            "value": "One screenshot at a time",
+            "qualifier": "screenshot, act, new screenshot"
           }
         ]
       },
       {
         "id": "now",
-        "label": "Latest",
+        "label": "Skydive",
         "stats": [
           {
-            "label": "Financial organisations reached by AI-driven intrusions",
-            "value": "54",
-            "qualifier": "August to early December 2026"
+            "label": "Time per OSWorld 2.1 desktop task",
+            "value": "About 2 minutes",
+            "qualifier": "launch, 14 December 2026"
           },
           {
-            "label": "Internet-facing servers running AI attack frameworks",
-            "value": "12,491",
-            "qualifier": "as of 6 December 2026"
+            "label": "Accuracy on OSWorld 2.1",
+            "value": "Similar",
+            "qualifier": "same model, OpenAI’s own test"
+          },
+          {
+            "label": "Response time: see the screen, then click",
+            "value": "17× faster",
+            "qualifier": "Default tier; 26× on Fastest (Pro 500 only)"
+          },
+          {
+            "label": "How the model sees the screen",
+            "value": "Live video feed",
+            "qualifier": "whole desktop, including while acting"
           }
         ]
       }
