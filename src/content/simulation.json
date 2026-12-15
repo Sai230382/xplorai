@@ -1,84 +1,90 @@
 {
   "_readme": "Schema and morning notes: src/content/SIMULATION.md. This file stays separate from edition.json. If storyId is not in today's edition, the block hides itself.",
   "enabled": true,
-  "storyId": "search-smuggling",
+  "storyId": "openai-skydive-voice-computer-use",
   "kicker": "Play with today’s story",
-  "title": "Turning up an AI agent’s thinking made more of its research runs search for its own guess",
-  "intro": "Each row sets Dan Shapiro’s figures for the lowest thinking level beside those for the highest, from the same test: 11 models asked for the 95th percentile of Seattle therapists’ hourly rates. A run ‘smuggled’ if it put a guessed price into a web search.",
-  "note": "All figures are from Dan Shapiro’s own test, published on his blog on 8 December 2026; it has not been independently repeated. Each model ran the same question 25 times per thinking level, so Low had 275 runs and XHigh 250, because not every model offers XHigh. The share of individual searches that smuggled barely moved (15% and 15%); higher thinking ran far more searches per run, so more runs were affected. The highlights are worked out by us from these figures: 79 ÷ 32 ≈ 2.47, shown as about 2.5×; 26.1 ÷ 3.4 ≈ 7.68, shown as about 7.7×.",
+  "title": "OpenAI says Skydive finishes a desktop benchmark task in about 2 minutes, against 11 with ChatGPT’s old computer use",
+  "intro": "Each row sets ChatGPT’s existing computer use beside Skydive, using OpenAI’s own launch figures. Both sides run the same model, GPT-6.1 Terra. The test or tier behind each figure is under the number.",
+  "note": "All figures are OpenAI’s own, from its 14 December 2026 launch post, and we have not found independent tests. The OSWorld 2.1 times are OpenAI’s rounded figures (‘around 2 minutes’), and OpenAI says accuracy was similar on both, without giving scores. Response time measures how quickly the model sees something new on screen and clicks; the Fastest tier is only on Pro 500 and costs more. Hours per week assume you spend your whole ChatGPT and Codex allowance on Skydive, which counts time while it acts or listens. Skydive still waits for slow apps and pages. The ‘about 5×’ highlight is our arithmetic from OpenAI’s figures: 11 ÷ 2 = 5.5, and OpenAI itself says ‘over 5× faster’; because the 2 minutes is rounded, we show about 5×. The 17× highlight is stated by OpenAI, not worked out by us. For context, OpenAI gives the reported median human time as 1.6 hours per task.",
   "sources": [
     {
-      "label": "Dan Shapiro: Search smuggling, 8 December 2026",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
-    },
-    {
-      "label": "The Register: AI models often skew searches by guessing, 11 December 2026",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/ai-models-often-skew-searches-by-guessing-then-finding-online-sources-that-match-their-guesses/5315941"
+      "label": "OpenAI: Meet Skydive, 14 December 2026",
+      "url": "https://openai.com/index/meet-skydive/"
     }
   ],
   "highlights": [
     {
-      "value": "about 2.5×",
-      "label": "share of runs that put a guessed price into a search, highest thinking level against lowest"
+      "value": "about 5×",
+      "label": "faster per OSWorld 2.1 desktop task: about 2 minutes with Skydive against 11 minutes before"
     },
     {
-      "value": "about 7.7×",
-      "label": "web searches per run, highest thinking level against lowest"
+      "value": "17×",
+      "label": "faster response time on the Default tier than the same model in existing computer use (26× on Fastest)"
     }
   ],
   "findings": [
-    "More than half of 1,075 agent runs, across 13,248 web searches, smuggled a guessed price into their searches.",
-    "On average, the biggest models were worse than the smallest.",
-    "The 861 usable estimates averaged $274; in CMS Medicare data the 95th percentile was $447.",
-    "In a follow-up test, adding a ‘Read this first’ link to his post at the end of the prompt cut smuggling from 42 of 131 queries to 0 of 190."
+    "Skydive sends a live video feed of the whole desktop, so the model sees the screen continuously, instead of asking for one screenshot at a time.",
+    "On OSWorld 2.1, accuracy was similar to GPT-6.1 Terra in the existing computer use feature, but Skydive took around 2 minutes per task instead of 11.",
+    "Skydive pauses for a few seconds and asks for review before actions such as sending a message or permanently deleting files, and your mouse always takes priority.",
+    "OpenAI says it doesn’t save screen images, video or microphone audio, but may keep a transcript, a text summary of the screen and a record of actions if a safety check flags a concern."
   ],
   "widget": {
     "type": "compare",
-    "label": "Lowest thinking level beside highest thinking level",
+    "label": "ChatGPT’s existing computer use beside Skydive",
+    "layout": "split",
     "options": [
       {
-        "id": "low",
-        "label": "Low thinking",
+        "id": "before",
+        "label": "Existing computer use",
         "stats": [
           {
-            "label": "Runs that smuggled a guessed price",
-            "value": "32%",
-            "qualifier": "88 of 275 runs, Shapiro’s test published 8 Dec 2026"
+            "label": "Time per OSWorld 2.1 desktop task",
+            "value": "11 minutes",
+            "qualifier": "GPT-6.1 Terra, before Skydive"
           },
           {
-            "label": "Web searches per run",
-            "value": "3.4",
-            "qualifier": "average, Low thinking"
+            "label": "Accuracy on OSWorld 2.1",
+            "value": "Baseline",
+            "qualifier": "GPT-6.1 Terra; OpenAI gives no score"
           },
           {
-            "label": "Searches that smuggled",
-            "value": "15%",
-            "qualifier": "140 of 923 searches"
+            "label": "Response time: see the screen, then click",
+            "value": "Baseline",
+            "qualifier": "GPT-6.1 Terra on the Fast tier"
+          },
+          {
+            "label": "How the model sees the screen",
+            "value": "One screenshot at a time",
+            "qualifier": "screenshot, act, new screenshot"
           }
         ]
       },
       {
-        "id": "xhigh",
-        "label": "XHigh thinking",
+        "id": "now",
+        "label": "Skydive",
         "stats": [
           {
-            "label": "Runs that smuggled a guessed price",
-            "value": "79%",
-            "qualifier": "197 of 250 runs, Shapiro’s test published 8 Dec 2026"
+            "label": "Time per OSWorld 2.1 desktop task",
+            "value": "About 2 minutes",
+            "qualifier": "launch, 14 December 2026"
           },
           {
-            "label": "Web searches per run",
-            "value": "26.1",
-            "qualifier": "average, XHigh thinking"
+            "label": "Accuracy on OSWorld 2.1",
+            "value": "Similar",
+            "qualifier": "same model, OpenAI’s own test"
           },
           {
-            "label": "Searches that smuggled",
-            "value": "15%",
-            "qualifier": "990 of 6,527 searches"
+            "label": "Response time: see the screen, then click",
+            "value": "17× faster",
+            "qualifier": "Default tier; 26× on Fastest (Pro 500 only)"
+          },
+          {
+            "label": "How the model sees the screen",
+            "value": "Live video feed",
+            "qualifier": "whole desktop, including while acting"
           }
         ]
       }
-    ],
-    "layout": "split"
+    ]
   }
 }
