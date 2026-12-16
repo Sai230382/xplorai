@@ -1,87 +1,91 @@
 {
   "_readme": "Schema and morning notes: src/content/SIMULATION.md. This file stays separate from edition.json. If storyId is not in today's edition, the block hides itself.",
   "enabled": true,
-  "storyId": "openai-skydive-voice-computer-use",
+  "storyId": "openai-enterprise-frontier-gap",
   "kicker": "Play with today’s story",
-  "title": "OpenAI says Skydive finishes a desktop benchmark task in about 2 minutes, against 11 with ChatGPT’s old computer use",
-  "intro": "Each row sets ChatGPT’s existing computer use beside Skydive, using OpenAI’s own launch figures. Both sides run the same model, GPT-6.1 Terra. The test or tier behind each figure is under the number.",
-  "note": "All figures are OpenAI’s own, from its 14 December 2026 launch post, and we have not found independent tests. The OSWorld 2.1 times are OpenAI’s rounded figures (‘around 2 minutes’), and OpenAI says accuracy was similar on both, without giving scores. Response time measures how quickly the model sees something new on screen and clicks; the Fastest tier is only on Pro 500 and costs more. Hours per week assume you spend your whole ChatGPT and Codex allowance on Skydive, which counts time while it acts or listens. Skydive still waits for slow apps and pages. The ‘about 5×’ highlight is our arithmetic from OpenAI’s figures: 11 ÷ 2 = 5.5, and OpenAI itself says ‘over 5× faster’; because the 2 minutes is rounded, we show about 5×. The 17× highlight is stated by OpenAI, not worked out by us. For context, OpenAI gives the reported median human time as 1.6 hours per task.",
+  "title": "OpenAI says its top business customers now use 8.1 times as much AI per worker as typical ones, up from 4.9 times in May",
+  "intro": "Each row sets an earlier figure beside the latest one, all from OpenAI’s 15 December Enterprise Signals report on ChatGPT Enterprise customers. The period behind each figure is under the number.",
+  "note": "All figures are OpenAI’s own, from usage by its ChatGPT Enterprise customers, not the wider economy. ‘Frontier firms’ are the top 10% by output tokens per active user and ‘typical firms’ sit between the 45th and 55th percentiles. OpenAI says it revised how it calculates the frontier gap since its last release, so earlier published gaps may not match. Output tokens measure how much the AI produced, not the value of the work. The Asana and BNY examples are those companies’ results as reported by OpenAI. The ‘about 65%’ highlight is our arithmetic from OpenAI’s two gap figures: 8.1 ÷ 4.9 = 1.65, so the gap is about 65% wider; OpenAI itself says it ‘widened by almost two-thirds’. The ‘2×’ and ‘2.5×’ highlights are stated by OpenAI, not worked out by us.",
   "sources": [
     {
-      "label": "OpenAI: Meet Skydive, 14 December 2026",
-      "url": "https://openai.com/index/meet-skydive/"
+      "label": "OpenAI: AI use is accelerating. So is the gap between companies, 15 December 2026",
+      "url": "https://openai.com/index/enterprise-ai-in-2027/"
     }
   ],
   "highlights": [
     {
-      "value": "about 5×",
-      "label": "faster per OSWorld 2.1 desktop task: about 2 minutes with Skydive against 11 minutes before"
+      "value": "about 65%",
+      "label": "wider gap between frontier and typical firms, May to November (8.1× ÷ 4.9×)"
     },
     {
-      "value": "17×",
-      "label": "faster response time on the Default tier than the same model in existing computer use (26× on Fastest)"
+      "value": "2×",
+      "label": "agent products’ share of enterprise output tokens doubled in six months, to 76%"
+    },
+    {
+      "value": "2.5×",
+      "label": "output tokens per person at a typical firm now, against a typical firm in September 2025"
     }
   ],
   "findings": [
-    "Skydive sends a live video feed of the whole desktop, so the model sees the screen continuously, instead of asking for one screenshot at a time.",
-    "On OSWorld 2.1, accuracy was similar to GPT-6.1 Terra in the existing computer use feature, but Skydive took around 2 minutes per task instead of 11.",
-    "Skydive pauses for a few seconds and asks for review before actions such as sending a message or permanently deleting files, and your mouse always takes priority.",
-    "OpenAI says it doesn’t save screen images, video or microphone audio, but may keep a transcript, a text summary of the screen and a record of actions if a safety check flags a concern."
+    "Typical firms more than doubled their AI usage in the past year, yet the gap to frontier firms widened from 4.9× in May to 8.1× in November.",
+    "Agentic products, including ChatGPT Work, Codex and Dots, made 76% of enterprise output tokens by the end of November 2026, up from 38% six months earlier and 3% a year before.",
+    "In November, agents generated more than half of output tokens in every industry studied, from 62% in finance and insurance to 82% in manufacturing.",
+    "Regular use of AI agents to navigate websites and operate software was 7× as common at frontier firms as at typical firms."
   ],
   "widget": {
     "type": "compare",
-    "label": "ChatGPT’s existing computer use beside Skydive",
+    "label": "Earlier figures beside the latest ones in OpenAI’s enterprise report",
     "layout": "split",
     "options": [
       {
         "id": "before",
-        "label": "Existing computer use",
+        "label": "Earlier",
         "stats": [
           {
-            "label": "Time per OSWorld 2.1 desktop task",
-            "value": "11 minutes",
-            "qualifier": "GPT-6.1 Terra, before Skydive"
+            "label": "Frontier firms’ output tokens per active user, against typical firms",
+            "value": "4.9×",
+            "qualifier": "May 2026"
           },
           {
-            "label": "Accuracy on OSWorld 2.1",
-            "value": "Baseline",
-            "qualifier": "GPT-6.1 Terra; OpenAI gives no score"
+            "label": "Share of enterprise output tokens from agent products",
+            "value": "38%",
+            "qualifier": "six months before the end of November 2026"
           },
           {
-            "label": "Response time: see the screen, then click",
-            "value": "Baseline",
-            "qualifier": "GPT-6.1 Terra on the Fast tier"
+            "label": "Typical firm’s output tokens per person",
+            "value": "1×",
+            "qualifier": "September 2025, the baseline"
           },
           {
-            "label": "How the model sees the screen",
-            "value": "One screenshot at a time",
-            "qualifier": "screenshot, act, new screenshot"
+            "label": "Asana’s migration away from an outdated testing system",
+            "value": "About 5 years",
+            "qualifier": "Asana’s estimate at its previous pace"
           }
         ]
       },
       {
         "id": "now",
-        "label": "Skydive",
+        "label": "Latest",
         "stats": [
           {
-            "label": "Time per OSWorld 2.1 desktop task",
-            "value": "About 2 minutes",
-            "qualifier": "launch, 14 December 2026"
+            "label": "Frontier firms’ output tokens per active user, against typical firms",
+            "value": "8.1×",
+            "qualifier": "November 2026"
           },
           {
-            "label": "Accuracy on OSWorld 2.1",
-            "value": "Similar",
-            "qualifier": "same model, OpenAI’s own test"
+            "label": "Share of enterprise output tokens from agent products",
+            "value": "76%",
+            "qualifier": "end of November 2026"
           },
           {
-            "label": "Response time: see the screen, then click",
-            "value": "17× faster",
-            "qualifier": "Default tier; 26× on Fastest (Pro 500 only)"
+            "label": "Typical firm’s output tokens per person",
+            "value": "2.5×",
+            "qualifier": "November 2026; frontier firms 19.9×"
           },
           {
-            "label": "How the model sees the screen",
-            "value": "Live video feed",
-            "qualifier": "whole desktop, including while acting"
+            "label": "Asana’s migration away from an outdated testing system",
+            "value": "About 2 weeks",
+            "qualifier": "with up to four Codex agents in parallel"
           }
         ]
       }

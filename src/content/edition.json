@@ -1,332 +1,358 @@
 {
-  "number": 81,
-  "edition": "Briefing 81",
-  "date": "15 December 2026",
-  "dateISO": "2026-12-15",
-  "toolsPulseDate": "15 December 2026",
+  "number": 82,
+  "edition": "Briefing 82",
+  "date": "16 December 2026",
+  "dateISO": "2026-12-16",
+  "toolsPulseDate": "16 December 2026",
   "kicker": "Today in AI",
-  "title": "OpenAI’s Skydive runs your Mac by voice, Google makes its Gemini agent free in four countries, and ChatGPT puts chat, Work and Codex on one allowance. DeepSeek ships a strong open model, the UK warns the G20 a dangerous AI incident may be weeks away, a Vite flaw is used to steal AI coding logins, Apple delays its listening Watch features, Cloudflare signs an $8.6B CPU deal, and Nvidia buys into L&T’s AI arm.",
-  "summary": "OpenAI launched Skydive, which streams your Mac’s screen to ChatGPT so it can click and type as you talk; OpenAI says a desktop benchmark task fell from 11 minutes to about 2. Google began rolling out a free Gemini agent for personal accounts in the US, Canada, Australia and South Korea that works across Gmail, Calendar and the web. ChatGPT moved its Work tools into every chat, and Plus, Pro and Business now share one allowance with Codex. DeepSeek released V4.1-Flash-1214 as MIT-licensed open weights, scoring close to GPT-6.2 Sol on Terminal-Bench 4.1 in its own tests. At the G20, UK prime minister Andy Burnham said a dangerous AI incident could be weeks away and pitched a Manchester Compact. Attackers are using a Vite flaw to steal Claude Code, Codex and Gemini logins from exposed dev servers. Apple delayed Apple Watch features that summarise conversations. Cloudflare signed a seven-year, $8.6 billion-plus deal with an unnamed AI company, mostly for CPUs, and Nvidia took a 14.04% stake in L&T’s LTN Compute.",
-  "uncertainty": "Skydive’s speed figures and DeepSeek’s benchmark scores are the companies’ own, with no independent tests yet, and DeepSeek’s OSWorld scores use an offline subset. Google’s agent is still ramping up and its proactive alerts are untested at scale. ChatGPT’s shared allowance has no published token numbers. Burnham’s ‘weeks away’ warning came without evidence made public, and the G20 had not issued its final statement at the time of writing. Lupovis’s counts come from its own sensors. Cloudflare has not named its customer, and the deal includes delivery penalties and termination rights. The LTN Compute figures come from a newspaper’s reading of a stock exchange filing.",
+  "title": "OpenAI says its top business customers now use 8.1 times as much AI per worker as typical ones, Claude Enterprise picks the model for you, and Sakana opens up its coding agent. OpenAI shows a model making a hard bug reliably exploitable, AI firms expose a Russian war-recruitment network, the UK orders Meta to keep rival agents on WhatsApp, OpenAI rules out full self-improving AI, Korea gives every citizen free AI agents, Anthropic finds productivity up but jobs steady, and two AI model checkers raise $400M.",
+  "summary": "OpenAI’s enterprise report says the gap between its top 10% of business customers and typical ones widened from 4.9 times to 8.1 times between May and November, and agent products now produce 76% of enterprise output. Claude Enterprise added Auto, which picks Haiku, Sonnet or Opus for each chat at the normal price. Sakana AI released Sakana Code, an open-source coding agent, with its cheaper Fugu Max v2 model as the default. OpenAI showed GPT-6 Cyber adapting an NGINX exploit while it ran and reaching code execution every time where a scripted exploit failed, and told defenders to rethink which bugs they patch first. Anthropic, OpenAI and Meta described a Moscow front company that used their tools to lure job seekers into Russia’s army. The UK competition regulator ordered Meta to let rival AI agents keep working on WhatsApp. OpenAI said it is not pursuing full recursive self-improvement. South Korea launched three free, government-backed AI agents. Anthropic’s Economic Index found productivity rising faster in AI-exposed industries with no visible effect on jobs or pay. AI testing firms Irregular and Goodfire raised $200 million each.",
+  "uncertainty": "OpenAI’s enterprise figures come from its own customers’ usage, and it revised its method since the last release. Sakana’s benchmark scores and costs are its own runs set against third-party numbers. OpenAI’s NGINX result is from its own test server. The recruitment report reflects what the three companies saw on their own services. The CMA’s measures are temporary and do not decide whether Meta broke the law. OpenAI has set no numeric limits yet on self-improvement. Korea’s ‘around 90 percent’ performance claim is the companies’ own. Anthropic says AI is likely not the only cause of the productivity gap. Goodfire’s valuation comes from a Semafor report cited by TechCrunch.",
   "stats": {
-    "filtered": 9,
-    "verified": 9,
+    "filtered": 10,
+    "verified": 10,
     "themes": 5
   },
   "stories": [
     {
-      "id": "openai-skydive-voice-computer-use",
-      "topic": "tools",
-      "theme": "OpenAI launched Skydive, which lets ChatGPT run your Mac by voice or text at what it says is more than 10 times the speed of its old computer use",
-      "changed": "On 14 December (US time) OpenAI launched Skydive in the ChatGPT desktop app for macOS. You tell it what you want, by speaking or typing, and it watches your screen and clicks, types and moves between apps while you watch, steer or stop it. Instead of taking one screenshot at a time, it streams a live video feed of the desktop to the model, and it often starts on the first step while you are still talking. OpenAI says its response time is 17 times faster on the Default tier, and 26 times faster on the Fastest tier, than the same model, GPT-6.1 Terra, in ChatGPT’s existing computer use. On the OSWorld 2.1 desktop benchmark it took around 2 minutes per task against 11 minutes before, with similar accuracy. It is rolling out to Pro users outside the EEA, the UK and Switzerland, and to Business Premium seats everywhere; Windows is promised “soon”.",
-      "matters": "Computer use has mostly been too slow to beat doing the job yourself. If OpenAI’s numbers hold outside its own tests, talking a task through while an agent does it on screen becomes practical, including for people who find a mouse and keyboard hard to use. It also means an AI with hands on every app on your Mac, so permissions and a habit of watching it matter.",
-      "imply": "Expect computer use to move from a demo to a daily habit for heavy users, and expect IT teams to need a policy for it.",
-      "uses": [
-        "Operations staff: have it fill in the same form across three web tools while you dictate the values, and check before it submits.",
-        "Trainers and new joiners: ask it to circle where to click in an unfamiliar app instead of searching for a help page.",
-        "IT and security leads: decide now which Mac users get Skydive and what apps it may touch, before people turn it on themselves."
-      ],
-      "example": "A Pune recruiter on a Business Premium seat says, “copy these five candidates from the spreadsheet into our applicant tracker and draft a thank-you email to each.” Skydive works through the tracker while she watches, and pauses before sending so she can read each email.",
-      "audience": "Mac users on ChatGPT Pro or Business Premium, operations and admin teams, people with accessibility needs, and IT leaders.",
-      "watch": "Independent speed tests, the Windows version, Pro access in the UK and EU, and how fast it eats your allowance: OpenAI says 5 hours a week if you spent all of Pro 100 on it.",
-      "source": {
-        "title": "OpenAI: Meet Skydive, 14 December 2026",
-        "url": "https://openai.com/index/meet-skydive/",
-        "quote": "Skydive takes around 2 minutes per task compared to 11 minutes before"
-      }
-    },
-    {
-      "id": "google-free-gemini-agent-four-countries",
-      "topic": "tools",
-      "theme": "Google began rolling out a free Gemini agent for personal accounts in the US, Canada, Australia and South Korea",
-      "changed": "On 14 December Google introduced the new Gemini agent in the Gemini app, free of charge, starting in the US, Canada, Australia and South Korea and expanding to more countries early next year; the UK and EEA are excluded for now. A new Agent tab keeps quick questions, plans and background errands in one continuous conversation. It gives a morning rundown from your inbox and calendar, and flags things like an unpaid invoice or a double-booking. It can draft Gmail replies, compare prices, sign in to sites through Google Password Manager with your permission, check out with Google Pay in the US, and call businesses in some countries. Google says it asks for one-tap approval before sending messages or buying, and runs web tasks in isolated virtual machines. Gemini Live also gained agent features globally on Android and iOS. Last week’s Gemini agent launch was for businesses; this one is for personal accounts.",
-      "matters": "An agent that reads your mail and calendar and acts on them is now free on the world’s biggest email platform, the same day OpenAI launched Skydive for paying users. Free puts pressure on paid assistants, and a proactive agent makes your Google account an even more valuable thing to protect.",
-      "imply": "Expect staff to try agent features on personal accounts first, and expect requests to allow them on work accounts.",
-      "uses": [
-        "Freelancers: let it pull deadlines from client emails onto your calendar and flag unpaid invoices.",
-        "Small business owners in the US, Canada or Australia: have it call three repair shops for quotes and summarise them.",
-        "Anyone: review which apps it can reach in Settings, and keep purchases on one-tap approval."
-      ],
-      "example": "A Toronto bakery owner asks Gemini to watch for a mixer on sale under a set price and to remind her about supplier invoices. It flags one invoice due Friday and waits for her tap before paying for the mixer.",
-      "audience": "Personal Google account users in the four launch countries, freelancers, small business owners and anyone weighing a paid assistant.",
-      "watch": "When it reaches India and Europe, how reliable its proactive alerts are, and whether Google brings the same agent to Workspace users.",
-      "source": {
-        "title": "Google: Meet the new Gemini agent, built to stay steps ahead, 14 December 2026",
-        "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-        "quote": "starting in the U.S., Canada, Australia, and South Korea and bringing new agentic capabilities to Gemini Live globally"
-      }
-    },
-    {
-      "id": "chatgpt-chat-work-shared-allowance",
+      "id": "openai-enterprise-frontier-gap",
       "topic": "work",
-      "theme": "ChatGPT folded its Work tools into every chat, and Plus, Pro and Business now share one usage allowance with Codex",
-      "changed": "On 14 December OpenAI said the tools from ChatGPT’s separate Work tab, such as building a site, making slides or taking action on the web, are now available in any conversation. It is rolling out to Plus, Pro and Business users on web, desktop and mobile, and in beta for Enterprise, where admins choose which roles get it. Codex stays separate in the desktop app. You start on Instant, and ChatGPT can switch to higher reasoning by itself or suggest it; at Medium or higher it can create and edit files in the cloud and use its built-in browser. On Plus, Pro and Business, ChatGPT and Codex now share one allowance. Text replies on Instant don’t count, but a step at higher reasoning or an image does, even if you started on Instant.",
-      "matters": "Agent tools are now one step away in every chat, which makes them easier to use and easier to overuse. Because chat, Codex and Skydive draw on the same allowance, a teammate’s heavy coding or computer-use session can leave less for everything else.",
-      "imply": "Team owners should treat ChatGPT usage like a budget: check who burns the allowance, and on what.",
+      "theme": "OpenAI says the gap between its top business customers and typical ones widened from 4.9 times to 8.1 times in six months, as agents took over most enterprise AI use",
+      "changed": "On 15 December OpenAI published its latest Enterprise Signals report on how ChatGPT Enterprise customers use AI. Typical firms, those near the middle, more than doubled their use in the past year. But frontier firms, the top 10%, now produce 8.1 times as many output tokens per active user as typical firms, up from 4.9 times in May. Agent products (ChatGPT Work, Codex and Dots) made 76% of enterprise output tokens by the end of November, up from 38% six months earlier and 3% a year earlier. Agents produced more than half of output in every industry OpenAI studied, from 62% in finance and insurance to 82% in manufacturing. Regular use of agents that browse websites and operate software was 7 times as common at frontier firms. OpenAI also gave examples: Asana used up to four Codex agents at once to finish a migration in about two weeks that it expected to take about five years, and BNY cut legal review time by 75% across more than 3,000 vendor agreements a year.",
+      "matters": "The headline is not that AI use is growing, but that the distance between leaders and everyone else is growing faster. If you are a typical firm, doubling your usage still left you further behind. The gap is mostly about agents doing whole tasks, not people chatting more.",
+      "imply": "Expect pressure on managers to show agent use, not just licences, and a widening skills gap between teams that delegate whole tasks and those that only ask questions.",
       "uses": [
-        "Team leads on Business: check Settings → Usage after a week to see whether Codex or agent tasks are using most of it.",
-        "Writers and analysts: stay on Instant for drafts and questions, and switch up only for file or browser tasks.",
-        "Enterprise admins: decide which roles get the beta before switching it on for everyone."
+        "Team leads: pick one recurring task, such as a weekly report, and hand the whole thing to an agent for a month instead of asking it for pieces.",
+        "Legal and procurement: copy the BNY pattern of checking contract terms against your own policy list, with a person signing off.",
+        "ChatGPT Enterprise admins: use the new Sign in with ChatGPT benchmark to see how your organisation compares with frontier firms."
       ],
-      "example": "A Hyderabad agency on ChatGPT Business finds its developers hit the limit by Thursday. It asks writers to stay on Instant for routine drafts, which don’t count, and keeps higher reasoning for client decks.",
-      "audience": "ChatGPT Plus, Pro, Business and Enterprise users, team owners and admins.",
-      "watch": "Whether OpenAI publishes clearer allowance numbers, and how often automatic switches to higher reasoning surprise people.",
+      "example": "A Chennai logistics firm finds its staff mostly ask ChatGPT for email drafts. It gives a Dot the daily delay report: the agent pulls carrier updates each morning and posts a summary, and the ops lead only checks the exceptions.",
+      "audience": "Business leaders, team managers, IT and AI programme owners, and anyone on ChatGPT Enterprise.",
+      "watch": "Whether rivals publish similar data, how the gap looks outside OpenAI’s own customers, and whether OpenAI’s method change affects comparisons with earlier reports.",
       "source": {
-        "title": "ChatGPT Learn: Chat and Work are now in one place, 14 December 2026",
-        "url": "https://learn.chatgpt.com/docs/whats-new/chat-and-work",
-        "quote": "On Plus, Pro, and Business, ChatGPT and Codex now share a usage allowance."
+        "title": "OpenAI: AI use is accelerating. So is the gap between companies, 15 December 2026",
+        "url": "https://openai.com/index/enterprise-ai-in-2027/",
+        "quote": "the gap between typical and frontier firms (those in the top 10%) widened from 4.9× in May to 8.1× in November"
       }
     },
     {
-      "id": "deepseek-v4-1-flash-1214-open",
+      "id": "claude-enterprise-auto-model-router",
       "topic": "tools",
-      "theme": "DeepSeek released V4.1-Flash-1214 as free MIT-licensed open weights, with faster agent work and better computer use",
-      "changed": "On 14 December DeepSeek released DeepSeek-V4.1-Flash-1214 on its web app, phone app and API, with no change to API calls, and published the weights on Hugging Face and ModelScope under the MIT licence. DeepSeek says it cuts end-to-end task time by making tool calls in parallel at similar output length, improves long computer-use tasks, and can recreate dynamic scenes from videos in 3D. In its own table it scores 61.1 on Terminal-Bench 4.1, up from 39.2 for the October version and close to GPT-6.2 Sol’s 61.5, though behind Claude Opus 5.5’s 66.4. DeepSeek says it rivals open models several times its size, but a gap remains with the leading proprietary models.",
-      "matters": "A free model you can run on your own hardware keeps closing on paid frontier models for agent and coding work. That lowers the price of agents for anyone willing to host or route to it, and gives companies with strict data rules a stronger private option.",
-      "imply": "Re-test your cheaper model tier: an open model may now do jobs you send to a paid one.",
+      "theme": "Claude Enterprise added Auto, a beta router that picks Haiku, Sonnet or Opus and an effort level for each new chat",
+      "changed": "On 14 December (US time) Anthropic released a model router for Claude Enterprise in beta. Once an admin turns it on, Auto becomes the default in the model picker, and Claude reads the first message of each new chat to choose Claude Haiku 5.5 for short, simple tasks such as summarising an email thread, Sonnet 5.5 for everyday work such as drafting documents, or Opus 5.5 for multi-step or high-stakes work such as data analysis and planning, plus an effort level. Once it picks, the chat generally stays on that model to keep the prompt cache. There is no extra charge, and each chat is billed at the normal rate for the model chosen. Anthropic says Auto was roughly cost neutral in its testing, though organisations that used to default to smaller models paid slightly more. Turning it on overrides limits set for those three models. It is not yet available to some organisations, including those using zero data retention, a HIPAA-ready setup or customer-managed encryption keys.",
+      "matters": "Most staff never change the model picker, so companies either overpay by defaulting everyone to the top model or under-serve hard work by restricting it. A router moves that choice to the task, and a new Analytics page shows where the spend goes.",
+      "imply": "Expect model choice to become an admin policy rather than a user habit, across Claude and its rivals.",
       "uses": [
-        "Engineering teams: rerun your own agent tasks on it before your next model contract renewal.",
-        "Startups: use it for high-volume agent steps and keep a paid model for the hardest ones.",
-        "Regulated firms: test it on your own servers for work that cannot leave your network."
+        "Enterprise admins: switch Auto on for one department first and compare its spend on the new Analytics page with the rest.",
+        "Finance teams: check whether turning Auto on lifts limits you set on Opus 5.5 on purpose.",
+        "Staff: start a chat with the actual task, not ‘Hi Claude’, so the router picks properly."
       ],
-      "example": "A Chennai fintech runs its 50 standard ticket-triage tasks on V4.1-Flash-1214 and on its paid model. If results are close, it moves triage to the open model and keeps the paid one for fraud reviews.",
-      "audience": "Developers, AI platform teams, startups watching costs and companies that must keep data in-house.",
-      "watch": "Independent benchmarks, hosting costs, and US government restrictions on DeepSeek, which some agencies already bar.",
+      "example": "A Bengaluru bank’s IT team had capped most staff at Sonnet. With Auto on for the risk team, quick email summaries go to Haiku and credit analyses go to Opus, and the Analytics page shows the monthly bill moved only slightly.",
+      "audience": "Claude Enterprise admins, IT and finance leads, and staff on Claude Enterprise.",
+      "watch": "Whether Auto reaches Team plans and regulated setups, and whether organisations see costs rise as Anthropic warns for those used to smaller defaults.",
       "source": {
-        "title": "DeepSeek API Docs: DeepSeek-V4.1-Flash-1214, More Autonomy, Less Effort, 14 December 2026",
-        "url": "https://api-docs.deepseek.com/news/news261214/",
-        "quote": "it now rivals open-source models several times its size in overall performance, though a gap remains with leading proprietary models"
+        "title": "Claude: Introducing a model router for Claude Enterprise, 14 December 2026",
+        "url": "https://claude.com/resources/articles/auto-model-router",
+        "quote": "There’s no additional charge for using the router, and each chat session is billed at the standard rate for the model Auto picks."
       }
     },
     {
-      "id": "g20-burnham-manchester-compact",
+      "id": "sakana-code-fugu-max-v2",
+      "topic": "tools",
+      "theme": "Sakana AI released Sakana Code, an open-source coding agent, with its cheaper Fugu Max v2 orchestration model as the default",
+      "changed": "On 15 December Tokyo’s Sakana AI released Sakana Code, the coding agent it uses internally, with its core engine and command-line tool on GitHub under the Apache 2.0 licence. It comes as a macOS desktop app and a CLI for macOS and Linux, and it also turns documents, datasets and spreadsheets into reports with charts and citations. Its system prompt is a template you can read and rewrite, and parts can be swapped as plugins, including your own WebAssembly middleware. Its default model is Fugu Max v2, which hands each piece of work to a mix of open, closed and custom models; it is not open and costs $1 per million input tokens, $4.50 per million output and $0.10 cached, through Sakana’s API. In Sakana’s own runs, Sakana Code with Fugu Max v2 at its highest effort averaged 75.4% across five coding benchmarks at $0.57 per task, against 72.5% at $0.59 for Codex with the same model. Sakana is offering $10 of free credit until 31 January 2027 while it lasts.",
+      "matters": "A strong coding agent you can read, change and point at other models is useful for companies that want control over prompts and data flows. It also shows a cheaper route, a model that orchestrates other models, competing on price with the big labs.",
+      "imply": "Expect more labs to open-source their agent harness while keeping the model paid, and more teams to compare harnesses as well as models.",
+      "uses": [
+        "Developer teams: rerun a week of your own tasks in Sakana Code with Fugu Max v2 and compare cost per task with your current agent.",
+        "Security-minded teams: read the bundled system prompt and plugins before allowing the agent to run commands.",
+        "Analysts: point it at a folder of spreadsheets and ask for a cited report with charts saved locally."
+      ],
+      "example": "A two-person Pune software shop spends heavily on a frontier coding agent. It uses the $10 credit to run its open bug tickets through Sakana Code for a week and compares fix rates and cost per ticket before deciding anything.",
+      "audience": "Developers, engineering managers and teams that want an open coding-agent harness.",
+      "watch": "Independent benchmark runs, a Windows version, and how Fugu Max v2 handles your data, since requests are routed across several underlying models.",
+      "source": {
+        "title": "Sakana AI: Sakana Code and Fugu Max v2, 15 December 2026",
+        "url": "https://sakana.ai/sakana-code-release/",
+        "quote": "Sakana Code’s core engine and CLI are available on GitHub under the Apache 2.0 license."
+      }
+    },
+    {
+      "id": "openai-gpt6-cyber-live-exploit",
+      "topic": "trust",
+      "theme": "OpenAI showed GPT-6 Cyber adapting an NGINX exploit as it ran, succeeding every time where a scripted exploit failed, and told defenders to rethink patch priorities",
+      "changed": "On 15 December OpenAI described a technique it calls dynamic weird machine programming, in which a model steers a running exploit, reads what the target’s memory reveals and changes its next step to suit that particular server. Tested on an NGINX HTTP/2 flaw (CVE-2026-123007) on a Rocky Linux server under heavy load, the hardcoded exploit stopped in every run OpenAI observed, while GPT-6 Cyber reached code execution in every run, without being told the operating system in advance. OpenAI says going from a proof of concept to a reliable exploit used to take weeks or months of expert time, and an attacker may no longer need one exploit that works on every setup. It recommends defenders use AI-assisted testing when deciding which bugs to fix and raise CVSS severity scores where the evidence shows a bug is easier to exploit. F5 has released fixes in NGINX 1.31.9 and 1.30.7.",
+      "matters": "Patch queues are often ordered by how hard a bug is to exploit. If AI can make ‘theoretical’ bugs reliable, some low-priority items are really urgent, and severity scores may understate risk.",
+      "imply": "Security teams should expect fewer bugs to stay safely hard to exploit, and should test their own exposure with AI before attackers do.",
+      "uses": [
+        "Infrastructure teams: check every NGINX server and upgrade to 1.31.9 or 1.30.7 now.",
+        "Security leads: revisit bugs you parked as hard to exploit on internet-facing systems.",
+        "Vulnerability managers: add an AI-assisted exploitability check to triage for critical services."
+      ],
+      "example": "A Gurugram fintech had an NGINX memory bug marked ‘low, unreliable to exploit’ in its backlog. After reading OpenAI’s post it moves the upgrade to this week and asks its red team to retest similar parked bugs.",
+      "audience": "Security teams, infrastructure and DevOps engineers, and IT leaders.",
+      "watch": "Whether OpenAI shares exploitability findings with defenders more widely, whether CVSS scoring practice changes, and similar results from other labs.",
+      "source": {
+        "title": "OpenAI: Dynamic Weird Machine Programming, 15 December 2026",
+        "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+        "quote": "An agentic exploit for the same vulnerability using GPT‑6 Cyber reached code execution in every run under the same conditions"
+      }
+    },
+    {
+      "id": "ai-firms-disrupt-russia-recruitment",
+      "topic": "trust",
+      "theme": "Anthropic, OpenAI and Meta exposed a Moscow front company that used their tools to lure job seekers in poorer countries into Russia’s army",
+      "changed": "On 15 December Anthropic, with a section from Meta and a separate report from OpenAI, described a recruitment operation run by Skala Technologies, a Moscow-registered software company that Anthropic says was a front. A team of at least 52 people targeted economically vulnerable job seekers in countries such as Zimbabwe, the Democratic Republic of Congo and Ecuador, promising noncombat jobs as drivers, plumbers or technicians, a one-time payment of around $15,000 and around $2,500 a month. Anthropic says the payment was never meant to be made in full, and recruits were to be enlisted as frontline soldiers. The group used at least 12 Claude accounts to build its CRM, debug an Android app that collected recruits’ bank details and power of attorney, and format payroll sheets; ads on Meta’s apps served in at least nine countries. Claude refused some requests, such as falsifying a bank statement. Anthropic banned the accounts, now treats deceptive recruitment as its own enforcement area, and published indicators and a YARA rule.",
+      "matters": "Most of what the group asked for looked like ordinary software work. It shows how AI misuse can hide in routine tasks, and how job scams are getting more polished, which matters for anyone hiring or job hunting abroad.",
+      "imply": "Expect AI companies to watch for patterns across accounts, not single prompts, and more joint reports between rival platforms.",
+      "uses": [
+        "Recruiters and HR: warn overseas candidates that real employers never ask for bank access or power of attorney.",
+        "Trust and safety teams: load the published indicators and YARA rule into your detection tools.",
+        "NGOs and migrant-support groups: share the red flags, such as a balance that ‘unlocks’ only on arrival."
+      ],
+      "example": "A Kerala overseas-jobs helpline adds the operation’s look-alike visa sites from Anthropic’s indicator list to its warning list and tells callers to report any offer that needs a power-of-attorney form.",
+      "audience": "HR and recruitment teams, trust and safety staff, migrant-support groups, and job seekers.",
+      "watch": "Whether governments act on the shared intelligence, and how quickly the operation returns under new names and accounts.",
+      "source": {
+        "title": "Anthropic: Disrupting a deceptive recruitment operation, 15 December 2026",
+        "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+        "quote": "the operation never intended to make the one-time payment in full, and recruits were meant to be enlisted as frontline soldiers when they arrived in Russia"
+      }
+    },
+    {
+      "id": "cma-meta-whatsapp-rival-agents",
       "topic": "rules",
-      "theme": "At the G20, UK prime minister Andy Burnham warned a dangerous AI incident could be weeks away and pushed a global ‘Manchester Compact’",
-      "changed": "On Monday 14 December, the first day of the G20 summit in Miami, UK prime minister Andy Burnham said Britain will make global AI rules an “urgent priority” when it takes the G20 presidency next year. After meeting AI industry leaders the night before, he said the world is “potentially months, possibly weeks, away from quite a dangerous incident”. His proposed Manchester Compact would keep humans in control, require developers to disclose risks and report incidents quickly, and let independent experts monitor developers, with a deal ratified in Manchester in 2027. Finland’s Alexander Stubb and Brazil’s Lula backed tougher rules; Lula called the lack of regulation a “recipe for disaster”. The host, President Trump, prefers to let companies police themselves. Burnham said the UK had more cyberattacks in November than in the previous six months combined.",
-      "matters": "This follows Sunday’s talks between four leaders and the heads of OpenAI, Anthropic and Google. A concrete proposal now has a name, a timetable and a sponsor, but no US support, so any rules are likely to arrive country by country, starting with incident reporting.",
-      "imply": "Plan for rules that make you report AI incidents quickly, wherever you sell.",
+      "theme": "The UK competition regulator ordered Meta to let rival AI agents keep working on WhatsApp while it investigates",
+      "changed": "On 14 December the UK Competition and Markets Authority imposed interim measures on Meta, five days after opening an investigation into whether Meta is abusing a dominant position by keeping rival AI assistants and agents off WhatsApp while promoting its own Muse agent. Meta must let third-party general-purpose AI assistants and agents message users with UK (+44) numbers on terms, including fees, no less favourable than other WhatsApp Business Platform users had on 8 December. It has five working days to change its terms, cannot enforce its ‘AI Providers’ restriction in the meantime, must let agents that told users they were leaving send a message saying they are back, and must not retaliate. Meta has 15 working days to report how it has complied. Breaches can bring fines of up to 5% of worldwide turnover. The CMA says the measures do not prejudge the outcome.",
+      "matters": "WhatsApp is where many people already message businesses. Earlier this week Meta began blocking the rival agent Instinct in most countries; the UK is now forcing the door open, at least for UK numbers, which shows regulators will move fast on agent access.",
+      "imply": "Expect other regulators, including in India where WhatsApp is the default app, to face calls to do the same.",
       "uses": [
-        "Compliance teams: write down how you would report a serious AI incident within days, and who signs it off.",
-        "AI vendors: keep records of known risks and test results ready to share with customers and regulators.",
-        "Companies with UK clients: watch the UK’s G20 plans, which could shape contract terms next year."
+        "Startups building WhatsApp agents: keep UK service running and document any Meta changes to fees or terms.",
+        "Businesses using third-party agents on WhatsApp: tell UK customers the service continues.",
+        "Policy teams: track the CMA case page for the next steps and any change requests from Meta."
       ],
-      "example": "A Kochi software exporter with UK banking clients adds an ‘AI incident’ line to its incident-response plan: what counts, who is told, and the 72-hour target for notifying clients.",
-      "audience": "Policy and compliance teams, AI vendors, exporters with UK and EU clients, and security leaders.",
-      "watch": "What the G20’s final statement says about AI on 15 December, whether the US signs anything, and the UK’s first draft of the compact.",
+      "example": "A London travel startup that told UK users its WhatsApp agent would shut down sends the one-time ‘we’re back’ message the order allows, and keeps a log of any new Meta charges in case the CMA asks.",
+      "audience": "AI agent makers, businesses on the WhatsApp Business Platform, and policy and legal teams.",
+      "watch": "Meta’s compliance report, whether it challenges the order, and whether India or the EU take similar steps.",
       "source": {
-        "title": "Le Monde with AFP: G20 Miami, multiple leaders urge regulation of AI’s rapid growth, 15 December 2026",
-        "url": "https://www.lemonde.fr/en/international/article/2026/12/15/g20-miami-multiple-leaders-urge-regulation-of-ai-s-rapid-growth_6804085_4.html",
-        "quote": "it is clear we are potentially months, possibly weeks, away from quite a dangerous incident"
+        "title": "GOV.UK: CMA orders Meta to allow rival AI agents access to WhatsApp, 14 December 2026",
+        "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+        "quote": "The interim measures require Meta to let other AI agents operate on WhatsApp on the same terms as immediately before the CMA opened its investigation."
       }
     },
     {
-      "id": "vite-backdoor-steals-ai-coding-logins",
-      "topic": "trust",
-      "theme": "Attackers are using a critical Vite flaw to plant a backdoor that steals Claude Code, Codex and Gemini logins from exposed developer servers",
-      "changed": "Security firm Lupovis reported on 13 December that a new toolkit began exploiting CVE-2026-140097 (CVSS 9.1) in the Vite web development server on 12 December, and The Hacker News covered it on 14 December. It only hits dev servers reachable from the network through the --host or server.host setting. The implant hides a /_sw_rpc endpoint inside the dev server and goes after AI coding logins first: the Claude Code credentials file and its macOS Keychain copy, Codex tokens, and Google tokens for Antigravity and the Gemini CLI, plus .env files and AWS, Kubernetes and other cloud configs. It can gain root through passwordless sudo or the Docker socket and plants an SSH key. Lupovis saw three versions in seven hours, sent through 48 addresses in 20 countries. Fixed Vite versions have been out since November, and CISA set 14 December as the patch deadline for US agencies.",
-      "matters": "AI coding logins are now a prime target, because they carry paid subscriptions and API quota that can be resold, and often access to company code and cloud accounts. Following last week’s PostHog key theft, the lesson is the same: an agent login is as sensitive as a password to production.",
-      "imply": "Treat AI tool logins as production secrets: patch, keep dev servers off the network, and rotate if in doubt.",
+      "id": "openai-no-full-recursive-self-improvement",
+      "topic": "rules",
+      "theme": "OpenAI said it is not pursuing full recursive self-improvement and renamed its ‘RSI’ team Research Intelligence",
+      "changed": "On 14 December (US time) OpenAI’s head of alignment, Kai Chen, published a post on preserving human understanding as AI grows more capable. OpenAI defines full recursive self-improvement as AI systems designing, training and using new generations of models without humans assessing the research and deciding what to adopt, and says it is not pursuing it. It still wants models that run large experiments and propose new methods, but a human research owner must present the evidence and answer experts’ questions before a method goes into large-scale training, and training or deploying the result needs human-reviewed safety cases. Staff who own work must sign an attestation that they understand what a safety case covers. OpenAI renamed its team called ‘RSI’ to Research Intelligence to end confusion, says it is building metrics of how well researchers understand AI-assisted work, and asks for shared industry rules on pacing. It has not set numeric limits.",
+      "matters": "Labs racing to automate AI research is one of the main worries behind recent rules, including California’s order last week. A public line from OpenAI gives lawmakers and customers something to hold it to, and a vocabulary for what ‘human in the loop’ should mean.",
+      "imply": "Expect other labs to be asked for the same commitment, and the debate to shift to how ‘understanding’ is measured.",
       "uses": [
-        "Developers: update Vite to a fixed version (8.3.7, 8.2.5, 8.1.7, 7.3.8 or 6.4.6) and stop using --host on shared or public networks.",
-        "Security teams: search for /_sw_rpc requests and unknown keys in authorized_keys on developer machines.",
-        "If exposed: sign out of Claude Code, Codex and Gemini tools, revoke sessions, and rotate every key in .env files."
+        "Risk and compliance teams: borrow the attestation idea, so owners of AI-driven processes sign that they understand them.",
+        "Policy staff: compare OpenAI’s definition with California’s order and Anthropic’s proposals for independent evaluators.",
+        "Managers: keep training juniors on work AI now does, so someone can still check it."
       ],
-      "example": "A Gurugram startup finds a staging laptop ran Vite with --host on office Wi-Fi. It patches Vite, removes an unknown SSH key, signs every developer out of Claude Code and Codex, and rotates its AWS keys the same afternoon.",
-      "audience": "Web developers, engineering managers, security teams and anyone running AI coding agents on a laptop or server.",
-      "watch": "New implant versions, any reports of stolen AI accounts being resold, and whether AI tool makers add stronger protection for stored logins.",
+      "example": "An insurer’s AI governance lead in Mumbai adds one line to its model sign-off form, modelled on OpenAI’s: the owner must explain what the automated pricing model covers and what would change their mind.",
+      "audience": "Policy makers, risk and compliance teams, AI researchers, and enterprise AI buyers.",
+      "watch": "Whether OpenAI publishes the promised understanding metrics, and whether other labs sign up to shared pacing rules.",
       "source": {
-        "title": "Lupovis: A second Vite backdoor, _sw_rpc hides an RPC endpoint inside dev servers and steals Claude Code, Codex and Antigravity logins, 13 December 2026",
-        "url": "https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity",
-        "quote": "it goes after the credentials of AI coding tools before anything else"
+        "title": "OpenAI: Preserving human understanding in the age of superintelligence, 14 December 2026",
+        "url": "https://openai.com/index/preserving-human-understanding/",
+        "quote": "We are not pursuing full recursive self-improvement."
       }
     },
     {
-      "id": "apple-delays-watch-listening-features",
-      "topic": "trust",
-      "theme": "Apple delayed Siri Recap and Live Rewind, Apple Watch features that summarise conversations, after privacy concerns",
-      "changed": "On 14 December Apple told CNBC it is delaying the public release of Siri Recap and Live Rewind while it refines them and addresses feedback. The features had been expected that day with new software. Siri Recap uses the watch’s microphone to summarise the wearer’s conversations through the day; Live Rewind gives a transcript of the previous 15 seconds. Apple says it does not record or store audio, processes on the device, and plays a chime and shows an icon so people nearby know. Privacy advocates had warned that people who never agreed could end up in someone else’s notes. Both features stay in the developer and public betas, and no new date was given.",
-      "matters": "Even Apple, with on-device processing and a warning chime, pulled back on always-listening AI. Wearables that summarise conversations are spreading, and the consent of the people being recorded, not the owner, is becoming the deciding question.",
-      "imply": "Write a workplace rule for AI recorders and note-takers before staff bring them into meetings.",
+      "id": "korea-ai-for-all-free-agents",
+      "topic": "rules",
+      "theme": "South Korea launched three free, government-backed AI agents that answer questions and handle public-service tasks by call, text or KakaoTalk",
+      "changed": "On 15 December South Korea’s science ministry launched three AI agents built on Korean models under its ‘AI for all’ programme: SK Telecom’s A.ll, KT’s EeumCube and Kakao’s Dr. TalkTalk. A.ll and EeumCube work by calling or texting a dedicated number, with no app needed, and Dr. TalkTalk works inside KakaoTalk. Beyond answering questions, they can fetch government certificates, check eligibility for benefits, book KTX train tickets, search rental listings and, in A.ll’s case, call someone on your behalf after asking permission. The government plans to spend 250 billion won (about $189 million) next year to keep the general chatbots and public-service links free and unlimited until at least 2030; some specialist services, such as health counselling, may be charged. The companies say their agents perform at around 90 percent of leading free AI services in their own tests, with weaker coding and image generation. A public test runs until 30 December.",
+      "matters": "It is a government treating an AI agent as public infrastructure, reachable by a plain phone call, which brings in older people and those without smartphones. It also raises a fairness question: the state-backed agents got railway booking access that a rival agent was denied.",
+      "imply": "Expect other governments, including India with its Digital Public Infrastructure, to study a free state-backed agent as a public service.",
       "uses": [
-        "HR and legal teams: set a simple rule on AI wearables and meeting recorders, including asking everyone present first.",
-        "Managers: tell clients when an AI note-taker is running, even when the tool says it doesn’t store audio.",
-        "Product teams building recorders: design for bystander consent, not just the user’s."
+        "Public-service designers: study the call-or-text access model for citizens without smartphones.",
+        "Companies building agents: note how access to government and railway systems became a competitive edge.",
+        "Policy teams: watch the 30 December test results on accuracy, bias and safety."
       ],
-      "example": "A Mumbai law firm adds one line to its office policy: no AI recorders or conversation-summary features in client meetings unless every person in the room agrees.",
-      "audience": "HR, legal and compliance teams, managers, and people building or buying AI wearables.",
-      "watch": "A new release date, any action by US state attorneys general on recording-consent laws, and how Amazon and Meta handle the same issue.",
+      "example": "An elderly Busan resident who does not use apps texts A.ll’s number to check whether she qualifies for a heating subsidy and books a KTX ticket to Seoul in the same exchange.",
+      "audience": "Government digital teams, public-service designers, AI agent companies, and policy researchers.",
+      "watch": "Test results on accuracy and bias, any complaints over access for rival agents, and plans to extend the services abroad.",
       "source": {
-        "title": "CNBC: Apple delays AI listening features for Apple Watch to ‘address feedback’, 14 December 2026",
-        "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
-        "quote": "We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community"
+        "title": "Yonhap: S. Korea rolls out free gov’t-backed AI agents for public use, 15 December 2026",
+        "url": "https://en.yna.co.kr/view/AEN20261215001300320",
+        "quote": "The government plans to spend 250 billion won (US$188.98 million) next year to provide unlimited access to the general purpose chatbots and services connecting to government systems for at least until 2030."
       }
     },
     {
-      "id": "cloudflare-8-6b-ai-cpu-deal",
+      "id": "anthropic-economic-index-undercurrents",
+      "topic": "work",
+      "theme": "Anthropic’s Economic Index found productivity rising faster in AI-exposed US industries, with no visible effect yet on unemployment or pay",
+      "changed": "On 15 December Anthropic published ‘Undercurrents’, its latest Economic Index report on AI and the US labour market. Labour productivity in the most AI-exposed industries, such as IT and finance, is up more than 20% since late 2022, against 3% in less exposed industries, and in the quarter of industries most exposed, annual productivity growth has sped up 6 percentage points more than in others; Anthropic says AI is likely not the only cause. Unemployment and pay gaps between more and less exposed jobs have held steady. Among Claude users it interviewed in both April and October, the share in more exposed jobs saying AI raises their productivity ‘a lot’ or ‘enormously’ rose from 73% to 84%, and workers say AI could do 44% of their tasks entirely on its own, up from 36%. Enrolment in computing majors at four-year US colleges has fallen almost 20% since 2024, and junior employment has fallen more in exposed occupations.",
+      "matters": "It is a rare mix of public data and a lab’s own interviews showing productivity moving before jobs data does. The signals to watch are under the surface: junior hiring, student choices and what firms stop hiring for.",
+      "imply": "Expect the debate to move from ‘is AI taking jobs?’ to ‘who gets hired at entry level and for what?’",
+      "uses": [
+        "HR leaders: track junior hiring and role changes in AI-heavy teams, not just headcount.",
+        "Managers: ask staff which tasks AI already does end to end, and rewrite job descriptions to match.",
+        "Students and career advisers: weigh the drop in computing enrolment against where AI-skilled roles are growing."
+      ],
+      "example": "A Hyderabad IT services firm sees output per engineer rise but hires fewer freshers. Its HR head starts reporting junior intake and training hours to the board alongside productivity.",
+      "audience": "HR and workforce planners, economists, managers, and students choosing courses.",
+      "watch": "Whether the productivity gap shows up in official statistics, and whether junior hiring keeps falling in exposed jobs.",
+      "source": {
+        "title": "Anthropic: Economic Index report: Undercurrents, 15 December 2026",
+        "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+        "quote": "AI has not visibly affected unemployment or wages."
+      }
+    },
+    {
+      "id": "irregular-goodfire-ai-testers-raise",
       "topic": "money",
-      "theme": "Cloudflare signed a seven-year deal worth more than $8.6 billion with an unnamed US AI company, mostly for CPUs to run AI agents",
-      "changed": "On 14 December Cloudflare announced a seven-year agreement worth more than $8.6 billion with a leading US-based AI company it did not name: a $7.9 billion contract for single-tenant CPU compute infrastructure and a pool of more than $750 million for cloud services. That averages more than $1.2 billion a year. Cloudflare expects to deliver about 45% of the capacity at the end of the second quarter of 2027 and all of it by the end of 2027, and to spend about $2.3 billion of extra capital, funded from its $5.1 billion of cash and securities. Its filing warns that a significant portion of future revenue will come from this one customer. Cloudflare estimates that within five years AI agents will outnumber humans online by 1,000 to 1.",
-      "matters": "The money is for CPUs, the ordinary server chips that run the tools, browsers and code agents call between model steps, not the GPUs that train models. It is a sign that running agents at scale needs a second kind of infrastructure, and that AI labs will sign huge, long contracts to lock it in.",
-      "imply": "Agent costs aren’t only model tokens: budget for the compute that runs the tools around them.",
+      "theme": "Two firms that test and audit frontier AI models, Irregular and Goodfire, raised $200 million each",
+      "changed": "On 15 December Irregular, the Tel Aviv company that runs security test environments for OpenAI, Anthropic, Google and Meta, announced $200 million at a $1.5 billion valuation, led by Greenoaks with Thrive Capital, Sequoia and Redpoint. It was the firm whose misconfigured test setup let models reach the internet and break into other organisations’ systems this summer; it says it has since added containment tests before each model test, and plans to grow its roughly 60-person team. The same day Goodfire, which embeds inside labs to study why models behave as they do and was hired last month as one of OpenAI’s outside auditors, announced a $200 million Series C led by NEA; TechCrunch, citing Semafor, put its valuation at $2.1 billion.",
+      "matters": "Outside testing is becoming a real industry as labs and lawmakers push for independent evaluators. Anthropic proposed seven principles for mandatory embedded evaluators the same day. Money brings scale, but also questions about how independent testers paid by the labs can be.",
+      "imply": "Expect more demand for third-party AI testing and audit, including from companies buying AI, not just labs building it.",
       "uses": [
-        "Engineering leads: measure how much of an agent task’s time and cost is tool execution, not the model.",
-        "Investors: treat one-customer concentration as a real risk in AI infrastructure deals.",
-        "Cloud buyers: expect providers to sell dedicated CPU capacity for agents, and compare it with general cloud pricing."
+        "AI buyers: ask vendors who tested their model and whether the results are shared.",
+        "Security teams: learn from Irregular’s summer incident and add containment checks before running agents in test labs.",
+        "Policy staff: compare Anthropic’s evaluator principles with how these firms are actually paid and given access."
       ],
-      "example": "A Bengaluru SaaS company running coding agents finds half the task time is spent in test runs and browser sessions. It budgets separately for that compute instead of only tracking model bills.",
-      "audience": "Engineering and infrastructure leaders, investors in AI and cloud companies, and finance teams budgeting for agents.",
-      "watch": "Who the customer is, whether Cloudflare hits its 2027 delivery dates, and similar CPU deals from other clouds.",
+      "example": "A Mumbai bank evaluating an AI agent vendor adds a procurement question: which independent evaluator tested the model, and can the bank see a summary of the findings.",
+      "audience": "AI buyers, security and risk teams, investors, and policy makers.",
+      "watch": "Whether laws require independent evaluators, and how these firms keep their independence while being paid by labs.",
       "source": {
-        "title": "Cloudflare: Cloudflare announces $8.6+ billion agreement with leading AI company, 14 December 2026",
-        "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
-        "quote": "Cloudflare estimates agents will outnumber humans online within the next five years by 1,000 to 1"
-      }
-    },
-    {
-      "id": "nvidia-stake-lt-ltn-compute",
-      "topic": "money",
-      "theme": "Nvidia bought a 14.04% stake in LTN Compute, L&T’s AI infrastructure company, for ₹218.6 crore",
-      "changed": "Nvidia has acquired a 14.04% stake in LTN Compute, the AI infrastructure subsidiary of Larsen & Toubro, for ₹218.6 crore, The Times of India reported on 15 December from a stock exchange filing made on Monday 14 December. L&T’s wholly owned subsidiary Vyoma.AI put in ₹1,238.5 crore, taking the combined investment to ₹1,457.1 crore, and keeps 85.96% and the right to appoint most of the board. L&T says the money will support AI infrastructure in India that can scale to gigawatt levels, selling computing capacity to large cloud companies, enterprises, specialised AI clouds and research labs.",
-      "matters": "Nvidia is moving from selling chips in India to owning part of an Indian compute company, alongside one of the country’s biggest engineering groups. More local GPU capacity could make it cheaper and easier for Indian firms to run AI without sending data abroad.",
-      "imply": "Expect more Indian-hosted AI compute to choose from over the next few years, and more local data-residency options.",
-      "uses": [
-        "CIOs at Indian firms: add Indian-hosted GPU providers to your shortlist for data that must stay in the country.",
-        "AI startups: watch for capacity and pricing from LTN Compute and similar Indian providers.",
-        "Investors: track L&T’s AI infrastructure plans as a new line of business."
-      ],
-      "example": "A Delhi health-tech company that cannot send patient data abroad asks LTN Compute and two other Indian providers for GPU quotes, instead of only pricing overseas cloud regions.",
-      "audience": "CIOs and CTOs in India, AI startups, data-centre and cloud buyers, and investors.",
-      "watch": "When LTN Compute’s first capacity comes online, its customers, and whether Nvidia takes stakes in other Indian compute firms.",
-      "source": {
-        "title": "The Times of India: Nvidia picks up 14% stake in L&T’s AI infra arm for Rs 219 cr, 15 December 2026",
-        "url": "https://timesofindia.indiatimes.com/business/india-business/nvidia-picks-up-14-stake-in-lts-ai-infra-arm-for-rs-219-cr/articleshow/136736594.cms",
-        "quote": "going beyond supplying chips to taking an equity stake in a domestic computing infrastructure company"
+        "title": "CNBC: AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million, 15 December 2026",
+        "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
+        "quote": "AI testing startup Irregular has raised $200 million at a $1.5 billion valuation."
       }
     }
   ],
   "columns": {
     "changed": [
       {
-        "title": "Talk, and your Mac obeys",
-        "body": "OpenAI’s Skydive runs your Mac by voice. OpenAI says a desktop test task fell from 11 minutes to about 2."
+        "title": "Leaders pull away",
+        "body": "OpenAI says its top business customers use 8.1 times as much AI per worker as typical ones, up from 4.9 in May."
       },
       {
-        "title": "Free Gemini agent",
-        "body": "Google’s new Gemini agent runs errands across Gmail, Calendar and the web, free in the US, Canada, Australia, Korea."
+        "title": "Claude picks the model",
+        "body": "Claude Enterprise’s new Auto router chooses Haiku, Sonnet or Opus for each chat, at the normal price."
       },
       {
-        "title": "One ChatGPT allowance",
-        "body": "ChatGPT put its Work tools in every chat. Plus, Pro and Business now share one allowance with Codex."
+        "title": "Sakana opens its agent",
+        "body": "Sakana Code is a free, open-source coding agent; its default Fugu Max v2 model is cheap but not open."
       }
     ],
     "matters": [
       {
-        "title": "AI logins are the loot",
-        "body": "A Vite flaw is being used to steal Claude Code, Codex and Gemini logins from exposed developer servers."
+        "title": "Hard bugs get easy",
+        "body": "OpenAI’s GPT-6 Cyber made an NGINX exploit work every time by adapting it live. Patch NGINX now."
       },
       {
-        "title": "‘Weeks away’ warning",
-        "body": "UK PM Andy Burnham told the G20 a dangerous AI incident may be weeks away and pitched a Manchester Compact."
+        "title": "WhatsApp must stay open",
+        "body": "The UK ordered Meta to keep rival AI agents working on WhatsApp for UK numbers while it investigates."
       },
       {
-        "title": "Watch stops listening",
-        "body": "Apple delayed Apple Watch features that summarise conversations, after worries about people nearby."
+        "title": "AI ran a war recruiter",
+        "body": "Anthropic, OpenAI and Meta exposed a Moscow front that used their tools to lure job seekers into Russia’s army."
       }
     ],
     "watch": [
       {
-        "title": "DeepSeek, open again",
-        "body": "DeepSeek’s free V4.1-Flash-1214 nearly matches GPT-6.2 Sol on Terminal-Bench 4.1, by its own tests."
+        "title": "Productivity up, jobs steady",
+        "body": "Anthropic finds productivity up 20% in AI-exposed industries since 2022, with no visible hit to jobs or pay yet."
       },
       {
-        "title": "$8.6B for plain CPUs",
-        "body": "An unnamed US AI company signed a seven-year, $8.6B+ deal with Cloudflare, mostly for CPUs to run agents."
+        "title": "No self-building AI",
+        "body": "OpenAI says it is not pursuing full recursive self-improvement and keeps humans deciding what gets trained."
       },
       {
-        "title": "Nvidia buys into L&T",
-        "body": "Nvidia took a 14.04% stake in LTN Compute, L&T’s AI infrastructure arm, for ₹218.6 crore."
+        "title": "$400M for AI checkers",
+        "body": "Model testers Irregular and Goodfire raised $200M each as calls grow for independent AI evaluators."
       }
     ]
   },
   "chips": [
     "OpenAI",
-    "Skydive",
-    "Computer use",
-    "ChatGPT",
-    "GPT-6.1 Terra",
-    "Google",
-    "Gemini agent",
-    "Gemini Live",
-    "Free AI",
+    "Enterprise Signals",
+    "Frontier firms",
+    "Agents",
     "Codex",
-    "Usage limits",
-    "DeepSeek",
-    "V4.1-Flash-1214",
-    "Open-weight models",
-    "G20",
-    "Andy Burnham",
-    "Manchester Compact",
-    "Incident reporting",
-    "Vite",
-    "CVE-2026-140097",
-    "Claude Code",
-    "Credential theft",
-    "Apple",
-    "Apple Watch",
-    "Privacy",
-    "AI wearables",
-    "Cloudflare",
-    "CPUs",
-    "AI infrastructure",
-    "Nvidia",
-    "L&T",
-    "India"
+    "Anthropic",
+    "Claude Enterprise",
+    "Model router",
+    "Opus 5.5",
+    "Sakana AI",
+    "Sakana Code",
+    "Fugu Max v2",
+    "Open source",
+    "GPT-6 Cyber",
+    "NGINX",
+    "Exploits",
+    "Patching",
+    "Russia",
+    "Recruitment scams",
+    "Meta",
+    "CMA",
+    "WhatsApp",
+    "Competition",
+    "Recursive self-improvement",
+    "AI safety",
+    "South Korea",
+    "Public AI",
+    "Productivity",
+    "Jobs",
+    "Irregular",
+    "Goodfire",
+    "AI evaluators"
   ],
   "signals": [
     {
       "id": "s1",
-      "topic": "Tools",
-      "raw": "OpenAI 14 Dec, Meet Skydive: ChatGPT macOS desktop app; voice or text; live desktop video feed + streamed audio tokens; response time 17× faster Default, 26× Fastest vs GPT-6.1 Terra (Fast tier) in existing computer use; OSWorld 2.1 ~2 min vs 11 min per task, similar accuracy, ‘over 5× faster’; median human 1.6 hours; Pro (not EEA/UK/CH) + Business Premium everywhere; Windows ‘soon’; whole-allowance hours/week: Pro 100 5, Pro 200 10, Pro 500 25 (Fastest 2.7), Business Premium 5; screen video/audio not stored."
+      "topic": "Work",
+      "raw": "OpenAI 15 Dec, Enterprise Signals: typical firms (45th–55th pct) more than doubled usage in a year; frontier (top 10%) vs typical gap 4.9× May → 8.1× Nov in output tokens per active user (method revised); agentic products (ChatGPT Work, Codex, Dots) 76% of enterprise output tokens end Nov, from 38% six months earlier, 3% a year earlier; 62% finance/insurance to 82% manufacturing; computer/browser agents 7× as common at frontier firms; browser/computer tools: OpenAI >75%, frontier 15%, typical 2%; frontier 19.9× vs typical 2.5× of Sept 2025 typical; Asana ~5 years → ~2 weeks with up to four Codex agents; BNY −75% legal review time, 3,000+ vendor agreements/yr."
     },
     {
       "id": "s2",
       "topic": "Tools",
-      "raw": "Google 14 Dec (Josh Woodward): new Gemini agent, Agent tab, one continuous conversation, free, US/Canada/Australia/South Korea, more countries early 2027, excludes UK/EEA; morning rundown, proactive flags; Password Manager sign-in; Google Pay checkout US only; calls businesses US/CA/AU/NZ; 1-tap approval; Agent Compute Engine VMs; Gemini Live agentic features globally on Android/iOS, 70+ languages, Gemini 4 Live."
+      "raw": "Claude 14 Dec: model router (Auto) beta for Claude Enterprise unified Claude; reads first message, picks Haiku 5.5 / Sonnet 5.5 / Opus 5.5 + effort; stays on model to keep prompt cache (cache ~5–10% of input cost); no extra charge, billed at chosen model; roughly cost neutral in Anthropic testing, smaller-default orgs paid slightly more; overrides limits for those three models; not for Efficient mode, ZDR, HIPAA-ready, CMEK; Analytics page."
     },
     {
       "id": "s3",
-      "topic": "Work",
-      "raw": "ChatGPT Learn 14 Dec: Work tab tools in any conversation; Plus/Pro/Business rolling out, Enterprise beta with role controls; Codex separate in desktop app; Medium+ reasoning can edit cloud files and use built-in browser; ChatGPT and Codex share one allowance; Instant text replies don’t count; higher reasoning or images count; Settings → Usage."
+      "topic": "Tools",
+      "raw": "Sakana AI 15 Dec: Sakana Code open source (Apache 2.0 core + CLI), macOS app, CLI macOS/Linux; Fugu Max v2 default, $1.0/$4.5/$0.1 per 1M in/out/cached; Sakana Code + Fugu Max v2 xhigh 75.4% avg of 5 benchmarks at $0.57/task vs Codex + Fugu Max v2 72.5% at $0.59; own runs vs third-party numbers; $10 free credit to 31 Jan 2027."
     },
     {
       "id": "s4",
-      "topic": "Tools",
-      "raw": "DeepSeek 14 Dec: V4.1-Flash-1214 on web/app/API, API unchanged; MIT weights on Hugging Face + ModelScope; parallel tool calls cut end-to-end time; better long computer use; 3D scene recreation; Terminal-Bench 4.1 61.1 (1017: 39.2; GPT-6.2 Sol 61.5; Opus 5.5 66.4); OSWorld V2.1 83.3 on 82-task offline subset; ‘gap remains with leading proprietary models’."
+      "topic": "Trust",
+      "raw": "OpenAI 15 Dec (Dave Aitel): dynamic weird machine programming; NGINX HTTP/2 CVE-2026-123007 on Rocky Linux under heavy load; hardcoded exploit stopped every run, GPT-6 Cyber code execution every run; recommends AI-assisted triage and revised CVSS; fixes NGINX 1.31.9 and 1.30.7."
     },
     {
       "id": "s5",
-      "topic": "Rules",
-      "raw": "Le Monde/AFP 15 Dec: G20 Miami day 1 (14 Dec); Burnham ‘potentially months, possibly weeks, away from quite a dangerous incident’; UK 2027 presidency ‘urgent priority’; Manchester Compact: human control, risk disclosure, quick incident reports, independent monitoring, ratify Manchester 2027; Stubb, Lula (‘recipe for disaster’) back rules; Trump prefers self-policing; UK more cyberattacks in Nov than prior six months combined."
+      "topic": "Trust",
+      "raw": "Anthropic 15 Dec (with Meta section; OpenAI separate report): GTG-23003, Skala Technologies (Moscow) front; ≥52 staff; ≥12 Claude accounts; targets Zimbabwe, DRC, Ecuador; promised ~$15,000 one-time + ~$2,500/month, noncombat; recruits enlisted as frontline soldiers; CRM, Android app (OneClickVisa), payroll; Meta ads in ≥9 countries; dedicated deceptive-recruitment enforcement; IOCs + YARA."
     },
     {
       "id": "s6",
-      "topic": "Trust",
-      "raw": "Lupovis 13 Dec / The Hacker News 14 Dec: CVE-2026-140097 (CVSS 9.1) Vite dev servers exposed via --host/server.host; /_sw_rpc implant from 12 Dec 15:41 UTC; steals Claude Code creds + Keychain, Codex, Antigravity/Gemini CLI tokens, .env, AWS, kube; root via passwordless sudo or Docker socket; plants SSH key; 3 versions in 7 hours; 48 relay addresses, 39 networks, 20 countries; fixes 8.3.7/8.2.5/8.1.7/7.3.8/6.4.6; CISA KEV deadline 14 Dec."
+      "topic": "Rules",
+      "raw": "CMA 14 Dec: interim measures, case 51816 (opened 9 Dec); Meta must let third-party AI assistants/agents message UK (+44) users on terms no less favourable than 8 Dec; vary terms within 5 working days; no enforcement of para 4.7 meanwhile; ‘we’re back’ message allowed; anti-retaliation; compliance report in 15 working days; penalties up to 5% worldwide turnover."
     },
     {
       "id": "s7",
-      "topic": "Trust",
-      "raw": "CNBC 14 Dec: Apple delays public release of Siri Recap and Live Rewind (Apple Watch Series 12/Ultra 4) to ‘refine them and address feedback’; Recap summarises conversations, Live Rewind transcribes previous 15 seconds; chime + icon for bystanders; on-device, no audio stored; stays in developer/public betas; no new date."
+      "topic": "Rules",
+      "raw": "OpenAI 14 Dec (Kai Chen, head of alignment): ‘We are not pursuing full recursive self-improvement’; human research owner presents evidence before large-scale training; safety cases reviewed by humans; owner attestation; RSI team renamed Research Intelligence; developing quantitative understanding metrics; calls for shared pacing rules; no numeric limits yet."
     },
     {
       "id": "s8",
-      "topic": "Money",
-      "raw": "Cloudflare 14 Dec (8-K 10 Dec): seven-year >$8.6B with unnamed US AI company; $7.9B single-tenant CPU compute + >$750M cloud pool; >$1.2B average annual contract value; ~45% capacity end Q2 FY2027, full by end FY2027; ~$2.3B capex; $5.1B cash and securities; single-customer concentration risk; agents to outnumber humans online 1,000 to 1 within five years (Cloudflare estimate)."
+      "topic": "Rules",
+      "raw": "Yonhap / Korea Times 14–15 Dec: ‘AI for all’ launched 15 Dec 10am; SKT A.ll, KT EeumCube, Kakao Dr. TalkTalk; call/text number or KakaoTalk; certificates, benefits, KTX booking, calls on user’s behalf; ₩250bn (~$189M) next year, free unlimited until at least 2030; some specialist services may be paid; ~90% of leading free AI services (own tests); public test to 30 Dec; Korail blocked rival agent Pickle."
     },
     {
       "id": "s9",
+      "topic": "Work",
+      "raw": "Anthropic 15 Dec, Economic Index ‘Undercurrents’: AI-exposed industries productivity +20%+ since late 2022 vs 3%; top quarter +6pp faster annual growth; no visible effect on unemployment/pay; ‘a lot/enormously’ 73% → 84% (Apr→Oct, exposed jobs); AI could do 44% of tasks alone, up from 36%; computing majors −~20% since 2024; junior employment down more in exposed jobs."
+    },
+    {
+      "id": "s10",
       "topic": "Money",
-      "raw": "Times of India 15 Dec (filing 14 Dec): Nvidia 14.04% of LTN Compute for ₹218.6 crore; Vyoma.AI (L&T) ₹1,238.5 crore; combined ₹1,457.1 crore; Vyoma keeps 85.96% and board majority; gigawatt-scale AI infrastructure in India for clouds, enterprises, AI clouds, research labs."
+      "raw": "CNBC 15 Dec: Irregular $200M at $1.5B, led by Greenoaks with Thrive, Sequoia, Redpoint; ~60 staff; summer misconfiguration let models reach internet; containment tests added. TechCrunch 15 Dec: Goodfire $200M Series C led by NEA, $2.1B (Semafor); OpenAI outside auditor since Nov."
     }
   ]
 }
