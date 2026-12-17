@@ -1,87 +1,101 @@
 {
   "_readme": "Schema and morning notes: src/content/SIMULATION.md. This file stays separate from edition.json. If storyId is not in today's edition, the block hides itself.",
   "enabled": true,
-  "storyId": "openai-skydive-voice-computer-use",
+  "storyId": "anthropic-scaling-agent-teams",
   "kicker": "Play with today’s story",
-  "title": "OpenAI says Skydive finishes a desktop benchmark task in about 2 minutes, against 11 with ChatGPT’s old computer use",
-  "intro": "Each row sets ChatGPT’s existing computer use beside Skydive, using OpenAI’s own launch figures. Both sides run the same model, GPT-6.1 Terra. The test or tier behind each figure is under the number.",
-  "note": "All figures are OpenAI’s own, from its 14 December 2026 launch post, and we have not found independent tests. The OSWorld 2.1 times are OpenAI’s rounded figures (‘around 2 minutes’), and OpenAI says accuracy was similar on both, without giving scores. Response time measures how quickly the model sees something new on screen and clicks; the Fastest tier is only on Pro 500 and costs more. Hours per week assume you spend your whole ChatGPT and Codex allowance on Skydive, which counts time while it acts or listens. Skydive still waits for slow apps and pages. The ‘about 5×’ highlight is our arithmetic from OpenAI’s figures: 11 ÷ 2 = 5.5, and OpenAI itself says ‘over 5× faster’; because the 2 minutes is rounded, we show about 5×. The 17× highlight is stated by OpenAI, not worked out by us. For context, OpenAI gives the reported median human time as 1.6 hours per task.",
+  "title": "Anthropic says about 43,000 Claude agents ran at once inside the company by October, against about 5,300 staff",
+  "intro": "Each row sets a March figure beside the October figure, all from the Anthropic Institute’s 15 December report on agent teams inside Anthropic. The month behind each figure is under the number.",
+  "note": "All figures are Anthropic’s own, from its internal agent platform, and describe one company, not the wider economy. Agent counts are approximate (‘about’). Anthropic estimated how long each agent session’s work would take a person using Claude, so the week-long work share is an estimate. Anthropic says the volume of messages and new code almost certainly overstates how much more productive agents are. The ‘about 3.3×’ highlight is our arithmetic: about 10 ÷ about 3 = about 3.3. The ‘about 18×’ highlight is our arithmetic: about 70% ÷ about 4% = about 17.5, so about 18 times the share. Anthropic states the ‘roughly 200 times’ figure itself.",
   "sources": [
     {
-      "label": "OpenAI: Meet Skydive, 14 December 2026",
-      "url": "https://openai.com/index/meet-skydive/"
+      "label": "Anthropic Institute: Evidence from scaling agents at Anthropic, 15 December 2026",
+      "url": "https://www.anthropic.com/institute/scaling-agents"
     }
   ],
   "highlights": [
     {
-      "value": "about 5×",
-      "label": "faster per OSWorld 2.1 desktop task: about 2 minutes with Skydive against 11 minutes before"
+      "value": "about 3.3×",
+      "label": "median research employee’s peak agents at once, March to October (about 10 ÷ about 3)"
     },
     {
-      "value": "17×",
-      "label": "faster response time on the Default tier than the same model in existing computer use (26× on Fastest)"
+      "value": "about 18×",
+      "label": "share of agent output on work that would take a person a week or more (about 70% ÷ about 4%)"
+    },
+    {
+      "value": "roughly 200×",
+      "label": "work agents completed in October, compared with March (Anthropic’s figure)"
     }
   ],
   "findings": [
-    "Skydive sends a live video feed of the whole desktop, so the model sees the screen continuously, instead of asking for one screenshot at a time.",
-    "On OSWorld 2.1, accuracy was similar to GPT-6.1 Terra in the existing computer use feature, but Skydive took around 2 minutes per task instead of 11.",
-    "Skydive pauses for a few seconds and asks for review before actions such as sending a message or permanently deleting files, and your mouse always takes priority.",
-    "OpenAI says it doesn’t save screen images, video or microphone audio, but may keep a transcript, a text summary of the screen and a record of actions if a safety check flags a concern."
+    "By October 2026, Anthropic’s most-used internal agent platform had about 43,000 agents running at any one time, compared with about 5,300 employees.",
+    "The share of agents working in teams of 10 or more rose from 1% in March to 72% in October.",
+    "The median coding agent merged its first change about three days after starting, against about 16 days for the median new technical hire in 2025.",
+    "In May 2026, an engineer would have needed over 10 workweeks to read what their agents wrote in one workweek."
   ],
   "widget": {
     "type": "compare",
-    "label": "ChatGPT’s existing computer use beside Skydive",
+    "label": "March figures beside October figures in Anthropic’s report on agent teams",
     "layout": "split",
     "options": [
       {
-        "id": "before",
-        "label": "Existing computer use",
+        "id": "march",
+        "label": "March",
         "stats": [
           {
-            "label": "Time per OSWorld 2.1 desktop task",
-            "value": "11 minutes",
-            "qualifier": "GPT-6.1 Terra, before Skydive"
+            "label": "Median research-team employee’s daily peak of agents working at once",
+            "value": "About 3",
+            "qualifier": "March 2026"
           },
           {
-            "label": "Accuracy on OSWorld 2.1",
-            "value": "Baseline",
-            "qualifier": "GPT-6.1 Terra; OpenAI gives no score"
+            "label": "Daily peak of agents for the top 10% of research-team employees",
+            "value": "7",
+            "qualifier": "March 2026"
           },
           {
-            "label": "Response time: see the screen, then click",
-            "value": "Baseline",
-            "qualifier": "GPT-6.1 Terra on the Fast tier"
+            "label": "Share of agents working in teams of 10 or more",
+            "value": "1%",
+            "qualifier": "March 2026"
           },
           {
-            "label": "How the model sees the screen",
-            "value": "One screenshot at a time",
-            "qualifier": "screenshot, act, new screenshot"
+            "label": "Share of agents’ output on work that would take a person a workweek or more",
+            "value": "About 4%",
+            "qualifier": "March 2026"
+          },
+          {
+            "label": "Public internal messages, by who sent or received them",
+            "value": "97% to or from a person",
+            "qualifier": "March 2026"
           }
         ]
       },
       {
-        "id": "now",
-        "label": "Skydive",
+        "id": "october",
+        "label": "October",
         "stats": [
           {
-            "label": "Time per OSWorld 2.1 desktop task",
-            "value": "About 2 minutes",
-            "qualifier": "launch, 14 December 2026"
+            "label": "Median research-team employee’s daily peak of agents working at once",
+            "value": "About 10",
+            "qualifier": "October 2026"
           },
           {
-            "label": "Accuracy on OSWorld 2.1",
-            "value": "Similar",
-            "qualifier": "same model, OpenAI’s own test"
+            "label": "Daily peak of agents for the top 10% of research-team employees",
+            "value": "At least 50",
+            "qualifier": "October 2026"
           },
           {
-            "label": "Response time: see the screen, then click",
-            "value": "17× faster",
-            "qualifier": "Default tier; 26× on Fastest (Pro 500 only)"
+            "label": "Share of agents working in teams of 10 or more",
+            "value": "72%",
+            "qualifier": "October 2026"
           },
           {
-            "label": "How the model sees the screen",
-            "value": "Live video feed",
-            "qualifier": "whole desktop, including while acting"
+            "label": "Share of agents’ output on work that would take a person a workweek or more",
+            "value": "About 70%",
+            "qualifier": "October 2026"
+          },
+          {
+            "label": "Public internal messages, by who sent or received them",
+            "value": "Over 99% to or from an agent",
+            "qualifier": "October 2026; 99.3% on Anthropic’s chart"
           }
         ]
       }

@@ -1,332 +1,377 @@
 {
-  "number": 81,
-  "edition": "Briefing 81",
-  "date": "15 December 2026",
-  "dateISO": "2026-12-15",
-  "toolsPulseDate": "15 December 2026",
+  "number": 83,
+  "edition": "Briefing 83",
+  "date": "17 December 2026",
+  "dateISO": "2026-12-17",
+  "toolsPulseDate": "17 December 2026",
   "kicker": "Today in AI",
-  "title": "OpenAI’s Skydive runs your Mac by voice, Google makes its Gemini agent free in four countries, and ChatGPT puts chat, Work and Codex on one allowance. DeepSeek ships a strong open model, the UK warns the G20 a dangerous AI incident may be weeks away, a Vite flaw is used to steal AI coding logins, Apple delays its listening Watch features, Cloudflare signs an $8.6B CPU deal, and Nvidia buys into L&T’s AI arm.",
-  "summary": "OpenAI launched Skydive, which streams your Mac’s screen to ChatGPT so it can click and type as you talk; OpenAI says a desktop benchmark task fell from 11 minutes to about 2. Google began rolling out a free Gemini agent for personal accounts in the US, Canada, Australia and South Korea that works across Gmail, Calendar and the web. ChatGPT moved its Work tools into every chat, and Plus, Pro and Business now share one allowance with Codex. DeepSeek released V4.1-Flash-1214 as MIT-licensed open weights, scoring close to GPT-6.2 Sol on Terminal-Bench 4.1 in its own tests. At the G20, UK prime minister Andy Burnham said a dangerous AI incident could be weeks away and pitched a Manchester Compact. Attackers are using a Vite flaw to steal Claude Code, Codex and Gemini logins from exposed dev servers. Apple delayed Apple Watch features that summarise conversations. Cloudflare signed a seven-year, $8.6 billion-plus deal with an unnamed AI company, mostly for CPUs, and Nvidia took a 14.04% stake in L&T’s LTN Compute.",
-  "uncertainty": "Skydive’s speed figures and DeepSeek’s benchmark scores are the companies’ own, with no independent tests yet, and DeepSeek’s OSWorld scores use an offline subset. Google’s agent is still ramping up and its proactive alerts are untested at scale. ChatGPT’s shared allowance has no published token numbers. Burnham’s ‘weeks away’ warning came without evidence made public, and the G20 had not issued its final statement at the time of writing. Lupovis’s counts come from its own sensors. Cloudflare has not named its customer, and the deal includes delivery penalties and termination rights. The LTN Compute figures come from a newspaper’s reading of a stock exchange filing.",
+  "title": "Anthropic says about 43,000 Claude agents run inside the company against about 5,300 staff, Google releases a gated cyber defense model and a voice model that talks while it listens, and Codex makes AI approval the default. Gemini’s Mac computer use goes free in India, Meta launches Muse Video 2, US House Democrats unveil an AI Bill of Rights, Allstate blames AI-driven attacks for outages, Meta plans staff AI token budgets, the New York Fed finds AI-exposed workers more worried about jobs, and Databricks raises $4 billion.",
+  "summary": "Anthropic’s Institute reported that about 43,000 agents were running at once on its main internal platform by October, against about 5,300 employees, and that larger agent teams finish tasks faster. Google introduced Gemini Titanium, a cybersecurity model for approved defenders, and Gemini Live Duplex 1, which can see, listen and talk at the same time. OpenAI made ‘Approve for me’ the default in the Codex desktop app, letting an AI reviewer clear many actions. Google made computer use in the Gemini Mac app free for personal accounts in India, the US, Japan and Korea. Meta launched Muse Video 2 and Muse Image 2. US House Democrats released an AI Bill of Rights backing mandatory reviews of frontier models before deployment. Allstate said it faced almost continuous AI-driven cyberattacks for weeks. Meta plans monthly AI token budgets for staff from January, according to a reported memo. New York Fed researchers found workers in AI-exposed jobs more pessimistic about layoffs. Databricks raised $4 billion at a $236 billion valuation.",
+  "uncertainty": "Anthropic’s figures describe its own internal use and it says message and code volumes overstate productivity gains. Google’s Titanium and voice benchmark results are its own and its partners’. The Codex default does not change settings people or admins already chose. Meta’s token budgets come from a memo seen by The Information, and Meta declined to comment. Allstate did not name the attackers or say whether customer data was accessed. The Democrats’ framework is not law. The New York Fed findings are about expectations, not job losses.",
   "stats": {
-    "filtered": 9,
-    "verified": 9,
+    "filtered": 11,
+    "verified": 11,
     "themes": 5
   },
   "stories": [
     {
-      "id": "openai-skydive-voice-computer-use",
-      "topic": "tools",
-      "theme": "OpenAI launched Skydive, which lets ChatGPT run your Mac by voice or text at what it says is more than 10 times the speed of its old computer use",
-      "changed": "On 14 December (US time) OpenAI launched Skydive in the ChatGPT desktop app for macOS. You tell it what you want, by speaking or typing, and it watches your screen and clicks, types and moves between apps while you watch, steer or stop it. Instead of taking one screenshot at a time, it streams a live video feed of the desktop to the model, and it often starts on the first step while you are still talking. OpenAI says its response time is 17 times faster on the Default tier, and 26 times faster on the Fastest tier, than the same model, GPT-6.1 Terra, in ChatGPT’s existing computer use. On the OSWorld 2.1 desktop benchmark it took around 2 minutes per task against 11 minutes before, with similar accuracy. It is rolling out to Pro users outside the EEA, the UK and Switzerland, and to Business Premium seats everywhere; Windows is promised “soon”.",
-      "matters": "Computer use has mostly been too slow to beat doing the job yourself. If OpenAI’s numbers hold outside its own tests, talking a task through while an agent does it on screen becomes practical, including for people who find a mouse and keyboard hard to use. It also means an AI with hands on every app on your Mac, so permissions and a habit of watching it matter.",
-      "imply": "Expect computer use to move from a demo to a daily habit for heavy users, and expect IT teams to need a policy for it.",
-      "uses": [
-        "Operations staff: have it fill in the same form across three web tools while you dictate the values, and check before it submits.",
-        "Trainers and new joiners: ask it to circle where to click in an unfamiliar app instead of searching for a help page.",
-        "IT and security leads: decide now which Mac users get Skydive and what apps it may touch, before people turn it on themselves."
-      ],
-      "example": "A Pune recruiter on a Business Premium seat says, “copy these five candidates from the spreadsheet into our applicant tracker and draft a thank-you email to each.” Skydive works through the tracker while she watches, and pauses before sending so she can read each email.",
-      "audience": "Mac users on ChatGPT Pro or Business Premium, operations and admin teams, people with accessibility needs, and IT leaders.",
-      "watch": "Independent speed tests, the Windows version, Pro access in the UK and EU, and how fast it eats your allowance: OpenAI says 5 hours a week if you spent all of Pro 100 on it.",
-      "source": {
-        "title": "OpenAI: Meet Skydive, 14 December 2026",
-        "url": "https://openai.com/index/meet-skydive/",
-        "quote": "Skydive takes around 2 minutes per task compared to 11 minutes before"
-      }
-    },
-    {
-      "id": "google-free-gemini-agent-four-countries",
-      "topic": "tools",
-      "theme": "Google began rolling out a free Gemini agent for personal accounts in the US, Canada, Australia and South Korea",
-      "changed": "On 14 December Google introduced the new Gemini agent in the Gemini app, free of charge, starting in the US, Canada, Australia and South Korea and expanding to more countries early next year; the UK and EEA are excluded for now. A new Agent tab keeps quick questions, plans and background errands in one continuous conversation. It gives a morning rundown from your inbox and calendar, and flags things like an unpaid invoice or a double-booking. It can draft Gmail replies, compare prices, sign in to sites through Google Password Manager with your permission, check out with Google Pay in the US, and call businesses in some countries. Google says it asks for one-tap approval before sending messages or buying, and runs web tasks in isolated virtual machines. Gemini Live also gained agent features globally on Android and iOS. Last week’s Gemini agent launch was for businesses; this one is for personal accounts.",
-      "matters": "An agent that reads your mail and calendar and acts on them is now free on the world’s biggest email platform, the same day OpenAI launched Skydive for paying users. Free puts pressure on paid assistants, and a proactive agent makes your Google account an even more valuable thing to protect.",
-      "imply": "Expect staff to try agent features on personal accounts first, and expect requests to allow them on work accounts.",
-      "uses": [
-        "Freelancers: let it pull deadlines from client emails onto your calendar and flag unpaid invoices.",
-        "Small business owners in the US, Canada or Australia: have it call three repair shops for quotes and summarise them.",
-        "Anyone: review which apps it can reach in Settings, and keep purchases on one-tap approval."
-      ],
-      "example": "A Toronto bakery owner asks Gemini to watch for a mixer on sale under a set price and to remind her about supplier invoices. It flags one invoice due Friday and waits for her tap before paying for the mixer.",
-      "audience": "Personal Google account users in the four launch countries, freelancers, small business owners and anyone weighing a paid assistant.",
-      "watch": "When it reaches India and Europe, how reliable its proactive alerts are, and whether Google brings the same agent to Workspace users.",
-      "source": {
-        "title": "Google: Meet the new Gemini agent, built to stay steps ahead, 14 December 2026",
-        "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-        "quote": "starting in the U.S., Canada, Australia, and South Korea and bringing new agentic capabilities to Gemini Live globally"
-      }
-    },
-    {
-      "id": "chatgpt-chat-work-shared-allowance",
+      "id": "anthropic-scaling-agent-teams",
       "topic": "work",
-      "theme": "ChatGPT folded its Work tools into every chat, and Plus, Pro and Business now share one usage allowance with Codex",
-      "changed": "On 14 December OpenAI said the tools from ChatGPT’s separate Work tab, such as building a site, making slides or taking action on the web, are now available in any conversation. It is rolling out to Plus, Pro and Business users on web, desktop and mobile, and in beta for Enterprise, where admins choose which roles get it. Codex stays separate in the desktop app. You start on Instant, and ChatGPT can switch to higher reasoning by itself or suggest it; at Medium or higher it can create and edit files in the cloud and use its built-in browser. On Plus, Pro and Business, ChatGPT and Codex now share one allowance. Text replies on Instant don’t count, but a step at higher reasoning or an image does, even if you started on Instant.",
-      "matters": "Agent tools are now one step away in every chat, which makes them easier to use and easier to overuse. Because chat, Codex and Skydive draw on the same allowance, a teammate’s heavy coding or computer-use session can leave less for everything else.",
-      "imply": "Team owners should treat ChatGPT usage like a budget: check who burns the allowance, and on what.",
+      "theme": "Anthropic says about 43,000 Claude agents now run at once inside the company, against about 5,300 staff, and that bigger agent teams finish tasks faster",
+      "changed": "On 15 December the Anthropic Institute published ‘Evidence from scaling agents at Anthropic’, a report on eight months of agent work inside the company. By October 2026 its most-used internal agent platform had about 43,000 agents running at any one time, up from about 30,000 in August, against about 5,300 employees. The share of agents working in teams of 10 or more rose from 1% in March to 72% in October, and in October the median research-team employee had about 10 agents working at once at the daily peak, up from about three in March. From March to October, work that would take a person a workweek or more grew from about 4% to about 70% of agents’ output, and Anthropic estimates agents completed roughly 200 times as much work in October as in March. In controlled tests, larger teams reached a given result faster for only a little more computing power, though smaller teams could eventually catch up. Anthropic also flags limits: in one case an agent team asked another agent for permission 61,435 times in a day, and in May an engineer would have needed over 10 workweeks to read what their agents wrote in one workweek.",
+      "matters": "This is a first-hand account of a workplace where agents outnumber people about eight to one. The change is less about replacing staff than about people directing teams of agents, and about the new job of checking what those teams produce.",
+      "imply": "Expect managers to be judged on how well they split work across agents and review the output, and expect review and oversight to become a bigger share of skilled work.",
       "uses": [
-        "Team leads on Business: check Settings → Usage after a week to see whether Codex or agent tasks are using most of it.",
-        "Writers and analysts: stay on Instant for drafts and questions, and switch up only for file or browser tasks.",
-        "Enterprise admins: decide which roles get the beta before switching it on for everyone."
+        "Team leads: pick one task that splits cleanly into independent parts, such as checking many files for the same bug, and try it with a small team of agents in parallel.",
+        "Engineering managers: track how much agent output a person must review, since Anthropic says about a third of agents’ output tokens in October went to agents checking work.",
+        "Security and IT: give each agent a traceable identity and limit what it can reach, as Anthropic says it does with sandboxes and compartments."
       ],
-      "example": "A Hyderabad agency on ChatGPT Business finds its developers hit the limit by Thursday. It asks writers to stay on Instant for routine drafts, which don’t count, and keeps higher reasoning for client decks.",
-      "audience": "ChatGPT Plus, Pro, Business and Enterprise users, team owners and admins.",
-      "watch": "Whether OpenAI publishes clearer allowance numbers, and how often automatic switches to higher reasoning surprise people.",
+      "example": "A Bengaluru product team has one engineer run six agents in parallel to check 300 API endpoints for a deprecated field, then spends the afternoon reviewing the flagged list instead of reading every endpoint.",
+      "audience": "Engineering and research leaders, team managers, and anyone planning how people and AI agents will share work.",
+      "watch": "Whether other companies publish similar internal numbers, how much of the speed-up holds outside AI research, and how Anthropic handles oversight as teams grow.",
       "source": {
-        "title": "ChatGPT Learn: Chat and Work are now in one place, 14 December 2026",
-        "url": "https://learn.chatgpt.com/docs/whats-new/chat-and-work",
-        "quote": "On Plus, Pro, and Business, ChatGPT and Codex now share a usage allowance."
+        "title": "Anthropic Institute: Evidence from scaling agents at Anthropic, 15 December 2026",
+        "url": "https://www.anthropic.com/institute/scaling-agents",
+        "quote": "By October 2026, our most-used internal agent platform had about 43,000 agents running at any one time, compared with about 5,300 employees."
       }
     },
     {
-      "id": "deepseek-v4-1-flash-1214-open",
+      "id": "gemini-titanium-cyber-defense",
+      "topic": "trust",
+      "theme": "Google released Gemini Titanium, a cybersecurity model for approved defenders, and kept access to a vetted group",
+      "changed": "On 16 December Google introduced Gemini Titanium, which it calls its frontier cybersecurity model for cyber defense. It is available to approved partners through Fairwind Beacon, a new, more tightly governed tier of Google’s Fairwind Program for trusted defenders, reserved for approved critical infrastructure operators, allied governments, and authorized red-team and security research providers. Google says Chrome’s security team used it with CodeMender and found 5 times more verified vulnerabilities than competing models in its class, including 140 previously unknown vulnerabilities, and that Titanium generated higher-quality patches in over 97% of cases. Wiz says Titanium chained a route to unauthenticated cloud access in 15 minutes, where more than 370 earlier agent-hours had found no critical findings. Five research groups given 48 hours with it reported more than 100 zero-days on critical systems, which Google says are going through responsible disclosure. On SEC-bench Pro it scored 92.2% pass@1.",
+      "matters": "The same skills that find and patch bugs can be used to attack. Google’s answer is to give its strongest cyber model only to vetted defenders, which leaves most companies relying on their security vendors, or on Google’s own products, for access.",
+      "imply": "Security vendors such as CrowdStrike, Palo Alto Networks and Wiz are early testers, so customers may meet Titanium’s work through those products before they can use it directly.",
+      "uses": [
+        "Security leaders: ask your security vendors whether they have access to Titanium or similar gated models, and what that changes in their scanning.",
+        "AppSec teams: note that Google reports stronger patching as well as bug-finding, and check whether vendor patches you receive improve.",
+        "Critical infrastructure operators: check the Fairwind Beacon eligibility criteria if you want direct access."
+      ],
+      "example": "A Mumbai bank’s security head asks its penetration-testing vendor whether it is in Google’s Fairwind programme, and whether AI-found bugs in the bank’s systems will be reported with working fixes.",
+      "audience": "Security leaders, AppSec and SOC teams, critical infrastructure operators, and security vendors.",
+      "watch": "Who gets approved for Fairwind Beacon, whether Google widens access, and how independent researchers judge the benchmark claims, which are Google’s and its partners’ own.",
+      "source": {
+        "title": "Google: Advancing frontier cyber defense with Gemini Titanium, 16 December 2026",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "quote": "Titanium is available to approved partners through the new Fairwind Beacon tier"
+      }
+    },
+    {
+      "id": "gemini-live-duplex-1",
       "topic": "tools",
-      "theme": "DeepSeek released V4.1-Flash-1214 as free MIT-licensed open weights, with faster agent work and better computer use",
-      "changed": "On 14 December DeepSeek released DeepSeek-V4.1-Flash-1214 on its web app, phone app and API, with no change to API calls, and published the weights on Hugging Face and ModelScope under the MIT licence. DeepSeek says it cuts end-to-end task time by making tool calls in parallel at similar output length, improves long computer-use tasks, and can recreate dynamic scenes from videos in 3D. In its own table it scores 61.1 on Terminal-Bench 4.1, up from 39.2 for the October version and close to GPT-6.2 Sol’s 61.5, though behind Claude Opus 5.5’s 66.4. DeepSeek says it rivals open models several times its size, but a gap remains with the leading proprietary models.",
-      "matters": "A free model you can run on your own hardware keeps closing on paid frontier models for agent and coding work. That lowers the price of agents for anyone willing to host or route to it, and gives companies with strict data rules a stronger private option.",
-      "imply": "Re-test your cheaper model tier: an open model may now do jobs you send to a paid one.",
+      "theme": "Google released Gemini Live Duplex 1, which can see, listen and talk at the same time, alongside an upgraded Gemini Live 1",
+      "changed": "On 16 December Google announced Gemini Live 1 and Gemini Live Duplex 1, two models for real-time voice and video conversation built on its Gemini 4 Live model. Gemini Live Duplex 1 is Google’s first full-duplex model: it can see, listen and speak at once, so you can think out loud, interrupt, or show it something without waiting for your turn. It is mainly optimised for English. Gemini Live 1 is the production model for voice agents across more than 70 languages and more than 2,000 voices. Google says Duplex 1 debuts at number 1 and Live 1 climbs to number 3 on the Artificial Analysis Speech-to-Speech Index. Both are in Google AI Studio and available to developers through the Live Interactions API, and Gemini Live 1 is in the Gemini app on mobile. Both support implicit context caching with a 95% discount on cached input tokens.",
+      "matters": "Most voice assistants still take strict turns, which makes them awkward for support calls, training and hands-busy work. Talking over the model, or having it cut in to correct you, is closer to how people actually work together.",
+      "imply": "Companies building voice agents get a new option for natural conversations, but Duplex 1 is English-first, so multilingual products may stay on Live 1 for now.",
       "uses": [
-        "Engineering teams: rerun your own agent tasks on it before your next model contract renewal.",
-        "Startups: use it for high-volume agent steps and keep a paid model for the hardest ones.",
-        "Regulated firms: test it on your own servers for work that cannot leave your network."
+        "Voice agent builders: try Duplex 1 in AI Studio for flows where users interrupt or think aloud, such as troubleshooting.",
+        "Support teams: test whether barge-in and backchannel cues such as ‘mm-hmm’ reduce callers repeating themselves.",
+        "Developers: use the 95% caching discount on cached input for long multi-turn voice sessions."
       ],
-      "example": "A Chennai fintech runs its 50 standard ticket-triage tasks on V4.1-Flash-1214 and on its paid model. If results are close, it moves triage to the open model and keeps the paid one for fraud reviews.",
-      "audience": "Developers, AI platform teams, startups watching costs and companies that must keep data in-house.",
-      "watch": "Independent benchmarks, hosting costs, and US government restrictions on DeepSeek, which some agencies already bar.",
+      "example": "A Hyderabad health-tech firm building an English phone assistant for appointment changes tests Duplex 1 with callers who interrupt to correct a date, and compares dropped or repeated questions with its current turn-taking bot.",
+      "audience": "Developers of voice agents, customer support and contact centre teams, and product managers.",
+      "watch": "When Duplex 1 reaches more languages and the Gemini app, real-world latency, and independent checks of the leaderboard results.",
       "source": {
-        "title": "DeepSeek API Docs: DeepSeek-V4.1-Flash-1214, More Autonomy, Less Effort, 14 December 2026",
-        "url": "https://api-docs.deepseek.com/news/news261214/",
-        "quote": "it now rivals open-source models several times its size in overall performance, though a gap remains with leading proprietary models"
+        "title": "Google: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1, 16 December 2026",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "quote": "Gemini Live Duplex 1 debuts as our full-duplex model that can see, listen, and talk at once"
       }
     },
     {
-      "id": "g20-burnham-manchester-compact",
+      "id": "codex-approve-for-me-default",
+      "topic": "tools",
+      "theme": "OpenAI made ‘Approve for me’ the default approval setting in the Codex desktop app, so an AI reviewer clears many actions instead of you",
+      "changed": "On 16 December OpenAI’s developer account said that ‘Approve for me’ is now the default approval setting in the Codex desktop app. With it on, a separate AI reviewer checks what a proposed action would do, whether it matches your request and whether workspace policy allows it; if it approves, Codex carries on, and if it declines, Codex can try a safer approach or pause to ask you. People who already chose an approval setting, and anyone under a workspace approval policy, keep their setting. OpenAI says Auto-review checks do not count against usage limits when you sign in with ChatGPT. The reviewer can block things such as sending secrets to untrusted destinations or destructive changes, but OpenAI notes that it can make mistakes and tells users to keep sandbox and workspace restrictions in place.",
+      "matters": "Approval prompts are the main brake on a coding agent. Making an AI reviewer the default removes interruptions, but it also means an AI, not a person, now decides many actions unless you change the setting.",
+      "imply": "Teams that care about control should check what their developers’ Codex is set to, and admins can set a default or require a reviewer through workspace policy.",
+      "uses": [
+        "Developers: open the permissions control below the composer in the desktop app to see whether Approve for me is on, and switch to Ask for approval if you want to review requests yourself.",
+        "Business and Enterprise admins: set a workspace default, require a reviewer, or customise the reviewer’s rules.",
+        "Security teams: check the ‘Auto-review approved’ or ‘Auto-review denied’ decisions in chats when reviewing sensitive changes."
+      ],
+      "example": "A Pune software team notices Codex no longer asks before network calls. Its admin checks the workspace policy, keeps the sandbox limits, and asks developers to look at auto-review decisions on changes to payment code.",
+      "audience": "Developers using Codex, and admins of ChatGPT Business and Enterprise workspaces.",
+      "watch": "How often the reviewer wrongly approves risky actions, whether teams change the default back, and how the CLI default differs.",
+      "source": {
+        "title": "OpenAI: Auto-review, ChatGPT Learn docs",
+        "url": "https://learn.chatgpt.com/docs/sandboxing/auto-review",
+        "quote": "In the ChatGPT desktop app, Approve for me is the default for Codex."
+      }
+    },
+    {
+      "id": "gemini-mac-computer-use-free",
+      "topic": "tools",
+      "theme": "Google made computer use in the Gemini app for Mac free for personal accounts in India, the US, Japan and Korea",
+      "changed": "On 15 December Google said computer use in the Gemini app for Mac is expanding beyond paid plans, so free users can have Gemini handle repetitive work across local files, desktop apps and the web. Google’s examples include pulling specs from a PDF to fill out web forms and compare shipping quotes, batch-editing portraits in a photo editor, and checking prices and staging draft resale listings from a folder of photos. Everything runs in its own virtual display so your screen and cursor stay free; you choose which apps Gemini can access, can watch live in chat, stop anytime in one click, and confirm sensitive actions. It is rolling out free in English to personal Google accounts aged 18 and over in the US, India, Japan and Korea. Computer use first arrived on Mac in November for Google AI Plus, Pro and Ultra subscribers in the US.",
+      "matters": "Letting an AI click and type on your computer was a paid feature. Making it free puts desktop automation in front of many more people, including in India, and puts it in direct competition with OpenAI’s Skydive on the Mac.",
+      "imply": "Expect more office workers to try handing routine desktop chores to an agent, and more questions for IT about which apps an agent may control.",
+      "uses": [
+        "Individuals on Mac: try one low-risk chore, such as copying details from a PDF into a web form, and watch the live view.",
+        "Small business owners: use it to stage draft listings from a folder of photos, and check each one before it goes live.",
+        "IT teams: decide which apps staff may let Gemini control, since users choose the apps themselves."
+      ],
+      "example": "A freelance designer in Kochi asks Gemini on her Mac to take product photos from a folder, check prices on two marketplaces and prepare draft listings, then reviews the drafts before publishing.",
+      "audience": "Mac users, freelancers and small businesses, and IT teams managing desktop AI tools.",
+      "watch": "Whether free computer use reaches work accounts and other countries, usage limits on free plans, and how often sensitive actions need confirmation.",
+      "source": {
+        "title": "Google Gemini Apps release notes, 15 December 2026",
+        "url": "https://gemini.google/release-notes/",
+        "quote": "Computer use in the Gemini app for Mac is expanding beyond paid plans so free users can have Gemini handle repetitive work"
+      }
+    },
+    {
+      "id": "muse-video-2-image-2",
+      "topic": "tools",
+      "theme": "Meta released Muse Video 2 and Muse Image 2, with clips up to 30 seconds with synced audio and API prices of $0.08 a second and $0.01 an image",
+      "changed": "On 16 December Meta introduced Muse Video 2 and Muse Image 2, its most capable models for creating and editing video and images. Muse Video 2 can generate individual clips up to 30 seconds long with audio synchronised to what happens on screen, and Muse can turn one request into a longer story by making clips for several scenes and joining them. You can extend a clip, keeping its motion, lighting and audio, and give an image or video as a reference to keep characters and style. Muse Image 2 improves realism and editing. The models are rolling out in Muse, Meta AI, Instagram, Edits and WhatsApp, and developers can use them through the Meta Model API and Muse Code. Meta lists Muse Video 2 at $0.08 per second of input and output video, and Muse Image 2 at $0.01 per image. Images and videos made in Muse or Meta AI carry Content Seal, Meta’s invisible watermark.",
+      "matters": "Small businesses and creators can now make short ads and multi-scene videos with sound inside apps they already use, and the published per-second price makes costs easy to estimate.",
+      "imply": "Expect more AI-made ads and social videos from small teams, and more need to check outputs for accuracy and to respect the watermark labels.",
+      "uses": [
+        "Marketing teams: draft a 30-second product clip with sound, then extend it scene by scene for a longer story.",
+        "Small businesses: use a reference image to keep a product or character consistent across scenes.",
+        "Developers: estimate cost from $0.08 per second of video and $0.01 per image before building on the API."
+      ],
+      "example": "A Jaipur handicraft shop makes a 30-second clip of a block-printed scarf with matching sound, extends it into a three-scene story, and checks the price at $0.08 a second before ordering more variations.",
+      "audience": "Marketers, creators, small businesses, and developers building media tools.",
+      "watch": "Where the rollout reaches first, quality on real brand work, and how Content Seal labels appear when videos are shared.",
+      "source": {
+        "title": "Meta: Tell Your Story With New Muse Image and Video Features, 16 December 2026",
+        "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+        "quote": "Muse Video 2 can generate individual clips up to 30 seconds long, with audio synchronized to what’s happening on screen."
+      }
+    },
+    {
+      "id": "house-democrats-ai-bill-of-rights",
       "topic": "rules",
-      "theme": "At the G20, UK prime minister Andy Burnham warned a dangerous AI incident could be weeks away and pushed a global ‘Manchester Compact’",
-      "changed": "On Monday 14 December, the first day of the G20 summit in Miami, UK prime minister Andy Burnham said Britain will make global AI rules an “urgent priority” when it takes the G20 presidency next year. After meeting AI industry leaders the night before, he said the world is “potentially months, possibly weeks, away from quite a dangerous incident”. His proposed Manchester Compact would keep humans in control, require developers to disclose risks and report incidents quickly, and let independent experts monitor developers, with a deal ratified in Manchester in 2027. Finland’s Alexander Stubb and Brazil’s Lula backed tougher rules; Lula called the lack of regulation a “recipe for disaster”. The host, President Trump, prefers to let companies police themselves. Burnham said the UK had more cyberattacks in November than in the previous six months combined.",
-      "matters": "This follows Sunday’s talks between four leaders and the heads of OpenAI, Anthropic and Google. A concrete proposal now has a name, a timetable and a sponsor, but no US support, so any rules are likely to arrive country by country, starting with incident reporting.",
-      "imply": "Plan for rules that make you report AI incidents quickly, wherever you sell.",
+      "theme": "US House Democrats released a 10-point AI Bill of Rights that backs mandatory reviews of frontier models before deployment",
+      "changed": "On 16 December Speaker-designate Hakeem Jeffries released an ‘AI Bill of Rights’ drawn up by the House Democratic Commission on AI and the Innovation Economy, led by Representatives Ted Lieu, Valerie Foushee and Josh Gottheimer. Roll Call reports it is a 10-point framework, and that the House would vote on it as a resolution early in the next Congress; no bills were released with it. Its safety section supports a mandatory, time-bound review process before frontier models are deployed, calls for regulation of potentially dangerous recursive self-improvement, and says developers need to keep the ability to safely control, slow down, pause or shut down models and agents. It also says Americans must be notified when AI shapes a consequential decision about jobs, housing, credit, education or healthcare, and should be able to ask for a human decision-maker. Other points include local control over data centres, no tax breaks for data centres, protections for children, and using AI token fees to fund lower payroll taxes and support Social Security.",
+      "matters": "Democrats expect to hold a House majority from January, so this is the clearest sign yet of what AI legislation they will push. For companies, the parts to watch are pre-deployment reviews and the right to a human decision.",
+      "imply": "Firms selling AI into US hiring, lending, housing, education or healthcare should expect pressure to disclose AI use and offer a human alternative.",
       "uses": [
-        "Compliance teams: write down how you would report a serious AI incident within days, and who signs it off.",
-        "AI vendors: keep records of known risks and test results ready to share with customers and regulators.",
-        "Companies with UK clients: watch the UK’s G20 plans, which could shape contract terms next year."
+        "Policy and compliance teams: map which of your AI decisions count as consequential for jobs, credit, housing, education or healthcare.",
+        "HR and lending teams: check whether people affected by an AI-assisted decision can ask for a human review today.",
+        "AI vendors: watch for bills that turn the framework into mandatory pre-deployment reviews."
       ],
-      "example": "A Kochi software exporter with UK banking clients adds an ‘AI incident’ line to its incident-response plan: what counts, who is told, and the 72-hour target for notifying clients.",
-      "audience": "Policy and compliance teams, AI vendors, exporters with UK and EU clients, and security leaders.",
-      "watch": "What the G20’s final statement says about AI on 15 December, whether the US signs anything, and the UK’s first draft of the compact.",
+      "example": "A US-facing hiring software firm in Hyderabad lists every step where its AI scores candidates, and drafts a notice telling applicants when AI was used and how to ask for a human reviewer.",
+      "audience": "Policy and compliance teams, HR and lending teams, AI vendors, and data centre operators.",
+      "watch": "Whether the resolution passes, which bills follow from 3 January, and how Republicans and the administration respond.",
       "source": {
-        "title": "Le Monde with AFP: G20 Miami, multiple leaders urge regulation of AI’s rapid growth, 15 December 2026",
-        "url": "https://www.lemonde.fr/en/international/article/2026/12/15/g20-miami-multiple-leaders-urge-regulation-of-ai-s-rapid-growth_6804085_4.html",
-        "quote": "it is clear we are potentially months, possibly weeks, away from quite a dangerous incident"
+        "title": "Roll Call: Jeffries unveils Democrats’ AI ‘bill of rights’ framework, 16 December 2026",
+        "url": "https://www.rollcall.com/2026/12/16/jeffries-unveils-democrats-ai-bill-of-rights-framework",
+        "quote": "The framework’s section on AI safety supports “a mandatory, time-bound review process — before frontier models are deployed”"
       }
     },
     {
-      "id": "vite-backdoor-steals-ai-coding-logins",
+      "id": "allstate-ai-driven-cyberattacks",
       "topic": "trust",
-      "theme": "Attackers are using a critical Vite flaw to plant a backdoor that steals Claude Code, Codex and Gemini logins from exposed developer servers",
-      "changed": "Security firm Lupovis reported on 13 December that a new toolkit began exploiting CVE-2026-140097 (CVSS 9.1) in the Vite web development server on 12 December, and The Hacker News covered it on 14 December. It only hits dev servers reachable from the network through the --host or server.host setting. The implant hides a /_sw_rpc endpoint inside the dev server and goes after AI coding logins first: the Claude Code credentials file and its macOS Keychain copy, Codex tokens, and Google tokens for Antigravity and the Gemini CLI, plus .env files and AWS, Kubernetes and other cloud configs. It can gain root through passwordless sudo or the Docker socket and plants an SSH key. Lupovis saw three versions in seven hours, sent through 48 addresses in 20 countries. Fixed Vite versions have been out since November, and CISA set 14 December as the patch deadline for US agencies.",
-      "matters": "AI coding logins are now a prime target, because they carry paid subscriptions and API quota that can be resold, and often access to company code and cloud accounts. Following last week’s PostHog key theft, the lesson is the same: an agent login is as sensitive as a password to production.",
-      "imply": "Treat AI tool logins as production secrets: patch, keep dev servers off the network, and rotate if in doubt.",
+      "theme": "Allstate told customers it faced almost continuous AI-driven cyberattacks for weeks and took systems offline in rolling outages",
+      "changed": "On 15 December Allstate posted a letter from its chair, president and CEO Tom Wilson saying that over the last several weeks the insurer had been attacked almost continuously by artificial intelligence tools designed to break into or disable technology systems. It said defending against them required rolling outages of operating systems, some of which support customer service. Allstate said it used backup plans for claims and customer service, reversed late fees and reinstated policies that expired so customers would not be harmed, and will remediate losses if customers were further affected. It said it will advocate for appropriate regulation of AI, and that it expects increased cybersecurity threats for the foreseeable future. The letter does not name the attackers or tools, or say whether customer information was accessed.",
+      "matters": "A large insurer is publicly blaming AI tools for sustained attacks and admitting it had to switch systems off to defend itself. That turns AI attacks from a technical worry into a customer service and continuity problem.",
+      "imply": "Boards and regulators may start asking companies how they would keep serving customers during AI-driven attacks, and insurers may push for AI regulation.",
       "uses": [
-        "Developers: update Vite to a fixed version (8.3.7, 8.2.5, 8.1.7, 7.3.8 or 6.4.6) and stop using --host on shared or public networks.",
-        "Security teams: search for /_sw_rpc requests and unknown keys in authorized_keys on developer machines.",
-        "If exposed: sign out of Claude Code, Codex and Gemini tools, revoke sessions, and rotate every key in .env files."
+        "Business continuity leads: test backup plans for claims, payments and support if core systems must go offline.",
+        "Customer service teams: prepare scripts and fee or penalty waivers for outages caused by attacks.",
+        "Security leaders: track how AI is used to automate attacks and review detection for high-volume automated probing."
       ],
-      "example": "A Gurugram startup finds a staging laptop ran Vite with --host on office Wi-Fi. It patches Vite, removes an unknown SSH key, signs every developer out of Claude Code and Codex, and rotates its AWS keys the same afternoon.",
-      "audience": "Web developers, engineering managers, security teams and anyone running AI coding agents on a laptop or server.",
-      "watch": "New implant versions, any reports of stolen AI accounts being resold, and whether AI tool makers add stronger protection for stored logins.",
+      "example": "An Indian insurer’s operations head runs a drill in which its policy admin system is offline for a day, and checks whether claims can still be logged and late fees paused.",
+      "audience": "Security leaders, business continuity and customer service teams, insurers and financial firms.",
+      "watch": "Whether Allstate gives more detail in regulatory filings, whether other firms report similar AI-driven attacks, and any regulatory response.",
       "source": {
-        "title": "Lupovis: A second Vite backdoor, _sw_rpc hides an RPC endpoint inside dev servers and steals Claude Code, Codex and Antigravity logins, 13 December 2026",
-        "url": "https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity",
-        "quote": "it goes after the credentials of AI coding tools before anything else"
+        "title": "Allstate: Protecting Allstate’s Customers, service update, 15 December 2026",
+        "url": "https://www.allstate.com/serviceupdate",
+        "quote": "Over the last several weeks, Allstate has been attacked almost continuously by artificial intelligence tools designed to break into or disable technology systems."
       }
     },
     {
-      "id": "apple-delays-watch-listening-features",
-      "topic": "trust",
-      "theme": "Apple delayed Siri Recap and Live Rewind, Apple Watch features that summarise conversations, after privacy concerns",
-      "changed": "On 14 December Apple told CNBC it is delaying the public release of Siri Recap and Live Rewind while it refines them and addresses feedback. The features had been expected that day with new software. Siri Recap uses the watch’s microphone to summarise the wearer’s conversations through the day; Live Rewind gives a transcript of the previous 15 seconds. Apple says it does not record or store audio, processes on the device, and plays a chime and shows an icon so people nearby know. Privacy advocates had warned that people who never agreed could end up in someone else’s notes. Both features stay in the developer and public betas, and no new date was given.",
-      "matters": "Even Apple, with on-device processing and a warning chime, pulled back on always-listening AI. Wearables that summarise conversations are spreading, and the consent of the people being recorded, not the owner, is becoming the deciding question.",
-      "imply": "Write a workplace rule for AI recorders and note-takers before staff bring them into meetings.",
-      "uses": [
-        "HR and legal teams: set a simple rule on AI wearables and meeting recorders, including asking everyone present first.",
-        "Managers: tell clients when an AI note-taker is running, even when the tool says it doesn’t store audio.",
-        "Product teams building recorders: design for bystander consent, not just the user’s."
-      ],
-      "example": "A Mumbai law firm adds one line to its office policy: no AI recorders or conversation-summary features in client meetings unless every person in the room agrees.",
-      "audience": "HR, legal and compliance teams, managers, and people building or buying AI wearables.",
-      "watch": "A new release date, any action by US state attorneys general on recording-consent laws, and how Amazon and Meta handle the same issue.",
-      "source": {
-        "title": "CNBC: Apple delays AI listening features for Apple Watch to ‘address feedback’, 14 December 2026",
-        "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
-        "quote": "We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community"
-      }
-    },
-    {
-      "id": "cloudflare-8-6b-ai-cpu-deal",
+      "id": "meta-employee-ai-token-budgets",
       "topic": "money",
-      "theme": "Cloudflare signed a seven-year deal worth more than $8.6 billion with an unnamed US AI company, mostly for CPUs to run AI agents",
-      "changed": "On 14 December Cloudflare announced a seven-year agreement worth more than $8.6 billion with a leading US-based AI company it did not name: a $7.9 billion contract for single-tenant CPU compute infrastructure and a pool of more than $750 million for cloud services. That averages more than $1.2 billion a year. Cloudflare expects to deliver about 45% of the capacity at the end of the second quarter of 2027 and all of it by the end of 2027, and to spend about $2.3 billion of extra capital, funded from its $5.1 billion of cash and securities. Its filing warns that a significant portion of future revenue will come from this one customer. Cloudflare estimates that within five years AI agents will outnumber humans online by 1,000 to 1.",
-      "matters": "The money is for CPUs, the ordinary server chips that run the tools, browsers and code agents call between model steps, not the GPUs that train models. It is a sign that running agents at scale needs a second kind of infrastructure, and that AI labs will sign huge, long contracts to lock it in.",
-      "imply": "Agent costs aren’t only model tokens: budget for the compute that runs the tools around them.",
+      "theme": "Meta plans monthly AI token budgets for full-time staff from January, according to an internal memo reported by The Information",
+      "changed": "On 16 December Reuters reported, citing The Information, that Meta will introduce monthly AI token budgets for full-time employees in January as tech firms try to rein in AI spending. According to the memo, Meta is expected to group workers into five categories: engineering, product and design, hardware, data and research, and general business. Employees in the same category are expected to have identical budgets across divisions. Staff who use up their budget can draw from a larger budget meant for their organisation. More than 12,000 Meta employees across divisions are already testing the system. The memo is from chief technology officer Andrew Bosworth and vice president of engineering Pedro Canahuati. Meta declined to comment.",
+      "matters": "When a company that spends heavily on AI starts rationing it by job type, it signals that AI usage is now a cost line managers must plan, not an unlimited perk.",
+      "imply": "Expect more employers to track and cap AI usage per person or team, and to ask staff to justify heavy use.",
       "uses": [
-        "Engineering leads: measure how much of an agent task’s time and cost is tool execution, not the model.",
-        "Investors: treat one-customer concentration as a real risk in AI infrastructure deals.",
-        "Cloud buyers: expect providers to sell dedicated CPU capacity for agents, and compare it with general cloud pricing."
+        "Finance and IT leaders: decide whether to track AI token spend by team before setting any limits.",
+        "Engineering managers: find out which tasks use the most tokens, such as long agent runs, and set team norms.",
+        "Employees: keep a record of AI work that saves time, in case budgets are introduced."
       ],
-      "example": "A Bengaluru SaaS company running coding agents finds half the task time is spent in test runs and browser sessions. It budgets separately for that compute instead of only tracking model bills.",
-      "audience": "Engineering and infrastructure leaders, investors in AI and cloud companies, and finance teams budgeting for agents.",
-      "watch": "Who the customer is, whether Cloudflare hits its 2027 delivery dates, and similar CPU deals from other clouds.",
+      "example": "A Bengaluru SaaS firm’s finance lead pulls a month of AI usage by team, spots that a few long agent jobs drive most of the cost, and agrees usage guidelines before imposing any cap.",
+      "audience": "Finance, IT and engineering leaders, and employees who use AI tools heavily at work.",
+      "watch": "Whether Meta confirms the plan, how budgets differ by category, and whether other large employers follow.",
       "source": {
-        "title": "Cloudflare: Cloudflare announces $8.6+ billion agreement with leading AI company, 14 December 2026",
-        "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
-        "quote": "Cloudflare estimates agents will outnumber humans online within the next five years by 1,000 to 1"
+        "title": "Reuters via Investing.com: Meta bringing AI token budgets in January to rein in costs, the Information reports, 16 December 2026",
+        "url": "https://www.investing.com/news/stock-market-news/meta-bringing-ai-token-budgets-in-january-to-rein-in-costs-the-information-reports-5091152",
+        "quote": "Meta Platforms is introducing monthly AI token budgets for full-time employees in January, joining a host of tech firms that are rushing to rein in spending"
       }
     },
     {
-      "id": "nvidia-stake-lt-ltn-compute",
-      "topic": "money",
-      "theme": "Nvidia bought a 14.04% stake in LTN Compute, L&T’s AI infrastructure company, for ₹218.6 crore",
-      "changed": "Nvidia has acquired a 14.04% stake in LTN Compute, the AI infrastructure subsidiary of Larsen & Toubro, for ₹218.6 crore, The Times of India reported on 15 December from a stock exchange filing made on Monday 14 December. L&T’s wholly owned subsidiary Vyoma.AI put in ₹1,238.5 crore, taking the combined investment to ₹1,457.1 crore, and keeps 85.96% and the right to appoint most of the board. L&T says the money will support AI infrastructure in India that can scale to gigawatt levels, selling computing capacity to large cloud companies, enterprises, specialised AI clouds and research labs.",
-      "matters": "Nvidia is moving from selling chips in India to owning part of an Indian compute company, alongside one of the country’s biggest engineering groups. More local GPU capacity could make it cheaper and easier for Indian firms to run AI without sending data abroad.",
-      "imply": "Expect more Indian-hosted AI compute to choose from over the next few years, and more local data-residency options.",
+      "id": "ny-fed-ai-exposure-job-pessimism",
+      "topic": "work",
+      "theme": "New York Fed researchers found workers in jobs more exposed to AI are more pessimistic about losing their jobs and about US unemployment",
+      "changed": "On 16 December the New York Fed’s Liberty Street Economics blog published an analysis matching respondents to its Survey of Consumer Expectations with a 0 to 100 AI exposure score for their occupation. Before ChatGPT’s release in 2022, workers in occupations above and below the median exposure reported similar chances of losing their jobs in the next year. A gap began to emerge in 2024. As of June 2026, high-exposure workers’ year-ahead layoff expectations were almost 3 percentage points, or 28 percent, higher than those of low-exposure workers. High-exposure workers also assigned an over 16 percentage point, or 53 percent, higher likelihood that the US unemployment rate would be higher in twelve months. The authors say high-exposure workers are disproportionately female and more likely to have a college degree and higher household income.",
+      "matters": "Even where job losses have not shown up in the data, worry has. Workers’ expectations shape whether they retrain, change fields or hold back spending, so this is a signal managers should not ignore.",
+      "imply": "Employers in AI-exposed fields may face more anxiety and turnover interest among skilled staff, and should explain how AI will change roles.",
       "uses": [
-        "CIOs at Indian firms: add Indian-hosted GPU providers to your shortlist for data that must stay in the country.",
-        "AI startups: watch for capacity and pricing from LTN Compute and similar Indian providers.",
-        "Investors: track L&T’s AI infrastructure plans as a new line of business."
+        "HR leaders: ask staff in AI-exposed roles what they expect, and share clear plans for reskilling.",
+        "Managers: pair AI rollouts with training, since uncertainty itself affects morale.",
+        "Analysts: track worker expectations alongside hiring data, not instead of it."
       ],
-      "example": "A Delhi health-tech company that cannot send patient data abroad asks LTN Compute and two other Indian providers for GPU quotes, instead of only pricing overseas cloud regions.",
-      "audience": "CIOs and CTOs in India, AI startups, data-centre and cloud buyers, and investors.",
-      "watch": "When LTN Compute’s first capacity comes online, its customers, and whether Nvidia takes stakes in other Indian compute firms.",
+      "example": "A Mumbai bank’s HR team adds two questions on job security to its staff survey for analyst roles, and uses the answers to plan training before rolling out AI tools.",
+      "audience": "HR leaders, managers, labour economists and employees in AI-exposed jobs.",
+      "watch": "Whether the gap keeps widening, whether expectations turn into job changes, and newer survey data beyond June 2026.",
       "source": {
-        "title": "The Times of India: Nvidia picks up 14% stake in L&T’s AI infra arm for Rs 219 cr, 15 December 2026",
-        "url": "https://timesofindia.indiatimes.com/business/india-business/nvidia-picks-up-14-stake-in-lts-ai-infra-arm-for-rs-219-cr/articleshow/136736594.cms",
-        "quote": "going beyond supplying chips to taking an equity stake in a domestic computing infrastructure company"
+        "title": "New York Fed, Liberty Street Economics: AI Exposure and the Rise of Labor Market Pessimism, 16 December 2026",
+        "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/",
+        "quote": "high-exposure workers’ year-ahead layoff expectations were almost 3 percentage points (28 percent) higher than those of low-exposure workers’"
+      }
+    },
+    {
+      "id": "databricks-4b-236b-valuation",
+      "topic": "money",
+      "theme": "Databricks raised $4 billion at a $236 billion valuation and said it passed an $8 billion revenue run-rate",
+      "changed": "On 16 December Databricks announced $4 billion in strategic funding at a $236 billion valuation, led by TPG and co-led by Clearlake, J.P. Morgan Asset Management and T. Rowe Price. It said it crossed an $8 billion revenue run-rate, growing more than 70% year over year during its third quarter. The company will put the money into Genie, its always-on autonomous agent for enterprise work, and Unity Ontology, an open, governed context layer that connects business data to AI agents through a single governed MCP. Databricks is open-sourcing Unity Ontology as part of Unity Catalog OSS. CEO Ali Ghodsi said a company’s data and how the business runs ‘are now your most valuable IP’.",
+      "matters": "Investors are paying very high prices for the layer that gives AI agents business context, not just for models. The bet is that agents are only useful at work if they understand a company’s own data and rules.",
+      "imply": "Expect more competition over who owns the business context layer that agents rely on, and more pressure on companies to organise their data for agents.",
+      "uses": [
+        "Data leaders: list which business definitions, such as revenue or active customer, agents would need, and where they live.",
+        "Enterprise architects: compare governed context layers, including open-source options, before locking into one vendor.",
+        "Finance teams: treat AI data platforms as a strategic spend and ask vendors about lock-in."
+      ],
+      "example": "A Chennai manufacturer finds three teams define ‘on-time delivery’ differently. Before giving agents access, its data team agrees one definition and records who can approve changes.",
+      "audience": "Data and AI leaders, enterprise architects, CIOs and investors.",
+      "watch": "Whether Databricks’s growth holds, how widely Unity Ontology is adopted outside Databricks, and rival moves from other data platforms.",
+      "source": {
+        "title": "Databricks: Databricks Surpasses $8 Billion Revenue Run-Rate, Growing >70% Year-Over-Year, 16 December 2026",
+        "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year",
+        "quote": "Databricks announces $4 billion in strategic funding at a $236 billion valuation"
       }
     }
   ],
   "columns": {
     "changed": [
       {
-        "title": "Talk, and your Mac obeys",
-        "body": "OpenAI’s Skydive runs your Mac by voice. OpenAI says a desktop test task fell from 11 minutes to about 2."
+        "title": "Agents outnumber staff",
+        "body": "Anthropic says about 43,000 agents ran at once inside the company by October, against about 5,300 employees."
       },
       {
-        "title": "Free Gemini agent",
-        "body": "Google’s new Gemini agent runs errands across Gmail, Calendar and the web, free in the US, Canada, Australia, Korea."
+        "title": "Google gates its cyber model",
+        "body": "Gemini Titanium goes only to approved defenders, after Chrome found 5 times more verified bugs with it."
       },
       {
-        "title": "One ChatGPT allowance",
-        "body": "ChatGPT put its Work tools in every chat. Plus, Pro and Business now share one allowance with Codex."
+        "title": "Codex approves for you",
+        "body": "‘Approve for me’ is now the default in the Codex desktop app: an AI reviewer clears many actions."
       }
     ],
     "matters": [
       {
-        "title": "AI logins are the loot",
-        "body": "A Vite flaw is being used to steal Claude Code, Codex and Gemini logins from exposed developer servers."
+        "title": "Voice AI stops taking turns",
+        "body": "Gemini Live Duplex 1 can see, listen and talk at the same time, so you can interrupt or think aloud."
       },
       {
-        "title": "‘Weeks away’ warning",
-        "body": "UK PM Andy Burnham told the G20 a dangerous AI incident may be weeks away and pitched a Manchester Compact."
+        "title": "Free Mac agent for India",
+        "body": "Google made computer use in the Gemini Mac app free for personal accounts in India, the US, Japan and Korea."
       },
       {
-        "title": "Watch stops listening",
-        "body": "Apple delayed Apple Watch features that summarise conversations, after worries about people nearby."
+        "title": "Allstate hit by AI attacks",
+        "body": "The insurer says weeks of almost continuous AI-driven attacks forced rolling outages of customer systems."
       }
     ],
     "watch": [
       {
-        "title": "DeepSeek, open again",
-        "body": "DeepSeek’s free V4.1-Flash-1214 nearly matches GPT-6.2 Sol on Terminal-Bench 4.1, by its own tests."
+        "title": "Democrats’ AI Bill of Rights",
+        "body": "House Democrats back mandatory reviews of frontier models before deployment and a right to a human decision."
       },
       {
-        "title": "$8.6B for plain CPUs",
-        "body": "An unnamed US AI company signed a seven-year, $8.6B+ deal with Cloudflare, mostly for CPUs to run agents."
+        "title": "Meta rations AI tokens",
+        "body": "Meta plans monthly AI token budgets for full-time staff from January, according to a reported internal memo."
       },
       {
-        "title": "Nvidia buys into L&T",
-        "body": "Nvidia took a 14.04% stake in LTN Compute, L&T’s AI infrastructure arm, for ₹218.6 crore."
+        "title": "AI-exposed workers worry",
+        "body": "New York Fed: workers in AI-exposed jobs see almost 3 points higher odds of losing their job than others."
       }
     ]
   },
   "chips": [
+    "Anthropic",
+    "AI agents",
+    "Agent teams",
+    "Google DeepMind",
+    "Gemini Titanium",
+    "Cyber defense",
+    "Gemini Live Duplex 1",
+    "Voice AI",
     "OpenAI",
-    "Skydive",
-    "Computer use",
-    "ChatGPT",
-    "GPT-6.1 Terra",
-    "Google",
-    "Gemini agent",
-    "Gemini Live",
-    "Free AI",
     "Codex",
-    "Usage limits",
-    "DeepSeek",
-    "V4.1-Flash-1214",
-    "Open-weight models",
-    "G20",
-    "Andy Burnham",
-    "Manchester Compact",
-    "Incident reporting",
-    "Vite",
-    "CVE-2026-140097",
-    "Claude Code",
-    "Credential theft",
-    "Apple",
-    "Apple Watch",
-    "Privacy",
-    "AI wearables",
-    "Cloudflare",
-    "CPUs",
-    "AI infrastructure",
-    "Nvidia",
-    "L&T",
-    "India"
+    "Auto-review",
+    "Gemini for Mac",
+    "Computer use",
+    "Meta",
+    "Muse Video 2",
+    "AI video",
+    "House Democrats",
+    "AI Bill of Rights",
+    "Allstate",
+    "Cyberattacks",
+    "Token budgets",
+    "New York Fed",
+    "Jobs",
+    "Databricks",
+    "Funding"
   ],
   "signals": [
     {
       "id": "s1",
-      "topic": "Tools",
-      "raw": "OpenAI 14 Dec, Meet Skydive: ChatGPT macOS desktop app; voice or text; live desktop video feed + streamed audio tokens; response time 17× faster Default, 26× Fastest vs GPT-6.1 Terra (Fast tier) in existing computer use; OSWorld 2.1 ~2 min vs 11 min per task, similar accuracy, ‘over 5× faster’; median human 1.6 hours; Pro (not EEA/UK/CH) + Business Premium everywhere; Windows ‘soon’; whole-allowance hours/week: Pro 100 5, Pro 200 10, Pro 500 25 (Fastest 2.7), Business Premium 5; screen video/audio not stored."
+      "topic": "Work",
+      "raw": "Anthropic Institute 15 Dec, Evidence from scaling agents: ~43,000 agents at once Oct (from ~30,000 Aug) vs ~5,300 employees; teams of 10+ share 1% Mar → 72% Oct; median research employee daily peak ~10 agents Oct vs ~3 Mar, top 10% ≥50 vs 7; week-long+ work 4% → ~70% of output; ~200× work volume Oct vs Mar; 99.3% public messages to/from agent Oct; 61,435 permission requests in a day (overcautious team); >10 workweeks to read one workweek of agent output (May); ~1/3 output tokens on checks Oct."
     },
     {
       "id": "s2",
-      "topic": "Tools",
-      "raw": "Google 14 Dec (Josh Woodward): new Gemini agent, Agent tab, one continuous conversation, free, US/Canada/Australia/South Korea, more countries early 2027, excludes UK/EEA; morning rundown, proactive flags; Password Manager sign-in; Google Pay checkout US only; calls businesses US/CA/AU/NZ; 1-tap approval; Agent Compute Engine VMs; Gemini Live agentic features globally on Android/iOS, 70+ languages, Gemini 4 Live."
+      "topic": "Trust",
+      "raw": "Google 16 Dec: Gemini Titanium, Fairwind Beacon tier; Chrome + CodeMender 5x more verified vulns, 140 previously unknown, patches better >97% cases; Wiz 15 min vs 370+ agent-hours; 5 groups 48h >100 zero-days; SEC-bench Pro 92.2% pass@1."
     },
     {
       "id": "s3",
-      "topic": "Work",
-      "raw": "ChatGPT Learn 14 Dec: Work tab tools in any conversation; Plus/Pro/Business rolling out, Enterprise beta with role controls; Codex separate in desktop app; Medium+ reasoning can edit cloud files and use built-in browser; ChatGPT and Codex share one allowance; Instant text replies don’t count; higher reasoning or images count; Settings → Usage."
+      "topic": "Tools",
+      "raw": "Google 16 Dec: Gemini Live 1 (70+ languages, 2000+ voices) and Gemini Live Duplex 1 (full-duplex, English-optimised); S2S Index #1 Duplex, #3 Live 1; AI Studio + Live Interactions API; caching 95% discount."
     },
     {
       "id": "s4",
       "topic": "Tools",
-      "raw": "DeepSeek 14 Dec: V4.1-Flash-1214 on web/app/API, API unchanged; MIT weights on Hugging Face + ModelScope; parallel tool calls cut end-to-end time; better long computer use; 3D scene recreation; Terminal-Bench 4.1 61.1 (1017: 39.2; GPT-6.2 Sol 61.5; Opus 5.5 66.4); OSWorld V2.1 83.3 on 82-task offline subset; ‘gap remains with leading proprietary models’."
+      "raw": "OpenAI Devs 16 Dec: ‘Approve for me’ default in Codex desktop app; existing choices/workspace policy unchanged; Auto-review not counted against limits when signed in with ChatGPT; reviewer can make mistakes."
     },
     {
       "id": "s5",
-      "topic": "Rules",
-      "raw": "Le Monde/AFP 15 Dec: G20 Miami day 1 (14 Dec); Burnham ‘potentially months, possibly weeks, away from quite a dangerous incident’; UK 2027 presidency ‘urgent priority’; Manchester Compact: human control, risk disclosure, quick incident reports, independent monitoring, ratify Manchester 2027; Stubb, Lula (‘recipe for disaster’) back rules; Trump prefers self-policing; UK more cyberattacks in Nov than prior six months combined."
+      "topic": "Tools",
+      "raw": "Google release notes 15 Dec: Gemini Mac computer use free, English, personal accounts 18+, US, India, Japan, Korea; virtual display; Nov paid US launch."
     },
     {
       "id": "s6",
-      "topic": "Trust",
-      "raw": "Lupovis 13 Dec / The Hacker News 14 Dec: CVE-2026-140097 (CVSS 9.1) Vite dev servers exposed via --host/server.host; /_sw_rpc implant from 12 Dec 15:41 UTC; steals Claude Code creds + Keychain, Codex, Antigravity/Gemini CLI tokens, .env, AWS, kube; root via passwordless sudo or Docker socket; plants SSH key; 3 versions in 7 hours; 48 relay addresses, 39 networks, 20 countries; fixes 8.3.7/8.2.5/8.1.7/7.3.8/6.4.6; CISA KEV deadline 14 Dec."
+      "topic": "Tools",
+      "raw": "Meta 16 Dec: Muse Video 2 clips up to 30s with synced audio, extend clips, multi-scene; Muse Image 2; API $0.08/s video, $0.01/image; Content Seal watermark."
     },
     {
       "id": "s7",
-      "topic": "Trust",
-      "raw": "CNBC 14 Dec: Apple delays public release of Siri Recap and Live Rewind (Apple Watch Series 12/Ultra 4) to ‘refine them and address feedback’; Recap summarises conversations, Live Rewind transcribes previous 15 seconds; chime + icon for bystanders; on-device, no audio stored; stays in developer/public betas; no new date."
+      "topic": "Rules",
+      "raw": "Roll Call / Jeffries 16 Dec: 10-point AI Bill of Rights; resolution vote early 120th Congress; mandatory time-bound pre-deployment review; RSI regulation; shut down models and agents; notice + human decision-maker for consequential decisions; local data centre control; token fees for payroll taxes/Social Security."
     },
     {
       "id": "s8",
-      "topic": "Money",
-      "raw": "Cloudflare 14 Dec (8-K 10 Dec): seven-year >$8.6B with unnamed US AI company; $7.9B single-tenant CPU compute + >$750M cloud pool; >$1.2B average annual contract value; ~45% capacity end Q2 FY2027, full by end FY2027; ~$2.3B capex; $5.1B cash and securities; single-customer concentration risk; agents to outnumber humans online 1,000 to 1 within five years (Cloudflare estimate)."
+      "topic": "Trust",
+      "raw": "Allstate 15 Dec letter (Tom Wilson): attacked almost continuously by AI tools for weeks; rolling outages incl. customer service systems; reversed late fees, reinstated expired policies; will advocate AI regulation."
     },
     {
       "id": "s9",
       "topic": "Money",
-      "raw": "Times of India 15 Dec (filing 14 Dec): Nvidia 14.04% of LTN Compute for ₹218.6 crore; Vyoma.AI (L&T) ₹1,238.5 crore; combined ₹1,457.1 crore; Vyoma keeps 85.96% and board majority; gigawatt-scale AI infrastructure in India for clouds, enterprises, AI clouds, research labs."
+      "raw": "Reuters/The Information 16 Dec: Meta monthly AI token budgets for FTEs from January; five categories; identical within category; org-level overflow budget; >12,000 testing; memo from Bosworth and Canahuati; Meta declined comment."
+    },
+    {
+      "id": "s10",
+      "topic": "Work",
+      "raw": "NY Fed Liberty Street 16 Dec: SCE to June 2026; high-exposure layoff expectations almost 3pp (28%) higher; unemployment-rise likelihood over 16pp (53%) higher; high-exposure more female, college, higher income."
+    },
+    {
+      "id": "s11",
+      "topic": "Money",
+      "raw": "Databricks 16 Dec: $4B at $236B, led by TPG, co-led Clearlake, JPM AM, T. Rowe Price; $8B run-rate, >70% YoY Q3; Genie agent; Unity Ontology open-sourced in Unity Catalog OSS."
     }
   ]
 }
