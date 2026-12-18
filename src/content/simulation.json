@@ -1,101 +1,89 @@
 {
   "_readme": "Schema and morning notes: src/content/SIMULATION.md. This file stays separate from edition.json. If storyId is not in today's edition, the block hides itself.",
   "enabled": true,
-  "storyId": "anthropic-scaling-agent-teams",
+  "storyId": "anthropic-claude-conjectures",
   "kicker": "Play with today’s story",
-  "title": "Anthropic says about 43,000 Claude agents ran at once inside the company by October, against about 5,300 staff",
-  "intro": "Each row sets a March figure beside the October figure, all from the Anthropic Institute’s 15 December report on agent teams inside Anthropic. The month behind each figure is under the number.",
-  "note": "All figures are Anthropic’s own, from its internal agent platform, and describe one company, not the wider economy. Agent counts are approximate (‘about’). Anthropic estimated how long each agent session’s work would take a person using Claude, so the week-long work share is an estimate. Anthropic says the volume of messages and new code almost certainly overstates how much more productive agents are. The ‘about 3.3×’ highlight is our arithmetic: about 10 ÷ about 3 = about 3.3. The ‘about 18×’ highlight is our arithmetic: about 70% ÷ about 4% = about 17.5, so about 18 times the share. Anthropic states the ‘roughly 200 times’ figure itself.",
+  "title": "Anthropic is sharing several hundred Claude Conjectures from tens of thousands of candidates, with up to $100 million in grants for scientists to test them",
+  "intro": "Each row sets what teams of Claude agents produced beside what Anthropic published and is funding, all from Anthropic’s 17 December announcement. What each figure counts is under the number.",
+  "note": "All figures are Anthropic’s own, except the Nature note on confirmation. ‘Tens of thousands’ and ‘several hundred’ are Anthropic’s approximate wording; Nature reports that Anthropic’s scientists narrowed the field to several hundred conjectures. The rows follow the order Anthropic describes, from candidates to catalog to grants; the labels on the left match the rows by position. The conjectures are not confirmed discoveries: Anthropic says some will undoubtedly prove false and others may already be known, and Nature reports that none has been confirmed in a living organism. The ‘$220,000’ highlight is our arithmetic: $120,000 cash + $100,000 in Claude credits = $220,000 per accepted project. The ‘about 455’ highlight is our arithmetic: $100,000,000 ÷ $220,000 = about 454.5, so up to about 455 projects could fit within the $100 million if each received only the initial award. Grantees who share progress publicly within six months can apply for more funding, so the real number could be lower.",
   "sources": [
     {
-      "label": "Anthropic Institute: Evidence from scaling agents at Anthropic, 15 December 2026",
-      "url": "https://www.anthropic.com/institute/scaling-agents"
+      "label": "Anthropic: Introducing Claude Conjectures, 17 December 2026",
+      "url": "https://www.anthropic.com/conjectures"
+    },
+    {
+      "label": "Nature: Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them, 17 December 2026",
+      "url": "https://www.nature.com/articles/d41586-026-04156-y"
     }
   ],
   "highlights": [
     {
-      "value": "about 3.3×",
-      "label": "median research employee’s peak agents at once, March to October (about 10 ÷ about 3)"
+      "value": "$120,000",
+      "label": "cash per accepted project, including up to $20,000 for indirect costs"
     },
     {
-      "value": "about 18×",
-      "label": "share of agent output on work that would take a person a week or more (about 70% ÷ about 4%)"
+      "value": "$100,000",
+      "label": "in Claude credits per accepted project, on top of the cash"
     },
     {
-      "value": "roughly 200×",
-      "label": "work agents completed in October, compared with March (Anthropic’s figure)"
+      "value": "$220,000",
+      "label": "cash and credits per accepted project ($120,000 + $100,000)"
+    },
+    {
+      "value": "about 455",
+      "label": "projects that could fit within $100 million at $220,000 each ($100,000,000 ÷ $220,000)"
     }
   ],
   "findings": [
-    "By October 2026, Anthropic’s most-used internal agent platform had about 43,000 agents running at any one time, compared with about 5,300 employees.",
-    "The share of agents working in teams of 10 or more rose from 1% in March to 72% in October.",
-    "The median coding agent merged its first change about three days after starting, against about 16 days for the median new technical hire in 2025.",
-    "In May 2026, an engineer would have needed over 10 workweeks to read what their agents wrote in one workweek."
+    "Over the past two months, Anthropic’s molecular biology team worked with teams of Claude agents to make tens of thousands of candidate discoveries.",
+    "Anthropic is sharing a curated list of several hundred of these candidates as Claude Conjectures, an open catalog.",
+    "Anthropic says it has preliminary evidence supporting four conjectures, reported in a technical paper posted the same day.",
+    "Applications are open, with no fixed deadline, and Anthropic will start reviewing them in the first week of January."
   ],
   "widget": {
     "type": "compare",
-    "label": "March figures beside October figures in Anthropic’s report on agent teams",
+    "label": "What Claude’s agents produced beside what Anthropic published and is funding",
     "layout": "split",
     "options": [
       {
-        "id": "march",
-        "label": "March",
+        "id": "produced",
+        "label": "Produced by the agents",
         "stats": [
           {
-            "label": "Median research-team employee’s daily peak of agents working at once",
-            "value": "About 3",
-            "qualifier": "March 2026"
+            "label": "Candidate discoveries made by teams of Claude agents",
+            "value": "Tens of thousands",
+            "qualifier": "Over the past two months"
           },
           {
-            "label": "Daily peak of agents for the top 10% of research-team employees",
-            "value": "7",
-            "qualifier": "March 2026"
+            "label": "Claude agents involved",
+            "value": "Teams of thousands",
+            "qualifier": "Over the past two months"
           },
           {
-            "label": "Share of agents working in teams of 10 or more",
-            "value": "1%",
-            "qualifier": "March 2026"
-          },
-          {
-            "label": "Share of agents’ output on work that would take a person a workweek or more",
-            "value": "About 4%",
-            "qualifier": "March 2026"
-          },
-          {
-            "label": "Public internal messages, by who sent or received them",
-            "value": "97% to or from a person",
-            "qualifier": "March 2026"
+            "label": "Lab testing by Anthropic",
+            "value": "Begun in Anthropic’s own lab",
+            "qualifier": "Anthropic, 17 December 2026"
           }
         ]
       },
       {
-        "id": "october",
-        "label": "October",
+        "id": "shared",
+        "label": "Published and funded",
         "stats": [
           {
-            "label": "Median research-team employee’s daily peak of agents working at once",
-            "value": "About 10",
-            "qualifier": "October 2026"
+            "label": "Conjectures shared in the open catalog",
+            "value": "Several hundred",
+            "qualifier": "Claude Conjectures, 17 December 2026"
           },
           {
-            "label": "Daily peak of agents for the top 10% of research-team employees",
-            "value": "At least 50",
-            "qualifier": "October 2026"
+            "label": "Conjectures with preliminary supporting evidence",
+            "value": "Four",
+            "qualifier": "Anthropic’s own lab tests"
           },
           {
-            "label": "Share of agents working in teams of 10 or more",
-            "value": "72%",
-            "qualifier": "October 2026"
-          },
-          {
-            "label": "Share of agents’ output on work that would take a person a workweek or more",
-            "value": "About 70%",
-            "qualifier": "October 2026"
-          },
-          {
-            "label": "Public internal messages, by who sent or received them",
-            "value": "Over 99% to or from an agent",
-            "qualifier": "October 2026; 99.3% on Anthropic’s chart"
+            "label": "Grants for outside scientists to test them",
+            "value": "Up to $100 million",
+            "qualifier": "One grant per conjecture; reviews from early January"
           }
         ]
       }
