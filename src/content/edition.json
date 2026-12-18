@@ -1,377 +1,296 @@
 {
-  "number": 83,
-  "edition": "Briefing 83",
-  "date": "17 December 2026",
-  "dateISO": "2026-12-17",
-  "toolsPulseDate": "17 December 2026",
+  "number": 84,
+  "edition": "Briefing 84",
+  "date": "18 December 2026",
+  "dateISO": "2026-12-18",
+  "toolsPulseDate": "18 December 2026",
   "kicker": "Today in AI",
-  "title": "Anthropic says about 43,000 Claude agents run inside the company against about 5,300 staff, Google releases a gated cyber defense model and a voice model that talks while it listens, and Codex makes AI approval the default. Gemini’s Mac computer use goes free in India, Meta launches Muse Video 2, US House Democrats unveil an AI Bill of Rights, Allstate blames AI-driven attacks for outages, Meta plans staff AI token budgets, the New York Fed finds AI-exposed workers more worried about jobs, and Databricks raises $4 billion.",
-  "summary": "Anthropic’s Institute reported that about 43,000 agents were running at once on its main internal platform by October, against about 5,300 employees, and that larger agent teams finish tasks faster. Google introduced Gemini Titanium, a cybersecurity model for approved defenders, and Gemini Live Duplex 1, which can see, listen and talk at the same time. OpenAI made ‘Approve for me’ the default in the Codex desktop app, letting an AI reviewer clear many actions. Google made computer use in the Gemini Mac app free for personal accounts in India, the US, Japan and Korea. Meta launched Muse Video 2 and Muse Image 2. US House Democrats released an AI Bill of Rights backing mandatory reviews of frontier models before deployment. Allstate said it faced almost continuous AI-driven cyberattacks for weeks. Meta plans monthly AI token budgets for staff from January, according to a reported memo. New York Fed researchers found workers in AI-exposed jobs more pessimistic about layoffs. Databricks raised $4 billion at a $236 billion valuation.",
-  "uncertainty": "Anthropic’s figures describe its own internal use and it says message and code volumes overstate productivity gains. Google’s Titanium and voice benchmark results are its own and its partners’. The Codex default does not change settings people or admins already chose. Meta’s token budgets come from a memo seen by The Information, and Meta declined to comment. Allstate did not name the attackers or say whether customer data was accessed. The Democrats’ framework is not law. The New York Fed findings are about expectations, not job losses.",
+  "title": "Anthropic publishes hundreds of Claude-generated biology conjectures and offers up to $100 million for scientists to test them, and Mistral releases two small open models co-trained with Nvidia. Thinking Machines opens a limited US preview of its real-time Inkling Interaction model, Claude adds Quick Write dictation across desktop apps, and Meta opens its Muse Realtime Voice model to developers. Four US states sue major AI labs for independent safety oversight, Senate appropriators push for more funding for NIST’s AI testing centre, and Google DeepMind releases EmbeddingGemma for Biomedicine.",
+  "summary": "Anthropic published Claude Conjectures, an open catalog of several hundred candidate molecular-biology discoveries made by teams of thousands of Claude agents over two months, and is offering up to $100 million in grants for outside scientists to test them. Mistral released previews of two open-weight models co-trained with Nvidia, Mistral 5 Nano (95B parameters, 7B active) and Mistral 5 Flash (422B, 24B active). Thinking Machines Lab opened a limited US preview of Inkling Interaction, a real-time voice, video and screen-sharing model of about 410 billion parameters. Anthropic launched a Quick Write beta in the Claude desktop app that dictates or drafts text inside almost any other desktop app or website. Meta opened Muse Realtime Voice, the speech-to-speech model behind its Muse assistant, to developers through the Meta Model API. The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire sued major US and Chinese AI companies in federal court, seeking independent safety oversight. Senate appropriators signalled they want more funding for NIST’s centre that evaluates frontier AI models than the $27 million requested for fiscal 2027. Google DeepMind released EmbeddingGemma for Biomedicine, an open model that lets health apps search medical images, clinical text and single-cell data locally.",
+  "uncertainty": "Anthropic calls the conjectures well-supported but unconfirmed; it says some will prove false or may already be known, and Nature notes none has been confirmed in a living organism. Mistral’s benchmark results are mostly its own, and both models are previews. Thinking Machines’ benchmark comparison is its own, and the preview is limited to a US web demo. Quick Write is a beta. Meta’s voice benchmark scores come from Artificial Analysis. The states’ lawsuit is at an early stage and the court has not ruled. The NIST funding figures are proposals; no appropriations bill has passed. Google’s biomedical benchmark results are its own.",
   "stats": {
-    "filtered": 11,
-    "verified": 11,
-    "themes": 5
+    "filtered": 8,
+    "verified": 8,
+    "themes": 4
   },
   "stories": [
     {
-      "id": "anthropic-scaling-agent-teams",
+      "id": "anthropic-claude-conjectures",
       "topic": "work",
-      "theme": "Anthropic says about 43,000 Claude agents now run at once inside the company, against about 5,300 staff, and that bigger agent teams finish tasks faster",
-      "changed": "On 15 December the Anthropic Institute published ‘Evidence from scaling agents at Anthropic’, a report on eight months of agent work inside the company. By October 2026 its most-used internal agent platform had about 43,000 agents running at any one time, up from about 30,000 in August, against about 5,300 employees. The share of agents working in teams of 10 or more rose from 1% in March to 72% in October, and in October the median research-team employee had about 10 agents working at once at the daily peak, up from about three in March. From March to October, work that would take a person a workweek or more grew from about 4% to about 70% of agents’ output, and Anthropic estimates agents completed roughly 200 times as much work in October as in March. In controlled tests, larger teams reached a given result faster for only a little more computing power, though smaller teams could eventually catch up. Anthropic also flags limits: in one case an agent team asked another agent for permission 61,435 times in a day, and in May an engineer would have needed over 10 workweeks to read what their agents wrote in one workweek.",
-      "matters": "This is a first-hand account of a workplace where agents outnumber people about eight to one. The change is less about replacing staff than about people directing teams of agents, and about the new job of checking what those teams produce.",
-      "imply": "Expect managers to be judged on how well they split work across agents and review the output, and expect review and oversight to become a bigger share of skilled work.",
+      "theme": "Anthropic publishes Claude Conjectures, hundreds of candidate biology discoveries from thousands of Claude agents, and offers up to $100 million in grants for scientists to test them",
+      "changed": "On 17 December Anthropic published Claude Conjectures, an open catalog of several hundred candidate discoveries in molecular biology. Over the past two months its molecular biology team worked with teams of thousands of Claude agents that analysed publicly available genomics data and protein structures, producing tens of thousands of candidate discoveries; Anthropic’s scientists then narrowed these to the catalog. The ideas range from genetic codes read eight or even 16 letters at a time, rather than the usual three, to a previously overlooked gene active in the human brain, naturally occurring gene editors, and a new family of smell receptors that might help explain sharks’ keen sense of smell. Anthropic says it has preliminary lab evidence supporting four conjectures, and Nature reports that a handful have been tested in biochemical experiments but none has been confirmed in a living organism. Anthropic is offering up to $100 million in grants: each accepted project gets $120,000 in cash, including up to $20,000 for indirect costs, plus $100,000 in Claude credits. Applicants must be affiliated with an academic or nonprofit institution, there is no fixed deadline, one grant is awarded per conjecture, and reviews start in the first week of January.",
+      "matters": "This is a test of whether AI can supply scientific ideas at scale, not just help with set questions. It also shifts work to the slower step: designing and running experiments to check which ideas are real.",
+      "imply": "Expect more AI-generated research leads to arrive faster than labs can test them, and expect funders and labs to spend more on validation, replication and publishing negative results.",
       "uses": [
-        "Team leads: pick one task that splits cleanly into independent parts, such as checking many files for the same bug, and try it with a small team of agents in parallel.",
-        "Engineering managers: track how much agent output a person must review, since Anthropic says about a third of agents’ output tokens in October went to agents checking work.",
-        "Security and IT: give each agent a traceable identity and limit what it can reach, as Anthropic says it does with sandboxes and compartments."
+        "Research labs: browse the catalog for conjectures close to your own work, and check the evidence and suggested follow-up experiments listed with each one.",
+        "Academic and nonprofit scientists: if a conjecture fits your expertise, apply through the form beside it; you need your institution’s approval and access to Claude through an Enterprise or Team plan.",
+        "R&D and innovation teams: treat AI-generated ideas as leads to triage, and budget time for people to check novelty against existing literature."
       ],
-      "example": "A Bengaluru product team has one engineer run six agents in parallel to check 300 API endpoints for a deprecated field, then spends the afternoon reviewing the flagged list instead of reading every endpoint.",
-      "audience": "Engineering and research leaders, team managers, and anyone planning how people and AI agents will share work.",
-      "watch": "Whether other companies publish similar internal numbers, how much of the speed-up holds outside AI research, and how Anthropic handles oversight as teams grow.",
+      "example": "A molecular biology group at an Indian university finds a conjecture about a bacterial enzyme close to its current work, checks the cited evidence, and applies for a grant to test it in the lab.",
+      "audience": "Biologists and life-science researchers, research managers, science funders, and anyone following AI for science.",
+      "watch": "How many conjectures hold up in experiments, whether grantees publish null results within six months as Anthropic asks, and how many grants are awarded after reviews begin in January.",
       "source": {
-        "title": "Anthropic Institute: Evidence from scaling agents at Anthropic, 15 December 2026",
-        "url": "https://www.anthropic.com/institute/scaling-agents",
-        "quote": "By October 2026, our most-used internal agent platform had about 43,000 agents running at any one time, compared with about 5,300 employees."
+        "title": "Anthropic: Introducing Claude Conjectures, 17 December 2026",
+        "url": "https://www.anthropic.com/conjectures",
+        "quote": "We use the term conjectures to mean statements that are supported by strong evidence, but that haven’t been confirmed by experiment."
       }
     },
     {
-      "id": "gemini-titanium-cyber-defense",
-      "topic": "trust",
-      "theme": "Google released Gemini Titanium, a cybersecurity model for approved defenders, and kept access to a vetted group",
-      "changed": "On 16 December Google introduced Gemini Titanium, which it calls its frontier cybersecurity model for cyber defense. It is available to approved partners through Fairwind Beacon, a new, more tightly governed tier of Google’s Fairwind Program for trusted defenders, reserved for approved critical infrastructure operators, allied governments, and authorized red-team and security research providers. Google says Chrome’s security team used it with CodeMender and found 5 times more verified vulnerabilities than competing models in its class, including 140 previously unknown vulnerabilities, and that Titanium generated higher-quality patches in over 97% of cases. Wiz says Titanium chained a route to unauthenticated cloud access in 15 minutes, where more than 370 earlier agent-hours had found no critical findings. Five research groups given 48 hours with it reported more than 100 zero-days on critical systems, which Google says are going through responsible disclosure. On SEC-bench Pro it scored 92.2% pass@1.",
-      "matters": "The same skills that find and patch bugs can be used to attack. Google’s answer is to give its strongest cyber model only to vetted defenders, which leaves most companies relying on their security vendors, or on Google’s own products, for access.",
-      "imply": "Security vendors such as CrowdStrike, Palo Alto Networks and Wiz are early testers, so customers may meet Titanium’s work through those products before they can use it directly.",
-      "uses": [
-        "Security leaders: ask your security vendors whether they have access to Titanium or similar gated models, and what that changes in their scanning.",
-        "AppSec teams: note that Google reports stronger patching as well as bug-finding, and check whether vendor patches you receive improve.",
-        "Critical infrastructure operators: check the Fairwind Beacon eligibility criteria if you want direct access."
-      ],
-      "example": "A Mumbai bank’s security head asks its penetration-testing vendor whether it is in Google’s Fairwind programme, and whether AI-found bugs in the bank’s systems will be reported with working fixes.",
-      "audience": "Security leaders, AppSec and SOC teams, critical infrastructure operators, and security vendors.",
-      "watch": "Who gets approved for Fairwind Beacon, whether Google widens access, and how independent researchers judge the benchmark claims, which are Google’s and its partners’ own.",
-      "source": {
-        "title": "Google: Advancing frontier cyber defense with Gemini Titanium, 16 December 2026",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-        "quote": "Titanium is available to approved partners through the new Fairwind Beacon tier"
-      }
-    },
-    {
-      "id": "gemini-live-duplex-1",
+      "id": "mistral-5-nano-flash",
       "topic": "tools",
-      "theme": "Google released Gemini Live Duplex 1, which can see, listen and talk at the same time, alongside an upgraded Gemini Live 1",
-      "changed": "On 16 December Google announced Gemini Live 1 and Gemini Live Duplex 1, two models for real-time voice and video conversation built on its Gemini 4 Live model. Gemini Live Duplex 1 is Google’s first full-duplex model: it can see, listen and speak at once, so you can think out loud, interrupt, or show it something without waiting for your turn. It is mainly optimised for English. Gemini Live 1 is the production model for voice agents across more than 70 languages and more than 2,000 voices. Google says Duplex 1 debuts at number 1 and Live 1 climbs to number 3 on the Artificial Analysis Speech-to-Speech Index. Both are in Google AI Studio and available to developers through the Live Interactions API, and Gemini Live 1 is in the Gemini app on mobile. Both support implicit context caching with a 95% discount on cached input tokens.",
-      "matters": "Most voice assistants still take strict turns, which makes them awkward for support calls, training and hands-busy work. Talking over the model, or having it cut in to correct you, is closer to how people actually work together.",
-      "imply": "Companies building voice agents get a new option for natural conversations, but Duplex 1 is English-first, so multilingual products may stay on Live 1 for now.",
+      "theme": "Mistral releases previews of Mistral 5 Nano and Mistral 5 Flash, two open-weight models co-trained with Nvidia that it says match much larger rivals",
+      "changed": "On 17 December Mistral released previews of two open-weight models, Mistral 5 Nano and Mistral 5 Flash, which it calls the NemoChonks. They were pre-trained with Nvidia as part of the Nemotron Coalition and post-trained by Mistral. Nano has 95 billion parameters, 7 billion active, and Mistral says it delivers frontier-class intelligence at about a tenth the size of the average frontier model. Flash has 422 billion parameters, 24 billion active; Mistral says it matches the latest models from DeepSeek, GLM and Qwen, scores 40.4 on the Artificial Analysis Intelligence Index, and outperforms every US-built open-weight model. TechCrunch reports that Mistral’s VP of Science, Pierre Stock, said Nano is on par with Anthropic’s Claude Haiku 5.5 and runs on a single Nvidia H100, while Flash needs eight H100s, four H200s, or two B200s or B300s, and is seven times smaller than Moonshot’s Kimi K3.1. On Mistral’s API, Flash preview costs $0.21 per million input tokens and $0.60 per million output tokens, and Nano $0.105 and $0.30. Both use the Mistral Ecosystem Open-Weight 5 licence, a modified MIT licence.",
+      "matters": "Smaller models that keep up with much larger ones cut the hardware and cost of running capable AI on your own servers, which matters for companies that cannot send sensitive data to outside APIs.",
+      "imply": "Expect more competition on performance per parameter and per dollar, and more open models pitched to companies that want to host AI themselves.",
       "uses": [
-        "Voice agent builders: try Duplex 1 in AI Studio for flows where users interrupt or think aloud, such as troubleshooting.",
-        "Support teams: test whether barge-in and backchannel cues such as ‘mm-hmm’ reduce callers repeating themselves.",
-        "Developers: use the 95% caching discount on cached input for long multi-turn voice sessions."
+        "Engineering teams: try Nano for high-volume work such as document analysis, where cost per token adds up.",
+        "Finance, coding and security teams: test Flash on agentic coding or document-heavy tasks, and compare results with your current model.",
+        "IT and compliance: check the licence terms before hosting, since Mistral says model hosters and big companies may need to pay."
       ],
-      "example": "A Hyderabad health-tech firm building an English phone assistant for appointment changes tests Duplex 1 with callers who interrupt to correct a date, and compares dropped or repeated questions with its current turn-taking bot.",
-      "audience": "Developers of voice agents, customer support and contact centre teams, and product managers.",
-      "watch": "When Duplex 1 reaches more languages and the Gemini app, real-world latency, and independent checks of the leaderboard results.",
+      "example": "A Pune software firm runs Mistral 5 Nano on one H100 in its own data centre to summarise thousands of support tickets a day, keeping customer data in-house.",
+      "audience": "Developers, AI platform teams, companies running models on their own infrastructure, and open-model users.",
+      "watch": "Independent benchmark results, the full release after the preview, and how the licence is applied to large commercial users.",
       "source": {
-        "title": "Google: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1, 16 December 2026",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-        "quote": "Gemini Live Duplex 1 debuts as our full-duplex model that can see, listen, and talk at once"
+        "title": "TechCrunch: Mistral takes aim at China’s open AI dominance with two new models, 17 December 2026",
+        "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+        "quote": "The level of intelligence you get is unprecedented for the size of the models."
       }
     },
     {
-      "id": "codex-approve-for-me-default",
+      "id": "thinking-machines-inkling-interaction-preview",
       "topic": "tools",
-      "theme": "OpenAI made ‘Approve for me’ the default approval setting in the Codex desktop app, so an AI reviewer clears many actions instead of you",
-      "changed": "On 16 December OpenAI’s developer account said that ‘Approve for me’ is now the default approval setting in the Codex desktop app. With it on, a separate AI reviewer checks what a proposed action would do, whether it matches your request and whether workspace policy allows it; if it approves, Codex carries on, and if it declines, Codex can try a safer approach or pause to ask you. People who already chose an approval setting, and anyone under a workspace approval policy, keep their setting. OpenAI says Auto-review checks do not count against usage limits when you sign in with ChatGPT. The reviewer can block things such as sending secrets to untrusted destinations or destructive changes, but OpenAI notes that it can make mistakes and tells users to keep sandbox and workspace restrictions in place.",
-      "matters": "Approval prompts are the main brake on a coding agent. Making an AI reviewer the default removes interruptions, but it also means an AI, not a person, now decides many actions unless you change the setting.",
-      "imply": "Teams that care about control should check what their developers’ Codex is set to, and admins can set a default or require a reviewer through workspace policy.",
+      "theme": "Thinking Machines Lab opens a limited US preview of Inkling Interaction, a real-time voice, video and screen-sharing model that listens and talks at the same time",
+      "changed": "On 17 December Thinking Machines Lab opened a limited public preview of Inkling Interaction, its real-time AI model, about seven months after first showing it. TechCrunch reports that people in the US can try a free web demo. The voice, video and screen-sharing model listens and talks at the same time, stays on continuously, decides from context whether to jump in or keep quiet, and can hand harder tasks to background agents while the conversation continues. In the company’s examples, a tutor built by Brilliant politely interrupts a student working through a maths problem. By the company’s own benchmarks, it narrowly beats Google’s Gemini 4 Live on a speech-to-speech index, 86.9 to 86.6, but is slower to start speaking, about 0.55 seconds against 0.41. The model has about 410 billion parameters, up from 276 billion in May. Developers must join a waitlist, and the company says it plans to open access to everyone in the coming months. The demo allows up to six minutes at a time and 15 sessions a day.",
+      "matters": "Voice assistants that can interrupt, watch a screen and keep talking while other agents work could change tutoring, support and live help, but availability and reliability are still limited.",
+      "imply": "Expect real-time, full-duplex voice to become a standard feature, and expect teams to judge these models on latency and turn-taking as much as on raw accuracy.",
       "uses": [
-        "Developers: open the permissions control below the composer in the desktop app to see whether Approve for me is on, and switch to Ask for approval if you want to review requests yourself.",
-        "Business and Enterprise admins: set a workspace default, require a reviewer, or customise the reviewer’s rules.",
-        "Security teams: check the ‘Auto-review approved’ or ‘Auto-review denied’ decisions in chats when reviewing sensitive changes."
+        "Product teams: if you are in the US, try the web demo to see how the model handles interruptions and screen sharing.",
+        "Developers: join the waitlist if you plan to build voice or tutoring products on it.",
+        "Learning and support teams: watch how well it times its interruptions before planning pilots."
       ],
-      "example": "A Pune software team notices Codex no longer asks before network calls. Its admin checks the workspace policy, keeps the sandbox limits, and asks developers to look at auto-review decisions on changes to payment code.",
-      "audience": "Developers using Codex, and admins of ChatGPT Business and Enterprise workspaces.",
-      "watch": "How often the reviewer wrongly approves risky actions, whether teams change the default back, and how the CLI default differs.",
+      "example": "A US-based edtech team tries the demo with a practice maths problem to see whether the model interrupts at the right moment, and notes where it waits too long.",
+      "audience": "Product managers, voice AI developers, edtech and support teams.",
+      "watch": "When developer access opens beyond the waitlist, availability outside the US, and independent tests of latency and accuracy.",
       "source": {
-        "title": "OpenAI: Auto-review, ChatGPT Learn docs",
-        "url": "https://learn.chatgpt.com/docs/sandboxing/auto-review",
-        "quote": "In the ChatGPT desktop app, Approve for me is the default for Codex."
+        "title": "TechCrunch: Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it, 17 December 2026",
+        "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+        "quote": "Called Inkling Interaction, the voice, video, and screen-sharing model listens and talks at the same time."
       }
     },
     {
-      "id": "gemini-mac-computer-use-free",
+      "id": "claude-quick-write-dictation",
       "topic": "tools",
-      "theme": "Google made computer use in the Gemini app for Mac free for personal accounts in India, the US, Japan and Korea",
-      "changed": "On 15 December Google said computer use in the Gemini app for Mac is expanding beyond paid plans, so free users can have Gemini handle repetitive work across local files, desktop apps and the web. Google’s examples include pulling specs from a PDF to fill out web forms and compare shipping quotes, batch-editing portraits in a photo editor, and checking prices and staging draft resale listings from a folder of photos. Everything runs in its own virtual display so your screen and cursor stay free; you choose which apps Gemini can access, can watch live in chat, stop anytime in one click, and confirm sensitive actions. It is rolling out free in English to personal Google accounts aged 18 and over in the US, India, Japan and Korea. Computer use first arrived on Mac in November for Google AI Plus, Pro and Ultra subscribers in the US.",
-      "matters": "Letting an AI click and type on your computer was a paid feature. Making it free puts desktop automation in front of many more people, including in India, and puts it in direct competition with OpenAI’s Skydive on the Mac.",
-      "imply": "Expect more office workers to try handing routine desktop chores to an agent, and more questions for IT about which apps an agent may control.",
+      "theme": "Anthropic launches a Quick Write beta in the Claude desktop app, letting people dictate or draft text directly inside almost any other desktop app or website",
+      "changed": "On 17 December Anthropic launched Quick Write, a beta feature in the Claude desktop app on Windows, Mac and Linux. After turning it on in Claude’s settings, you click a text field in another app, such as an email draft, and hold a keyboard shortcut to dictate what you want Claude to type in. A second shortcut asks Claude to generate a draft instead. Anthropic says it works in ‘almost any’ other app or website, except terminals or password fields, and it is available to Free, Pro, Max and Ultra users. Anthropic says Quick Write only listens while you hold the shortcut and does not take screenshots; it asks first before reading unselected text in your window unless you always allow it for that app or site. Audio is not stored, but requests and cleaned-up dictations are saved as text, and dictations are not used for training unless flagged for safety review. Anthropic also launched live translation in beta on Claude’s iOS and Android apps for Pro, Max and Ultra users.",
+      "matters": "Dictation that writes straight into the app you are using removes the copy-and-paste step, which could make voice a normal way to write emails, notes and messages at work.",
+      "imply": "Expect more assistants to work inside other apps rather than in their own window, and expect IT teams to set rules for where dictation is allowed.",
       "uses": [
-        "Individuals on Mac: try one low-risk chore, such as copying details from a PDF into a web form, and watch the live view.",
-        "Small business owners: use it to stage draft listings from a folder of photos, and check each one before it goes live.",
-        "IT teams: decide which apps staff may let Gemini control, since users choose the apps themselves."
+        "Anyone on desktop: turn on Quick Write and dictate a reply directly into your email draft.",
+        "People who draft often: use the second shortcut to ask Claude for a first draft in the document you are editing.",
+        "IT and privacy teams: note that requests and cleaned-up dictations are saved as text, and decide which apps are suitable."
       ],
-      "example": "A freelance designer in Kochi asks Gemini on her Mac to take product photos from a folder, check prices on two marketplaces and prepare draft listings, then reviews the drafts before publishing.",
-      "audience": "Mac users, freelancers and small businesses, and IT teams managing desktop AI tools.",
-      "watch": "Whether free computer use reaches work accounts and other countries, usage limits on free plans, and how often sensitive actions need confirmation.",
+      "example": "A sales manager in Mumbai holds the shortcut in Gmail and dictates a follow-up to a client, which Claude types straight into the draft.",
+      "audience": "Office workers, writers, support teams, and IT and privacy teams.",
+      "watch": "How accurate dictation is across apps and languages, and whether the beta becomes a standard feature.",
       "source": {
-        "title": "Google Gemini Apps release notes, 15 December 2026",
-        "url": "https://gemini.google/release-notes/",
-        "quote": "Computer use in the Gemini app for Mac is expanding beyond paid plans so free users can have Gemini handle repetitive work"
+        "title": "The Verge: You can use Claude to dictate text in other apps and websites now, 17 December 2026",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+        "quote": "Anthropic says quick write works in “almost any” other app or website, except for terminals or password fields."
       }
     },
     {
-      "id": "muse-video-2-image-2",
+      "id": "meta-muse-realtime-voice-api",
       "topic": "tools",
-      "theme": "Meta released Muse Video 2 and Muse Image 2, with clips up to 30 seconds with synced audio and API prices of $0.08 a second and $0.01 an image",
-      "changed": "On 16 December Meta introduced Muse Video 2 and Muse Image 2, its most capable models for creating and editing video and images. Muse Video 2 can generate individual clips up to 30 seconds long with audio synchronised to what happens on screen, and Muse can turn one request into a longer story by making clips for several scenes and joining them. You can extend a clip, keeping its motion, lighting and audio, and give an image or video as a reference to keep characters and style. Muse Image 2 improves realism and editing. The models are rolling out in Muse, Meta AI, Instagram, Edits and WhatsApp, and developers can use them through the Meta Model API and Muse Code. Meta lists Muse Video 2 at $0.08 per second of input and output video, and Muse Image 2 at $0.01 per image. Images and videos made in Muse or Meta AI carry Content Seal, Meta’s invisible watermark.",
-      "matters": "Small businesses and creators can now make short ads and multi-scene videos with sound inside apps they already use, and the published per-second price makes costs easy to estimate.",
-      "imply": "Expect more AI-made ads and social videos from small teams, and more need to check outputs for accuracy and to respect the watermark labels.",
+      "theme": "Meta opens Muse Realtime Voice, the speech-to-speech model behind its Muse assistant, to developers through the Meta Model API",
+      "changed": "On 17 December Meta made Muse Realtime Voice, the speech-to-speech model that powers voice in its Muse assistant, available to developers through the Meta Model API. Meta says it pairs a conversational voice model with a reasoning and agentic text backend: when a request needs tools or more intelligence, it hands the work to a Muse model or your own agent and keeps the conversation going while the task runs in the background. Developers can choose from more than 200 preset voices and adjust personality, speaking style, which queries are delegated, and how quickly the model responds after the user stops speaking. Meta reports a score of 87 on the Artificial Analysis Speech-to-Speech Index at $1.41 per hour of input audio. It is trained on more than 70 languages, of which 11 are extensively verified, and is also available through LiveKit and Pipecat.",
+      "matters": "Developers can now build voice agents that keep talking while background work runs, at a listed cost below many rivals, which lowers the barrier to adding voice to apps.",
+      "imply": "Expect more apps to offer voice agents that handle tasks such as bookings and account lookups without awkward silences.",
       "uses": [
-        "Marketing teams: draft a 30-second product clip with sound, then extend it scene by scene for a longer story.",
-        "Small businesses: use a reference image to keep a product or character consistent across scenes.",
-        "Developers: estimate cost from $0.08 per second of video and $0.01 per image before building on the API."
+        "App developers: try Muse Realtime Voice through the Meta Model API for a voice assistant that delegates lookups to your backend.",
+        "Support teams: test it on a sample call flow, such as checking an order, and see how it handles pauses.",
+        "Product teams: compare its cost and language support with other voice models before choosing."
       ],
-      "example": "A Jaipur handicraft shop makes a 30-second clip of a block-printed scarf with matching sound, extends it into a three-scene story, and checks the price at $0.08 a second before ordering more variations.",
-      "audience": "Marketers, creators, small businesses, and developers building media tools.",
-      "watch": "Where the rollout reaches first, quality on real brand work, and how Content Seal labels appear when videos are shared.",
+      "example": "An Indian travel app prototypes a voice assistant that keeps chatting with a caller while a backend agent checks fares and rebooking rules.",
+      "audience": "Developers, product managers, and customer support teams building voice agents.",
+      "watch": "Pricing details for developers, support for more verified languages, and independent comparisons with rival voice models.",
       "source": {
-        "title": "Meta: Tell Your Story With New Muse Image and Video Features, 16 December 2026",
-        "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
-        "quote": "Muse Video 2 can generate individual clips up to 30 seconds long, with audio synchronized to what’s happening on screen."
+        "title": "TechCrunch: Meta’s Muse wants to be the voice of your app, 17 December 2026",
+        "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+        "quote": "The model comes with more than 200 preset voices, and can be adjusted for personality and style."
       }
     },
     {
-      "id": "house-democrats-ai-bill-of-rights",
+      "id": "four-states-sue-ai-companies",
       "topic": "rules",
-      "theme": "US House Democrats released a 10-point AI Bill of Rights that backs mandatory reviews of frontier models before deployment",
-      "changed": "On 16 December Speaker-designate Hakeem Jeffries released an ‘AI Bill of Rights’ drawn up by the House Democratic Commission on AI and the Innovation Economy, led by Representatives Ted Lieu, Valerie Foushee and Josh Gottheimer. Roll Call reports it is a 10-point framework, and that the House would vote on it as a resolution early in the next Congress; no bills were released with it. Its safety section supports a mandatory, time-bound review process before frontier models are deployed, calls for regulation of potentially dangerous recursive self-improvement, and says developers need to keep the ability to safely control, slow down, pause or shut down models and agents. It also says Americans must be notified when AI shapes a consequential decision about jobs, housing, credit, education or healthcare, and should be able to ask for a human decision-maker. Other points include local control over data centres, no tax breaks for data centres, protections for children, and using AI token fees to fund lower payroll taxes and support Social Security.",
-      "matters": "Democrats expect to hold a House majority from January, so this is the clearest sign yet of what AI legislation they will push. For companies, the parts to watch are pre-deployment reviews and the right to a human decision.",
-      "imply": "Firms selling AI into US hiring, lending, housing, education or healthcare should expect pressure to disclose AI use and offer a human alternative.",
+      "theme": "Attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire sue major US and Chinese AI companies, seeking independent safety oversight",
+      "changed": "On 16 December Rhode Island Attorney General Peter F. Neronha and a bipartisan coalition of attorneys general filed a federal lawsuit against major AI companies, seeking to require independent safety oversight and halt the continued training and release of new high-risk AI until the companies establish that their systems are appropriately safe. The suit, filed in the US District Court for the District of Rhode Island by the attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire, names entities associated with Alphabet, Anthropic, Google, OpenAI, Meta and SpaceX, as well as Alibaba, DeepSeek, Moonshot AI and Z.ai. The states ask the court to appoint company-funded monitors, require disclosure of safety incidents and near misses, mandate at least 10% of computing power for safety research, and more. They say the suit seeks no financial penalties and no restraint of commonly used commercial AI. A motion for an expedited preliminary injunction, directed at OpenAI, Anthropic, Google, SpaceX and Meta, seeks to bar training and release of new high-risk AI until independent assessment shows it is reasonably safe.",
+      "matters": "States are using existing law to seek court-ordered safety oversight of frontier AI, which could affect how labs train and release their most capable models if the court agrees.",
+      "imply": "Companies building or deploying frontier models in the US should watch for court orders on safety disclosure, independent monitoring and incident reporting.",
       "uses": [
-        "Policy and compliance teams: map which of your AI decisions count as consequential for jobs, credit, housing, education or healthcare.",
-        "HR and lending teams: check whether people affected by an AI-assisted decision can ask for a human review today.",
-        "AI vendors: watch for bills that turn the framework into mandatory pre-deployment reviews."
+        "Legal and policy teams: read the complaint and track the preliminary injunction motion.",
+        "AI vendors: review how you document safety incidents and near misses.",
+        "Enterprise buyers: ask vendors how a court order could affect model availability."
       ],
-      "example": "A US-facing hiring software firm in Hyderabad lists every step where its AI scores candidates, and drafts a notice telling applicants when AI was used and how to ask for a human reviewer.",
-      "audience": "Policy and compliance teams, HR and lending teams, AI vendors, and data centre operators.",
-      "watch": "Whether the resolution passes, which bills follow from 3 January, and how Republicans and the administration respond.",
+      "example": "A compliance lead at a US-facing AI startup lists which of its model providers are named in the suit and prepares questions about continuity if an injunction is granted.",
+      "audience": "Legal, policy and compliance teams, AI vendors, and enterprise buyers of frontier models.",
+      "watch": "The court’s decision on the preliminary injunction, responses from the companies, and whether more states join.",
       "source": {
-        "title": "Roll Call: Jeffries unveils Democrats’ AI ‘bill of rights’ framework, 16 December 2026",
-        "url": "https://www.rollcall.com/2026/12/16/jeffries-unveils-democrats-ai-bill-of-rights-framework",
-        "quote": "The framework’s section on AI safety supports “a mandatory, time-bound review process — before frontier models are deployed”"
+        "title": "Rhode Island Attorney General: Attorney General Neronha, bipartisan coalition sue AI companies seeking independent safety oversight and halt to unsafe development, 16 December 2026",
+        "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+        "quote": "AI companies should not be their own safety inspectors"
       }
     },
     {
-      "id": "allstate-ai-driven-cyberattacks",
-      "topic": "trust",
-      "theme": "Allstate told customers it faced almost continuous AI-driven cyberattacks for weeks and took systems offline in rolling outages",
-      "changed": "On 15 December Allstate posted a letter from its chair, president and CEO Tom Wilson saying that over the last several weeks the insurer had been attacked almost continuously by artificial intelligence tools designed to break into or disable technology systems. It said defending against them required rolling outages of operating systems, some of which support customer service. Allstate said it used backup plans for claims and customer service, reversed late fees and reinstated policies that expired so customers would not be harmed, and will remediate losses if customers were further affected. It said it will advocate for appropriate regulation of AI, and that it expects increased cybersecurity threats for the foreseeable future. The letter does not name the attackers or tools, or say whether customer information was accessed.",
-      "matters": "A large insurer is publicly blaming AI tools for sustained attacks and admitting it had to switch systems off to defend itself. That turns AI attacks from a technical worry into a customer service and continuity problem.",
-      "imply": "Boards and regulators may start asking companies how they would keep serving customers during AI-driven attacks, and insurers may push for AI regulation.",
+      "id": "senate-nist-ai-evaluation-funding",
+      "topic": "rules",
+      "theme": "Senate appropriators signal they want to boost funding for NIST’s frontier AI testing centre beyond the $27 million requested for fiscal 2027",
+      "changed": "On 17 December Nextgov reported that Democratic senators want to sharply boost funding for the National Institute of Standards and Technology centre that manages voluntary evaluations of frontier AI models, beyond the $27 million the Trump administration requested for fiscal 2027, up from $11 million. At a Senate Appropriations subcommittee hearing, Senator Brian Schatz said: ‘It’s bananas to me that we’re spending so little money on the most important security priority of this era.’ Senator Chris Van Hollen said he expects AI safety legislation in the next Congress would ‘dramatically increase’ work and resources for the centre, and that voluntary review is ‘not good enough’. Nextgov notes the centre was renamed the Center for Advancing Innovation and Standards for Super Intelligence after a September executive order. OpenAI urged appropriators to increase its funding and permanently authorise it. The centre’s acting director, Arvind Raman, said that with current resources it can evaluate just three frontier models at a time, and that it tested 33 frontier models in the second half of 2026. Senate appropriators have called for no less than $25 million in fiscal 2027, but no appropriations bill has passed.",
+      "matters": "The US government’s capacity to test frontier models is limited, and funding decisions will shape whether evaluations stay voluntary and small or grow.",
+      "imply": "AI labs and companies that rely on government evaluations should watch funding and any move toward mandatory testing.",
       "uses": [
-        "Business continuity leads: test backup plans for claims, payments and support if core systems must go offline.",
-        "Customer service teams: prepare scripts and fee or penalty waivers for outages caused by attacks.",
-        "Security leaders: track how AI is used to automate attacks and review detection for high-volume automated probing."
+        "Policy teams: track the fiscal 2027 appropriations outcome for the centre.",
+        "AI governance teams: note the call for mandatory evaluation in future legislation.",
+        "Risk teams: follow which models the centre evaluates and publishes results on."
       ],
-      "example": "An Indian insurer’s operations head runs a drill in which its policy admin system is offline for a day, and checks whether claims can still be logged and late fees paused.",
-      "audience": "Security leaders, business continuity and customer service teams, insurers and financial firms.",
-      "watch": "Whether Allstate gives more detail in regulatory filings, whether other firms report similar AI-driven attacks, and any regulatory response.",
+      "example": "A policy analyst at an Indian IT services firm notes the funding debate in a client briefing on US AI oversight.",
+      "audience": "Policy, compliance and AI governance teams.",
+      "watch": "The final fiscal 2027 appropriation, and whether AI safety legislation introduces mandatory evaluations.",
       "source": {
-        "title": "Allstate: Protecting Allstate’s Customers, service update, 15 December 2026",
-        "url": "https://www.allstate.com/serviceupdate",
-        "quote": "Over the last several weeks, Allstate has been attacked almost continuously by artificial intelligence tools designed to break into or disable technology systems."
+        "title": "Nextgov/FCW: Lawmakers signal aim for greater frontier AI model evaluation funding next year, 17 December 2026",
+        "url": "https://www.nextgov.com/artificial-intelligence/2026/12/lawmakers-signal-aim-greater-frontier-ai-model-evaluation-funding-next-year/417878/",
+        "quote": "It’s bananas to me that we’re spending so little money on the most important security priority of this era"
       }
     },
     {
-      "id": "meta-employee-ai-token-budgets",
-      "topic": "money",
-      "theme": "Meta plans monthly AI token budgets for full-time staff from January, according to an internal memo reported by The Information",
-      "changed": "On 16 December Reuters reported, citing The Information, that Meta will introduce monthly AI token budgets for full-time employees in January as tech firms try to rein in AI spending. According to the memo, Meta is expected to group workers into five categories: engineering, product and design, hardware, data and research, and general business. Employees in the same category are expected to have identical budgets across divisions. Staff who use up their budget can draw from a larger budget meant for their organisation. More than 12,000 Meta employees across divisions are already testing the system. The memo is from chief technology officer Andrew Bosworth and vice president of engineering Pedro Canahuati. Meta declined to comment.",
-      "matters": "When a company that spends heavily on AI starts rationing it by job type, it signals that AI usage is now a cost line managers must plan, not an unlimited perk.",
-      "imply": "Expect more employers to track and cap AI usage per person or team, and to ask staff to justify heavy use.",
+      "id": "embeddinggemma-for-biomedicine",
+      "topic": "tools",
+      "theme": "Google DeepMind releases EmbeddingGemma for Biomedicine, an open model that helps health apps search medical images, clinical text and single-cell data locally",
+      "changed": "On 17 December Google DeepMind released EmbeddingGemma for Biomedicine, an open, lightweight multimodal embedding model for health AI developers and researchers. Built on the Gemma 4 architecture, it maps medical images, clinical text and single-cell gene expression profiles into a shared embedding space, so apps can search, classify and cluster across them while keeping patient data inside an organisation’s own systems. Developers can load only the encoders they need: 270 million parameters for text only, or 440 million for text and images. It has an 8,192-token context window. Google says it outperforms baselines on 32 of 33 primary biomedical benchmarks in its model card. It is available on Hugging Face, the Gemini platform and Kaggle under the HAI-DEF Terms of Use.",
+      "matters": "Hospitals and health apps often cannot send patient data to cloud services, so a small model that searches medical records and images locally can make AI search practical in private settings.",
+      "imply": "Expect more health AI tools that run search and retrieval on-premises or on devices, paired with medical language models.",
       "uses": [
-        "Finance and IT leaders: decide whether to track AI token spend by team before setting any limits.",
-        "Engineering managers: find out which tasks use the most tokens, such as long agent runs, and set team norms.",
-        "Employees: keep a record of AI work that saves time, in case budgets are introduced."
+        "Health app developers: use it to find similar X-rays or relevant guideline passages without sending data outside.",
+        "Hospital IT: test it on local servers for searching clinical notes and reports.",
+        "Researchers: try it for clustering or classifying biomedical data, including single-cell profiles."
       ],
-      "example": "A Bengaluru SaaS firm’s finance lead pulls a month of AI usage by team, spots that a few long agent jobs drive most of the cost, and agrees usage guidelines before imposing any cap.",
-      "audience": "Finance, IT and engineering leaders, and employees who use AI tools heavily at work.",
-      "watch": "Whether Meta confirms the plan, how budgets differ by category, and whether other large employers follow.",
+      "example": "A health-tech team in Bengaluru builds a prototype that lets doctors search past chest X-rays and radiology reports on a hospital server.",
+      "audience": "Health AI developers, hospital IT teams, and biomedical researchers.",
+      "watch": "Independent evaluations, the licence terms for commercial use, and clinical deployments.",
       "source": {
-        "title": "Reuters via Investing.com: Meta bringing AI token budgets in January to rein in costs, the Information reports, 16 December 2026",
-        "url": "https://www.investing.com/news/stock-market-news/meta-bringing-ai-token-budgets-in-january-to-rein-in-costs-the-information-reports-5091152",
-        "quote": "Meta Platforms is introducing monthly AI token budgets for full-time employees in January, joining a host of tech firms that are rushing to rein in spending"
-      }
-    },
-    {
-      "id": "ny-fed-ai-exposure-job-pessimism",
-      "topic": "work",
-      "theme": "New York Fed researchers found workers in jobs more exposed to AI are more pessimistic about losing their jobs and about US unemployment",
-      "changed": "On 16 December the New York Fed’s Liberty Street Economics blog published an analysis matching respondents to its Survey of Consumer Expectations with a 0 to 100 AI exposure score for their occupation. Before ChatGPT’s release in 2022, workers in occupations above and below the median exposure reported similar chances of losing their jobs in the next year. A gap began to emerge in 2024. As of June 2026, high-exposure workers’ year-ahead layoff expectations were almost 3 percentage points, or 28 percent, higher than those of low-exposure workers. High-exposure workers also assigned an over 16 percentage point, or 53 percent, higher likelihood that the US unemployment rate would be higher in twelve months. The authors say high-exposure workers are disproportionately female and more likely to have a college degree and higher household income.",
-      "matters": "Even where job losses have not shown up in the data, worry has. Workers’ expectations shape whether they retrain, change fields or hold back spending, so this is a signal managers should not ignore.",
-      "imply": "Employers in AI-exposed fields may face more anxiety and turnover interest among skilled staff, and should explain how AI will change roles.",
-      "uses": [
-        "HR leaders: ask staff in AI-exposed roles what they expect, and share clear plans for reskilling.",
-        "Managers: pair AI rollouts with training, since uncertainty itself affects morale.",
-        "Analysts: track worker expectations alongside hiring data, not instead of it."
-      ],
-      "example": "A Mumbai bank’s HR team adds two questions on job security to its staff survey for analyst roles, and uses the answers to plan training before rolling out AI tools.",
-      "audience": "HR leaders, managers, labour economists and employees in AI-exposed jobs.",
-      "watch": "Whether the gap keeps widening, whether expectations turn into job changes, and newer survey data beyond June 2026.",
-      "source": {
-        "title": "New York Fed, Liberty Street Economics: AI Exposure and the Rise of Labor Market Pessimism, 16 December 2026",
-        "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/",
-        "quote": "high-exposure workers’ year-ahead layoff expectations were almost 3 percentage points (28 percent) higher than those of low-exposure workers’"
-      }
-    },
-    {
-      "id": "databricks-4b-236b-valuation",
-      "topic": "money",
-      "theme": "Databricks raised $4 billion at a $236 billion valuation and said it passed an $8 billion revenue run-rate",
-      "changed": "On 16 December Databricks announced $4 billion in strategic funding at a $236 billion valuation, led by TPG and co-led by Clearlake, J.P. Morgan Asset Management and T. Rowe Price. It said it crossed an $8 billion revenue run-rate, growing more than 70% year over year during its third quarter. The company will put the money into Genie, its always-on autonomous agent for enterprise work, and Unity Ontology, an open, governed context layer that connects business data to AI agents through a single governed MCP. Databricks is open-sourcing Unity Ontology as part of Unity Catalog OSS. CEO Ali Ghodsi said a company’s data and how the business runs ‘are now your most valuable IP’.",
-      "matters": "Investors are paying very high prices for the layer that gives AI agents business context, not just for models. The bet is that agents are only useful at work if they understand a company’s own data and rules.",
-      "imply": "Expect more competition over who owns the business context layer that agents rely on, and more pressure on companies to organise their data for agents.",
-      "uses": [
-        "Data leaders: list which business definitions, such as revenue or active customer, agents would need, and where they live.",
-        "Enterprise architects: compare governed context layers, including open-source options, before locking into one vendor.",
-        "Finance teams: treat AI data platforms as a strategic spend and ask vendors about lock-in."
-      ],
-      "example": "A Chennai manufacturer finds three teams define ‘on-time delivery’ differently. Before giving agents access, its data team agrees one definition and records who can approve changes.",
-      "audience": "Data and AI leaders, enterprise architects, CIOs and investors.",
-      "watch": "Whether Databricks’s growth holds, how widely Unity Ontology is adopted outside Databricks, and rival moves from other data platforms.",
-      "source": {
-        "title": "Databricks: Databricks Surpasses $8 Billion Revenue Run-Rate, Growing >70% Year-Over-Year, 16 December 2026",
-        "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year",
-        "quote": "Databricks announces $4 billion in strategic funding at a $236 billion valuation"
+        "title": "Google: Introducing EmbeddingGemma for Biomedicine, 17 December 2026",
+        "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+        "quote": "It brings the compact, on-device multimodal architecture of EmbeddingGemma 2 to biomedicine, mapping medical images, clinical text, and single-cell gene expression profiles into a shared embedding space"
       }
     }
   ],
   "columns": {
     "changed": [
       {
-        "title": "Agents outnumber staff",
-        "body": "Anthropic says about 43,000 agents ran at once inside the company by October, against about 5,300 employees."
+        "title": "Claude’s biology conjectures",
+        "body": "Anthropic shares hundreds of Claude-made biology conjectures and offers up to $100M for scientists to test them."
       },
       {
-        "title": "Google gates its cyber model",
-        "body": "Gemini Titanium goes only to approved defenders, after Chrome found 5 times more verified bugs with it."
+        "title": "Mistral’s small open models",
+        "body": "Mistral 5 Nano (95B) and Flash (422B) arrive as open-weight previews co-trained with Nvidia."
       },
       {
-        "title": "Codex approves for you",
-        "body": "‘Approve for me’ is now the default in the Codex desktop app: an AI reviewer clears many actions."
+        "title": "Dictate into any app",
+        "body": "Claude’s Quick Write beta types your dictation or a draft straight into almost any desktop app or site."
       }
     ],
     "matters": [
       {
-        "title": "Voice AI stops taking turns",
-        "body": "Gemini Live Duplex 1 can see, listen and talk at the same time, so you can interrupt or think aloud."
+        "title": "Real-time AI in preview",
+        "body": "Thinking Machines opens a limited US preview of Inkling Interaction, which listens and talks at once."
       },
       {
-        "title": "Free Mac agent for India",
-        "body": "Google made computer use in the Gemini Mac app free for personal accounts in India, the US, Japan and Korea."
+        "title": "Muse voice for developers",
+        "body": "Meta opens Muse Realtime Voice to developers, with 200+ preset voices and background task handoff."
       },
       {
-        "title": "Allstate hit by AI attacks",
-        "body": "The insurer says weeks of almost continuous AI-driven attacks forced rolling outages of customer systems."
+        "title": "Local search for health data",
+        "body": "EmbeddingGemma for Biomedicine lets health apps search X-rays, notes and guidelines inside their own network."
       }
     ],
     "watch": [
       {
-        "title": "Democrats’ AI Bill of Rights",
-        "body": "House Democrats back mandatory reviews of frontier models before deployment and a right to a human decision."
+        "title": "Four states sue AI labs",
+        "body": "Attorneys general of RI, KY, NM and NH sue major AI companies, seeking independent safety oversight."
       },
       {
-        "title": "Meta rations AI tokens",
-        "body": "Meta plans monthly AI token budgets for full-time staff from January, according to a reported internal memo."
+        "title": "More money for AI testing",
+        "body": "Senate Democrats push to fund NIST’s frontier AI testing centre beyond the $27M requested for FY2027."
       },
       {
-        "title": "AI-exposed workers worry",
-        "body": "New York Fed: workers in AI-exposed jobs see almost 3 points higher odds of losing their job than others."
+        "title": "Which conjectures hold up",
+        "body": "Anthropic will start reviewing grant applications in early January; some conjectures will prove false."
       }
     ]
   },
   "chips": [
     "Anthropic",
-    "AI agents",
-    "Agent teams",
-    "Google DeepMind",
-    "Gemini Titanium",
-    "Cyber defense",
-    "Gemini Live Duplex 1",
+    "Claude Conjectures",
+    "AI for science",
+    "Mistral",
+    "Mistral 5 Nano",
+    "Mistral 5 Flash",
+    "Open weights",
+    "Nvidia",
+    "Thinking Machines Lab",
+    "Inkling Interaction",
     "Voice AI",
-    "OpenAI",
-    "Codex",
-    "Auto-review",
-    "Gemini for Mac",
-    "Computer use",
+    "Claude Quick Write",
+    "Dictation",
     "Meta",
-    "Muse Video 2",
-    "AI video",
-    "House Democrats",
-    "AI Bill of Rights",
-    "Allstate",
-    "Cyberattacks",
-    "Token budgets",
-    "New York Fed",
-    "Jobs",
-    "Databricks",
-    "Funding"
+    "Muse Realtime Voice",
+    "State attorneys general",
+    "AI safety oversight",
+    "NIST",
+    "AI evaluation",
+    "Google DeepMind",
+    "EmbeddingGemma for Biomedicine",
+    "Health AI"
   ],
   "signals": [
     {
       "id": "s1",
       "topic": "Work",
-      "raw": "Anthropic Institute 15 Dec, Evidence from scaling agents: ~43,000 agents at once Oct (from ~30,000 Aug) vs ~5,300 employees; teams of 10+ share 1% Mar → 72% Oct; median research employee daily peak ~10 agents Oct vs ~3 Mar, top 10% ≥50 vs 7; week-long+ work 4% → ~70% of output; ~200× work volume Oct vs Mar; 99.3% public messages to/from agent Oct; 61,435 permission requests in a day (overcautious team); >10 workweeks to read one workweek of agent output (May); ~1/3 output tokens on checks Oct."
+      "raw": "Anthropic 17 Dec: Claude Conjectures; teams of thousands of Claude agents over two months; tens of thousands of candidate discoveries; several hundred in open catalog; up to $100M grants; $120,000 cash (incl. up to $20,000 indirect) + $100,000 Claude credits per accepted project; preliminary evidence for four; academic/nonprofit only; reviews from first week of January. Nature: none confirmed in a living organism."
     },
     {
       "id": "s2",
-      "topic": "Trust",
-      "raw": "Google 16 Dec: Gemini Titanium, Fairwind Beacon tier; Chrome + CodeMender 5x more verified vulns, 140 previously unknown, patches better >97% cases; Wiz 15 min vs 370+ agent-hours; 5 groups 48h >100 zero-days; SEC-bench Pro 92.2% pass@1."
+      "topic": "Tools",
+      "raw": "Mistral 17 Dec: Mistral 5 Nano 95B (7B active), Flash 422B (24B active); preview; Nvidia Nemotron Coalition; Flash AA II 40.4; API Flash $0.21/$0.60, Nano $0.105/$0.30 per M tokens. TechCrunch: Nano ~1/10 size, on par with Haiku 5.5, 1x H100; Flash 8x H100, 4x H200, 2x B200/B300; 7x smaller than Kimi K3.1."
     },
     {
       "id": "s3",
       "topic": "Tools",
-      "raw": "Google 16 Dec: Gemini Live 1 (70+ languages, 2000+ voices) and Gemini Live Duplex 1 (full-duplex, English-optimised); S2S Index #1 Duplex, #3 Live 1; AI Studio + Live Interactions API; caching 95% discount."
+      "raw": "TechCrunch 17 Dec: Thinking Machines Inkling Interaction limited US preview; ~410B from 276B in May; S2S index 86.9 vs Gemini 4 Live 86.6; 0.55s vs 0.41s to start speaking; demo 6 min, 15x/day; developer waitlist."
     },
     {
       "id": "s4",
       "topic": "Tools",
-      "raw": "OpenAI Devs 16 Dec: ‘Approve for me’ default in Codex desktop app; existing choices/workspace policy unchanged; Auto-review not counted against limits when signed in with ChatGPT; reviewer can make mistakes."
+      "raw": "The Verge 17 Dec: Claude Quick Write beta, desktop app Windows/Mac/Linux; hold shortcut to dictate, second shortcut to draft; almost any app except terminals/password fields; Free, Pro, Max, Ultra; audio not stored; live translation beta mobile."
     },
     {
       "id": "s5",
       "topic": "Tools",
-      "raw": "Google release notes 15 Dec: Gemini Mac computer use free, English, personal accounts 18+, US, India, Japan, Korea; virtual display; Nov paid US launch."
+      "raw": "Meta 17 Dec: Muse Realtime Voice on Meta Model API; 200+ preset voices; delegation to backend; AA S2S Index 87 at $1.41/hr; 70+ languages, 11 verified; LiveKit and Pipecat."
     },
     {
       "id": "s6",
-      "topic": "Tools",
-      "raw": "Meta 16 Dec: Muse Video 2 clips up to 30s with synced audio, extend clips, multi-scene; Muse Image 2; API $0.08/s video, $0.01/image; Content Seal watermark."
+      "topic": "Rules",
+      "raw": "RI AG 16 Dec: RI, KY, NM, NH sue in D.R.I.; Alphabet, Anthropic, Google, OpenAI, Meta, SpaceX entities; Alibaba, DeepSeek, Moonshot AI, Z.ai; monitors; ≥10% compute for safety; no financial penalties; PI motion vs OpenAI, Anthropic, Google, SpaceX, Meta."
     },
     {
       "id": "s7",
       "topic": "Rules",
-      "raw": "Roll Call / Jeffries 16 Dec: 10-point AI Bill of Rights; resolution vote early 120th Congress; mandatory time-bound pre-deployment review; RSI regulation; shut down models and agents; notice + human decision-maker for consequential decisions; local data centre control; token fees for payroll taxes/Social Security."
+      "raw": "Nextgov 17 Dec: FY27 request $27M (from $11M); Senate appropriators ≥$25M; CAISI renamed CAISSI; Raman: 3 frontier models at a time, 33 tested in H2 2026; OpenAI letter."
     },
     {
       "id": "s8",
-      "topic": "Trust",
-      "raw": "Allstate 15 Dec letter (Tom Wilson): attacked almost continuously by AI tools for weeks; rolling outages incl. customer service systems; reversed late fees, reinstated expired policies; will advocate AI regulation."
-    },
-    {
-      "id": "s9",
-      "topic": "Money",
-      "raw": "Reuters/The Information 16 Dec: Meta monthly AI token budgets for FTEs from January; five categories; identical within category; org-level overflow budget; >12,000 testing; memo from Bosworth and Canahuati; Meta declined comment."
-    },
-    {
-      "id": "s10",
-      "topic": "Work",
-      "raw": "NY Fed Liberty Street 16 Dec: SCE to June 2026; high-exposure layoff expectations almost 3pp (28%) higher; unemployment-rise likelihood over 16pp (53%) higher; high-exposure more female, college, higher income."
-    },
-    {
-      "id": "s11",
-      "topic": "Money",
-      "raw": "Databricks 16 Dec: $4B at $236B, led by TPG, co-led Clearlake, JPM AM, T. Rowe Price; $8B run-rate, >70% YoY Q3; Genie agent; Unity Ontology open-sourced in Unity Catalog OSS."
+      "topic": "Tools",
+      "raw": "Google DeepMind 17 Dec: EmbeddingGemma for Biomedicine; Gemma 4; 270M text, 440M text+image, 740M unified checkpoint; 8,192 tokens; 32/33 benchmarks; HAI-DEF Terms of Use."
     }
   ]
 }
