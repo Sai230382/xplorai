@@ -1,296 +1,268 @@
 {
-  "number": 84,
-  "edition": "Briefing 84",
-  "date": "18 December 2026",
-  "dateISO": "2026-12-18",
-  "toolsPulseDate": "18 December 2026",
+  "number": 85,
+  "edition": "Briefing 85",
+  "date": "19 December 2026",
+  "dateISO": "2026-12-19",
+  "toolsPulseDate": "19 December 2026",
   "kicker": "Today in AI",
-  "title": "Anthropic publishes hundreds of Claude-generated biology conjectures and offers up to $100 million for scientists to test them, and Mistral releases two small open models co-trained with Nvidia. Thinking Machines opens a limited US preview of its real-time Inkling Interaction model, Claude adds Quick Write dictation across desktop apps, and Meta opens its Muse Realtime Voice model to developers. Four US states sue major AI labs for independent safety oversight, Senate appropriators push for more funding for NIST’s AI testing centre, and Google DeepMind releases EmbeddingGemma for Biomedicine.",
-  "summary": "Anthropic published Claude Conjectures, an open catalog of several hundred candidate molecular-biology discoveries made by teams of thousands of Claude agents over two months, and is offering up to $100 million in grants for outside scientists to test them. Mistral released previews of two open-weight models co-trained with Nvidia, Mistral 5 Nano (95B parameters, 7B active) and Mistral 5 Flash (422B, 24B active). Thinking Machines Lab opened a limited US preview of Inkling Interaction, a real-time voice, video and screen-sharing model of about 410 billion parameters. Anthropic launched a Quick Write beta in the Claude desktop app that dictates or drafts text inside almost any other desktop app or website. Meta opened Muse Realtime Voice, the speech-to-speech model behind its Muse assistant, to developers through the Meta Model API. The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire sued major US and Chinese AI companies in federal court, seeking independent safety oversight. Senate appropriators signalled they want more funding for NIST’s centre that evaluates frontier AI models than the $27 million requested for fiscal 2027. Google DeepMind released EmbeddingGemma for Biomedicine, an open model that lets health apps search medical images, clinical text and single-cell data locally.",
-  "uncertainty": "Anthropic calls the conjectures well-supported but unconfirmed; it says some will prove false or may already be known, and Nature notes none has been confirmed in a living organism. Mistral’s benchmark results are mostly its own, and both models are previews. Thinking Machines’ benchmark comparison is its own, and the preview is limited to a US web demo. Quick Write is a beta. Meta’s voice benchmark scores come from Artificial Analysis. The states’ lawsuit is at an early stage and the court has not ruled. The NIST funding figures are proposals; no appropriations bill has passed. Google’s biomedical benchmark results are its own.",
+  "title": "Google releases Gemini Helium for faster, cheaper coding and subagent workloads, Meta ships Muse Glimmer 1.5 to run a 30B agentic coding model on one consumer GPU, and OpenAI launches GPT-Live-1.2 with full-duplex live video. US antitrust enforcers warn that reverse acquihires must be reported under merger law, OpenAI models tune custom chip kernels for Etched to 97% of peak speed in 28 hours, GitHub AI Scan adds post-quantum cryptography alerts, and Cohere launches North Code for sovereign enterprise coding.",
+  "summary": "Google DeepMind released Gemini Helium, a fast midrange model priced at $1.50 per million input tokens and $7.50 per million output tokens with a 1 million-token context window, using over 40% fewer output tokens than Gemini Hydrogen while cutting live coding costs by 20% to 30% and developer reverts by 40%. Meta released Muse Glimmer 1.5, a 30-billion-parameter dense multimodal model under Apache 2.0 that runs locally on a Mac or PC with a single consumer GPU, alongside an open-source muse-inference package. OpenAI launched GPT-Live-1.2, a full-duplex voice model with native live video and phone screen sharing, now the default voice model for paid ChatGPT plans and available via API at $0.05 a minute for audio or $0.07 with video. The US Justice Department and Federal Trade Commission issued a joint policy statement warning that reverse acquihires combining staff hires and technology licensing must still be reported under the Hart-Scott-Rodino Act. OpenAI and chip startup Etched reported that OpenAI models wrote a numerically accurate Kimi-K3 kernel from scratch for Etched’s unfamiliar architecture and tuned it to 97% of its estimated performance ceiling in 28 hours. GitHub added public-preview AI Scan alerts in GitHub Code Security to flag weak and classical cryptography for post-quantum migration planning. Cohere launched North Code, a sovereign enterprise AI coding platform with coding agents, pull-request security reviews, centralized governance, and multi-provider model choice.",
+  "uncertainty": "Google’s live coding cost, revert and TrustyWebBench numbers are from its own internal evaluations, and Gemini Helium’s Artificial Analysis score is at xhigh thinking. Meta’s benchmark comparisons for Muse Glimmer 1.5 are its own, and local speed still depends on available GPU memory. OpenAI’s GPT-Live-1.2 video and screen sharing are live on iOS and Android, while real-world reliability in noisy settings will show up in use. The DOJ and FTC statement clarifies enforcement policy rather than changing the statute, and how courts apply it to specific deals remains to be tested. OpenAI and Etched describe their 28-hour kernel optimization as early results on specific models. GitHub notes that AI Scan cryptography alerts are a public-preview starting point, not a complete inventory or compliance assessment. Cohere’s 3x internal usage figure comes from its own rollout.",
   "stats": {
-    "filtered": 8,
-    "verified": 8,
-    "themes": 4
+    "filtered": 7,
+    "verified": 7,
+    "themes": 5
   },
-  "stories": [
-    {
-      "id": "anthropic-claude-conjectures",
-      "topic": "work",
-      "theme": "Anthropic publishes Claude Conjectures, hundreds of candidate biology discoveries from thousands of Claude agents, and offers up to $100 million in grants for scientists to test them",
-      "changed": "On 17 December Anthropic published Claude Conjectures, an open catalog of several hundred candidate discoveries in molecular biology. Over the past two months its molecular biology team worked with teams of thousands of Claude agents that analysed publicly available genomics data and protein structures, producing tens of thousands of candidate discoveries; Anthropic’s scientists then narrowed these to the catalog. The ideas range from genetic codes read eight or even 16 letters at a time, rather than the usual three, to a previously overlooked gene active in the human brain, naturally occurring gene editors, and a new family of smell receptors that might help explain sharks’ keen sense of smell. Anthropic says it has preliminary lab evidence supporting four conjectures, and Nature reports that a handful have been tested in biochemical experiments but none has been confirmed in a living organism. Anthropic is offering up to $100 million in grants: each accepted project gets $120,000 in cash, including up to $20,000 for indirect costs, plus $100,000 in Claude credits. Applicants must be affiliated with an academic or nonprofit institution, there is no fixed deadline, one grant is awarded per conjecture, and reviews start in the first week of January.",
-      "matters": "This is a test of whether AI can supply scientific ideas at scale, not just help with set questions. It also shifts work to the slower step: designing and running experiments to check which ideas are real.",
-      "imply": "Expect more AI-generated research leads to arrive faster than labs can test them, and expect funders and labs to spend more on validation, replication and publishing negative results.",
-      "uses": [
-        "Research labs: browse the catalog for conjectures close to your own work, and check the evidence and suggested follow-up experiments listed with each one.",
-        "Academic and nonprofit scientists: if a conjecture fits your expertise, apply through the form beside it; you need your institution’s approval and access to Claude through an Enterprise or Team plan.",
-        "R&D and innovation teams: treat AI-generated ideas as leads to triage, and budget time for people to check novelty against existing literature."
-      ],
-      "example": "A molecular biology group at an Indian university finds a conjecture about a bacterial enzyme close to its current work, checks the cited evidence, and applies for a grant to test it in the lab.",
-      "audience": "Biologists and life-science researchers, research managers, science funders, and anyone following AI for science.",
-      "watch": "How many conjectures hold up in experiments, whether grantees publish null results within six months as Anthropic asks, and how many grants are awarded after reviews begin in January.",
-      "source": {
-        "title": "Anthropic: Introducing Claude Conjectures, 17 December 2026",
-        "url": "https://www.anthropic.com/conjectures",
-        "quote": "We use the term conjectures to mean statements that are supported by strong evidence, but that haven’t been confirmed by experiment."
-      }
-    },
-    {
-      "id": "mistral-5-nano-flash",
-      "topic": "tools",
-      "theme": "Mistral releases previews of Mistral 5 Nano and Mistral 5 Flash, two open-weight models co-trained with Nvidia that it says match much larger rivals",
-      "changed": "On 17 December Mistral released previews of two open-weight models, Mistral 5 Nano and Mistral 5 Flash, which it calls the NemoChonks. They were pre-trained with Nvidia as part of the Nemotron Coalition and post-trained by Mistral. Nano has 95 billion parameters, 7 billion active, and Mistral says it delivers frontier-class intelligence at about a tenth the size of the average frontier model. Flash has 422 billion parameters, 24 billion active; Mistral says it matches the latest models from DeepSeek, GLM and Qwen, scores 40.4 on the Artificial Analysis Intelligence Index, and outperforms every US-built open-weight model. TechCrunch reports that Mistral’s VP of Science, Pierre Stock, said Nano is on par with Anthropic’s Claude Haiku 5.5 and runs on a single Nvidia H100, while Flash needs eight H100s, four H200s, or two B200s or B300s, and is seven times smaller than Moonshot’s Kimi K3.1. On Mistral’s API, Flash preview costs $0.21 per million input tokens and $0.60 per million output tokens, and Nano $0.105 and $0.30. Both use the Mistral Ecosystem Open-Weight 5 licence, a modified MIT licence.",
-      "matters": "Smaller models that keep up with much larger ones cut the hardware and cost of running capable AI on your own servers, which matters for companies that cannot send sensitive data to outside APIs.",
-      "imply": "Expect more competition on performance per parameter and per dollar, and more open models pitched to companies that want to host AI themselves.",
-      "uses": [
-        "Engineering teams: try Nano for high-volume work such as document analysis, where cost per token adds up.",
-        "Finance, coding and security teams: test Flash on agentic coding or document-heavy tasks, and compare results with your current model.",
-        "IT and compliance: check the licence terms before hosting, since Mistral says model hosters and big companies may need to pay."
-      ],
-      "example": "A Pune software firm runs Mistral 5 Nano on one H100 in its own data centre to summarise thousands of support tickets a day, keeping customer data in-house.",
-      "audience": "Developers, AI platform teams, companies running models on their own infrastructure, and open-model users.",
-      "watch": "Independent benchmark results, the full release after the preview, and how the licence is applied to large commercial users.",
-      "source": {
-        "title": "TechCrunch: Mistral takes aim at China’s open AI dominance with two new models, 17 December 2026",
-        "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-        "quote": "The level of intelligence you get is unprecedented for the size of the models."
-      }
-    },
-    {
-      "id": "thinking-machines-inkling-interaction-preview",
-      "topic": "tools",
-      "theme": "Thinking Machines Lab opens a limited US preview of Inkling Interaction, a real-time voice, video and screen-sharing model that listens and talks at the same time",
-      "changed": "On 17 December Thinking Machines Lab opened a limited public preview of Inkling Interaction, its real-time AI model, about seven months after first showing it. TechCrunch reports that people in the US can try a free web demo. The voice, video and screen-sharing model listens and talks at the same time, stays on continuously, decides from context whether to jump in or keep quiet, and can hand harder tasks to background agents while the conversation continues. In the company’s examples, a tutor built by Brilliant politely interrupts a student working through a maths problem. By the company’s own benchmarks, it narrowly beats Google’s Gemini 4 Live on a speech-to-speech index, 86.9 to 86.6, but is slower to start speaking, about 0.55 seconds against 0.41. The model has about 410 billion parameters, up from 276 billion in May. Developers must join a waitlist, and the company says it plans to open access to everyone in the coming months. The demo allows up to six minutes at a time and 15 sessions a day.",
-      "matters": "Voice assistants that can interrupt, watch a screen and keep talking while other agents work could change tutoring, support and live help, but availability and reliability are still limited.",
-      "imply": "Expect real-time, full-duplex voice to become a standard feature, and expect teams to judge these models on latency and turn-taking as much as on raw accuracy.",
-      "uses": [
-        "Product teams: if you are in the US, try the web demo to see how the model handles interruptions and screen sharing.",
-        "Developers: join the waitlist if you plan to build voice or tutoring products on it.",
-        "Learning and support teams: watch how well it times its interruptions before planning pilots."
-      ],
-      "example": "A US-based edtech team tries the demo with a practice maths problem to see whether the model interrupts at the right moment, and notes where it waits too long.",
-      "audience": "Product managers, voice AI developers, edtech and support teams.",
-      "watch": "When developer access opens beyond the waitlist, availability outside the US, and independent tests of latency and accuracy.",
-      "source": {
-        "title": "TechCrunch: Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it, 17 December 2026",
-        "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-        "quote": "Called Inkling Interaction, the voice, video, and screen-sharing model listens and talks at the same time."
-      }
-    },
-    {
-      "id": "claude-quick-write-dictation",
-      "topic": "tools",
-      "theme": "Anthropic launches a Quick Write beta in the Claude desktop app, letting people dictate or draft text directly inside almost any other desktop app or website",
-      "changed": "On 17 December Anthropic launched Quick Write, a beta feature in the Claude desktop app on Windows, Mac and Linux. After turning it on in Claude’s settings, you click a text field in another app, such as an email draft, and hold a keyboard shortcut to dictate what you want Claude to type in. A second shortcut asks Claude to generate a draft instead. Anthropic says it works in ‘almost any’ other app or website, except terminals or password fields, and it is available to Free, Pro, Max and Ultra users. Anthropic says Quick Write only listens while you hold the shortcut and does not take screenshots; it asks first before reading unselected text in your window unless you always allow it for that app or site. Audio is not stored, but requests and cleaned-up dictations are saved as text, and dictations are not used for training unless flagged for safety review. Anthropic also launched live translation in beta on Claude’s iOS and Android apps for Pro, Max and Ultra users.",
-      "matters": "Dictation that writes straight into the app you are using removes the copy-and-paste step, which could make voice a normal way to write emails, notes and messages at work.",
-      "imply": "Expect more assistants to work inside other apps rather than in their own window, and expect IT teams to set rules for where dictation is allowed.",
-      "uses": [
-        "Anyone on desktop: turn on Quick Write and dictate a reply directly into your email draft.",
-        "People who draft often: use the second shortcut to ask Claude for a first draft in the document you are editing.",
-        "IT and privacy teams: note that requests and cleaned-up dictations are saved as text, and decide which apps are suitable."
-      ],
-      "example": "A sales manager in Mumbai holds the shortcut in Gmail and dictates a follow-up to a client, which Claude types straight into the draft.",
-      "audience": "Office workers, writers, support teams, and IT and privacy teams.",
-      "watch": "How accurate dictation is across apps and languages, and whether the beta becomes a standard feature.",
-      "source": {
-        "title": "The Verge: You can use Claude to dictate text in other apps and websites now, 17 December 2026",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-        "quote": "Anthropic says quick write works in “almost any” other app or website, except for terminals or password fields."
-      }
-    },
-    {
-      "id": "meta-muse-realtime-voice-api",
-      "topic": "tools",
-      "theme": "Meta opens Muse Realtime Voice, the speech-to-speech model behind its Muse assistant, to developers through the Meta Model API",
-      "changed": "On 17 December Meta made Muse Realtime Voice, the speech-to-speech model that powers voice in its Muse assistant, available to developers through the Meta Model API. Meta says it pairs a conversational voice model with a reasoning and agentic text backend: when a request needs tools or more intelligence, it hands the work to a Muse model or your own agent and keeps the conversation going while the task runs in the background. Developers can choose from more than 200 preset voices and adjust personality, speaking style, which queries are delegated, and how quickly the model responds after the user stops speaking. Meta reports a score of 87 on the Artificial Analysis Speech-to-Speech Index at $1.41 per hour of input audio. It is trained on more than 70 languages, of which 11 are extensively verified, and is also available through LiveKit and Pipecat.",
-      "matters": "Developers can now build voice agents that keep talking while background work runs, at a listed cost below many rivals, which lowers the barrier to adding voice to apps.",
-      "imply": "Expect more apps to offer voice agents that handle tasks such as bookings and account lookups without awkward silences.",
-      "uses": [
-        "App developers: try Muse Realtime Voice through the Meta Model API for a voice assistant that delegates lookups to your backend.",
-        "Support teams: test it on a sample call flow, such as checking an order, and see how it handles pauses.",
-        "Product teams: compare its cost and language support with other voice models before choosing."
-      ],
-      "example": "An Indian travel app prototypes a voice assistant that keeps chatting with a caller while a backend agent checks fares and rebooking rules.",
-      "audience": "Developers, product managers, and customer support teams building voice agents.",
-      "watch": "Pricing details for developers, support for more verified languages, and independent comparisons with rival voice models.",
-      "source": {
-        "title": "TechCrunch: Meta’s Muse wants to be the voice of your app, 17 December 2026",
-        "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-        "quote": "The model comes with more than 200 preset voices, and can be adjusted for personality and style."
-      }
-    },
-    {
-      "id": "four-states-sue-ai-companies",
-      "topic": "rules",
-      "theme": "Attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire sue major US and Chinese AI companies, seeking independent safety oversight",
-      "changed": "On 16 December Rhode Island Attorney General Peter F. Neronha and a bipartisan coalition of attorneys general filed a federal lawsuit against major AI companies, seeking to require independent safety oversight and halt the continued training and release of new high-risk AI until the companies establish that their systems are appropriately safe. The suit, filed in the US District Court for the District of Rhode Island by the attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire, names entities associated with Alphabet, Anthropic, Google, OpenAI, Meta and SpaceX, as well as Alibaba, DeepSeek, Moonshot AI and Z.ai. The states ask the court to appoint company-funded monitors, require disclosure of safety incidents and near misses, mandate at least 10% of computing power for safety research, and more. They say the suit seeks no financial penalties and no restraint of commonly used commercial AI. A motion for an expedited preliminary injunction, directed at OpenAI, Anthropic, Google, SpaceX and Meta, seeks to bar training and release of new high-risk AI until independent assessment shows it is reasonably safe.",
-      "matters": "States are using existing law to seek court-ordered safety oversight of frontier AI, which could affect how labs train and release their most capable models if the court agrees.",
-      "imply": "Companies building or deploying frontier models in the US should watch for court orders on safety disclosure, independent monitoring and incident reporting.",
-      "uses": [
-        "Legal and policy teams: read the complaint and track the preliminary injunction motion.",
-        "AI vendors: review how you document safety incidents and near misses.",
-        "Enterprise buyers: ask vendors how a court order could affect model availability."
-      ],
-      "example": "A compliance lead at a US-facing AI startup lists which of its model providers are named in the suit and prepares questions about continuity if an injunction is granted.",
-      "audience": "Legal, policy and compliance teams, AI vendors, and enterprise buyers of frontier models.",
-      "watch": "The court’s decision on the preliminary injunction, responses from the companies, and whether more states join.",
-      "source": {
-        "title": "Rhode Island Attorney General: Attorney General Neronha, bipartisan coalition sue AI companies seeking independent safety oversight and halt to unsafe development, 16 December 2026",
-        "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
-        "quote": "AI companies should not be their own safety inspectors"
-      }
-    },
-    {
-      "id": "senate-nist-ai-evaluation-funding",
-      "topic": "rules",
-      "theme": "Senate appropriators signal they want to boost funding for NIST’s frontier AI testing centre beyond the $27 million requested for fiscal 2027",
-      "changed": "On 17 December Nextgov reported that Democratic senators want to sharply boost funding for the National Institute of Standards and Technology centre that manages voluntary evaluations of frontier AI models, beyond the $27 million the Trump administration requested for fiscal 2027, up from $11 million. At a Senate Appropriations subcommittee hearing, Senator Brian Schatz said: ‘It’s bananas to me that we’re spending so little money on the most important security priority of this era.’ Senator Chris Van Hollen said he expects AI safety legislation in the next Congress would ‘dramatically increase’ work and resources for the centre, and that voluntary review is ‘not good enough’. Nextgov notes the centre was renamed the Center for Advancing Innovation and Standards for Super Intelligence after a September executive order. OpenAI urged appropriators to increase its funding and permanently authorise it. The centre’s acting director, Arvind Raman, said that with current resources it can evaluate just three frontier models at a time, and that it tested 33 frontier models in the second half of 2026. Senate appropriators have called for no less than $25 million in fiscal 2027, but no appropriations bill has passed.",
-      "matters": "The US government’s capacity to test frontier models is limited, and funding decisions will shape whether evaluations stay voluntary and small or grow.",
-      "imply": "AI labs and companies that rely on government evaluations should watch funding and any move toward mandatory testing.",
-      "uses": [
-        "Policy teams: track the fiscal 2027 appropriations outcome for the centre.",
-        "AI governance teams: note the call for mandatory evaluation in future legislation.",
-        "Risk teams: follow which models the centre evaluates and publishes results on."
-      ],
-      "example": "A policy analyst at an Indian IT services firm notes the funding debate in a client briefing on US AI oversight.",
-      "audience": "Policy, compliance and AI governance teams.",
-      "watch": "The final fiscal 2027 appropriation, and whether AI safety legislation introduces mandatory evaluations.",
-      "source": {
-        "title": "Nextgov/FCW: Lawmakers signal aim for greater frontier AI model evaluation funding next year, 17 December 2026",
-        "url": "https://www.nextgov.com/artificial-intelligence/2026/12/lawmakers-signal-aim-greater-frontier-ai-model-evaluation-funding-next-year/417878/",
-        "quote": "It’s bananas to me that we’re spending so little money on the most important security priority of this era"
-      }
-    },
-    {
-      "id": "embeddinggemma-for-biomedicine",
-      "topic": "tools",
-      "theme": "Google DeepMind releases EmbeddingGemma for Biomedicine, an open model that helps health apps search medical images, clinical text and single-cell data locally",
-      "changed": "On 17 December Google DeepMind released EmbeddingGemma for Biomedicine, an open, lightweight multimodal embedding model for health AI developers and researchers. Built on the Gemma 4 architecture, it maps medical images, clinical text and single-cell gene expression profiles into a shared embedding space, so apps can search, classify and cluster across them while keeping patient data inside an organisation’s own systems. Developers can load only the encoders they need: 270 million parameters for text only, or 440 million for text and images. It has an 8,192-token context window. Google says it outperforms baselines on 32 of 33 primary biomedical benchmarks in its model card. It is available on Hugging Face, the Gemini platform and Kaggle under the HAI-DEF Terms of Use.",
-      "matters": "Hospitals and health apps often cannot send patient data to cloud services, so a small model that searches medical records and images locally can make AI search practical in private settings.",
-      "imply": "Expect more health AI tools that run search and retrieval on-premises or on devices, paired with medical language models.",
-      "uses": [
-        "Health app developers: use it to find similar X-rays or relevant guideline passages without sending data outside.",
-        "Hospital IT: test it on local servers for searching clinical notes and reports.",
-        "Researchers: try it for clustering or classifying biomedical data, including single-cell profiles."
-      ],
-      "example": "A health-tech team in Bengaluru builds a prototype that lets doctors search past chest X-rays and radiology reports on a hospital server.",
-      "audience": "Health AI developers, hospital IT teams, and biomedical researchers.",
-      "watch": "Independent evaluations, the licence terms for commercial use, and clinical deployments.",
-      "source": {
-        "title": "Google: Introducing EmbeddingGemma for Biomedicine, 17 December 2026",
-        "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-        "quote": "It brings the compact, on-device multimodal architecture of EmbeddingGemma 2 to biomedicine, mapping medical images, clinical text, and single-cell gene expression profiles into a shared embedding space"
-      }
-    }
-  ],
   "columns": {
     "changed": [
       {
-        "title": "Claude’s biology conjectures",
-        "body": "Anthropic shares hundreds of Claude-made biology conjectures and offers up to $100M for scientists to test them."
+        "title": "Google launches Gemini Helium",
+        "body": "Gemini Helium cuts output tokens by over 40% versus Hydrogen and lowers live coding costs by 20% to 30%."
       },
       {
-        "title": "Mistral’s small open models",
-        "body": "Mistral 5 Nano (95B) and Flash (422B) arrive as open-weight previews co-trained with Nvidia."
+        "title": "Meta’s local 30B coding model",
+        "body": "Muse Glimmer 1.5 ships under Apache 2.0 to run agentic coding locally on a Mac or PC with one consumer GPU."
       },
       {
-        "title": "Dictate into any app",
-        "body": "Claude’s Quick Write beta types your dictation or a draft straight into almost any desktop app or site."
+        "title": "OpenAI adds live video to voice",
+        "body": "GPT-Live-1.2 lets ChatGPT listen, speak and see live camera or screen feeds at once, with an API from $0.05/min."
       }
     ],
     "matters": [
       {
-        "title": "Real-time AI in preview",
-        "body": "Thinking Machines opens a limited US preview of Inkling Interaction, which listens and talks at once."
+        "title": "Reverse acquihires face review",
+        "body": "DOJ and FTC say hiring a startup’s team while licensing its tech still triggers mandatory HSR antitrust filings."
       },
       {
-        "title": "Muse voice for developers",
-        "body": "Meta opens Muse Realtime Voice to developers, with 200+ preset voices and background task handoff."
+        "title": "AI tunes new chip software fast",
+        "body": "OpenAI models optimized a kernel for Etched’s unfamiliar chip to 97% of estimated peak speed in 28 hours."
       },
       {
-        "title": "Local search for health data",
-        "body": "EmbeddingGemma for Biomedicine lets health apps search X-rays, notes and guidelines inside their own network."
+        "title": "Sovereign coding for enterprises",
+        "body": "Cohere’s North Code bundles coding agents, PR security checks and governance for teams that cannot use public clouds."
       }
     ],
     "watch": [
       {
-        "title": "Four states sue AI labs",
-        "body": "Attorneys general of RI, KY, NM and NH sue major AI companies, seeking independent safety oversight."
+        "title": "Post-quantum code audits",
+        "body": "GitHub AI Scan now flags weak and classical cryptography in public preview to help teams plan PQC migration."
       },
       {
-        "title": "More money for AI testing",
-        "body": "Senate Democrats push to fund NIST’s frontier AI testing centre beyond the $27M requested for FY2027."
+        "title": "First HSR enforcement test",
+        "body": "Watch which big-tech AI talent-and-licence deals face DOJ or FTC challenges under the new reverse-acquihire notice."
       },
       {
-        "title": "Which conjectures hold up",
-        "body": "Anthropic will start reviewing grant applications in early January; some conjectures will prove false."
+        "title": "Local vs cloud coding spend",
+        "body": "With Helium cutting cloud coding costs and Muse Glimmer 1.5 running on one GPU, teams have sharper cost trade-offs."
       }
     ]
   },
   "chips": [
-    "Anthropic",
-    "Claude Conjectures",
-    "AI for science",
-    "Mistral",
-    "Mistral 5 Nano",
-    "Mistral 5 Flash",
-    "Open weights",
-    "Nvidia",
-    "Thinking Machines Lab",
-    "Inkling Interaction",
-    "Voice AI",
-    "Claude Quick Write",
-    "Dictation",
-    "Meta",
-    "Muse Realtime Voice",
-    "State attorneys general",
-    "AI safety oversight",
-    "NIST",
-    "AI evaluation",
     "Google DeepMind",
-    "EmbeddingGemma for Biomedicine",
-    "Health AI"
+    "Gemini Helium",
+    "Coding agents",
+    "Meta",
+    "Muse Glimmer 1.5",
+    "Local AI",
+    "Apache 2.0",
+    "OpenAI",
+    "GPT-Live-1.2",
+    "Full-duplex video",
+    "DOJ",
+    "FTC",
+    "Reverse acquihires",
+    "Antitrust",
+    "Etched",
+    "AI chips",
+    "GitHub",
+    "Post-quantum cryptography",
+    "Cohere",
+    "North Code"
+  ],
+  "stories": [
+    {
+      "id": "google-gemini-helium",
+      "topic": "tools",
+      "theme": "Google releases Gemini Helium, a faster midrange model that cuts output tokens by over 40% and lowers live coding costs by up to 30%",
+      "changed": "On 18 December Google DeepMind introduced Gemini Helium, replacing month-old Gemini Hydrogen for high-volume workloads, parallel subagents and everyday tasks. Helium is priced at $1.50 per million input tokens and $7.50 per million output tokens with a 1 million-token context window, and is rolling out across the Gemini API, Google AI Studio, Google Antigravity, the Gemini app, AI Mode in Google Search, GitHub Copilot and Perplexity. At its default thinking setting, Google says Helium matches Hydrogen’s top intelligence score while using over 40% fewer output tokens. In internal live coding tests, it cuts estimated costs by 20% to 30% at medium thinking, completes coding turns up to two times faster at xhigh, cuts repeat file reads by 54%, and reduces developer cancellations or reverts by 40%. On benchmarks, Helium scores 55 at xhigh on the updated Artificial Analysis Intelligence Index v5.1 (up from 50 for Hydrogen), 1,755 on Code Arena: WebDev (up 56 points from 1,699), 52.0% on Zapier’s AutomationBench v1.5, 74.3% on Agents’ Last Exam (up from 67.3%), and 7.5% on Google’s internal TrustyWebBench v1.8 secure-code test (up from 1.5%).",
+      "matters": "Most workplace AI bills now come from high-frequency background work—parallel subagents, code edits, file lookups and multi-step workflows—rather than single frontier prompts. Cutting wasted tokens and reverted edits saves both money and developer time.",
+      "imply": "Teams will increasingly pair a heavier planning model with a fast, disciplined workhorse like Helium for subagent swarms, routine pull requests and workflow automation.",
+      "uses": [
+        "Engineering teams: swap Helium in for Hydrogen on scoped bug fixes, backend pull requests, UI iteration and parallel subagent tasks, then measure token spend and revert rates.",
+        "Operations and automation builders: test Helium on multi-step tool workflows such as triaging tickets, checking quotes or updating internal records.",
+        "Product teams on a budget: benchmark Helium’s default and medium thinking settings before paying frontier prices for high-volume API calls."
+      ],
+      "example": "A product team runs a heavier model to plan a release fix while dispatching several Gemini Helium subagents in parallel to inspect logs, patch tests and verify the UI.",
+      "audience": "Engineering leads, AI product teams, automation builders, and anyone managing high-volume API spend.",
+      "watch": "Independent coding and agent benchmarks once developers run Helium on real repositories, and whether rivals cut midrange token prices or response latency in response.",
+      "source": {
+        "title": "Google DeepMind: Introducing Gemini Helium, 18 December 2026",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "quote": "At its default thinking setting, it matches Hydrogen’s top intelligence score while using over 40% fewer output tokens."
+      }
+    },
+    {
+      "id": "meta-muse-glimmer-1-5",
+      "topic": "tools",
+      "theme": "Meta releases Muse Glimmer 1.5, a 30B open-weights coding and agentic model that runs locally on a single consumer GPU",
+      "changed": "On 18 December Meta released Muse Glimmer 1.5, a 30-billion-parameter dense multimodal model under the Apache 2.0 licence designed for local agentic and coding tasks on a supported Mac or PC with a single consumer GPU. Built on the same architecture as Muse Glimmer 1.0 but fully retrained, it accepts image and video inputs alongside text, supports controllable reasoning effort from low to xhigh, and ships in full precision plus two quantized variants and DFlash-2 drafters on dev.meta.ai and Hugging Face. Meta also open-sourced muse-inference on GitHub for local deployment, with support across llama.cpp, ExecuTorch, vLLM, SGLang and TorchTitan. On Meta’s evaluation table, Muse Glimmer 1.5 reaches 1,547 Elo on AA-Briefcase v1.1 (up from 480 for Muse Glimmer 1.0 and ahead of Qwen4-35B-A3B’s 1,485), while Artificial Analysis ranks it the highest-scoring open-weights model under 40 billion parameters.",
+      "matters": "Strong local coding and agent models remove two common workplace blockers: per-token API bills and sending sensitive code or files off a laptop or out of a private network.",
+      "imply": "Offline and privacy-sensitive workflows—from regulated finance and healthcare teams to developers working on flights—can now run capable multimodal agents on workstation hardware rather than waiting for cloud approvals.",
+      "uses": [
+        "Developers and security-conscious teams: run Muse Glimmer 1.5 locally with muse-inference or llama.cpp on private repositories that cannot leave company laptops.",
+        "Data and finance analysts: test local multimodal workflows on sensitive spreadsheets, screenshots and internal documents without cloud data transfers.",
+        "Platform teams: serve the Apache 2.0 weights internally on vLLM or SGLang for predictable, fixed-hardware inference costs."
+      ],
+      "example": "A developer working on a client’s closed codebase runs a quantized Muse Glimmer 1.5 model locally on a workstation GPU to draft tests and refactor modules offline.",
+      "audience": "Software engineers, privacy and security teams, solo builders, and IT leads evaluating self-hosted AI.",
+      "watch": "Real-world token speed and memory requirements on common consumer GPUs and Apple Silicon Macs, and how quickly coding editors bundle native support.",
+      "source": {
+        "title": "Meta AI Research: Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models, 18 December 2026",
+        "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+        "quote": "Today, we’re introducing Muse Glimmer 1.5, a 30-billion-parameter dense multimodal language model that achieves best-in-class agentic and coding performance on a Mac or PC with a single consumer GPU."
+      }
+    },
+    {
+      "id": "openai-gpt-live-1-2",
+      "topic": "work",
+      "theme": "OpenAI launches GPT-Live-1.2 with full-duplex live video and screen sharing in ChatGPT and the API",
+      "changed": "On 18 December OpenAI released GPT-Live-1.2, a full-duplex voice model with native live video input that can listen, speak and see at the same time. It is now the default voice model for ChatGPT Plus, Pro, Business and Enterprise users, adding live camera video and phone screen sharing on iOS and Android, and also powers voice in Codex and Dot calls. A lighter model, GPT-Live-1.2-Quip, becomes the default voice mode for Free and Go users. OpenAI added 15 new voices across languages including Indian, UK, Australian and Irish English, Egyptian Arabic, Mandarin, Spanish and Turkish. For developers, gpt-live-1.2 is available in the API over WebRTC with function calling and a speech_eagerness setting, priced at $0.05 per minute for audio or $0.07 per minute with video, and is already being tested by visual-assistant app Be My Eyes.",
+      "matters": "Real-time voice gets far more practical when the assistant can see the screen, form or physical object in front of you instead of making you describe it out loud.",
+      "imply": "Customer support, field maintenance, onboarding and accessibility tools will shift from text chat and static screenshots toward live, interactive voice-and-video guidance.",
+      "uses": [
+        "Support and IT helpdesks: prototype live screen-sharing walkthroughs where an agent talks users through complex forms, software setup or error screens.",
+        "Field technicians and operations staff: use live phone video for step-by-step equipment checks, part identification or on-site translation.",
+        "Accessibility and consumer apps: build real-time visual assistance using the WebRTC API at $0.07 a minute for video."
+      ],
+      "example": "A field technician points a phone camera at an unfamiliar spare part on a machine while talking through replacement steps hands-free.",
+      "audience": "Product managers, customer-support leaders, field-operations teams, accessibility builders and mobile developers.",
+      "watch": "How live video performs on shaky mobile connections and noisy job sites, and how enterprises govern screen-sharing privacy when internal apps are visible.",
+      "source": {
+        "title": "OpenAI: Introducing GPT-Live-1.2 with full-duplex video, 18 December 2026",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2",
+        "quote": "With GPT-Live-1.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you’re used to with earlier GPT-Live models."
+      }
+    },
+    {
+      "id": "ftc-doj-reverse-acquihires",
+      "topic": "rules",
+      "theme": "DOJ and FTC warn that AI ‘reverse acquihires’ must go through antitrust review",
+      "changed": "The US Department of Justice and the Federal Trade Commission issued a joint policy statement dated 17 December (reported 18 December) warning that ‘reverse acquihire’ deals—where a company hires key talent from a startup while paying to license its technology instead of buying the company outright—are still subject to mandatory pre-merger reporting under the Hart-Scott-Rodino (HSR) Act. The agencies said that acquiring both people and technology together constitutes an acquisition of assets under Section 7 of the Clayton Act, and that failing to report qualifying transactions is against the law and could trigger enforcement action. Such deal structures became common across big tech in the AI boom, including Microsoft’s 2024 deal with Inflection AI.",
+      "matters": "For two years, large tech firms used talent-plus-licence deals to absorb AI startups quickly while avoiding formal merger reviews. US enforcers are signalling that the loophole is closed.",
+      "imply": "AI startup exits and strategic partnerships will face longer legal timelines, more scrutiny from corporate counsel, and higher risk for buyers trying to structure around HSR filings.",
+      "uses": [
+        "Founders and investors: factor HSR review timelines and regulatory risk into exit planning when negotiating talent-plus-licence deals with large platforms.",
+        "Corporate development and legal teams: review pending acquihire and technology-licensing term sheets against HSR asset-acquisition thresholds before signing.",
+        "Enterprise AI buyers: check vendor continuity and licensing terms when relying on smaller AI startups that could be targets for big-tech hiring deals."
+      ],
+      "example": "A tech company’s legal team pauses a proposed $500M licence-and-hiring deal with an AI lab to prepare an HSR filing instead of closing quietly over a weekend.",
+      "audience": "Startup founders, investors, corporate development teams, antitrust counsel, and enterprise buyers tracking vendor stability.",
+      "watch": "Whether the DOJ or FTC brings an enforcement action against a past or pending AI reverse acquihire, and how courts test the agencies’ asset-acquisition reading.",
+      "source": {
+        "title": "US Department of Justice: Justice Department and Federal Trade Commission Issue Joint Statement on the HSR Reportability of Reverse Acquihires, 17 December 2026",
+        "url": "https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability",
+        "quote": "A reverse acquihire may be a novel way to acquire a business, but the Clayton Act’s substantive standard and the HSR Act’s pre-consummation process equally apply to such transactions."
+      }
+    },
+    {
+      "id": "openai-etched-custom-chip-kernels",
+      "topic": "money",
+      "theme": "OpenAI models tune custom AI chip kernels for Etched to 97% of estimated peak speed in 28 hours",
+      "changed": "On 18 December OpenAI and AI chip startup Etched reported that OpenAI’s models automatically wrote and optimized low-level inference software for Etched’s custom silicon—an architecture absent from the models’ training data. Given documentation for Etched’s programming model and hardware architecture, OpenAI’s models generated a numerically accurate Kimi-K3 Gated MLA kernel from scratch and optimized it to 97% of its estimated performance ceiling (‘roofline’) in 28 hours. OpenAI said its models also improved inference performance for already-optimized models including Kimi-K3-2.8T and DeepSeek-V3.1 on Etched hardware across both prefill and decode.",
+      "matters": "Writing fast low-level kernels has been one of Nvidia’s strongest moats: new AI chips often sit underused for months while specialist engineers hand-tune software for each new model architecture.",
+      "imply": "If frontier AI models can generate near-peak kernels for unfamiliar chips in a day or two, alternative silicon makers and cloud providers can bring new hardware to production much faster—intensifying competition on inference cost.",
+      "uses": [
+        "Infrastructure and ML platform leads: watch AI-assisted kernel generation as a factor when evaluating non-Nvidia accelerators for 2027 inference budgets.",
+        "Chip and compiler teams: test whether agentic kernel-tuning loops can cut bring-up time for new model architectures on custom hardware.",
+        "Enterprise AI buyers: expect faster pass-through of hardware competition into lower API and hosting prices over the next year."
+      ],
+      "example": "When a new open-weight model architecture drops, a chip team uses AI agents to generate and benchmark tuned inference kernels over a weekend instead of waiting months for manual optimization.",
+      "audience": "ML infrastructure engineers, cloud architects, semiconductor teams, and tech investors watching AI compute economics.",
+      "watch": "Whether Etched ships production silicon at scale and whether other hardware makers publish reproducible AI-generated kernel benchmarks beyond single-kernel tests.",
+      "source": {
+        "title": "OpenAI: From better models to faster inference with Etched, 18 December 2026",
+        "url": "https://openai.com/index/faster-inference-with-etched/",
+        "quote": "Given documentation for Etched’s programming model and architecture, our models created a numerically accurate Kimi-K3 Gated MLA kernel and optimized it to 97% of roofline in 28 hours."
+      }
+    },
+    {
+      "id": "github-ai-scan-cryptography-alerts",
+      "topic": "trust",
+      "theme": "GitHub AI Scan adds public-preview alerts for weak and classical cryptography to aid post-quantum migration",
+      "changed": "On 18 December GitHub announced that AI Scan in GitHub Code Security now flags two categories of cryptography usage in public preview: weak cryptography that teams may need to replace or reconfigure, and classical (non-quantum-safe) cryptography worth reviewing as organizations plan post-quantum cryptography (PQC) migrations. Rather than simply matching algorithm names across files, AI Scan inspects whether the code is securing a connection, verifying a signature or just running a test, explains why it flagged the line, and suggests what to investigate. The alerts are enabled by default for repositories using AI Scan on GitHub.com (public repos, plus private or internal org repos with GitHub Code Security or GitHub Advanced Security), do not require a Copilot licence, and consume Code Security AI credits and GitHub Actions minutes. GitHub notes it is not available on GitHub Enterprise Server and is a starting point rather than a full compliance inventory.",
+      "matters": "Regulators and enterprise customers are starting to ask companies where classical encryption lives in their codebases ahead of post-quantum deadlines, and plain keyword search produces too many false positives.",
+      "imply": "Security teams can use AI-assisted code scanning to triage real cryptographic exposure faster, though they still need human review and formal inventories for compliance.",
+      "uses": [
+        "AppSec and platform teams: turn on AI Scan on core GitHub.com repositories to separate production encryption usage from harmless test fixtures.",
+        "Engineering managers: prioritize fixing flagged weak cryptography immediately while logging classical algorithms into a multi-year PQC migration backlog.",
+        "Compliance leads: pair AI Scan findings with dependency and infrastructure audits rather than treating preview alerts as a complete inventory."
+      ],
+      "example": "A fintech security engineer runs AI Scan across payment microservices and separates three real RSA signing paths that need a PQC roadmap from dozens of mock keys in unit tests.",
+      "audience": "Application security engineers, CTOs, compliance leads, and engineering managers maintaining production repositories on GitHub.",
+      "watch": "False-positive rates in real repositories, credit consumption at organization scale, and whether GitHub brings the feature to GitHub Enterprise Server.",
+      "source": {
+        "title": "GitHub Changelog: AI Scan adds alerts for weak and classical cryptography, 18 December 2026",
+        "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
+        "quote": "When reviewing cryptography across repositories, searching for algorithm names shows where they appear, but not whether they are used to secure a connection, verify a signature, or run a test."
+      }
+    },
+    {
+      "id": "cohere-north-code",
+      "topic": "work",
+      "theme": "Cohere launches North Code, a sovereign enterprise AI coding platform with centralized governance",
+      "changed": "On 17 December Cohere launched North Code, an enterprise AI coding platform built for organizations with strict data-privacy and security rules. North Code combines coding agents for feature implementation, optional automated security review on every pull request, background maintenance, centralized security policies, spend controls, and model choice across providers, with deployment on dedicated infrastructure and future on-premises options. Cohere said it deployed North Code internally first and piloted it with customers, and that within weeks of internal rollout its own engineers were using North Code more than three times as much as their previous top coding tool.",
+      "matters": "Many banks, defence contractors, healthcare groups and governments have stalled AI coding rollouts because they cannot send proprietary source code to a third-party vendor’s public cloud or let unmanaged agents run across thousands of laptops.",
+      "imply": "Enterprise AI coding is splitting into two clear tracks: fast developer-first tools for open cloud teams, and centrally governed, sovereign platforms for regulated organizations.",
+      "uses": [
+        "Regulated enterprises: evaluate North Code’s dedicated deployment, policy controls and per-PR security review if public-cloud coding tools failed security sign-off.",
+        "CIOs and engineering VPs: use multi-provider model choice and centralized spend visibility to avoid locking thousands of developers into one model vendor.",
+        "Security teams: require automated vulnerability checks on AI-generated pull requests before expanding agent autonomy."
+      ],
+      "example": "A regulated bank rolls out North Code inside its dedicated cloud environment so engineers can use coding agents under central spend limits while every pull request gets an automated security pass.",
+      "audience": "CIOs, CISOs, engineering leaders in regulated industries, and enterprise platform teams.",
+      "watch": "When on-premises deployment ships, how pricing compares with self-hosted open models like Muse Glimmer 1.5, and whether independent enterprise customers publish productivity results.",
+      "source": {
+        "title": "Cohere: Introducing North Code: The sovereign AI coding platform, built for enterprise control, 17 December 2026",
+        "url": "https://cohere.com/blog/introducing-north-code",
+        "quote": "In environments with strict privacy and security requirements, sending proprietary code to a model provider’s cloud often isn’t an option, which limits the tools that teams can use."
+      }
+    }
   ],
   "signals": [
     {
       "id": "s1",
-      "topic": "Work",
-      "raw": "Anthropic 17 Dec: Claude Conjectures; teams of thousands of Claude agents over two months; tens of thousands of candidate discoveries; several hundred in open catalog; up to $100M grants; $120,000 cash (incl. up to $20,000 indirect) + $100,000 Claude credits per accepted project; preliminary evidence for four; academic/nonprofit only; reviews from first week of January. Nature: none confirmed in a living organism."
+      "topic": "Tools",
+      "raw": "Google DeepMind 18 Dec: Gemini Helium; $1.50/$7.50 per M tokens, 1M ctx; >40% fewer output tokens at default thinking vs Hydrogen; 20–30% lower live coding costs at medium; up to 2x faster turns at xhigh; 54% fewer repeat file reads; 40% fewer reverts; AA II v5.1 55 vs 50; Code Arena WebDev 1,755 vs 1,699; AutomationBench v1.5 52.0%; SWE-sweep Antigravity CLI 18.9% vs 13.5%, mini-SWE 9.1% vs 5.3%; TrustyWebBench v1.8 7.5% vs 1.5%; Agents' Last Exam 74.3% vs 67.3%; GA in GitHub Copilot & Perplexity."
     },
     {
       "id": "s2",
       "topic": "Tools",
-      "raw": "Mistral 17 Dec: Mistral 5 Nano 95B (7B active), Flash 422B (24B active); preview; Nvidia Nemotron Coalition; Flash AA II 40.4; API Flash $0.21/$0.60, Nano $0.105/$0.30 per M tokens. TechCrunch: Nano ~1/10 size, on par with Haiku 5.5, 1x H100; Flash 8x H100, 4x H200, 2x B200/B300; 7x smaller than Kimi K3.1."
+      "raw": "Meta AI Research 18 Dec: Muse Glimmer 1.5; 30B dense multimodal; Apache 2.0; single consumer GPU on Mac or PC; full precision + 2 quantized variants + DFlash-2 drafters on dev.meta.ai & HF; muse-inference on GitHub; llama.cpp, ExecuTorch, vLLM, SGLang, TorchTitan; AA-Briefcase v1.1 Elo 1,547 vs 480 (1.0) & 1,485 (Qwen4-35B-A3B); highest-scoring open weights under 40B per Artificial Analysis."
     },
     {
       "id": "s3",
-      "topic": "Tools",
-      "raw": "TechCrunch 17 Dec: Thinking Machines Inkling Interaction limited US preview; ~410B from 276B in May; S2S index 86.9 vs Gemini 4 Live 86.6; 0.55s vs 0.41s to start speaking; demo 6 min, 15x/day; developer waitlist."
+      "topic": "Work",
+      "raw": "OpenAI 18 Dec: GPT-Live-1.2 full-duplex voice + native live video & phone screen sharing on iOS/Android; default for Plus/Pro/Business/Enterprise, Codex & Dot; GPT-Live-1.2-Quip for Free/Go; 15 new voices across 11 languages; API gpt-live-1.2 over WebRTC, $0.05/min audio or $0.07/min with video, speech_eagerness; tested by Be My Eyes."
     },
     {
       "id": "s4",
-      "topic": "Tools",
-      "raw": "The Verge 17 Dec: Claude Quick Write beta, desktop app Windows/Mac/Linux; hold shortcut to dictate, second shortcut to draft; almost any app except terminals/password fields; Free, Pro, Max, Ultra; audio not stored; live translation beta mobile."
+      "topic": "Rules",
+      "raw": "DOJ & FTC 17 Dec (reported 18 Dec): Joint policy statement on HSR reportability of reverse acquihires; acquiring both talent and tech licence is an asset acquisition under Clayton Act Section 7 and requires HSR filing; failing to report is against the law; The Verge notes deals like Microsoft–Inflection ($650M licence + staff)."
     },
     {
       "id": "s5",
-      "topic": "Tools",
-      "raw": "Meta 17 Dec: Muse Realtime Voice on Meta Model API; 200+ preset voices; delegation to backend; AA S2S Index 87 at $1.41/hr; 70+ languages, 11 verified; LiveKit and Pipecat."
+      "topic": "Money",
+      "raw": "OpenAI & Etched 18 Dec: Given Etched programming model & architecture docs (outside training data), OpenAI models wrote numerically accurate Kimi-K3 Gated MLA kernel from scratch and optimized to 97% of estimated roofline in 28 hours; also improved Kimi-K3-2.8T and DeepSeek-V3.1 prefill & decode on Etched silicon."
     },
     {
       "id": "s6",
-      "topic": "Rules",
-      "raw": "RI AG 16 Dec: RI, KY, NM, NH sue in D.R.I.; Alphabet, Anthropic, Google, OpenAI, Meta, SpaceX entities; Alibaba, DeepSeek, Moonshot AI, Z.ai; monitors; ≥10% compute for safety; no financial penalties; PI motion vs OpenAI, Anthropic, Google, SpaceX, Meta."
+      "topic": "Trust",
+      "raw": "GitHub Changelog 18 Dec: AI Scan in GitHub Code Security adds public-preview alerts for weak cryptography and classical (non-quantum-safe) cryptography for PQC migration; enabled by default for AI Scan repos on GitHub.com; no Copilot licence required; uses Code Security AI credits & Actions minutes; not on GHES; starting point, not full compliance inventory."
     },
     {
       "id": "s7",
-      "topic": "Rules",
-      "raw": "Nextgov 17 Dec: FY27 request $27M (from $11M); Senate appropriators ≥$25M; CAISI renamed CAISSI; Raman: 3 frontier models at a time, 33 tested in H2 2026; OpenAI letter."
-    },
-    {
-      "id": "s8",
-      "topic": "Tools",
-      "raw": "Google DeepMind 17 Dec: EmbeddingGemma for Biomedicine; Gemma 4; 270M text, 440M text+image, 740M unified checkpoint; 8,192 tokens; 32/33 benchmarks; HAI-DEF Terms of Use."
+      "topic": "Work",
+      "raw": "Cohere 17 Dec: North Code sovereign enterprise AI coding platform; coding agents, optional security review on every PR, centralized governance & spend controls, multi-provider model choice, dedicated infrastructure + future on-prem; Cohere says internal engineers used it >3x as much as previous top coding tool."
     }
   ]
 }

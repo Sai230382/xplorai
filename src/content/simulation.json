@@ -1,89 +1,95 @@
 {
   "_readme": "Schema and morning notes: src/content/SIMULATION.md. This file stays separate from edition.json. If storyId is not in today's edition, the block hides itself.",
   "enabled": true,
-  "storyId": "anthropic-claude-conjectures",
+  "storyId": "google-gemini-helium",
   "kicker": "Play with today’s story",
-  "title": "Anthropic is sharing several hundred Claude Conjectures from tens of thousands of candidates, with up to $100 million in grants for scientists to test them",
-  "intro": "Each row sets what teams of Claude agents produced beside what Anthropic published and is funding, all from Anthropic’s 17 December announcement. What each figure counts is under the number.",
-  "note": "All figures are Anthropic’s own, except the Nature note on confirmation. ‘Tens of thousands’ and ‘several hundred’ are Anthropic’s approximate wording; Nature reports that Anthropic’s scientists narrowed the field to several hundred conjectures. The rows follow the order Anthropic describes, from candidates to catalog to grants; the labels on the left match the rows by position. The conjectures are not confirmed discoveries: Anthropic says some will undoubtedly prove false and others may already be known, and Nature reports that none has been confirmed in a living organism. The ‘$220,000’ highlight is our arithmetic: $120,000 cash + $100,000 in Claude credits = $220,000 per accepted project. The ‘about 455’ highlight is our arithmetic: $100,000,000 ÷ $220,000 = about 454.5, so up to about 455 projects could fit within the $100 million if each received only the initial award. Grantees who share progress publicly within six months can apply for more funding, so the real number could be lower.",
+  "title": "Gemini Helium improves on month-old Gemini Hydrogen across coding, security and agent benchmarks at the same $1.50 / $7.50 per million-token sticker price",
+  "intro": "Each row places Gemini Hydrogen beside Gemini Helium on the same benchmark, using only figures published in Google DeepMind’s 18 December announcement. What each test measures is under the number.",
+  "note": "All benchmark scores come from Google DeepMind’s 18 December 2026 blog post introducing Gemini Helium. Artificial Analysis Intelligence Index v5.1, SWE-sweep (Antigravity CLI with parallel subagents) and Agents’ Last Exam are reported at the xhigh thinking level; TrustyWebBench v1.8 is Google’s internal evaluation measuring whether a model generates secure code from the start. The ‘5x’ highlight is our arithmetic: 7.5% ÷ 1.5% = 5.0 on TrustyWebBench v1.8. The ‘about 1.4x’ highlight is our arithmetic: 18.9% ÷ 13.5% = 1.40 on SWE-sweep with the Antigravity CLI harness. The ‘+56 points’ highlight is our arithmetic: 1,755 − 1,699 = 56 on Code Arena: WebDev. Google also reports >40% fewer output tokens at default thinking and 20% to 30% lower estimated live coding costs at medium thinking in internal tests; real-world savings depend on workload and thinking setting.",
   "sources": [
     {
-      "label": "Anthropic: Introducing Claude Conjectures, 17 December 2026",
-      "url": "https://www.anthropic.com/conjectures"
-    },
-    {
-      "label": "Nature: Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them, 17 December 2026",
-      "url": "https://www.nature.com/articles/d41586-026-04156-y"
+      "label": "Google DeepMind: Introducing Gemini Helium, 18 December 2026",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
     }
   ],
   "highlights": [
     {
-      "value": "$120,000",
-      "label": "cash per accepted project, including up to $20,000 for indirect costs"
+      "value": "5x",
+      "label": "secure-code score on TrustyWebBench v1.8 (7.5% vs 1.5%; 7.5 ÷ 1.5 = 5)"
     },
     {
-      "value": "$100,000",
-      "label": "in Claude credits per accepted project, on top of the cash"
+      "value": "about 1.4x",
+      "label": "repo-wide bug fixing on SWE-sweep Antigravity CLI (18.9% vs 13.5%)"
     },
     {
-      "value": "$220,000",
-      "label": "cash and credits per accepted project ($120,000 + $100,000)"
+      "value": "+56 points",
+      "label": "gain on Code Arena: WebDev (1,755 vs 1,699)"
     },
     {
-      "value": "about 455",
-      "label": "projects that could fit within $100 million at $220,000 each ($100,000,000 ÷ $220,000)"
+      "value": "$1.50 / $7.50",
+      "label": "per million input / output tokens, 1M context window"
     }
   ],
   "findings": [
-    "Over the past two months, Anthropic’s molecular biology team worked with teams of Claude agents to make tens of thousands of candidate discoveries.",
-    "Anthropic is sharing a curated list of several hundred of these candidates as Claude Conjectures, an open catalog.",
-    "Anthropic says it has preliminary evidence supporting four conjectures, reported in a technical paper posted the same day.",
-    "Applications are open, with no fixed deadline, and Anthropic will start reviewing them in the first week of January."
+    "At its default thinking setting, Gemini Helium matches Gemini Hydrogen’s top intelligence score while using over 40% fewer output tokens.",
+    "In Google’s internal live coding tests, Helium cuts estimated costs by 20% to 30% at medium thinking and completes coding turns up to two times faster at xhigh.",
+    "Helium reduces repeat file reads by 54% and developer cancellations or reverts by 40% in Google’s live internal coding tests.",
+    "On Zapier’s refreshed AutomationBench v1.5 for multi-step business workflows, Helium scores 52.0%."
   ],
   "widget": {
     "type": "compare",
-    "label": "What Claude’s agents produced beside what Anthropic published and is funding",
+    "label": "Gemini Hydrogen beside Gemini Helium on the same benchmarks",
     "layout": "split",
     "options": [
       {
-        "id": "produced",
-        "label": "Produced by the agents",
+        "id": "hydrogen",
+        "label": "Gemini Hydrogen",
         "stats": [
           {
-            "label": "Candidate discoveries made by teams of Claude agents",
-            "value": "Tens of thousands",
-            "qualifier": "Over the past two months"
+            "label": "Artificial Analysis Intelligence Index v5.1",
+            "value": "50",
+            "qualifier": "xhigh thinking"
           },
           {
-            "label": "Claude agents involved",
-            "value": "Teams of thousands",
-            "qualifier": "Over the past two months"
+            "label": "SWE-sweep (Antigravity CLI, parallel subagents)",
+            "value": "13.5%",
+            "qualifier": "xhigh thinking"
           },
           {
-            "label": "Lab testing by Anthropic",
-            "value": "Begun in Anthropic’s own lab",
-            "qualifier": "Anthropic, 17 December 2026"
+            "label": "TrustyWebBench v1.8 (secure code from the start)",
+            "value": "1.5%",
+            "qualifier": "Google internal evaluation"
+          },
+          {
+            "label": "Agents’ Last Exam",
+            "value": "67.3%",
+            "qualifier": "Multi-step tool execution"
           }
         ]
       },
       {
-        "id": "shared",
-        "label": "Published and funded",
+        "id": "helium",
+        "label": "Gemini Helium",
         "stats": [
           {
-            "label": "Conjectures shared in the open catalog",
-            "value": "Several hundred",
-            "qualifier": "Claude Conjectures, 17 December 2026"
+            "label": "Artificial Analysis Intelligence Index v5.1",
+            "value": "55",
+            "qualifier": "xhigh thinking; 18 December 2026"
           },
           {
-            "label": "Conjectures with preliminary supporting evidence",
-            "value": "Four",
-            "qualifier": "Anthropic’s own lab tests"
+            "label": "SWE-sweep (Antigravity CLI, parallel subagents)",
+            "value": "18.9%",
+            "qualifier": "xhigh thinking; 18 December 2026"
           },
           {
-            "label": "Grants for outside scientists to test them",
-            "value": "Up to $100 million",
-            "qualifier": "One grant per conjecture; reviews from early January"
+            "label": "TrustyWebBench v1.8 (secure code from the start)",
+            "value": "7.5%",
+            "qualifier": "Google internal evaluation; 18 December 2026"
+          },
+          {
+            "label": "Agents’ Last Exam",
+            "value": "74.3%",
+            "qualifier": "Multi-step tool execution; 18 December 2026"
           }
         ]
       }
