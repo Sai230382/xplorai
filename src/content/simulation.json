@@ -1,115 +1,118 @@
 {
   "_readme": "Schema and morning notes: src/content/SIMULATION.md. This file stays separate from edition.json. If storyId is not in today's edition, the block hides itself.",
   "enabled": true,
-  "storyId": "google-cogentic-math-proof-discovery",
+  "storyId": "ey-work-reimagined-2026-ai-redesign",
   "kicker": "Play with today’s story",
-  "title": "Google’s Cogentic, built with Gemini, moved eight open math and theory problems past bounds that had stood for years or decades",
-  "intro": "Each row places the previous best published result beside the result Google Research credits to Cogentic on the same problem, using only the bounds listed in its 18 December blog post. What each problem asks is under the number.",
-  "note": "All bounds come from Google Research’s 18 December 2026 blog post ‘Mathematical proof discovery with Gemini’, which lists eight selected results from over the past few months. Google says the results are either verified by human experts or formally machine-checked end-to-end in Lean 4. The ‘8’ highlight is the number of selected problems in Google’s table. The ‘49 years’ highlight is Google’s own description of the graph edge reconstruction density barrier set by Vladimír Müller’s 1977 bound. The ‘first since 1971’ highlight is Google’s description of the Cohen–Lenstra result as the first new exact case since 1971. The ‘nearly 20 years’ highlight is Google’s description of the Nash result as the largest improvement in nearly 20 years. No ratios were calculated. The factoring algorithm matching the L_N[1/3] exponent is, in Google’s words, much slower than existing factoring methods in practice, and some results were found concurrently by human researchers.",
+  "title": "EY finds employees who are best supported to use AI see far more value in it than those with the least support",
+  "intro": "Each row places AI-confident employees, the top 18% of respondents by the organizational support they receive, beside AI-cautious employees, the bottom 19%, using only the shares in EY’s 2026 Work Reimagined release. The question behind each figure is under the number.",
+  "note": "All figures come from EY’s release on the 2026 Work Reimagined study, dated 9 December 2026, a survey of 21,500 employees across more than 70 countries and 19 sectors. EY defines AI-confident employees as the top 18% of respondents, based on the organizational support they receive, and AI-cautious employees as the bottom 19%. For AI-confident employees, EY’s 90% covers effectiveness, freeing up time and supporting innovation in one sentence; for AI-cautious employees, EY says 45% say AI improves their job effectiveness, a slightly different wording. The ‘8x’ highlight is EY’s own statement that AI-confident employees are eight times more likely to report high organizational performance. The ‘95%’ highlight is the share of all employees using AI at work, and the ‘35%’ highlight is the share who have seen workflows redesigned alongside AI. The ‘58%’ highlight is the share of all employees who believe checking the work of AI agents will take more effort than doing the work themselves. No ratios were calculated. These are self-reported survey answers.",
   "sources": [
     {
-      "label": "Google Research: Mathematical proof discovery with Gemini, 18 December 2026",
-      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/"
+      "label": "EY: EY study finds AI is everywhere, but value is lost where work hasn’t been redesigned, 9 December 2026",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
     }
   ],
   "highlights": [
     {
-      "value": "8",
-      "label": "selected open problems advanced, across number theory, game theory, learning theory, combinatorics and complexity"
+      "value": "8x",
+      "label": "more likely to report high organizational performance: AI-confident vs AI-cautious employees"
     },
     {
-      "value": "49 years",
-      "label": "density barrier broken for graph edge reconstruction (Ω(n log n) to 1000n)"
+      "value": "95%",
+      "label": "of all employees use AI at work, up from 75% in 2024"
     },
     {
-      "value": "first since 1971",
-      "label": "new exact case of the Cohen–Lenstra heuristics (5-torsion pinned to exactly 2)"
+      "value": "35%",
+      "label": "of employees have seen workflows redesigned alongside AI"
     },
     {
-      "value": "nearly 20 years",
-      "label": "largest improvement in that time for approximate Nash equilibrium (1/3 to 1/5)"
+      "value": "58%",
+      "label": "believe checking the work of AI agents will take more effort than doing the work themselves"
     }
   ],
   "findings": [
-    "Starting from nothing more than a problem statement, Cogentic coordinates specialized AI agents to discover, stress-test, refine, and formalize research-level proofs.",
-    "Gemini closed a longstanding theoretical proof gap by giving the first proven integer factoring algorithm matching the L_N[1/3] exponent, albeit much slower than existing factoring methods in practice.",
-    "Gemini found an algorithm to compute a 1/5-approximate equilibrium of any two-player game in polynomial time, the largest improvement in nearly 20 years.",
-    "These results are either verified by human experts or formally machine-checked end-to-end in Lean 4."
+    "AI use at work is now near universal, with 95% of employees using AI in the workplace, up from 75% in 2024.",
+    "Yet only 35% of employees surveyed have seen workflows redesigned alongside AI.",
+    "AI-confident employees – those best supported by their organizations – are 8x more likely to report high organizational performance",
+    "Nearly six in 10 (58%) employees surveyed believe checking the work of AI agents will take more effort than simply doing the work themselves.",
+    "More than eight in 10 (85%) AI-confident employees say they engaged in at least one risky AI behavior in the past 12 months, such as using a personal AI account for work."
   ],
   "widget": {
     "type": "compare",
-    "label": "Previous best result beside the result credited to Cogentic",
+    "label": "AI-confident employees beside AI-cautious employees",
     "layout": "split",
     "options": [
       {
-        "id": "previous",
-        "label": "Previous best",
+        "id": "confident",
+        "label": "AI-confident employees",
+        "caption": "Top 18% of respondents, by organizational support received",
         "stats": [
           {
-            "label": "Approximate Nash equilibrium (two-player games)",
-            "value": "1/3",
-            "qualifier": "Best polynomial-time guarantee before (very recently ~0.31)"
+            "label": "AI can improve effectiveness",
+            "value": "90%",
+            "qualifier": "Say AI can improve their overall effectiveness"
           },
           {
-            "label": "Graph edge reconstruction",
-            "value": "Ω(n log n) edges",
-            "qualifier": "Müller’s 1977 bound; 49-year-old density barrier"
+            "label": "AI frees up time for higher-value work",
+            "value": "90%",
+            "qualifier": "Believe AI can help free up time for higher-value activities"
           },
           {
-            "label": "Log-rank conjecture",
-            "value": "√r",
-            "qualifier": "Square-root barrier reached by Sudakov and Tomon (2023)"
+            "label": "AI supports innovation",
+            "value": "90%",
+            "qualifier": "Believe AI can support innovation"
           },
           {
-            "label": "Sample compression for VC classes",
-            "value": "O(d² · 2^d)",
-            "qualifier": "Moran and Yehudayoff (2016), exponential in d"
+            "label": "AI improves collaboration with coworkers",
+            "value": "86%",
+            "qualifier": "Say AI can improve collaboration with coworkers"
           },
           {
-            "label": "Integer factoring (proven running time)",
-            "value": "L_N[1/2]",
-            "qualifier": "Best provable running time since 1992"
+            "label": "Trust organization to act in employees’ best interests",
+            "value": "94%",
+            "qualifier": "Trust their organization to act in employees’ best interests"
           },
           {
-            "label": "Cohen–Lenstra heuristics",
-            "value": "O_ε(X^(1/4+ε))",
-            "qualifier": "Previous bound on the 5-torsion average"
+            "label": "Would strongly recommend employer",
+            "value": "75%",
+            "qualifier": "Would strongly recommend their employer as a great place to work"
           }
         ]
       },
       {
-        "id": "cogentic",
-        "label": "Cogentic (Google Research)",
+        "id": "cautious",
+        "label": "AI-cautious employees",
+        "caption": "Bottom 19% of respondents, by organizational support received",
         "stats": [
           {
-            "label": "Approximate Nash equilibrium (two-player games)",
-            "value": "1/5",
-            "qualifier": "Polynomial time; largest improvement in nearly 20 years"
+            "label": "AI can improve effectiveness",
+            "value": "45%",
+            "qualifier": "Say AI improves their job effectiveness"
           },
           {
-            "label": "Graph edge reconstruction",
-            "value": "1000n edges",
-            "qualifier": "Linearly many edges; breaks the 49-year-old barrier"
+            "label": "AI frees up time for higher-value work",
+            "value": "32%",
+            "qualifier": "Less than one-third believe it can help free up time for high-value work"
           },
           {
-            "label": "Log-rank conjecture",
-            "value": "r^(1/2 − ε)",
-            "qualifier": "Breaks the √r barrier for a small epsilon"
+            "label": "AI supports innovation",
+            "value": "29%",
+            "qualifier": "Believe it can support innovation"
           },
           {
-            "label": "Sample compression for VC classes",
-            "value": "O(d² log² d)",
-            "qualifier": "Near-quadratic; settles the polynomial version"
+            "label": "AI improves collaboration with coworkers",
+            "value": "19%",
+            "qualifier": "Believe it can improve collaboration with coworkers"
           },
           {
-            "label": "Integer factoring (proven running time)",
-            "value": "L_N[1/3]",
-            "qualifier": "First proven algorithm matching this exponent; slower in practice"
+            "label": "Trust organization to act in employees’ best interests",
+            "value": "45%",
+            "qualifier": "Trust their organization to act in employees’ best interests"
           },
           {
-            "label": "Cohen–Lenstra heuristics",
-            "value": "exactly 2",
-            "qualifier": "5-torsion average; first new exact case since 1971"
+            "label": "Would strongly recommend employer",
+            "value": "19%",
+            "qualifier": "Would strongly recommend their employer as a great place to work"
           }
         ]
       }
