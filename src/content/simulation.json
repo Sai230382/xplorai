@@ -1,118 +1,94 @@
 {
   "_readme": "Schema and morning notes: src/content/SIMULATION.md. This file stays separate from edition.json. If storyId is not in today's edition, the block hides itself.",
   "enabled": true,
-  "storyId": "ey-work-reimagined-2026-ai-redesign",
+  "storyId": "openai-gpt-6-2-cyber-daybreak",
   "kicker": "Play with today’s story",
-  "title": "EY finds employees who are best supported to use AI see far more value in it than those with the least support",
-  "intro": "Each row places AI-confident employees, the top 18% of respondents by the organizational support they receive, beside AI-cautious employees, the bottom 19%, using only the shares in EY’s 2026 Work Reimagined release. The question behind each figure is under the number.",
-  "note": "All figures come from EY’s release on the 2026 Work Reimagined study, dated 9 December 2026, a survey of 21,500 employees across more than 70 countries and 19 sectors. EY defines AI-confident employees as the top 18% of respondents, based on the organizational support they receive, and AI-cautious employees as the bottom 19%. For AI-confident employees, EY’s 90% covers effectiveness, freeing up time and supporting innovation in one sentence; for AI-cautious employees, EY says 45% say AI improves their job effectiveness, a slightly different wording. The ‘8x’ highlight is EY’s own statement that AI-confident employees are eight times more likely to report high organizational performance. The ‘95%’ highlight is the share of all employees using AI at work, and the ‘35%’ highlight is the share who have seen workflows redesigned alongside AI. The ‘58%’ highlight is the share of all employees who believe checking the work of AI agents will take more effort than doing the work themselves. No ratios were calculated. These are self-reported survey answers.",
+  "title": "OpenAI’s ExploitBench Plus scores put GPT-6.2 Cyber ahead of Gemini Titanium and Mythos 5.2",
+  "intro": "Compare the three models OpenAI reported on ExploitBench Plus, which tests whether a model can use a known vulnerability to achieve arbitrary code execution (ACE) in Chrome’s renderer. Every figure comes directly from OpenAI’s 21 December 2026 announcement.",
+  "note": "All figures are company-reported evaluation scores from OpenAI’s announcement ‘Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak’ (21 December 2026). ExploitBench Plus tests whether models can achieve arbitrary code execution (ACE) in Chrome’s renderer using a known vulnerability. OpenAI states GPT-6.2 Cyber scored 82.7%, Gemini Titanium 63.5%, and Mythos 5.2 36.5%, and that GPT-6.2 Cyber used more than 5x fewer output tokens than the Gemini model. No ratios were calculated here beyond quoting OpenAI’s own figures. Independent third-party reproductions were not yet published at release.",
   "sources": [
     {
-      "label": "EY: EY study finds AI is everywhere, but value is lost where work hasn’t been redesigned, 9 December 2026",
-      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+      "label": "OpenAI: Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak, 21 December 2026",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
     }
   ],
   "highlights": [
     {
-      "value": "8x",
-      "label": "more likely to report high organizational performance: AI-confident vs AI-cautious employees"
+      "value": "82.7%",
+      "label": "GPT-6.2 Cyber arbitrary code execution rate on ExploitBench Plus"
     },
     {
-      "value": "95%",
-      "label": "of all employees use AI at work, up from 75% in 2024"
+      "value": "63.5%",
+      "label": "Gemini Titanium rate on the same ExploitBench Plus test"
     },
     {
-      "value": "35%",
-      "label": "of employees have seen workflows redesigned alongside AI"
+      "value": "36.5%",
+      "label": "Mythos 5.2 rate on the same ExploitBench Plus test"
     },
     {
-      "value": "58%",
-      "label": "believe checking the work of AI agents will take more effort than doing the work themselves"
+      "value": ">5x",
+      "label": "fewer output tokens used by GPT-6.2 Cyber than Gemini Titanium (OpenAI’s figure)"
     }
   ],
   "findings": [
-    "AI use at work is now near universal, with 95% of employees using AI in the workplace, up from 75% in 2024.",
-    "Yet only 35% of employees surveyed have seen workflows redesigned alongside AI.",
-    "AI-confident employees – those best supported by their organizations – are 8x more likely to report high organizational performance",
-    "Nearly six in 10 (58%) employees surveyed believe checking the work of AI agents will take more effort than simply doing the work themselves.",
-    "More than eight in 10 (85%) AI-confident employees say they engaged in at least one risky AI behavior in the past 12 months, such as using a personal AI account for work."
+    "On ExploitBench Plus (Chrome renderer arbitrary code execution), GPT-6.2 Cyber succeeded in 82.7% of cases.",
+    "OpenAI reports Gemini Titanium succeeded in 63.5% of cases and Mythos 5.2 in 36.5% on the same benchmark.",
+    "OpenAI says GPT-6.2 Cyber achieved its score while using more than 5x fewer output tokens than Gemini Titanium.",
+    "In qualitative testing, GPT-6.2 Cyber scanned compiled firmware binaries without source code, patched a router directly, and verified the fix on device."
   ],
   "widget": {
     "type": "compare",
-    "label": "AI-confident employees beside AI-cautious employees",
+    "label": "GPT-6.2 Cyber beside Gemini Titanium and Mythos 5.2 on ExploitBench Plus",
     "layout": "split",
     "options": [
       {
-        "id": "confident",
-        "label": "AI-confident employees",
-        "caption": "Top 18% of respondents, by organizational support received",
+        "id": "gpt-6-2-cyber",
+        "label": "GPT-6.2 Cyber",
+        "caption": "OpenAI · Daybreak Red (including Amazon Bedrock)",
         "stats": [
           {
-            "label": "AI can improve effectiveness",
-            "value": "90%",
-            "qualifier": "Say AI can improve their overall effectiveness"
+            "label": "ExploitBench Plus (Chrome ACE)",
+            "value": "82.7%",
+            "qualifier": "21 Dec 2026 · OpenAI evaluation"
           },
           {
-            "label": "AI frees up time for higher-value work",
-            "value": "90%",
-            "qualifier": "Believe AI can help free up time for higher-value activities"
-          },
-          {
-            "label": "AI supports innovation",
-            "value": "90%",
-            "qualifier": "Believe AI can support innovation"
-          },
-          {
-            "label": "AI improves collaboration with coworkers",
-            "value": "86%",
-            "qualifier": "Say AI can improve collaboration with coworkers"
-          },
-          {
-            "label": "Trust organization to act in employees’ best interests",
-            "value": "94%",
-            "qualifier": "Trust their organization to act in employees’ best interests"
-          },
-          {
-            "label": "Would strongly recommend employer",
-            "value": "75%",
-            "qualifier": "Would strongly recommend their employer as a great place to work"
+            "label": "Output token efficiency",
+            "value": ">5x fewer",
+            "qualifier": "Output tokens vs Gemini Titanium"
           }
         ]
       },
       {
-        "id": "cautious",
-        "label": "AI-cautious employees",
-        "caption": "Bottom 19% of respondents, by organizational support received",
+        "id": "gemini-titanium",
+        "label": "Gemini Titanium",
+        "caption": "Google · gated cyber model",
         "stats": [
           {
-            "label": "AI can improve effectiveness",
-            "value": "45%",
-            "qualifier": "Say AI improves their job effectiveness"
+            "label": "ExploitBench Plus (Chrome ACE)",
+            "value": "63.5%",
+            "qualifier": "21 Dec 2026 · OpenAI comparison"
           },
           {
-            "label": "AI frees up time for higher-value work",
-            "value": "32%",
-            "qualifier": "Less than one-third believe it can help free up time for high-value work"
+            "label": "Output token efficiency",
+            "value": "Baseline",
+            "qualifier": "GPT-6.2 Cyber used >5x fewer tokens"
+          }
+        ]
+      },
+      {
+        "id": "mythos-5-2",
+        "label": "Mythos 5.2",
+        "caption": "Anthropic · gated cyber model",
+        "stats": [
+          {
+            "label": "ExploitBench Plus (Chrome ACE)",
+            "value": "36.5%",
+            "qualifier": "21 Dec 2026 · OpenAI comparison"
           },
           {
-            "label": "AI supports innovation",
-            "value": "29%",
-            "qualifier": "Believe it can support innovation"
-          },
-          {
-            "label": "AI improves collaboration with coworkers",
-            "value": "19%",
-            "qualifier": "Believe it can improve collaboration with coworkers"
-          },
-          {
-            "label": "Trust organization to act in employees’ best interests",
-            "value": "45%",
-            "qualifier": "Trust their organization to act in employees’ best interests"
-          },
-          {
-            "label": "Would strongly recommend employer",
-            "value": "19%",
-            "qualifier": "Would strongly recommend their employer as a great place to work"
+            "label": "Output token efficiency",
+            "value": "Not stated",
+            "qualifier": "Not reported in OpenAI post"
           }
         ]
       }
