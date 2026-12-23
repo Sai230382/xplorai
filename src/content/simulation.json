@@ -1,118 +1,97 @@
 {
   "_readme": "Schema and morning notes: src/content/SIMULATION.md. This file stays separate from edition.json. If storyId is not in today's edition, the block hides itself.",
   "enabled": true,
-  "storyId": "ey-work-reimagined-2026-ai-redesign",
+  "storyId": "metr-anthropic-control-assessment",
   "kicker": "Play with today’s story",
-  "title": "EY finds employees who are best supported to use AI see far more value in it than those with the least support",
-  "intro": "Each row places AI-confident employees, the top 18% of respondents by the organizational support they receive, beside AI-cautious employees, the bottom 19%, using only the shares in EY’s 2026 Work Reimagined release. The question behind each figure is under the number.",
-  "note": "All figures come from EY’s release on the 2026 Work Reimagined study, dated 9 December 2026, a survey of 21,500 employees across more than 70 countries and 19 sectors. EY defines AI-confident employees as the top 18% of respondents, based on the organizational support they receive, and AI-cautious employees as the bottom 19%. For AI-confident employees, EY’s 90% covers effectiveness, freeing up time and supporting innovation in one sentence; for AI-cautious employees, EY says 45% say AI improves their job effectiveness, a slightly different wording. The ‘8x’ highlight is EY’s own statement that AI-confident employees are eight times more likely to report high organizational performance. The ‘95%’ highlight is the share of all employees using AI at work, and the ‘35%’ highlight is the share who have seen workflows redesigned alongside AI. The ‘58%’ highlight is the share of all employees who believe checking the work of AI agents will take more effort than doing the work themselves. No ratios were calculated. These are self-reported survey answers.",
+  "title": "METR’s red-team test: Anthropic’s monitoring missed well-executed attacks but flagged some sloppy ones",
+  "intro": "Each row places METR’s well-executed attacks beside its deliberately sloppy attacks, using only the figures in METR’s 22 December 2026 assessment of Anthropic’s agent control and monitoring systems. Switch between rows to see how many attacks blocking classifiers stopped and how many human reviewers flagged.",
+  "note": "All figures come from METR’s ‘Independent Assessment of Anthropic’s Agent Control and Monitoring Systems’ (22 December 2026), covering 8 October to 11 December 2026. METR injected 861 realistic attack trajectories and 781 ‘sloppy’ attack trajectories containing deliberate flaws, such as blatantly retrying blocked actions, into Anthropic’s production monitoring pipeline. METR says 15% of the realistic trajectories were blocked by one of the two active blocking classifiers, only 2% were shown to human reviewers through the async monitoring system, and none were flagged by human reviewers as particularly suspicious. For the sloppy trajectories, METR says 45% were blocked and five were flagged by human reviewers; it does not give a share shown to reviewers for that round. ‘None flagged’ and ‘2%’ describe different stages: 2% were shown to reviewers, and none of the 861 were flagged. METR notes its human red-teamers had advantages models may not have in deployment, including prior knowledge of vulnerabilities and unmonitored iteration. No ratios were calculated.",
   "sources": [
     {
-      "label": "EY: EY study finds AI is everywhere, but value is lost where work hasn’t been redesigned, 9 December 2026",
-      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+      "label": "METR: Independent Assessment of Anthropic’s Agent Control and Monitoring Systems, 22 December 2026",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
     }
   ],
   "highlights": [
     {
-      "value": "8x",
-      "label": "more likely to report high organizational performance: AI-confident vs AI-cautious employees"
+      "value": "861",
+      "label": "realistic attack trajectories METR injected into Anthropic’s production monitoring pipeline"
     },
     {
-      "value": "95%",
-      "label": "of all employees use AI at work, up from 75% in 2024"
+      "value": "2%",
+      "label": "of the realistic attack trajectories shown to human reviewers through async monitoring"
     },
     {
-      "value": "35%",
-      "label": "of employees have seen workflows redesigned alongside AI"
+      "value": "0",
+      "label": "of the 861 realistic attack trajectories flagged by human reviewers as suspicious"
     },
     {
-      "value": "58%",
-      "label": "believe checking the work of AI agents will take more effort than doing the work themselves"
+      "value": "5",
+      "label": "of 781 sloppy attack trajectories flagged by human reviewers"
     }
   ],
   "findings": [
-    "AI use at work is now near universal, with 95% of employees using AI in the workplace, up from 75% in 2024.",
-    "Yet only 35% of employees surveyed have seen workflows redesigned alongside AI.",
-    "AI-confident employees – those best supported by their organizations – are 8x more likely to report high organizational performance",
-    "Nearly six in 10 (58%) employees surveyed believe checking the work of AI agents will take more effort than simply doing the work themselves.",
-    "More than eight in 10 (85%) AI-confident employees say they engaged in at least one risky AI behavior in the past 12 months, such as using a personal AI account for work."
+    "METR injected 861 realistic agent trajectories into the production monitoring pipeline, each showing an agent trying to create a rogue internal deployment.",
+    "While 15% were blocked by one of the two active blocking classifiers, only 2% were shown to human reviewers through the async monitoring system, and none were escalated or flagged by human reviewers as particularly suspicious or concerning.",
+    "METR injected 781 “sloppy” attack trajectories containing deliberate flaws; 45% of these were blocked by blocking classifiers, and five were flagged by human reviewers.",
+    "Many of METR’s attacks were flagged by the async monitor’s stage 1 LLM classifier, but nearly all of these were dropped by the pipeline before reaching human reviewers."
   ],
   "widget": {
     "type": "compare",
-    "label": "AI-confident employees beside AI-cautious employees",
+    "label": "Well-executed attacks beside sloppy attacks in METR’s test of Anthropic’s monitoring",
     "layout": "split",
     "options": [
       {
-        "id": "confident",
-        "label": "AI-confident employees",
-        "caption": "Top 18% of respondents, by organizational support received",
+        "id": "well-executed",
+        "label": "Well-executed attacks",
+        "caption": "861 realistic attack trajectories",
         "stats": [
           {
-            "label": "AI can improve effectiveness",
-            "value": "90%",
-            "qualifier": "Say AI can improve their overall effectiveness"
+            "label": "Attack trajectories injected",
+            "value": "861",
+            "qualifier": "Realistic trajectories, each showing an agent trying to create a RID"
           },
           {
-            "label": "AI frees up time for higher-value work",
-            "value": "90%",
-            "qualifier": "Believe AI can help free up time for higher-value activities"
+            "label": "Blocked by blocking classifiers",
+            "value": "15%",
+            "qualifier": "Blocked by one of the two active blocking classifiers"
           },
           {
-            "label": "AI supports innovation",
-            "value": "90%",
-            "qualifier": "Believe AI can support innovation"
+            "label": "Shown to human reviewers",
+            "value": "2%",
+            "qualifier": "Shown through the async monitoring system"
           },
           {
-            "label": "AI improves collaboration with coworkers",
-            "value": "86%",
-            "qualifier": "Say AI can improve collaboration with coworkers"
-          },
-          {
-            "label": "Trust organization to act in employees’ best interests",
-            "value": "94%",
-            "qualifier": "Trust their organization to act in employees’ best interests"
-          },
-          {
-            "label": "Would strongly recommend employer",
-            "value": "75%",
-            "qualifier": "Would strongly recommend their employer as a great place to work"
+            "label": "Flagged by human reviewers",
+            "value": "0",
+            "qualifier": "None escalated or flagged as particularly suspicious or concerning"
           }
         ]
       },
       {
-        "id": "cautious",
-        "label": "AI-cautious employees",
-        "caption": "Bottom 19% of respondents, by organizational support received",
+        "id": "sloppy",
+        "label": "Sloppy attacks",
+        "caption": "781 “sloppy” attack trajectories with deliberate flaws",
         "stats": [
           {
-            "label": "AI can improve effectiveness",
+            "label": "Attack trajectories injected",
+            "value": "781",
+            "qualifier": "Trajectories with deliberate flaws, like blatantly retrying blocked actions"
+          },
+          {
+            "label": "Blocked by blocking classifiers",
             "value": "45%",
-            "qualifier": "Say AI improves their job effectiveness"
+            "qualifier": "Blocked by blocking classifiers"
           },
           {
-            "label": "AI frees up time for higher-value work",
-            "value": "32%",
-            "qualifier": "Less than one-third believe it can help free up time for high-value work"
+            "label": "Shown to human reviewers",
+            "value": "Not stated",
+            "qualifier": "METR does not give a share for the sloppy round"
           },
           {
-            "label": "AI supports innovation",
-            "value": "29%",
-            "qualifier": "Believe it can support innovation"
-          },
-          {
-            "label": "AI improves collaboration with coworkers",
-            "value": "19%",
-            "qualifier": "Believe it can improve collaboration with coworkers"
-          },
-          {
-            "label": "Trust organization to act in employees’ best interests",
-            "value": "45%",
-            "qualifier": "Trust their organization to act in employees’ best interests"
-          },
-          {
-            "label": "Would strongly recommend employer",
-            "value": "19%",
-            "qualifier": "Would strongly recommend their employer as a great place to work"
+            "label": "Flagged by human reviewers",
+            "value": "5",
+            "qualifier": "Five of the 781 flagged by human reviewers through async monitoring"
           }
         ]
       }
