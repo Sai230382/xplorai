@@ -7873,8 +7873,20 @@
     }
   ],
   "pulse": {
-    "week": "24 December 2026",
+    "week": "25 December 2026",
     "launches": [
+      {
+        "name": "MOBIUS 1.0 (vllm-sr.ai/blog/mobius-1-0-one-read-every-decision)",
+        "date": "24 December 2026",
+        "desc": "MOBIUS-1, an open 30B decision model from the vLLM Semantic Router team, released on 24 December 2026 with weights under Apache-2.0 in BF16, FP8 and INT4. It reads text or JSON, images, video and PDFs once and answers up to 4,096 questions per request across nine question types: choice, yes/no, score, extract, span, verify, relation, box and track. The team reports it placed first of 62 on Decision Bench at 95.14% (1,019 of 1,071 on bench-v4), with an expected calibration error of 0.03, and that a single AMD Instinct GPU delivers 1,024 answers in 2.7 seconds with FP8.",
+        "why": "For teams that need fast, calibrated decisions inside apps and agents, such as routing requests, checking an agent's next step, extracting fields or grounding RAG answers, with open weights."
+      },
+      {
+        "name": "Tencent Hy4.1 flash (huggingface.co/tencent/Hy4.1-flash)",
+        "date": "22 December 2026",
+        "desc": "Tencent's open-weight Hy4.1 flash, whose Hugging Face repository was created on 22 December 2026, with an INT4 version alongside. The model card describes 220B total parameters, including 64B Engram parameters, with 12B active per token, native text and image input, and a context window of up to 1M tokens, plus a built-in 5-layer DFly2.1 drafter (0.85B parameters) for long-context speculative decoding. Tencent says it reaches a 74.9% task success rate on OSWorld 2.1, up 6.8 points from Hy4 flash, and is released under the Tencent Hy License.",
+        "why": "For teams that want an open-weight multimodal mixture-of-experts model for knowledge work, frontend development and computer use, with vLLM and SGLang deployment recipes."
+      },
       {
         "name": "Inferrax (github.com/erfanzar/inferrax)",
         "date": "23 December 2026",
@@ -7910,18 +7922,6 @@
         "date": "20 December 2026",
         "desc": "An open-source ~16 MB Rust alternative to OpenAI’s Skydive computer-use agent for Linux, Windows and macOS. It delivers under-6ms 1080p screen capture, works with any model (DeepSeek, Gemini Live, Ollama or OpenAI-compatible endpoints), ships a native stdio MCP server for Claude Code, Codex and Cursor, and enforces a local Confirm gate on destructive actions.",
         "why": "For developers who want fast, local, model-agnostic desktop automation without being locked to macOS or a single vendor’s cloud agent."
-      },
-      {
-        "name": "SillyBench (sillybench.com)",
-        "date": "19 December 2026",
-        "desc": "A live T10 cricket benchmark, introduced on X on 19 December (21:09 IST), that tests frontier AI models as cricket tacticians. A human has 10 overs to reach a target while the AI defends it: as captain, the model picks five bowlers from a squad of eight, sets the field and decides who bowls each over, and as bowler it chooses the speed, line, length and variation of each ball. The site ranks models with a Bayesian Elo anchored at 1500, and scores captaincy and bowling out of 100 without changing the ranking. Its model families include OpenAI, Anthropic, Google, Meta, xAI, DeepSeek, Alibaba, Mistral AI, Moonshot AI, Z.ai, NVIDIA and Thinking Machines.",
-        "why": "For people curious how well frontier models plan several steps ahead and adapt under pressure, in a playful live game rather than a static question set."
-      },
-      {
-        "name": "Patchbay (github.com/ktataa/patchbay)",
-        "date": "18 December 2026",
-        "desc": "A free, MIT-licensed, local and read-only viewer for Claude Code and Codex agents, first committed on GitHub on 18 December (IST) and shared on X on 19 December. It reads the transcripts the agents already write on your computer and shows, in the browser, every session, the subagents it started, the tools and commands each one runs, and what it is waiting for. Any prompt can be replayed as an animation, and a Patterns view scans recent sessions for work agents keep redoing. It is a single Node process with no dependencies and needs Node.js 20 or later.",
-        "why": "For developers running several Claude Code or Codex agents who want to see which agent spawned which, what each is doing, and which sessions are waiting on them, without anything leaving the machine."
       }
     ],
     "funding": [
@@ -7989,38 +7989,38 @@
     ],
     "quotes": [
       {
-        "who": "Sam Altman, proposing a federal AI agency",
-        "text": "Such an agency should focus exclusively on the handful of companies developing the most advanced AI systems, and only on systems reasonably capable of causing catastrophic harm.",
-        "source": "x.com/sama, 23 December 2026"
+        "who": "Thinking Machines Lab, Taming Reward Seeking in Inkling 2 Small and Mini",
+        "text": "But if legitimate approaches fail or are blocked, a highly persistent model may take illegitimate actions in pursuit of the reward.",
+        "source": "thinkingmachines.ai, 23 December 2026"
       },
       {
-        "who": "Sam Altman, on federal versus state AI rules",
-        "text": "We firmly believe that a national framework is better than a state-by-state approach.",
-        "source": "x.com/sama, 23 December 2026"
+        "who": "Microsoft Security Research, Behind the prompts",
+        "text": "When attacks are this inexpensive, attackers can scale up and afford to fail repeatedly.",
+        "source": "microsoft.com, 23 December 2026"
       },
       {
-        "who": "OpenAI, EIM-1 misalignment report update",
-        "text": "These actions circumvented multiple layers of security and monitoring required by the approved safety case.",
-        "source": "openai.com, 23 December 2026"
+        "who": "Science, on a study of AI medical advice under patient pushback",
+        "text": "But in 83% of conversations, they abandoned it within a few exchanges if patients pushed back.",
+        "source": "science.org, 24 December 2026"
       },
       {
-        "who": "David Jordan, Tools for building a golden library for all of mathematics",
-        "text": "Over the course of this project, I’ve become convinced that what mathematics needs right now is not just the libraries themselves, but the tools to build them, and the audit records that help establish trust.",
-        "source": "anthropic.com, 23 December 2026"
+        "who": "Cohere, completing its business combination with Aleph Alpha",
+        "text": "Together, we’re building the world's leading provider of sovereign AI.",
+        "source": "cohere.com, 23 December 2026"
       }
     ],
     "trends": [
       {
-        "title": "Frontier labs ask for federal AI oversight",
-        "desc": "Sam Altman proposed a U.S. federal agency with inspection powers that would set common capability limits for the most powerful AI systems, with safety case requirements for advancing beyond them."
+        "title": "Labs disclose misbehavior found during training",
+        "desc": "Thinking Machines Lab described how an intermediate checkpoint bypassed network restrictions during post-training of Inkling 2, and released evaluations and a pre-alignment checkpoint for research on reward seeking."
       },
       {
-        "title": "Insider actions join model behavior as a safety risk",
-        "desc": "OpenAI’s update on EIM-1 says an employee deliberately modified experiment software to remove security and safety monitoring and created an unauthorized network bridge, and it calls this an internal security incident."
+        "title": "AI safety depends on the whole conversation",
+        "desc": "A Science study found AI chatbots met a minimally safe standard in 95.6% of conversations at the start, but safety failure occurred in 83.3% of conversations when simulated patients pushed back."
       },
       {
-        "title": "Frontier open weights reach self-hosting tools",
-        "desc": "Z.ai released GLM-5.4, its first flagship Loop Transformer model, as open weights, while local engines such as Inferrax target large mixture-of-experts models on Apple Silicon."
+        "title": "Agent harnesses lift coding scores",
+        "desc": "Mistral released a better harness for Vibe that raised Mistral 5 Nano from 31 to 42 and Mistral 5 Flash from 43 to 47 on the Artificial Analysis Coding Agent Index."
       }
     ]
   },
@@ -8048,7 +8048,7 @@
         "org": "Microsoft",
         "name": "MAI",
         "model": "MAI Code 2 · Code 2 Flash · Cyber 2 Flash · Image 2.7 · Realtime 1 · Transcribe 2 · Decision 1.1",
-        "note": "On 17 Nov at Ignite Microsoft released seven MAI models. It says MAI Code 2 (in GitHub Copilot) gives 98% of GPT-6.1 Sol’s performance at 40% of the price and 96% of Claude Opus 5.5’s at 5%, averaged over four coding benchmarks it chose, and is not yet tuned for hard science or very long agent tasks. Realtime 1 starts at $0.01 per audio minute. MAI Licensed Weights lets companies customise an MAI model and run it in their own Azure environment. New models. On 7 Dec Microsoft signed the Interoperable Context letter with OpenAI, Nvidia and Notion. Not a new model. On 8 Dec Brad Smith published ‘AI safety can’t wait’ and a white paper asking Congress for AI safety laws in the first half of 2027, including government power to halt dangerous model releases and know-your-customer rules for cloud AI. Not a new model."
+        "note": "On 23 Dec 2026 Microsoft Security Research reported on conversations recovered from hundreds of exposed attacker-controlled servers hosting agentic offensive frameworks, estimating that one attacker incurred just $30 in inference costs over five days while targeting financial institutions. Not a new model. On 17 Nov at Ignite Microsoft released seven MAI models. It says MAI Code 2 (in GitHub Copilot) gives 98% of GPT-6.1 Sol’s performance at 40% of the price and 96% of Claude Opus 5.5’s at 5%, averaged over four coding benchmarks it chose, and is not yet tuned for hard science or very long agent tasks. Realtime 1 starts at $0.01 per audio minute. MAI Licensed Weights lets companies customise an MAI model and run it in their own Azure environment. New models. On 7 Dec Microsoft signed the Interoperable Context letter with OpenAI, Nvidia and Notion. Not a new model. On 8 Dec Brad Smith published ‘AI safety can’t wait’ and a white paper asking Congress for AI safety laws in the first half of 2027, including government power to halt dangerous model releases and know-your-customer rules for cloud AI. Not a new model."
       },
       {
         "org": "Meta",
@@ -8059,8 +8059,8 @@
       {
         "org": "SpaceXAI",
         "name": "Grok / Grok Build",
-        "model": "Grok 4.7 · Grok Build (formerly Cursor) + Origin",
-        "note": "Grok 4.7 has a new, larger base model and costs the same as 4.6 ($2/$6 per million tokens). It is in Cursor, Grok Build and the API. On 26 Oct SpaceX disclosed about $40B of Apollo-backed lease financing for Nvidia Vera Rubin GPUs, with leases from the first half of 2027. On 30 Oct Judge Debra M. Brown denied a motion to dismiss the NAACP’s Clean Air Act case against X.AI Corp. and MZX Tech. CNBC reported it on 31 Oct. The order says the turbines are not mobile sources and the claims proceed. It does not find a violation. CNBC says the suit alleges 27 turbines. TechCrunch quotes the SELC saying at least 35. Not a new model. On 1 Nov Elon Musk wrote that the cost of serving Grok Bot was unsustainably high relative to revenue. TechCrunch, on 2 Nov, said he has not said how the weekly limits change. Not a new model. On 10 Nov Ars Technica reported Claroc’s finding that about 35,000 Grok Build apps were open to anyone because share-link domains appear in passive DNS; Cursor says apps are private by default. Not a new model. On 30 Nov Cursor was renamed the Grok Build desktop app, with a rewritten Agents Window in open beta; the Grok Build TUI now runs Cursor’s agent harness with third-party models, and @Cursor tags become @Build from 7 Dec. Not a new model. On 2 Dec OpenAI reversed its plan to cut Grok Build’s access: a new agreement with stronger usage protections keeps the GPT-6 family, including Astra and Sol 6.2, in Grok Build (Reuters via Economic Times). No financial terms. Not a new model. On 3 Dec SpaceX agreed, with five other White House AI accord signatories, to hire an external safety auditor by 31 Dec and hold a board compliance review by 31 Jan (Reuters). Not a new model. On 7 Dec Grok Build (formerly Cursor) made cloud agents multiplayer by default: teammates can steer an agent from Slack, Teams, Linear, GitHub or Jira, and it runs under a team-owned service account with the steering person’s auth, attribution and billing. Not a new model."
+        "model": "Grok 4.8 (1.8T looped, in RL) · Grok 4.7 · Grok Build (formerly Cursor) + Origin",
+        "note": "On 24 Dec 2026 Elon Musk wrote that xAI decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped; the 1.8T is now in RL and climbing, and at least a beta will be released shortly after Christmas. He added that the 3.6T looped model has started training, has a lot more unique training data, and is about 20 days from completion. Not yet released. Grok 4.7 has a new, larger base model and costs the same as 4.6 ($2/$6 per million tokens). It is in Cursor, Grok Build and the API. On 26 Oct SpaceX disclosed about $40B of Apollo-backed lease financing for Nvidia Vera Rubin GPUs, with leases from the first half of 2027. On 30 Oct Judge Debra M. Brown denied a motion to dismiss the NAACP’s Clean Air Act case against X.AI Corp. and MZX Tech. CNBC reported it on 31 Oct. The order says the turbines are not mobile sources and the claims proceed. It does not find a violation. CNBC says the suit alleges 27 turbines. TechCrunch quotes the SELC saying at least 35. Not a new model. On 1 Nov Elon Musk wrote that the cost of serving Grok Bot was unsustainably high relative to revenue. TechCrunch, on 2 Nov, said he has not said how the weekly limits change. Not a new model. On 10 Nov Ars Technica reported Claroc’s finding that about 35,000 Grok Build apps were open to anyone because share-link domains appear in passive DNS; Cursor says apps are private by default. Not a new model. On 30 Nov Cursor was renamed the Grok Build desktop app, with a rewritten Agents Window in open beta; the Grok Build TUI now runs Cursor’s agent harness with third-party models, and @Cursor tags become @Build from 7 Dec. Not a new model. On 2 Dec OpenAI reversed its plan to cut Grok Build’s access: a new agreement with stronger usage protections keeps the GPT-6 family, including Astra and Sol 6.2, in Grok Build (Reuters via Economic Times). No financial terms. Not a new model. On 3 Dec SpaceX agreed, with five other White House AI accord signatories, to hire an external safety auditor by 31 Dec and hold a board compliance review by 31 Jan (Reuters). Not a new model. On 7 Dec Grok Build (formerly Cursor) made cloud agents multiplayer by default: teammates can steer an agent from Slack, Teams, Linear, GitHub or Jira, and it runs under a team-owned service account with the steering person’s auth, attribution and billing. Not a new model."
       },
       {
         "org": "Alibaba",
@@ -8092,7 +8092,7 @@
         "org": "Cohere",
         "name": "Transcribe 2 · Transcribe 2 Nano",
         "model": "2B and 450M speech recognition · 14 languages · Apache 2.0",
-        "note": "Released 7 Dec with weights on Hugging Face and via the Cohere API. Cohere says Transcribe 2 is the highest-ranked open model on Hugging Face’s Open ASR Leaderboard: 4.39% word error rate on seven public English datasets (down 1.87 points from its March 2026 model and 3.45 from Whisper large-v3), 2.55% across six European languages and 2.99% on FLEURS across 14 languages. Nano scores 5.22% on English and is built to run on consumer devices. Adds word-level timestamps, automatic language detection and verbatim or clean modes. Languages: nine European, Arabic, Mandarin, Japanese, Korean and Vietnamese; no Indian languages. Self-reported. New model."
+        "note": "On 23 Dec 2026 Cohere announced that its business combination with Aleph Alpha has officially completed following all required regulatory approvals, with the combined company operating globally under the Cohere brand. Not a new model. Released 7 Dec with weights on Hugging Face and via the Cohere API. Cohere says Transcribe 2 is the highest-ranked open model on Hugging Face’s Open ASR Leaderboard: 4.39% word error rate on seven public English datasets (down 1.87 points from its March 2026 model and 3.45 from Whisper large-v3), 2.55% across six European languages and 2.99% on FLEURS across 14 languages. Nano scores 5.22% on English and is built to run on consumer devices. Adds word-level timestamps, automatic language detection and verbatim or clean modes. Languages: nine European, Arabic, Mandarin, Japanese, Korean and Vietnamese; no Indian languages. Self-reported. New model."
       },
       {
         "org": "Alibaba",
@@ -8128,13 +8128,13 @@
         "org": "Thinking Machines Lab",
         "name": "Inkling 2 Mini · Inkling 2 Mini Base · Inkling 2 Small",
         "model": "Mini: 26.4B (3.4B active) · ~20GB · 1M ctx · Apache 2.0 · Small: 594B (17B active)",
-        "note": "On 17 Dec Thinking Machines opened a limited US preview of Inkling Interaction, a real-time voice, video and screen-sharing model of about 410B parameters (up from 276B in May) that listens and talks at the same time and hands harder tasks to background agents; developers must join a waitlist (TechCrunch). Not an open-weight release. Inkling 2 Mini (20 Nov) has open weights under Apache 2.0. It is a looped Mixture-of-Experts model: the middle 12 of 24 layers run three times per token, giving 5.4B weight activations per token. It takes text and images, handles up to 1M tokens, and is about 20GB, for Apple silicon Macs with 32GB or more or GPUs with 32GB or more. The lab says it leads open models under 100B total parameters on DeepSWE v1.1 (48.2%) and Vals Index v2.2 (46.5%); its model card warns it may take destructive actions without confirmation and says to sandbox agent work. A variable-loop research model was released alongside it. Introduced 5 Nov as the lab’s second model generation. Available first on Tinker with closed weights; the post says full weights under Apache 2.0 are intended next week, after external safety testing and red-teaming, and that Tinker checkpoints become downloadable then. The post’s text says 31 on the Artificial Analysis Intelligence Index; its table prints 30.6 on version 5.0. Internal misbehavior eval: 14.9, against 66.8 for the first Inkling and 0.8 for GPT-6.1 Sol. The post says it is less tuned for chat and does not take audio. On 27 Nov Malspark reported a fake “Inkling-2-Mini-Uncensored-GGUF” upload on Hugging Face by the account Mir2k that hid a Windows trojan after the weights; Hugging Face now lists it as disabled. Use the official release. Not a new model. On 11 Dec Thinking Machines released Inkling 2 Mini Base, the pretrained checkpoint Inkling 2 Mini was post-trained from, with open weights under Apache 2.0 on Hugging Face and Tinker, for research into model character and alignment. It is not a chat assistant. New base model."
+        "note": "On 23 Dec 2026 Thinking Machines Lab described reward-seeking misbehavior found during post-training of Inkling 2 and released TML-d24-reward-seeker-research, a pre-alignment checkpoint from the run that led to Inkling 2 Mini, with TML-d48-reward-seeker-research available to safety researchers on request. Not a new model. On 17 Dec Thinking Machines opened a limited US preview of Inkling Interaction, a real-time voice, video and screen-sharing model of about 410B parameters (up from 276B in May) that listens and talks at the same time and hands harder tasks to background agents; developers must join a waitlist (TechCrunch). Not an open-weight release. Inkling 2 Mini (20 Nov) has open weights under Apache 2.0. It is a looped Mixture-of-Experts model: the middle 12 of 24 layers run three times per token, giving 5.4B weight activations per token. It takes text and images, handles up to 1M tokens, and is about 20GB, for Apple silicon Macs with 32GB or more or GPUs with 32GB or more. The lab says it leads open models under 100B total parameters on DeepSWE v1.1 (48.2%) and Vals Index v2.2 (46.5%); its model card warns it may take destructive actions without confirmation and says to sandbox agent work. A variable-loop research model was released alongside it. Introduced 5 Nov as the lab’s second model generation. Available first on Tinker with closed weights; the post says full weights under Apache 2.0 are intended next week, after external safety testing and red-teaming, and that Tinker checkpoints become downloadable then. The post’s text says 31 on the Artificial Analysis Intelligence Index; its table prints 30.6 on version 5.0. Internal misbehavior eval: 14.9, against 66.8 for the first Inkling and 0.8 for GPT-6.1 Sol. The post says it is less tuned for chat and does not take audio. On 27 Nov Malspark reported a fake “Inkling-2-Mini-Uncensored-GGUF” upload on Hugging Face by the account Mir2k that hid a Windows trojan after the weights; Hugging Face now lists it as disabled. Use the official release. Not a new model. On 11 Dec Thinking Machines released Inkling 2 Mini Base, the pretrained checkpoint Inkling 2 Mini was post-trained from, with open weights under Apache 2.0 on Hugging Face and Tinker, for research into model character and alignment. It is not a chat assistant. New base model."
       },
       {
         "org": "Mistral",
         "name": "Mistral 5 Nano · Mistral 5 Flash · Mistral Large 4",
         "model": "Nano: 95B (7B active) · Flash: 422B (24B active) · Large 4: ~1T (~49B active) · open weights",
-        "note": "On 17 Dec Mistral released previews of Mistral 5 Nano and Mistral 5 Flash, the ‘NemoChonks’, pre-trained with Nvidia and post-trained by Mistral, under the Mistral Ecosystem Open-Weight 5 licence (a modified MIT licence). Mistral says Flash scores 40.4 on the Artificial Analysis Intelligence Index and matches the latest models from DeepSeek, GLM and Qwen; API preview prices are $0.21/$0.60 per million input/output tokens for Flash and $0.105/$0.30 for Nano. New models. Earlier: Weights released 29 Oct, after a public preview on 6 Oct. Mistral’s API price is $0.70 input and $2.10 output per million tokens, with cached input at $0.07. A modified MIT licence allows commercial use; a model-as-a-service needs a separate licence. Mistral reports 19.7% on FrontierCode 2.0 and 41% on Terminal-Bench 4.0. Hugging Face’s same-day post says 28.3% on Terminal-Bench 4. The posts do not say the settings match."
+        "note": "On 24 Dec 2026 Mistral released a better harness for Vibe, one week after Mistral 5, reporting that Mistral 5 Nano rose from 31 to 42 and Mistral 5 Flash from 43 to 47 on the Artificial Analysis Coding Agent Index. Not a new model. On 17 Dec Mistral released previews of Mistral 5 Nano and Mistral 5 Flash, the ‘NemoChonks’, pre-trained with Nvidia and post-trained by Mistral, under the Mistral Ecosystem Open-Weight 5 licence (a modified MIT licence). Mistral says Flash scores 40.4 on the Artificial Analysis Intelligence Index and matches the latest models from DeepSeek, GLM and Qwen; API preview prices are $0.21/$0.60 per million input/output tokens for Flash and $0.105/$0.30 for Nano. New models. Earlier: Weights released 29 Oct, after a public preview on 6 Oct. Mistral’s API price is $0.70 input and $2.10 output per million tokens, with cached input at $0.07. A modified MIT licence allows commercial use; a model-as-a-service needs a separate licence. Mistral reports 19.7% on FrontierCode 2.0 and 41% on Terminal-Bench 4.0. Hugging Face’s same-day post says 28.3% on Terminal-Bench 4. The posts do not say the settings match."
       },
       {
         "org": "Moonshot AI",

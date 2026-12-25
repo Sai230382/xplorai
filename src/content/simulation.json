@@ -1,101 +1,97 @@
 {
   "_readme": "Schema and morning notes: src/content/SIMULATION.md. This file stays separate from edition.json. If storyId is not in today's edition, the block hides itself.",
   "enabled": true,
-  "storyId": "mistral-vibe-max-plan",
+  "storyId": "mistral-vibe-better-harness",
   "kicker": "Play with today’s story",
-  "title": "Mistral’s Vibe plans: Pro at $14.99 a month beside the new Max plan at $74.99",
-  "intro": "Each row places Mistral’s Pro plan beside its new Max plan for Vibe, using only the figures on Mistral’s pricing page. Switch between rows to compare the monthly price, how each plan is described, and its usage and response features.",
-  "note": "All figures come from Mistral’s pricing page (mistral.ai/pricing), checked on 24 December 2026, after Mistral announced the Max plan on X on 23 December 2026. Prices are in USD and marked “Excluding taxes”. Pro is described as “Full access to Vibe for all-day coding and long-running tasks” and is listed as subject to fair usage limits and Mistral’s Terms of Service. Max is described as “For heavy, all-day use of Vibe” and lists “Everything in Pro”, “Faster responses and priority access at peak times” and “5x Pro's usage in Vibe, in the CLI, IDE, or on web”. Mistral’s Team plan, at $24.99 per user per month, is not shown as a column; it lists even higher limits, up to 30GB of storage per user, domain name verification and data export. Mistral does not publish an absolute usage amount for either plan, so “5x” is the only usage comparison shown. No ratios were calculated.",
+  "title": "Mistral’s Vibe coding agent: the previous harness beside the new one, on the same Mistral 5 models",
+  "intro": "Each row places the previous Vibe harness beside the new harness Mistral released on 24 December 2026, using the Artificial Analysis Coding Agent Index scores in Mistral’s post and its chart. Switch between rows to compare Mistral 5 Nano and Mistral 5 Flash, the change for each, and what the index measures.",
+  "note": "All figures come from Mistral’s X post of 24 December 2026 and the chart attached to it, which is titled “Artificial Analysis Coding Agent Index” and labels the bars “old” and “new”. The chart says the Artificial Analysis Coding Agent Index v2.1 incorporates three benchmarks: FrontierCode-AA 2.0, Terminal-Bench 4.1, and SWE-Atlas-QnA-AA, and that higher is better. The chart marks +11 for Nano (31 to 42) and +4 for Flash (43 to 47); those gains are the differences between the scores shown. The post says Mistral is “releasing a better harness for Vibe” but does not describe the harness changes or say whether the model weights changed. No other figures were calculated.",
   "sources": [
     {
-      "label": "Mistral: Pricing, checked 24 December 2026",
-      "url": "https://mistral.ai/pricing/"
-    },
-    {
-      "label": "Mistral on X: The Max plan is here, 23 December 2026",
-      "url": "https://x.com/MistralAI/status/2135646884492714155"
+      "label": "Mistral on X: a better harness for Vibe, 24 December 2026",
+      "url": "https://x.com/MistralAI/status/2136113685974421903"
     }
   ],
   "highlights": [
     {
-      "value": "$74.99",
-      "label": "a month for Mistral’s new Max plan for Vibe, excluding taxes"
+      "value": "31 → 42",
+      "label": "Mistral 5 Nano on the Artificial Analysis Coding Agent Index, previous to new Vibe harness"
     },
     {
-      "value": "$14.99",
-      "label": "a month for Mistral’s Pro plan for Vibe, excluding taxes"
+      "value": "43 → 47",
+      "label": "Mistral 5 Flash on the Artificial Analysis Coding Agent Index, previous to new Vibe harness"
     },
     {
-      "value": "5x",
-      "label": "Pro’s usage in Vibe, in the CLI, IDE or on web, included with Max"
+      "value": "+11",
+      "label": "points for Nano with the new harness, as marked on Mistral’s chart"
     },
     {
-      "value": "$24.99",
-      "label": "per user per month for Mistral’s Team plan, excluding taxes"
+      "value": "+4",
+      "label": "points for Flash with the new harness, as marked on Mistral’s chart"
     }
   ],
   "findings": [
-    "Mistral lists its new Max plan at $74.99 a month, excluding taxes, for heavy, all-day use of Vibe.",
-    "Max includes everything in Pro, faster responses and priority access at peak times, and 5x Pro’s usage in Vibe, in the CLI, IDE or on web.",
-    "Pro costs $14.99 a month, excluding taxes, and offers full access to Vibe for all-day coding and long-running tasks, subject to fair usage limits.",
-    "Both Pro and Max list Mistral 5 Flash and Nano, which Mistral calls its newest models."
+    "One week after Mistral 5, Mistral said it is releasing a better harness for Vibe.",
+    "Mistral 5 Nano rose from 31 to 42 and Mistral 5 Flash from 43 to 47 on the Artificial Analysis Coding Agent Index.",
+    "Mistral’s chart marks the gains as +11 for Nano and +4 for Flash.",
+    "With the new harness, Nano’s score of 42 is one point below Flash’s score of 43 on the previous harness."
   ],
   "widget": {
     "type": "compare",
-    "label": "Mistral Vibe Pro plan beside the new Max plan",
+    "label": "Previous Vibe harness beside the new Vibe harness",
     "layout": "split",
     "options": [
       {
-        "id": "pro",
-        "label": "Pro",
-        "caption": "Full access to Vibe for all-day coding and long-running tasks",
+        "id": "previous",
+        "label": "Previous harness",
+        "caption": "Vibe before the 24 December harness release, marked “old” on Mistral’s chart",
         "stats": [
           {
-            "label": "Price",
-            "value": "$14.99/mo",
-            "qualifier": "Excluding taxes"
+            "label": "Mistral 5 Nano",
+            "value": "31",
+            "qualifier": "Artificial Analysis Coding Agent Index, old harness"
           },
           {
-            "label": "Models",
-            "value": "Mistral 5 Flash and Nano",
-            "qualifier": "Mistral’s newest models"
+            "label": "Mistral 5 Flash",
+            "value": "43",
+            "qualifier": "Artificial Analysis Coding Agent Index, old harness"
           },
           {
-            "label": "Usage",
-            "value": "More access and usage",
-            "qualifier": "More messages and web searches than Free; subject to fair usage limits"
+            "label": "Change shown",
+            "value": "Baseline",
+            "qualifier": "Marked “old” on the chart"
           },
           {
-            "label": "Responses and access",
-            "value": "Faster responses",
-            "qualifier": "Faster responses than Free"
+            "label": "Index",
+            "value": "Coding Agent Index v2.1",
+            "qualifier": "FrontierCode-AA 2.0, Terminal-Bench 4.1, SWE-Atlas-QnA-AA"
           }
         ]
       },
       {
-        "id": "max",
-        "label": "Max",
-        "caption": "For heavy, all-day use of Vibe",
+        "id": "new",
+        "label": "New harness",
+        "caption": "The better harness for Vibe that Mistral released on 24 December 2026",
         "stats": [
           {
-            "label": "Price",
-            "value": "$74.99/mo",
-            "qualifier": "Excluding taxes"
+            "label": "Mistral 5 Nano",
+            "value": "42",
+            "qualifier": "Artificial Analysis Coding Agent Index, new harness; +11"
           },
           {
-            "label": "Models",
-            "value": "Mistral 5 Flash and Nano",
-            "qualifier": "Mistral’s newest models"
+            "label": "Mistral 5 Flash",
+            "value": "47",
+            "qualifier": "Artificial Analysis Coding Agent Index, new harness; +4"
           },
           {
-            "label": "Usage",
-            "value": "5x Pro's usage",
-            "qualifier": "In Vibe, in the CLI, IDE, or on web"
+            "label": "Change shown",
+            "value": "+11 Nano, +4 Flash",
+            "qualifier": "As marked on Mistral’s chart"
           },
           {
-            "label": "Responses and access",
-            "value": "Priority access",
-            "qualifier": "Faster responses and priority access at peak times"
+            "label": "Index",
+            "value": "Coding Agent Index v2.1",
+            "qualifier": "FrontierCode-AA 2.0, Terminal-Bench 4.1, SWE-Atlas-QnA-AA"
           }
         ]
       }
