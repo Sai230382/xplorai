@@ -1,101 +1,117 @@
 {
   "_readme": "Schema and morning notes: src/content/SIMULATION.md. This file stays separate from edition.json. If storyId is not in today's edition, the block hides itself.",
   "enabled": true,
-  "storyId": "mistral-vibe-max-plan",
+  "storyId": "inclusionai-ling-3-3-flash",
   "kicker": "Play with today’s story",
-  "title": "Mistral’s Vibe plans: Pro at $14.99 a month beside the new Max plan at $74.99",
-  "intro": "Each row places Mistral’s Pro plan beside its new Max plan for Vibe, using only the figures on Mistral’s pricing page. Switch between rows to compare the monthly price, how each plan is described, and its usage and response features.",
-  "note": "All figures come from Mistral’s pricing page (mistral.ai/pricing), checked on 24 December 2026, after Mistral announced the Max plan on X on 23 December 2026. Prices are in USD and marked “Excluding taxes”. Pro is described as “Full access to Vibe for all-day coding and long-running tasks” and is listed as subject to fair usage limits and Mistral’s Terms of Service. Max is described as “For heavy, all-day use of Vibe” and lists “Everything in Pro”, “Faster responses and priority access at peak times” and “5x Pro's usage in Vibe, in the CLI, IDE, or on web”. Mistral’s Team plan, at $24.99 per user per month, is not shown as a column; it lists even higher limits, up to 30GB of storage per user, domain name verification and data export. Mistral does not publish an absolute usage amount for either plan, so “5x” is the only usage comparison shown. No ratios were calculated.",
+  "title": "Ling-3.2-flash beside Ling-3.3-flash at the same 560B / 25B active scale",
+  "intro": "Each row places InclusionAI’s earlier Ling-3.2-flash beside the newly open-sourced Ling-3.3-flash using only the paired benchmark scores reported on the Hugging Face model card. Both models share the same 560B total / 25B active parameter scale.",
+  "note": "All figures come directly from InclusionAI’s Ling-3.3-flash model card on Hugging Face (huggingface.co/inclusionAI/Ling-3.3-flash), checked on 26 December 2026. Ling-3.3-flash is a native multimodal hybrid-linear MoE model (560B total parameters, 25B active per token, 1M-token context, MIT license). On AA-Omniscience, lower hallucination rate is better (34.7% down to 20.8%, a 40% reduction reported by InclusionAI), while accuracy rose from 31.8% to 34.0%. These are InclusionAI’s reported figures from the model card; independent third-party evaluations are not yet included.",
   "sources": [
     {
-      "label": "Mistral: Pricing, checked 24 December 2026",
-      "url": "https://mistral.ai/pricing/"
-    },
-    {
-      "label": "Mistral on X: The Max plan is here, 23 December 2026",
-      "url": "https://x.com/MistralAI/status/2135646884492714155"
+      "label": "InclusionAI on Hugging Face: Ling-3.3-flash model card, 25 December 2026",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
     }
   ],
   "highlights": [
     {
-      "value": "$74.99",
-      "label": "a month for Mistral’s new Max plan for Vibe, excluding taxes"
+      "value": "30 → 41",
+      "label": "Artificial Analysis Intelligence Index v5.1.1 (+11 points at the same 560B/25B scale)"
     },
     {
-      "value": "$14.99",
-      "label": "a month for Mistral’s Pro plan for Vibe, excluding taxes"
+      "value": "19.1% → 39.0%",
+      "label": "Terminal-Bench-Science 0.1 score for scientific reasoning"
     },
     {
-      "value": "5x",
-      "label": "Pro’s usage in Vibe, in the CLI, IDE or on web, included with Max"
+      "value": "34.7% → 20.8%",
+      "label": "AA-Omniscience hallucination rate (40% reduction; accuracy 31.8% → 34.0%)"
     },
     {
-      "value": "$24.99",
-      "label": "per user per month for Mistral’s Team plan, excluding taxes"
+      "value": "560B / 25B",
+      "label": "total and active parameters per token, MIT-licensed with 1M multimodal context"
     }
   ],
   "findings": [
-    "Mistral lists its new Max plan at $74.99 a month, excluding taxes, for heavy, all-day use of Vibe.",
-    "Max includes everything in Pro, faster responses and priority access at peak times, and 5x Pro’s usage in Vibe, in the CLI, IDE or on web.",
-    "Pro costs $14.99 a month, excluding taxes, and offers full access to Vibe for all-day coding and long-running tasks, subject to fair usage limits.",
-    "Both Pro and Max list Mistral 5 Flash and Nano, which Mistral calls its newest models."
+    "At the same 560B total / 25B active parameter scale as Ling-3.2-flash, Ling-3.3-flash rises 11 points on the Artificial Analysis Intelligence Index v5.1.1 (30 to 41).",
+    "Scientific reasoning and hard problem-solving roughly double: Terminal-Bench-Science 0.1 climbs from 19.1% to 39.0% and HLE Diamond from 18.5 to 37.1.",
+    "Multi-step workflow automation improves from 64.4 to 78.7 on AutomationBench-AA, and full-requirement completion on GDP.pdf climbs from 24.8% to 38.0%.",
+    "Factual reliability improves on AA-Omniscience, with the hallucination rate falling 40% from 34.7% to 20.8% alongside an accuracy gain from 31.8% to 34.0%."
   ],
   "widget": {
     "type": "compare",
-    "label": "Mistral Vibe Pro plan beside the new Max plan",
+    "label": "Ling-3.2-flash beside Ling-3.3-flash on paired model-card benchmarks",
     "layout": "split",
     "options": [
       {
-        "id": "pro",
-        "label": "Pro",
-        "caption": "Full access to Vibe for all-day coding and long-running tasks",
+        "id": "ling-3-2-flash",
+        "label": "Ling-3.2-flash",
+        "caption": "Previous generation at the same 560B total / 25B active parameter scale",
         "stats": [
           {
-            "label": "Price",
-            "value": "$14.99/mo",
-            "qualifier": "Excluding taxes"
+            "label": "AA Intelligence Index v5.1.1",
+            "value": "30",
+            "qualifier": "Baseline score at 560B / 25B active"
           },
           {
-            "label": "Models",
-            "value": "Mistral 5 Flash and Nano",
-            "qualifier": "Mistral’s newest models"
+            "label": "Terminal-Bench-Science 0.1",
+            "value": "19.1%",
+            "qualifier": "Scientific reasoning and complex problem-solving"
           },
           {
-            "label": "Usage",
-            "value": "More access and usage",
-            "qualifier": "More messages and web searches than Free; subject to fair usage limits"
+            "label": "HLE Diamond",
+            "value": "18.5",
+            "qualifier": "Hard reasoning benchmark"
           },
           {
-            "label": "Responses and access",
-            "value": "Faster responses",
-            "qualifier": "Faster responses than Free"
+            "label": "AutomationBench-AA",
+            "value": "64.4",
+            "qualifier": "Complex multi-step workflow automation"
+          },
+          {
+            "label": "GDP.pdf",
+            "value": "24.8%",
+            "qualifier": "Tasks meeting every requirement"
+          },
+          {
+            "label": "AA-Omniscience hallucinations",
+            "value": "34.7%",
+            "qualifier": "Lower is better; accuracy 31.8%"
           }
         ]
       },
       {
-        "id": "max",
-        "label": "Max",
-        "caption": "For heavy, all-day use of Vibe",
+        "id": "ling-3-3-flash",
+        "label": "Ling-3.3-flash",
+        "caption": "MIT-licensed native multimodal MoE (560B total / 25B active, 1M context)",
         "stats": [
           {
-            "label": "Price",
-            "value": "$74.99/mo",
-            "qualifier": "Excluding taxes"
+            "label": "AA Intelligence Index v5.1.1",
+            "value": "41",
+            "qualifier": "+11 points over Ling-3.2-flash"
           },
           {
-            "label": "Models",
-            "value": "Mistral 5 Flash and Nano",
-            "qualifier": "Mistral’s newest models"
+            "label": "Terminal-Bench-Science 0.1",
+            "value": "39.0%",
+            "qualifier": "Up from 19.1%"
           },
           {
-            "label": "Usage",
-            "value": "5x Pro's usage",
-            "qualifier": "In Vibe, in the CLI, IDE, or on web"
+            "label": "HLE Diamond",
+            "value": "37.1",
+            "qualifier": "Up from 18.5"
           },
           {
-            "label": "Responses and access",
-            "value": "Priority access",
-            "qualifier": "Faster responses and priority access at peak times"
+            "label": "AutomationBench-AA",
+            "value": "78.7",
+            "qualifier": "Up from 64.4"
+          },
+          {
+            "label": "GDP.pdf",
+            "value": "38.0%",
+            "qualifier": "Up from 24.8% meeting every requirement"
+          },
+          {
+            "label": "AA-Omniscience hallucinations",
+            "value": "20.8%",
+            "qualifier": "40% reduction; accuracy up to 34.0%"
           }
         ]
       }
