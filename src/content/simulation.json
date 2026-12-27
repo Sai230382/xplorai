@@ -1,117 +1,101 @@
 {
   "_readme": "Schema and morning notes: src/content/SIMULATION.md. This file stays separate from edition.json. If storyId is not in today's edition, the block hides itself.",
   "enabled": true,
-  "storyId": "inclusionai-ling-3-3-flash",
+  "storyId": "openmoss-eta-rl-27b",
   "kicker": "Play with today’s story",
-  "title": "Ling-3.2-flash beside Ling-3.3-flash at the same 560B / 25B active scale",
-  "intro": "Each row places InclusionAI’s earlier Ling-3.2-flash beside the newly open-sourced Ling-3.3-flash using only the paired benchmark scores reported on the Hugging Face model card. Both models share the same 560B total / 25B active parameter scale.",
-  "note": "All figures come directly from InclusionAI’s Ling-3.3-flash model card on Hugging Face (huggingface.co/inclusionAI/Ling-3.3-flash), checked on 26 December 2026. Ling-3.3-flash is a native multimodal hybrid-linear MoE model (560B total parameters, 25B active per token, 1M-token context, MIT license). On AA-Omniscience, lower hallucination rate is better (34.7% down to 20.8%, a 40% reduction reported by InclusionAI), while accuracy rose from 31.8% to 34.0%. These are InclusionAI’s reported figures from the model card; independent third-party evaluations are not yet included.",
+  "title": "Qwen3.8-27B base beside ETA-RL-27B after simulation-only reinforcement learning",
+  "intro": "Each row places the Qwen3.8-27B base model beside OpenMOSS’s ETA-RL-27B, using only paired success rates the team published on the model card and project page. ETA-RL-27B was trained in simulation with verifiable rewards and no human demonstrations.",
+  "note": "Figures come from OpenMOSS’s ETA-RL-27B model card (huggingface.co/OpenMOSS-Team/ETA-RL-27B) and project page (openmoss.ai/OpenETA-RL), checked on 27 December 2026. The model card reports unseen VLABench success of 23.89% for the base model (59 of 247) and 76.00% for ETA-RL-27B (190 of 250). The project page reports 79.3% across 438 simulated tasks, up from 11.2% for the Qwen base (+68.1 percentage points), and zero-shot Franka Research 3 trials averaging 86.7% against 13.3% for the base. The highlight “about 3.2×” is 76.00 ÷ 23.89 ≈ 3.18 on the unseen VLABench rates. “About 7×” is 79.3 ÷ 11.2 ≈ 7.08 on the 438-task simulation rates. These are OpenMOSS’s own figures. The model card says the simulation results do not guarantee equivalent performance on physical robots or quantized exports.",
   "sources": [
     {
-      "label": "InclusionAI on Hugging Face: Ling-3.3-flash model card, 25 December 2026",
-      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+      "label": "OpenMOSS on Hugging Face: ETA-RL-27B model card, 26 December 2026",
+      "url": "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B"
+    },
+    {
+      "label": "OpenMOSS: η₀-RL project page, December 2026",
+      "url": "https://openmoss.ai/OpenETA-RL/"
     }
   ],
   "highlights": [
     {
-      "value": "30 → 41",
-      "label": "Artificial Analysis Intelligence Index v5.1.1 (+11 points at the same 560B/25B scale)"
+      "value": "11.2% → 79.3%",
+      "label": "success across 438 simulated tasks, Qwen base to ETA-RL-27B"
     },
     {
-      "value": "19.1% → 39.0%",
-      "label": "Terminal-Bench-Science 0.1 score for scientific reasoning"
+      "value": "23.89% → 76.00%",
+      "label": "unseen VLABench tracks, base model to ETA-RL-27B"
     },
     {
-      "value": "34.7% → 20.8%",
-      "label": "AA-Omniscience hallucination rate (40% reduction; accuracy 31.8% → 34.0%)"
+      "value": "about 3.2×",
+      "label": "unseen VLABench success rate (76.00 ÷ 23.89)"
     },
     {
-      "value": "560B / 25B",
-      "label": "total and active parameters per token, MIT-licensed with 1M multimodal context"
+      "value": "13.3% → 86.7%",
+      "label": "zero-shot Franka Research 3 average, base to ETA-RL-27B"
     }
   ],
   "findings": [
-    "At the same 560B total / 25B active parameter scale as Ling-3.2-flash, Ling-3.3-flash rises 11 points on the Artificial Analysis Intelligence Index v5.1.1 (30 to 41).",
-    "Scientific reasoning and hard problem-solving roughly double: Terminal-Bench-Science 0.1 climbs from 19.1% to 39.0% and HLE Diamond from 18.5 to 37.1.",
-    "Multi-step workflow automation improves from 64.4 to 78.7 on AutomationBench-AA, and full-requirement completion on GDP.pdf climbs from 24.8% to 38.0%.",
-    "Factual reliability improves on AA-Omniscience, with the hallucination rate falling 40% from 34.7% to 20.8% alongside an accuracy gain from 31.8% to 34.0%."
+    "ETA-RL-27B is a 27B multimodal embodied agent trained with end-to-end verifiable reinforcement learning, with no human demonstrations.",
+    "Across 438 simulated tasks, the project page reports 79.3% success, up from 11.2% for the Qwen base.",
+    "On unseen VLABench tracks, the model card reports 76.00% (190 of 250), against 23.89% (59 of 247) for the base model.",
+    "On zero-shot Franka Research 3 trials, the project page reports an 86.7% average, against 13.3% for the base."
   ],
   "widget": {
     "type": "compare",
-    "label": "Ling-3.2-flash beside Ling-3.3-flash on paired model-card benchmarks",
+    "label": "Qwen3.8-27B base beside ETA-RL-27B on OpenMOSS evaluations",
     "layout": "split",
     "options": [
       {
-        "id": "ling-3-2-flash",
-        "label": "Ling-3.2-flash",
-        "caption": "Previous generation at the same 560B total / 25B active parameter scale",
+        "id": "qwen-base",
+        "label": "Qwen3.8-27B base",
+        "caption": "Starting model before simulation-only reinforcement learning",
         "stats": [
           {
-            "label": "AA Intelligence Index v5.1.1",
-            "value": "30",
-            "qualifier": "Baseline score at 560B / 25B active"
+            "label": "438-task simulation success",
+            "value": "11.2%",
+            "qualifier": "Qwen base, project page"
           },
           {
-            "label": "Terminal-Bench-Science 0.1",
-            "value": "19.1%",
-            "qualifier": "Scientific reasoning and complex problem-solving"
+            "label": "Unseen VLABench",
+            "value": "23.89%",
+            "qualifier": "59 of 247 episodes, model card"
           },
           {
-            "label": "HLE Diamond",
-            "value": "18.5",
-            "qualifier": "Hard reasoning benchmark"
+            "label": "Franka Research 3",
+            "value": "13.3%",
+            "qualifier": "Zero-shot average, project page"
           },
           {
-            "label": "AutomationBench-AA",
-            "value": "64.4",
-            "qualifier": "Complex multi-step workflow automation"
-          },
-          {
-            "label": "GDP.pdf",
-            "value": "24.8%",
-            "qualifier": "Tasks meeting every requirement"
-          },
-          {
-            "label": "AA-Omniscience hallucinations",
-            "value": "34.7%",
-            "qualifier": "Lower is better; accuracy 31.8%"
+            "label": "Human demonstrations",
+            "value": "None used",
+            "qualifier": "Training used simulation rewards"
           }
         ]
       },
       {
-        "id": "ling-3-3-flash",
-        "label": "Ling-3.3-flash",
-        "caption": "MIT-licensed native multimodal MoE (560B total / 25B active, 1M context)",
+        "id": "eta-rl-27b",
+        "label": "ETA-RL-27B",
+        "caption": "Apache 2.0 27B robot agent after simulation-only RLVR",
         "stats": [
           {
-            "label": "AA Intelligence Index v5.1.1",
-            "value": "41",
-            "qualifier": "+11 points over Ling-3.2-flash"
+            "label": "438-task simulation success",
+            "value": "79.3%",
+            "qualifier": "Up from 11.2% Qwen base"
           },
           {
-            "label": "Terminal-Bench-Science 0.1",
-            "value": "39.0%",
-            "qualifier": "Up from 19.1%"
+            "label": "Unseen VLABench",
+            "value": "76.00%",
+            "qualifier": "190 of 250 episodes, model card"
           },
           {
-            "label": "HLE Diamond",
-            "value": "37.1",
-            "qualifier": "Up from 18.5"
+            "label": "Franka Research 3",
+            "value": "86.7%",
+            "qualifier": "Zero-shot average, up from 13.3%"
           },
           {
-            "label": "AutomationBench-AA",
-            "value": "78.7",
-            "qualifier": "Up from 64.4"
-          },
-          {
-            "label": "GDP.pdf",
-            "value": "38.0%",
-            "qualifier": "Up from 24.8% meeting every requirement"
-          },
-          {
-            "label": "AA-Omniscience hallucinations",
-            "value": "20.8%",
-            "qualifier": "40% reduction; accuracy up to 34.0%"
+            "label": "Human demonstrations",
+            "value": "None used",
+            "qualifier": "Trained purely in simulation"
           }
         ]
       }

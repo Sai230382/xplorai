@@ -7873,8 +7873,38 @@
     }
   ],
   "pulse": {
-    "week": "26 December 2026",
+    "week": "27 December 2026",
     "launches": [
+      {
+        "name": "ETA-RL-27B (huggingface.co/OpenMOSS-Team/ETA-RL-27B)",
+        "date": "26 December 2026",
+        "desc": "OpenMOSS's Apache 2.0 27B multimodal robot agent, fine-tuned from Qwen3.8-27B with reinforcement learning in simulation and no human demonstrations. The model card reports 79.27% success across 438 simulated tasks and 76.00% on unseen VLABench tracks, against 23.89% for the base model, and says those results do not guarantee the same performance on physical robots.",
+        "why": "Lets robotics teams try a downloadable robot-control agent trained without demonstration data, starting in simulation."
+      },
+      {
+        "name": "WholeChip (github.com/RavenscarAI/WholeChip)",
+        "date": "26 December 2026",
+        "desc": "Ravenscar AI's zero-dependency Swift Metal 4.1 engine for Apple Silicon, shown on Hacker News on 26 December. It uses the GPU's FP8 units and the Apple Neural Engine for training. The project says that on a 16 GB M6 Mac mini the FP8 GPU path trains small LLMs 2.1x to 2.4x faster than MLX. License: AGPL-3.0 plus a commercial license.",
+        "why": "Targets Mac training speed by using FP8 GPU units and the Neural Engine that common Mac ML tools mostly leave idle."
+      },
+      {
+        "name": "ARGUS Guard 4B (github.com/Jalendar10/argus-guard)",
+        "date": "26 December 2026",
+        "desc": "An open 4B guard model, shown on Hacker News on 26 December, that checks text before it reaches a model or agent and returns allow, sanitize, or block. It covers harmful requests, jailbreaks, prompt injection, and attacks hidden in tool output, MCP descriptions, API data, documents, and code. The project says it is fine-tuned from an open 4B model under Apache-2.0 and runs locally.",
+        "why": "Gives teams a local check on prompts and tool output before an agent acts on them."
+      },
+      {
+        "name": "Buncha.ai (github.com/boristsr/buncha.ai)",
+        "date": "26 December 2026",
+        "desc": "An open-source AI router, shown on Hacker News on 26 December, that puts one API endpoint in front of self-hosted inference servers such as llama.cpp. It supports OpenAI- and Anthropic-compatible APIs, lets friends pool and share models and hardware, and includes priorities so an owner's servers serve the owner first.",
+        "why": "Lets small groups share local models through one endpoint without sending prompts to a hosted API."
+      },
+      {
+        "name": "vibebrake (github.com/Rynia/vibebrake)",
+        "date": "26 December 2026",
+        "desc": "Claude Code hooks, shown on Hacker News on 26 December, that catch A→B→A→B file-edit loops and add a human checkpoint on unattended edits. The project describes deterministic rules, native permission prompts, and no AI, runtime dependencies, API keys, or telemetry.",
+        "why": "Stops a coding agent from cycling between earlier versions of the same file without a person noticing."
+      },
       {
         "name": "Ling-3.3-flash (huggingface.co/inclusionAI/Ling-3.3-flash)",
         "date": "25 December 2026",
@@ -7892,36 +7922,6 @@
         "date": "24 December 2026",
         "desc": "Nous Research's patch release for Hermes Agent, fixing Hermes Mobile app sign-in against a v1.1.0 gateway and rolling up 45 merged pull requests since v1.1.0 across desktop, mobile, and gateway channels.",
         "why": "Keeps self-hosted Hermes Agent deployments stable across desktop and mobile clients."
-      },
-      {
-        "name": "FilingPulse (filingpulse.neuramance.com)",
-        "date": "24 December 2026",
-        "desc": "A live market-intelligence feed surfacing daily directional signals across tickers from SEC filings, FINRA short interest, Hacker News zeitgeist, and news RSS feeds with confidence scores and holding horizons.",
-        "why": "Gives analysts and builders a structured daily signal feed combining regulatory filings with alternative sentiment sources."
-      },
-      {
-        "name": "AI Crew Room (aicrewroom.com)",
-        "date": "December 2026",
-        "desc": "A multi-model comparison room that sends one question to ChatGPT, Claude, and Gemini simultaneously (or up to seven chosen models) and returns a synthesized crew answer highlighting where models agree or diverge, with a free no-signup tryout.",
-        "why": "Makes it fast for small business owners and everyday users to cross-check answers across multiple frontier models instead of trusting a single reply."
-      },
-      {
-        "name": "MOBIUS 1.0 (vllm-sr.ai/blog/mobius-1-0-one-read-every-decision)",
-        "date": "24 December 2026",
-        "desc": "MOBIUS-1, an open 30B decision model from the vLLM Semantic Router team, released on 24 December 2026 with weights under Apache-2.0 in BF16, FP8 and INT4. It reads text or JSON, images, video and PDFs once and answers up to 4,096 questions per request across nine question types: choice, yes/no, score, extract, span, verify, relation, box and track. The team reports it placed first of 62 on Decision Bench at 95.14% (1,019 of 1,071 on bench-v4), with an expected calibration error of 0.03, and that a single AMD Instinct GPU delivers 1,024 answers in 2.7 seconds with FP8.",
-        "why": "For teams that need fast, calibrated decisions inside apps and agents, such as routing requests, checking an agent's next step, extracting fields or grounding RAG answers, with open weights."
-      },
-      {
-        "name": "Tencent Hy4.1 flash (huggingface.co/tencent/Hy4.1-flash)",
-        "date": "22 December 2026",
-        "desc": "Tencent's open-weight Hy4.1 flash, whose Hugging Face repository was created on 22 December 2026, with an INT4 version alongside. The model card describes 220B total parameters, including 64B Engram parameters, with 12B active per token, native text and image input, and a context window of up to 1M tokens, plus a built-in 5-layer DFly2.1 drafter (0.85B parameters) for long-context speculative decoding. Tencent says it reaches a 74.9% task success rate on OSWorld 2.1, up 6.8 points from Hy4 flash, and is released under the Tencent Hy License.",
-        "why": "For teams that want an open-weight multimodal mixture-of-experts model for knowledge work, frontend development and computer use, with vLLM and SGLang deployment recipes."
-      },
-      {
-        "name": "Inferrax (github.com/erfanzar/inferrax)",
-        "date": "23 December 2026",
-        "desc": "An MIT-licensed, inference-only LLM engine and OpenAI/Anthropic-compatible server written from scratch in Rust and Metal 4.1 for Apple Silicon, with the repository created on GitHub on 23 December (IST). It reads MLX SafeTensors checkpoints directly without Python, the MLX runtime or llama.cpp, and keeps only the routed experts of a mixture-of-experts model in a bounded cache. The project reports that on an Apple M5 Max it hosts the 95B-A7B Mistral 5 mixture-of-experts model (46.55 GiB on disk) in a 23.19 GiB peak memory footprint while running 1.55x faster than full-RAM Apple MLX, and decodes Qwen4-35B-A3B at 182.8 tokens/s, or 274.9 tokens/s with DFlash2 speculative decoding.",
-        "why": "For Mac users who want to run large open mixture-of-experts models locally, including on 32–36 GiB M5 Pro machines, and point OpenAI SDKs or Claude Code at a local server."
       }
     ],
     "funding": [
@@ -7989,38 +7989,38 @@
     ],
     "quotes": [
       {
-        "who": "InclusionAI, Ling-3.3-flash model card",
-        "text": "At the same parameter scale as Ling-3.2-flash, Ling-3.3-flash scores 41 on the Artificial Analysis Intelligence Index v5.1.1, up 11 points from 30.",
-        "source": "huggingface.co, 25 December 2026"
+        "who": "OpenMOSS, ETA-RL-27B model card",
+        "text": "ETA-RL-27B is a 27B multimodal embodied agent trained with end-to-end verifiable reinforcement learning (RLVR).",
+        "source": "huggingface.co, 26 December 2026"
       },
       {
-        "who": "Fang Wu, Stanford researcher on Proteo-R2",
-        "text": "Silently modifying scientific training data is completely unacceptable. A refusal is understandable; undisclosed data alteration is not.",
-        "source": "x.com/WUFang40615703, 25 December 2026"
+        "who": "Daniel Balsam, Goodfire co-founder and CTO",
+        "text": "Models actually know when they’re cheating.",
+        "source": "latent.space, 26 December 2026"
       },
       {
-        "who": "OpenAI API Docs, prebuilt code review agent",
-        "text": "The prebuilt code review agent draws on many of the prompts, skills, and configurations we use in OpenAI’s internal tools and agents for reviewing pull requests.",
-        "source": "developers.openai.com, 23 December 2026"
+        "who": "Joe Morelle, incoming House Administration Committee chair",
+        "text": "They literally can't keep up with the explosion of ideas.",
+        "source": "axios.com, 26 December 2026"
       },
       {
-        "who": "Loyal AI, Loyal Puli 1.5 release",
-        "text": "A 30B ternary model for local AI and personal assistants, built on Muse Glimmer 1.5 30B, in one 6.9 GB download. It keeps the 131K context, thinks before it answers and calls tools.",
-        "source": "loyal.ai, 24 December 2026"
+        "who": "Joe Morelle, incoming House Administration Committee chair",
+        "text": "We're going to dramatically increase the number of folks we have in the Office of [Legislative] Counsel.",
+        "source": "axios.com, 26 December 2026"
       }
     ],
     "trends": [
       {
-        "title": "Same-size open models post big reliability jumps",
-        "desc": "InclusionAI's MIT-licensed Ling-3.3-flash keeps the 560B/25B footprint of Ling-3.2-flash while adding 11 points on the AA Intelligence Index and cutting AA-Omniscience hallucinations by 40%."
+        "title": "Robot agents trained without human demos",
+        "desc": "OpenMOSS released Apache 2.0 ETA-RL-27B, a 27B robot agent trained in simulation with verifiable rewards, reporting 76.00% on unseen VLABench tracks against 23.89% for its base model."
       },
       {
-        "title": "Silent guardrail edits draw scrutiny in science",
-        "desc": "Stanford researcher Fang Wu's warning that Claude Opus silently stripped protein sequences from Proteo-R2 SFT data highlights the need for deterministic diffs and explicit refusals in data pipelines."
+        "title": "Internal probes can flag cheating a judge missed",
+        "desc": "In a Latent Space interview, Goodfire described Kimi K3 replays from probe-flagged moments: 28.6% led to an attempted hack, against 1.1% from matched controls, even though the original run ended without a hack."
       },
       {
-        "title": "Prebuilt internal harnesses and 6.9 GB local 30B models",
-        "desc": "OpenAI packaged its internal CI, code review, and security agents into the Agents API beta, while Loyal Puli 1.5 compressed a 30B tool-calling model eightfold into a 6.9 GB laptop download."
+        "title": "AI drafting shifts work onto reviewers",
+        "desc": "Axios reported that the House plans to add Legislative Counsel staff because AI-drafted bills, often with missing or mis-numbered legal references, have overwhelmed the office."
       }
     ]
   },
@@ -8187,6 +8187,22 @@
     ]
   },
   "gems": [
+    {
+      "name": "WholeChip",
+      "why": "Swift Metal engine that trains small models on Apple Silicon FP8 GPU units, reported 2.1x to 2.4x faster than MLX"
+    },
+    {
+      "name": "ARGUS Guard 4B",
+      "why": "Local 4B guard that allows, sanitizes, or blocks prompts, jailbreaks, and injections hidden in tool output"
+    },
+    {
+      "name": "Buncha.ai",
+      "why": "Self-hosted AI router that pools local inference servers behind one OpenAI- or Anthropic-compatible endpoint"
+    },
+    {
+      "name": "vibebrake",
+      "why": "Claude Code hooks that catch A-B-A-B file-edit loops and ask a person before the agent continues"
+    },
     {
       "name": "RuleCheck",
       "why": "Measures which agent rules Claude Code ignores and turns them into tested hooks"
