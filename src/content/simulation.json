@@ -3,101 +3,60 @@
   "enabled": true,
   "storyId": "openmoss-eta-rl-27b",
   "kicker": "Play with today’s story",
-  "title": "Qwen3.8-27B base beside ETA-RL-27B after simulation-only reinforcement learning",
-  "intro": "Each row places the Qwen3.8-27B base model beside OpenMOSS’s ETA-RL-27B, using only paired success rates the team published on the model card and project page. ETA-RL-27B was trained in simulation with verifiable rewards and no human demonstrations.",
-  "note": "Figures come from OpenMOSS’s ETA-RL-27B model card (huggingface.co/OpenMOSS-Team/ETA-RL-27B) and project page (openmoss.ai/OpenETA-RL), checked on 27 December 2026. The model card reports unseen VLABench success of 23.89% for the base model (59 of 247) and 76.00% for ETA-RL-27B (190 of 250). The project page reports 79.3% across 438 simulated tasks, up from 11.2% for the Qwen base (+68.1 percentage points), and zero-shot Franka Research 3 trials averaging 86.7% against 13.3% for the base. The highlight “about 3.2×” is 76.00 ÷ 23.89 ≈ 3.18 on the unseen VLABench rates. “About 7×” is 79.3 ÷ 11.2 ≈ 7.08 on the 438-task simulation rates. These are OpenMOSS’s own figures. The model card says the simulation results do not guarantee equivalent performance on physical robots or quantized exports.",
+  "title": "ETA-RL-27B lifts robot-task success far above its Qwen base",
+  "intro": "OpenMOSS trained this 27B robot agent only in simulation, with no human demonstrations, and reports much higher success than the Qwen3.8-27B it started from.",
+  "note": "Self-reported by OpenMOSS",
   "sources": [
     {
-      "label": "OpenMOSS on Hugging Face: ETA-RL-27B model card, 26 December 2026",
+      "label": "OpenMOSS model card",
       "url": "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B"
     },
     {
-      "label": "OpenMOSS: η₀-RL project page, December 2026",
+      "label": "η₀-RL project page",
       "url": "https://openmoss.ai/OpenETA-RL/"
     }
   ],
-  "highlights": [
-    {
-      "value": "11.2% → 79.3%",
-      "label": "success across 438 simulated tasks, Qwen base to ETA-RL-27B"
-    },
-    {
-      "value": "23.89% → 76.00%",
-      "label": "unseen VLABench tracks, base model to ETA-RL-27B"
-    },
-    {
-      "value": "about 3.2×",
-      "label": "unseen VLABench success rate (76.00 ÷ 23.89)"
-    },
-    {
-      "value": "13.3% → 86.7%",
-      "label": "zero-shot Franka Research 3 average, base to ETA-RL-27B"
-    }
-  ],
-  "findings": [
-    "ETA-RL-27B is a 27B multimodal embodied agent trained with end-to-end verifiable reinforcement learning, with no human demonstrations.",
-    "Across 438 simulated tasks, the project page reports 79.3% success, up from 11.2% for the Qwen base.",
-    "On unseen VLABench tracks, the model card reports 76.00% (190 of 250), against 23.89% (59 of 247) for the base model.",
-    "On zero-shot Franka Research 3 trials, the project page reports an 86.7% average, against 13.3% for the base."
-  ],
   "widget": {
-    "type": "compare",
-    "label": "Qwen3.8-27B base beside ETA-RL-27B on OpenMOSS evaluations",
-    "layout": "split",
-    "options": [
+    "type": "bars",
+    "baseName": "Qwen3.8-27B base",
+    "newName": "ETA-RL-27B",
+    "toggle": true,
+    "gainCaption": "gain over base",
+    "multiplierCaption": "ETA-RL-27B vs base",
+    "pills": [
+      "0 human demos",
+      "Apache 2.0"
+    ],
+    "rows": [
       {
-        "id": "qwen-base",
-        "label": "Qwen3.8-27B base",
-        "caption": "Starting model before simulation-only reinforcement learning",
-        "stats": [
-          {
-            "label": "438-task simulation success",
-            "value": "11.2%",
-            "qualifier": "Qwen base, project page"
-          },
-          {
-            "label": "Unseen VLABench",
-            "value": "23.89%",
-            "qualifier": "59 of 247 episodes, model card"
-          },
-          {
-            "label": "Franka Research 3",
-            "value": "13.3%",
-            "qualifier": "Zero-shot average, project page"
-          },
-          {
-            "label": "Human demonstrations",
-            "value": "None used",
-            "qualifier": "Training used simulation rewards"
-          }
-        ]
+        "label": "438 simulated tasks",
+        "sublabel": "Success rate, project page",
+        "baseValue": 11.2,
+        "newValue": 79.3,
+        "baseLabel": "11.2%",
+        "newLabel": "79.3%",
+        "gainLabel": "+68.1 pts",
+        "multiplierLabel": "7.1×"
       },
       {
-        "id": "eta-rl-27b",
-        "label": "ETA-RL-27B",
-        "caption": "Apache 2.0 27B robot agent after simulation-only RLVR",
-        "stats": [
-          {
-            "label": "438-task simulation success",
-            "value": "79.3%",
-            "qualifier": "Up from 11.2% Qwen base"
-          },
-          {
-            "label": "Unseen VLABench",
-            "value": "76.00%",
-            "qualifier": "190 of 250 episodes, model card"
-          },
-          {
-            "label": "Franka Research 3",
-            "value": "86.7%",
-            "qualifier": "Zero-shot average, up from 13.3%"
-          },
-          {
-            "label": "Human demonstrations",
-            "value": "None used",
-            "qualifier": "Trained purely in simulation"
-          }
-        ]
+        "label": "Unseen VLABench tracks",
+        "sublabel": "59 of 247 vs 190 of 250, model card",
+        "baseValue": 23.89,
+        "newValue": 76,
+        "baseLabel": "23.89%",
+        "newLabel": "76.00%",
+        "gainLabel": "+52.1 pts",
+        "multiplierLabel": "3.2×"
+      },
+      {
+        "label": "Zero-shot Franka Research 3",
+        "sublabel": "Average success, project page",
+        "baseValue": 13.3,
+        "newValue": 86.7,
+        "baseLabel": "13.3%",
+        "newLabel": "86.7%",
+        "gainLabel": "+73.4 pts",
+        "multiplierLabel": "6.5×"
       }
     ]
   }

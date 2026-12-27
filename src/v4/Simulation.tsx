@@ -1,4 +1,4 @@
-import { useId, useState } from "react"
+import { useEffect, useId, useRef, useState } from "react"
 import type { EditionStory } from "../data/edition"
 import {
   activeSimulation,
@@ -10,7 +10,10 @@ import {
   type CompareWidget,
   type SimulationWidget,
   type StepperWidget,
+  isKitWidget,
+  type KitWidget,
 } from "../data/simulation"
+import { KitStage } from "./SimulationKit"
 
 type Props = {
   onOpenStory: (story: EditionStory) => void
@@ -330,8 +333,103 @@ function Compare({ widget }: { widget: CompareWidget }) {
 function Widget({ widget }: { widget: SimulationWidget }) {
   if (widget.type === "stepper") return <Stepper widget={widget} />
   if (widget.type === "calculator") return <Calculator widget={widget} />
-  if (widget.display === "sideBySide") return <SideBySide widget={widget} columns={2} />
-  return <Compare widget={widget} />
+  if (isKitWidget(widget)) return <KitStage widget={widget} />
+  if (widget.type === "compare" && widget.display === "sideBySide") return <SideBySide widget={widget} columns={2} />
+  return <Compare widget={widget as CompareWidget} />
+}
+
+/** Adds "is-in" once the kit section scrolls into view, which starts the gentle entrance. */
+const KIND_LABELS: Record<KitWidget["type"], string> = {
+  bars: "Visual comparison",
+  flow: "How it works",
+  spotlight: "Policy spotlight",
+  dial: "Interactive slider",
+}
+
+function kitKindLabel(widget: KitWidget): string {
+  return widget.kindLabel ?? KIND_LABELS[widget.type]
+}
+
+function useKitEntrance(enabled: boolean) {
+  const ref = useRef<HTMLElement | null>(null)
+  useEffect(() => {
+    const node = ref.current
+    if (!enabled || !node) return
+    if (typeof IntersectionObserver === "undefined") {
+      node.classList.add("is-in")
+      return
+    }
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          node.classList.add("is-in")
+          observer.disconnect()
+        }
+      },
+      { threshold: 0.15 },
+    )
+    observer.observe(node)
+    return () => observer.disconnect()
+  }, [enabled])
+  return ref
+}
+
+/** Minimal story-matched kit section: kicker, headline, one-sentence takeaway, one visual, footer. */
+function KitSection({
+  simulation,
+  story,
+  widget,
+  onOpenStory,
+}: {
+  simulation: { kicker: string; title: string; intro: string; note?: string; sources: { label: string; url: string }[] }
+  story: EditionStory
+  widget: KitWidget
+  onOpenStory: (story: EditionStory) => void
+}) {
+  const ref = useKitEntrance(true)
+  return (
+    <section
+      ref={ref}
+      className="v4-sim v4-kit"
+      aria-labelledby="v4-sim-title"
+      data-sim-widget={widget.type}
+    >
+      <div className="v4-kit-head">
+        <p className="v4-kit-kicker">
+          {simulation.kicker} <span className="v4-kit-sep" aria-hidden="true">·</span>{" "}
+          <span className="v4-kit-kind">{kitKindLabel(widget)}</span>
+        </p>
+        {widget.pills && widget.pills.length > 0 ? (
+          <div className="v4-kit-pills">
+            {widget.pills.map((pill) => (
+              <span className="v4-kit-pill" key={pill}>
+                {pill}
+              </span>
+            ))}
+          </div>
+        ) : null}
+        <h3 id="v4-sim-title">{simulation.title}</h3>
+        <p className="v4-kit-take">{simulation.intro}</p>
+      </div>
+      <div className="v4-kit-stage">
+        <KitStage widget={widget} />
+      </div>
+      <div className="v4-kit-foot">
+        <div className="v4-kit-sources">
+          <span>Source:</span>
+          {simulation.sources.map((source) => (
+            <a key={source.url} href={source.url} target="_blank" rel="noreferrer">
+              {source.label} <span aria-hidden="true">↗</span>
+            </a>
+          ))}
+          {simulation.note ? <span>{simulation.note}</span> : null}
+        </div>
+        <button type="button" className="v4-kit-more" onClick={() => onOpenStory(story)}>
+          Full story and action steps <span aria-hidden="true">→</span>
+        </button>
+      </div>
+    </section>
+  )
 }
 
 /**
@@ -350,6 +448,9 @@ export function StorySimulation({ onOpenStory }: Props) {
   if (!active) return null
   const { simulation, story } = active
   const widget = simulation.widget
+  if (isKitWidget(widget)) {
+    return <KitSection simulation={simulation} story={story} widget={widget} onOpenStory={onOpenStory} />
+  }
   const redesigned = widget.type === "compare" && widget.display === "sideBySide"
   const layout: CompareLayout = redesigned ? (layoutOverride() ?? widget.layout) : "stacked"
   const highlights = simulation.highlights
