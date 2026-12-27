@@ -106,7 +106,133 @@ export type SimHighlight = {
   label: string
 }
 
-export type SimulationWidget = StepperWidget | CalculatorWidget | CompareWidget
+
+/* ------------------------------------------------------------------ */
+/* Story-matched visual kit: bars, flow, spotlight, dial.               */
+/* Each kit format renders a minimal section: kicker (+ format label),  */
+/* headline, one-sentence intro, up to 2 pills, one visual, and a       */
+/* compact footer. Highlights, findings and the long note are not shown. */
+/* ------------------------------------------------------------------ */
+
+type KitCommon = {
+  /** Up to 2 short metadata pills, e.g. ["0 human demos", "Apache 2.0"]. */
+  pills?: string[]
+  /** Optional override for the small format label beside the kicker, e.g. "Visual comparison". */
+  kindLabel?: string
+}
+
+/** One paired row of horizontal bars. Values are numbers used for bar length; labels are the displayed text. */
+export type BarsRow = {
+  label: string
+  sublabel?: string
+  /** Baseline number (bar length). For percentages use 0–100. */
+  baseValue: number
+  /** New number (bar length). */
+  newValue: number
+  /** Displayed baseline figure, e.g. "11.2%". */
+  baseLabel: string
+  /** Displayed new figure, e.g. "79.3%". */
+  newLabel: string
+  /** Right-column text in Percent mode, e.g. "+68.1 pts". Defaults to the signed difference. */
+  gainLabel?: string
+  /** Right-column text in Multiplier mode, e.g. "7.1×". Defaults to newValue ÷ baseValue. */
+  multiplierLabel?: string
+}
+
+export type BarsWidget = KitCommon & {
+  type: "bars"
+  /** Legend name for the baseline bars. */
+  baseName: string
+  /** Legend name for the new bars. */
+  newName: string
+  /** Show the Percent / Multiplier pill toggle. Default true. */
+  toggle?: boolean
+  /** Caption under the right-column figure in Percent mode. Default "gain over baseline". */
+  gainCaption?: string
+  /** Caption under the right-column figure in Multiplier mode. Default "<newName> vs baseline". */
+  multiplierCaption?: string
+  /** 1–5 rows. */
+  rows: BarsRow[]
+  /** Optional full-bar value. Defaults to the larger of 100 and the largest value. */
+  scaleMax?: number
+}
+
+export type FlowStep = {
+  /** Short uppercase tag, e.g. "Flag". */
+  tag: string
+  title: string
+  body: string
+  /** Optional big figure under the body. */
+  stat?: { value: string; caption: string }
+}
+
+export type FlowWidget = KitCommon & {
+  type: "flow"
+  /** 2–4 steps. */
+  steps: FlowStep[]
+}
+
+export type SpotlightPoint = {
+  /** Big anchor word or figure, e.g. "More lawyers" or "<9,000 → 13,500+". */
+  label: string
+  body: string
+  note?: string
+}
+
+export type SpotlightWidget = KitCommon & {
+  type: "spotlight"
+  /** Pull quote or anchor phrase. */
+  quote: { text: string; attribution?: string }
+  /** 2–3 points. */
+  points: SpotlightPoint[]
+}
+
+export type DialBar = {
+  label: string
+  /** Bar length number. */
+  value: number
+  /** Displayed figure, e.g. "55.71 GB". */
+  display: string
+}
+
+export type DialItem = {
+  /** Full name shown above the paired bars. */
+  label: string
+  /** Short tick label under the slider. Defaults to label. */
+  shortLabel?: string
+  baseValue: number
+  newValue: number
+  baseLabel: string
+  newLabel: string
+  /** Readout figure, e.g. "91%". Defaults to rounded newValue ÷ baseValue. */
+  readoutValue?: string
+}
+
+export type DialWidget = KitCommon & {
+  type: "dial"
+  anchor: {
+    headlineValue: string
+    headlineLabel: string
+    /** Exactly two bars: baseline first, new second. */
+    bars: [DialBar, DialBar]
+  }
+  baseName: string
+  newName: string
+  /** Text before the readout figure. Default "Keeps". */
+  readoutPrefix?: string
+  /** Text after the readout figure. Default "of the baseline". */
+  readoutSuffix?: string
+  /** 2–8 slider items. */
+  items: DialItem[]
+}
+
+export type KitWidget = BarsWidget | FlowWidget | SpotlightWidget | DialWidget
+
+export function isKitWidget(widget: SimulationWidget): widget is KitWidget {
+  return widget.type === "bars" || widget.type === "flow" || widget.type === "spotlight" || widget.type === "dial"
+}
+
+export type SimulationWidget = StepperWidget | CalculatorWidget | CompareWidget | KitWidget
 
 export type Simulation = {
   enabled: true
@@ -114,7 +240,8 @@ export type Simulation = {
   kicker: string
   title: string
   intro: string
-  note: string
+  /** Required for legacy widgets. Optional short caveat for kit widgets (shown in the footer). */
+  note?: string
   sources: SimSource[]
   widget: SimulationWidget
   highlights?: SimHighlight[]
@@ -331,11 +458,197 @@ function compare(widget: Record<string, unknown>): CompareWidget | null {
   return { type: "compare", label, options: [options[0], options[1]], display, layout }
 }
 
+
+function pills(value: unknown): string[] | null | undefined {
+  if (value === undefined || value === null) return undefined
+  if (!Array.isArray(value) || value.length > 2) return null
+  const out: string[] = []
+  for (const item of value) {
+    const t = text(item)
+    if (!t) return null
+    out.push(t)
+  }
+  return out
+}
+
+function kitCommon(widget: Record<string, unknown>): KitCommon | null {
+  const out: KitCommon = {}
+  const p = pills(widget.pills)
+  if (p === null) return null
+  if (p && p.length > 0) out.pills = p
+  if (widget.kindLabel !== undefined) {
+    const k = text(widget.kindLabel)
+    if (!k) return null
+    out.kindLabel = k
+  }
+  return out
+}
+
+/** undefined when absent, null when present but invalid. */
+function optionalText(value: unknown): string | undefined | null {
+  if (value === undefined || value === null || value === "") return undefined
+  return text(value)
+}
+
+function nonNegative(value: unknown): number | null {
+  const n = finite(value)
+  return n !== null && n >= 0 ? n : null
+}
+
+function bars(widget: Record<string, unknown>): BarsWidget | null {
+  const common = kitCommon(widget)
+  const baseName = text(widget.baseName)
+  const newName = text(widget.newName)
+  if (!common || !baseName || !newName) return null
+  if (!Array.isArray(widget.rows) || widget.rows.length < 1 || widget.rows.length > 5) return null
+  const rows: BarsRow[] = []
+  for (const item of widget.rows) {
+    if (!isRecord(item)) return null
+    const label = text(item.label)
+    const baseValue = nonNegative(item.baseValue)
+    const newValue = nonNegative(item.newValue)
+    const baseLabel = text(item.baseLabel)
+    const newLabel = text(item.newLabel)
+    if (!label || baseValue === null || newValue === null || !baseLabel || !newLabel) return null
+    const row: BarsRow = { label, baseValue, newValue, baseLabel, newLabel }
+    for (const key of ["sublabel", "gainLabel", "multiplierLabel"] as const) {
+      const v = optionalText(item[key])
+      if (v === null) return null
+      if (v !== undefined) row[key] = v
+    }
+    rows.push(row)
+  }
+  const out: BarsWidget = { type: "bars", ...common, baseName, newName, rows }
+  if (widget.toggle !== undefined) {
+    if (typeof widget.toggle !== "boolean") return null
+    out.toggle = widget.toggle
+  }
+  for (const key of ["gainCaption", "multiplierCaption"] as const) {
+    const v = optionalText(widget[key])
+    if (v === null) return null
+    if (v !== undefined) out[key] = v
+  }
+  if (widget.scaleMax !== undefined) {
+    const m = finite(widget.scaleMax)
+    if (m === null || m <= 0) return null
+    out.scaleMax = m
+  }
+  return out
+}
+
+function flow(widget: Record<string, unknown>): FlowWidget | null {
+  const common = kitCommon(widget)
+  if (!common) return null
+  if (!Array.isArray(widget.steps) || widget.steps.length < 2 || widget.steps.length > 4) return null
+  const steps: FlowStep[] = []
+  for (const item of widget.steps) {
+    if (!isRecord(item)) return null
+    const tag = text(item.tag)
+    const title = text(item.title)
+    const body = text(item.body)
+    if (!tag || !title || !body) return null
+    const step: FlowStep = { tag, title, body }
+    if (item.stat !== undefined && item.stat !== null) {
+      if (!isRecord(item.stat)) return null
+      const value = text(item.stat.value)
+      const caption = text(item.stat.caption)
+      if (!value || !caption) return null
+      step.stat = { value, caption }
+    }
+    steps.push(step)
+  }
+  return { type: "flow", ...common, steps }
+}
+
+function spotlight(widget: Record<string, unknown>): SpotlightWidget | null {
+  const common = kitCommon(widget)
+  if (!common || !isRecord(widget.quote)) return null
+  const quoteText = text(widget.quote.text)
+  if (!quoteText) return null
+  const attribution = optionalText(widget.quote.attribution)
+  if (attribution === null) return null
+  if (!Array.isArray(widget.points) || widget.points.length < 2 || widget.points.length > 3) return null
+  const points: SpotlightPoint[] = []
+  for (const item of widget.points) {
+    if (!isRecord(item)) return null
+    const label = text(item.label)
+    const body = text(item.body)
+    if (!label || !body) return null
+    const note = optionalText(item.note)
+    if (note === null) return null
+    points.push(note ? { label, body, note } : { label, body })
+  }
+  return {
+    type: "spotlight",
+    ...common,
+    quote: attribution ? { text: quoteText, attribution } : { text: quoteText },
+    points,
+  }
+}
+
+function dialBar(value: unknown): DialBar | null {
+  if (!isRecord(value)) return null
+  const label = text(value.label)
+  const v = nonNegative(value.value)
+  const display = text(value.display)
+  if (!label || v === null || !display) return null
+  return { label, value: v, display }
+}
+
+function dial(widget: Record<string, unknown>): DialWidget | null {
+  const common = kitCommon(widget)
+  const baseName = text(widget.baseName)
+  const newName = text(widget.newName)
+  if (!common || !baseName || !newName || !isRecord(widget.anchor)) return null
+  const headlineValue = text(widget.anchor.headlineValue)
+  const headlineLabel = text(widget.anchor.headlineLabel)
+  if (!headlineValue || !headlineLabel || !Array.isArray(widget.anchor.bars) || widget.anchor.bars.length !== 2) return null
+  const b0 = dialBar(widget.anchor.bars[0])
+  const b1 = dialBar(widget.anchor.bars[1])
+  if (!b0 || !b1) return null
+  if (!Array.isArray(widget.items) || widget.items.length < 2 || widget.items.length > 8) return null
+  const items: DialItem[] = []
+  for (const item of widget.items) {
+    if (!isRecord(item)) return null
+    const label = text(item.label)
+    const baseValue = nonNegative(item.baseValue)
+    const newValue = nonNegative(item.newValue)
+    const baseLabel = text(item.baseLabel)
+    const newLabel = text(item.newLabel)
+    if (!label || baseValue === null || newValue === null || !baseLabel || !newLabel) return null
+    const out: DialItem = { label, baseValue, newValue, baseLabel, newLabel }
+    for (const key of ["shortLabel", "readoutValue"] as const) {
+      const v = optionalText(item[key])
+      if (v === null) return null
+      if (v !== undefined) out[key] = v
+    }
+    items.push(out)
+  }
+  const result: DialWidget = {
+    type: "dial",
+    ...common,
+    anchor: { headlineValue, headlineLabel, bars: [b0, b1] },
+    baseName,
+    newName,
+    items,
+  }
+  for (const key of ["readoutPrefix", "readoutSuffix"] as const) {
+    const v = optionalText(widget[key])
+    if (v === null) return null
+    if (v !== undefined) result[key] = v
+  }
+  return result
+}
+
 function widgetOf(value: unknown): SimulationWidget | null {
   if (!isRecord(value)) return null
   if (value.type === "stepper") return stepper(value)
   if (value.type === "calculator") return calculator(value)
   if (value.type === "compare") return compare(value)
+  if (value.type === "bars") return bars(value)
+  if (value.type === "flow") return flow(value)
+  if (value.type === "spotlight") return spotlight(value)
+  if (value.type === "dial") return dial(value)
   return null
 }
 
@@ -371,12 +684,13 @@ export function loadSimulation(stories: readonly EditionStory[]): LoadResult {
   const kicker = text(raw.kicker)
   const title = text(raw.title)
   const intro = text(raw.intro)
-  const note = text(raw.note)
+  const note = optionalText(raw.note)
   const parsedSources = sources(raw.sources)
   const widget = widgetOf(raw.widget)
   const parsedHighlights = highlights(raw.highlights)
   const parsedFindings = findings(raw.findings)
-  if (!kicker || !title || !intro || !note || !parsedSources || !widget) {
+  const kit = widget ? isKitWidget(widget) : false
+  if (!kicker || !title || !intro || note === null || (!note && !kit) || !parsedSources || !widget) {
     return { ok: false, warn: true, reason: "simulation.json failed validation, so the block is hidden." }
   }
   return {
@@ -389,7 +703,7 @@ export function loadSimulation(stories: readonly EditionStory[]): LoadResult {
         kicker,
         title,
         intro,
-        note,
+        ...(note ? { note } : {}),
         sources: parsedSources,
         widget,
         ...(parsedHighlights ? { highlights: parsedHighlights } : {}),
