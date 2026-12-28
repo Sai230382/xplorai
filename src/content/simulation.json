@@ -1,62 +1,38 @@
 {
-  "_readme": "Schema and morning notes: src/content/SIMULATION.md. This file stays separate from edition.json. If storyId is not in today's edition, the block hides itself.",
   "enabled": true,
-  "storyId": "openmoss-eta-rl-27b",
+  "storyId": "gemini-cryptanalysis-safeguards",
   "kicker": "Play with today’s story",
-  "title": "ETA-RL-27B lifts robot-task success far above its Qwen base",
-  "intro": "OpenMOSS trained this 27B robot agent only in simulation, with no human demonstrations, and reports much higher success than the Qwen3.8-27B it started from.",
-  "note": "Self-reported by OpenMOSS",
+  "title": "Google DeepMind puts encryption attacks beside cyber and CBRN rules",
+  "intro": "New guardrails on Gemini Carbon and Neon block help that weakens widely used cryptography while keeping post-quantum migration open.",
+  "note": "DeepMind notes dual-use guardrails can occasionally cause false refusals",
   "sources": [
     {
-      "label": "OpenMOSS model card",
-      "url": "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B"
-    },
-    {
-      "label": "η₀-RL project page",
-      "url": "https://openmoss.ai/OpenETA-RL/"
+      "label": "Google DeepMind blog",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
     }
   ],
   "widget": {
-    "type": "bars",
-    "baseName": "Qwen3.8-27B base",
-    "newName": "ETA-RL-27B",
-    "toggle": true,
-    "gainCaption": "gain over base",
-    "multiplierCaption": "ETA-RL-27B vs base",
+    "type": "spotlight",
     "pills": [
-      "0 human demos",
-      "Apache 2.0"
+      "Policy update",
+      "Dual-use guardrails"
     ],
-    "rows": [
+    "quote": {
+      "text": "“In particular, the use of AI in cryptanalysis is rapidly accelerating the risk of breaking widely used cryptography.”",
+      "attribution": "Google DeepMind, 27 December 2026"
+    },
+    "points": [
       {
-        "label": "438 simulated tasks",
-        "sublabel": "Success rate, project page",
-        "baseValue": 11.2,
-        "newValue": 79.3,
-        "baseLabel": "11.2%",
-        "newLabel": "79.3%",
-        "gainLabel": "+68.1 pts",
-        "multiplierLabel": "7.1×"
+        "label": "Carbon & Neon",
+        "body": "Dedicated safeguards now roll out on Google’s latest Gemini models to block breaking widely used cryptographic schemes."
       },
       {
-        "label": "Unseen VLABench tracks",
-        "sublabel": "59 of 247 vs 190 of 250, model card",
-        "baseValue": 23.89,
-        "newValue": 76,
-        "baseLabel": "23.89%",
-        "newLabel": "76.00%",
-        "gainLabel": "+52.1 pts",
-        "multiplierLabel": "3.2×"
+        "label": "Dec 2 advisory",
+        "body": "Follows a joint NSA, CISA and ONCD warning urging faster migration to post-quantum encryption."
       },
       {
-        "label": "Zero-shot Franka Research 3",
-        "sublabel": "Average success, project page",
-        "baseValue": 13.3,
-        "newValue": 86.7,
-        "baseLabel": "13.3%",
-        "newLabel": "86.7%",
-        "gainLabel": "+73.4 pts",
-        "multiplierLabel": "6.5×"
+        "label": "Still allowed",
+        "body": "Defenders can still port code to post-quantum libraries, run security reviews, and verify formal proofs."
       }
     ]
   }
