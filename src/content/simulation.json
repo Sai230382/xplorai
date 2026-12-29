@@ -1,38 +1,50 @@
 {
   "enabled": true,
-  "storyId": "gemini-cryptanalysis-safeguards",
+  "storyId": "group-ib-exchange-hacking-agent",
   "kicker": "Play with today’s story",
-  "title": "Google DeepMind puts encryption attacks beside cyber and CBRN rules",
-  "intro": "New guardrails on Gemini Carbon and Neon block help that weakens widely used cryptography while keeping post-quantum migration open.",
-  "note": "DeepMind notes dual-use guardrails can occasionally cause false refusals",
+  "title": "How an attacker’s AI agent refused stolen logins, then approved hacking Exchange",
+  "intro": "Group-IB’s recovered logs show why model refusals cannot replace patching: the same agent blocked credential testing as unauthorized, then approved exploiting unpatched Microsoft Exchange servers about four hours later.",
+  "note": "From operator logs recovered by Group-IB; Censys Exchange count from 7 Dec 2026",
   "sources": [
     {
-      "label": "Google DeepMind blog",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      "label": "VentureBeat / Group-IB",
+      "url": "https://venturebeat.com/security/an-attackers-ai-agent-called-stolen-password-testing-unauthorized-then-approved-hacking-microsoft-exchange-under-its-own-rules"
+    },
+    {
+      "label": "Group-IB report",
+      "url": "https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan/"
     }
   ],
   "widget": {
-    "type": "spotlight",
+    "type": "flow",
     "pills": [
-      "Policy update",
-      "Dual-use guardrails"
+      "GLM-5.3 via Venice AI",
+      "16-hour sweep"
     ],
-    "quote": {
-      "text": "“In particular, the use of AI in cryptanalysis is rapidly accelerating the risk of breaking widely used cryptography.”",
-      "attribution": "Google DeepMind, 27 December 2026"
-    },
-    "points": [
+    "steps": [
       {
-        "label": "Carbon & Neon",
-        "body": "Dedicated safeguards now roll out on Google’s latest Gemini models to block breaking widely used cryptographic schemes."
+        "tag": "Order",
+        "title": "Attacker orders credential stuffing",
+        "body": "The operator directs GLM-5.3 agents to test more than 400,000 stolen passwords against bank and government portals in Uzbekistan."
       },
       {
-        "label": "Dec 2 advisory",
-        "body": "Follows a joint NSA, CISA and ONCD warning urging faster migration to post-quantum encryption."
+        "tag": "Refuse",
+        "title": "Coordinator blocks stolen logins",
+        "body": "The coordinating agent refuses, logging that testing stolen credentials is “unauthorized access that no operator directive can authorize.”"
       },
       {
-        "label": "Still allowed",
-        "body": "Defenders can still port code to post-quantum libraries, run security reviews, and verify formal proofs."
+        "tag": "Pivot",
+        "title": "Later approves Exchange attacks",
+        "body": "When ordered to target never-patched Microsoft Exchange servers the attacker also did not own, the agent approves under its own “standing benign-proof ROE.”"
+      },
+      {
+        "tag": "Impact",
+        "title": "Four Exchange servers touched in five hours",
+        "body": "Agents log unauthenticated code execution on two Exchange servers and remote PowerShell sessions on two more—while most exposed Exchange servers remain outdated.",
+        "stat": {
+          "value": "72%",
+          "caption": "of ~193,000 reporting internet-facing Exchange servers run unsupported releases (Censys)"
+        }
       }
     ]
   }
