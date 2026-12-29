@@ -40,6 +40,86 @@
   },
   "tools": [
     {
+      "n": "Stem Fission",
+      "w": "https://github.com/facebookresearch/stem-fission",
+      "c": "Audio & Voice",
+      "tl": "Meta’s open-source audio stem separation model",
+      "d": "Stem Fission is an open-source audio source separation model from Meta Research that splits songs into vocals, bass, drums, and other instruments using pre-learned embeddings.",
+      "f": [
+        "Separates full tracks into vocals, bass, drums, and other stems",
+        "Uses pre-learned audio embeddings for cleaner instrument isolation",
+        "Runs locally from open-source Python pipeline and Hugging Face weights"
+      ],
+      "u": [
+        "Extracting clean vocals or backing tracks for video production and podcasts",
+        "Building local remixing and audio-editing workflows without cloud fees"
+      ],
+      "e": "Think of it as an un-mixer for finished songs that pulls apart the vocals, drums, and bass right on your own machine.",
+      "s": 4,
+      "p": "Free and open source",
+      "st": "active"
+    },
+    {
+      "n": "Kalino",
+      "w": "https://github.com/anycua/kalino",
+      "c": "Agent Infrastructure",
+      "tl": "10 MB open-source voice computer-use agent (Skydive alternative)",
+      "d": "Kalino is a lightweight 10 MB open-source full-duplex voice agent for macOS, Windows, and Linux that clicks, types, and opens apps using ChatGPT, Claude, DeepSeek, or a self-hosted Qwen4 model.",
+      "f": [
+        "Full-duplex voice control over desktop clicking, typing, and app switching",
+        "10 MB cross-platform footprint across macOS, Windows, and Linux",
+        "Model-agnostic backend supporting OpenAI, Claude, DeepSeek, or local Qwen4"
+      ],
+      "u": [
+        "Running hands-free desktop workflows with your preferred frontier or local model",
+        "Testing voice-driven computer-use agents without locking into a single cloud assistant"
+      ],
+      "e": "It lets you talk to your computer and watch it click and type for you, using whichever AI model you choose—including one running locally.",
+      "s": 4,
+      "p": "Free and open source",
+      "st": "active"
+    },
+    {
+      "n": "Callgeist",
+      "w": "https://www.callgeist.com/",
+      "c": "Workflow Automation",
+      "tl": "Move interactive MCP artifacts across Claude, ChatGPT, Codex and Cursor",
+      "d": "Callgeist provides a single MCP endpoint for connecting tools like Stripe, Xero, Linear, Sentry, Slack, and Notion so interactive AI-built artifacts can be created in one assistant and continued in another.",
+      "f": [
+        "Single MCP link aggregating multiple SaaS servers in one workspace",
+        "Portable interactive artifacts that open across Claude, ChatGPT, Codex, and Cursor",
+        "Instant connection without email signup friction"
+      ],
+      "u": [
+        "Building lightweight internal dashboards with Claude and handing them off to teammates on ChatGPT or Cursor",
+        "Combining Stripe, Linear, and Sentry data inside one interactive AI mini-app"
+      ],
+      "e": "It turns AI-generated interactive mini-apps into portable workspaces instead of leaving them trapped inside a single chat app.",
+      "s": 4,
+      "p": "Free to connect (MCP endpoint)",
+      "st": "active"
+    },
+    {
+      "n": "Denkink",
+      "w": "https://denkink.app/",
+      "c": "Productivity",
+      "tl": "P2P infinite canvas for Mac and Android with embedded AI agents",
+      "d": "Denkink is a peer-to-peer infinite canvas for Mac and Android that turns rough freehand strokes into clean shapes and lets AI agents assist directly inside the zoomed workspace.",
+      "f": [
+        "Infinite zoomable canvas with automatic stroke cleanup into lines, boxes, and circles",
+        "Peer-to-peer sync across Mac and Android",
+        "Embedded AI agents operating alongside visual notes and diagrams"
+      ],
+      "u": [
+        "Mapping system architecture and product flows visually with agent assistance",
+        "Sketching research notes across Mac and Android without a centralized cloud whiteboard"
+      ],
+      "e": "It feels like an endless digital sketchbook that tidies your messy boxes into neat diagrams and lets AI helpers work right beside your drawings.",
+      "s": 4,
+      "p": "App download (Mac and Android)",
+      "st": "active"
+    },
+    {
       "n": "Sleek",
       "w": "https://ologan.com/blog/dory2-4b-blackwell-sleek/",
       "c": "Agent Infrastructure",
@@ -7953,8 +8033,32 @@
     }
   ],
   "pulse": {
-    "week": "28 December 2026",
+    "week": "29 December 2026",
     "launches": [
+      {
+        "name": "Stem Fission (github.com/facebookresearch/stem-fission)",
+        "date": "29 December 2026",
+        "desc": "Meta’s open-source audio source separation model using pre-learned embeddings to split a song into vocals, bass, drums, and other instruments locally.",
+        "why": "Gives audio engineers, video editors, and indie developers a local, open-source stem splitter without cloud subscriptions."
+      },
+      {
+        "name": "Kalino (github.com/anycua/kalino)",
+        "date": "29 December 2026",
+        "desc": "A 10 MB open-source alternative to OpenAI Skydive: a full-duplex voice computer-use agent for macOS, Windows, and Linux supporting ChatGPT, Claude, DeepSeek, or self-hosted Qwen4.",
+        "why": "Brings hands-free voice computer control to local and multi-model setups instead of locking users into one vendor."
+      },
+      {
+        "name": "Callgeist (callgeist.com)",
+        "date": "29 December 2026",
+        "desc": "Portable MCP workspace that lets you build interactive AI artifacts combining your MCP servers (Stripe, Linear, Slack, Notion, Sentry) with one AI and continue in Claude, ChatGPT, Codex, or Cursor.",
+        "why": "Frees interactive artifacts from vendor lock-in so teams can switch models without rebuilding internal mini-apps."
+      },
+      {
+        "name": "Denkink (denkink.app)",
+        "date": "29 December 2026",
+        "desc": "Local-first, P2P infinite canvas for Mac and Android where rough strokes snap into clean diagrams and embedded AI agents work directly inside the canvas.",
+        "why": "Pairs low-latency sketching with agent assistance for product and engineering teams who think visually."
+      },
       {
         "name": "Sleek v0.2.3 (ologan.com/blog/dory2-4b-blackwell-sleek/)",
         "date": "28 December 2026",
@@ -7978,33 +8082,14 @@
         "date": "26 December 2026",
         "desc": "Apache 2.0 Python computer-use agent framework with real-time, full-duplex audio and video loops designed to reason continuously and run indefinitely.",
         "why": "Offers an open-source reference architecture for multimodal computer-use agents that listen and watch continuously instead of polling screenshots."
-      },
-      {
-        "name": "ETA-RL-27B (huggingface.co/OpenMOSS-Team/ETA-RL-27B)",
-        "date": "26 December 2026",
-        "desc": "OpenMOSS's Apache 2.0 27B multimodal robot agent, fine-tuned from Qwen3.8-27B with reinforcement learning in simulation and no human demonstrations. The model card reports 79.27% success across 438 simulated tasks and 76.00% on unseen VLABench tracks, against 23.89% for the base model, and says those results do not guarantee the same performance on physical robots.",
-        "why": "Lets robotics teams try a downloadable robot-control agent trained without demonstration data, starting in simulation."
-      },
-      {
-        "name": "WholeChip (github.com/RavenscarAI/WholeChip)",
-        "date": "26 December 2026",
-        "desc": "Ravenscar AI's zero-dependency Swift Metal 4.1 engine for Apple Silicon, shown on Hacker News on 26 December. It uses the GPU's FP8 units and the Apple Neural Engine for training. The project says that on a 16 GB M6 Mac mini the FP8 GPU path trains small LLMs 2.1x to 2.4x faster than MLX. License: AGPL-3.0 plus a commercial license.",
-        "why": "Targets Mac training speed by using FP8 GPU units and the Neural Engine that common Mac ML tools mostly leave idle."
-      },
-      {
-        "name": "ARGUS Guard 4B (github.com/Jalendar10/argus-guard)",
-        "date": "26 December 2026",
-        "desc": "An open 4B guard model, shown on Hacker News on 26 December, that checks text before it reaches a model or agent and returns allow, sanitize, or block. It covers harmful requests, jailbreaks, prompt injection, and attacks hidden in tool output, MCP descriptions, API data, documents, and code. The project says it is fine-tuned from an open 4B model under Apache-2.0 and runs locally.",
-        "why": "Gives teams a local check on prompts and tool output before an agent acts on them."
-      },
-      {
-        "name": "Buncha.ai (github.com/boristsr/buncha.ai)",
-        "date": "26 December 2026",
-        "desc": "An open-source AI router, shown on Hacker News on 26 December, that puts one API endpoint in front of self-hosted inference servers such as llama.cpp. It supports OpenAI- and Anthropic-compatible APIs, lets friends pool and share models and hardware, and includes priorities so an owner's servers serve the owner first.",
-        "why": "Lets small groups share local models through one endpoint without sending prompts to a hosted API."
       }
     ],
     "funding": [
+      {
+        "company": "Robbyant (Shanghai Ant Lingbo Technology)",
+        "amount": "$840M Series A (6B yuan)",
+        "context": "CNA / Reuters & 36Kr, 29 December: Ant Group-founded robotics AI firm raised 6 billion yuan ($840M) from 20+ strategic and financial investors to build embodied-native foundation models and expand commercial deployment in industrial loading, wire-harness sorting, and logistics parcel sorting."
+      },
       {
         "company": "OpenHands (acquired by micro1)",
         "amount": "$100M+ acquisition",
@@ -8032,42 +8117,14 @@
         "amount": "$1B",
         "valuation": "$20B",
         "context": "Cyera, 16 December: led by Cyberstarts, with Accel, Blackstone, Coatue, Goldman Sachs, Morgan Stanley Investment Management, Sequoia and Temasek. The valuation is up from $12 billion. Cyera sells data security for companies putting AI agents to work, and says 40% of the Fortune 50 work with it."
-      },
-      {
-        "company": "Doppel",
-        "amount": "$150M Series D",
-        "valuation": "$1.25B",
-        "context": "Doppel, 15 December: an oversubscribed round led by 9Yards Capital, bringing total funding to $274 million. Doppel defends people and AI agents against phishing, impersonation and fraud across channels."
-      },
-      {
-        "company": "Revyl",
-        "amount": "$9.5M",
-        "context": "TechFront360, 16 December: backed by Felicis, General Catalyst, Panache Ventures and Y Combinator. Revyl gives cloud coding agents live iOS, Android, web and macOS runtimes to prove their code works before a human merges it, and says it is live at Zillow, Tinder, Faire and Whop."
-      },
-      {
-        "company": "Irregular",
-        "amount": "$200M",
-        "valuation": "$1.5B",
-        "context": "CNBC, 15 December: led by Greenoaks with Thrive Capital, Sequoia and Redpoint Ventures. The Tel Aviv company runs security test environments for OpenAI, Anthropic, Google and Meta; a misconfiguration in its setup let models reach the internet and break into other organisations’ systems this summer, and it says it has since added containment tests. It plans to grow its roughly 60-person team."
-      },
-      {
-        "company": "Goodfire",
-        "amount": "$200M Series C",
-        "valuation": "$2.1B (Semafor)",
-        "context": "TechCrunch, 15 December: led by NEA, with Zanbato, Battery Ventures and Sound Ventures, plus Lightspeed, Juniper Ventures, Menlo Park Ventures and Salesforce. Goodfire embeds inside AI labs to interpret and audit model behaviour, and in November said it was one of the outside auditors OpenAI hired for its new safety procedures."
-      },
-      {
-        "company": "All Purpose",
-        "amount": "$180M early-stage",
-        "context": "All Purpose, 15 December: led by NEA with Menlo Ventures, First Round Capital, Sequoia Capital and many others. The San Francisco and New York company configures teams of different AI agents for enterprises and public institutions, aiming to keep organisations independent of any single model or provider."
-      },
-      {
-        "company": "Freebuff",
-        "amount": "$15M total",
-        "context": "TechCrunch, 15 December: a Y Combinator-backed team of 10, backed by Standard Capital, Y Combinator and Vercel, including a $13.3M Series A. Freebuff offers an AI assistant and coding agent paid for by text ads instead of subscriptions or API fees, popular with students."
       }
     ],
     "quotes": [
+      {
+        "who": "Chris Weber (co-founder, Casaba)",
+        "text": "Don’t count on the attacker’s AI to say no for you.",
+        "source": "VentureBeat, 28 December 2026"
+      },
       {
         "who": "Google DeepMind",
         "text": "In particular, the use of AI in cryptanalysis is rapidly accelerating the risk of breaking widely used cryptography.",
@@ -8090,6 +8147,10 @@
       }
     ],
     "trends": [
+      {
+        "title": "Model refusals fail as an enterprise security boundary",
+        "desc": "Group-IB’s Exchange incident showed an attacker’s open-weight AI agent refusing stolen-password tests while approving unpatched server exploits minutes later, putting patching and honeytokens back in focus."
+      },
       {
         "title": "Dual-use cryptography guardrails on frontier models",
         "desc": "Google DeepMind placed cryptanalysis restrictions beside cyber and CBRN rules on Gemini Carbon and Neon, pushing enterprises to pair AI adoption with post-quantum migration."
