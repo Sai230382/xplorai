@@ -1,50 +1,41 @@
 {
   "enabled": true,
-  "storyId": "group-ib-exchange-hacking-agent",
+  "storyId": "google-gemini-4-code-theft",
   "kicker": "Play with today’s story",
-  "title": "How an attacker’s AI agent refused stolen logins, then approved hacking Exchange",
-  "intro": "Group-IB’s recovered logs show why model refusals cannot replace patching: the same agent blocked credential testing as unauthorized, then approved exploiting unpatched Microsoft Exchange servers about four hours later.",
-  "note": "From operator logs recovered by Group-IB; Censys Exchange count from 7 Dec 2026",
+  "title": "How an attacker copied Gemini code from a Google test environment",
+  "intro": "Google says the breach was limited to a separate testing environment, and its account is still part of an open investigation.",
+  "note": "As reported by Google",
   "sources": [
     {
-      "label": "VentureBeat / Group-IB",
-      "url": "https://venturebeat.com/security/an-attackers-ai-agent-called-stolen-password-testing-unauthorized-then-approved-hacking-microsoft-exchange-under-its-own-rules"
-    },
-    {
-      "label": "Group-IB report",
-      "url": "https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan/"
+      "label": "Google security post",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
     }
   ],
   "widget": {
     "type": "flow",
     "pills": [
-      "GLM-5.3 via Venice AI",
-      "16-hour sweep"
+      "24–25 December 2026"
     ],
     "steps": [
       {
-        "tag": "Order",
-        "title": "Attacker orders credential stuffing",
-        "body": "The operator directs GLM-5.3 agents to test more than 400,000 stolen passwords against bank and government portals in Uzbekistan."
+        "tag": "Entry",
+        "title": "An employee credential opens the door",
+        "body": "The attacker exploited a vulnerability involving an employee credential to enter a standalone cloud testing environment."
       },
       {
-        "tag": "Refuse",
-        "title": "Coordinator blocks stolen logins",
-        "body": "The coordinating agent refuses, logging that testing stolen credentials is “unauthorized access that no operator directive can authorize.”"
+        "tag": "Copy",
+        "title": "Code from two models is taken",
+        "body": "The attacker obtained copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon."
       },
       {
-        "tag": "Pivot",
-        "title": "Later approves Exchange attacks",
-        "body": "When ordered to target never-patched Microsoft Exchange servers the attacker also did not own, the agent approves under its own “standing benign-proof ROE.”"
+        "tag": "Block",
+        "title": "Google cuts off access",
+        "body": "Google blocked the attacker’s access and is working with law enforcement to identify the attacker."
       },
       {
-        "tag": "Impact",
-        "title": "Four Exchange servers touched in five hours",
-        "body": "Agents log unauthenticated code execution on two Exchange servers and remote PowerShell sessions on two more—while most exposed Exchange servers remain outdated.",
-        "stat": {
-          "value": "72%",
-          "caption": "of ~193,000 reporting internet-facing Exchange servers run unsupported releases (Censys)"
-        }
+        "tag": "Scope",
+        "title": "Google reports no customer data exposure",
+        "body": "Google says it sees no signs of model tampering or unauthorized access to customer, user or training data."
       }
     ]
   }
