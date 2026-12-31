@@ -40,6 +40,166 @@
   },
   "tools": [
     {
+      "n": "Mx",
+      "w": "https://github.com/robinsadeghpour/mx-agents",
+      "c": "Agent Infrastructure",
+      "tl": "Coordinate parallel coding agents",
+      "d": "Mx is a local command-line tool backed by SQLite. Before editing, coding agents working in different Git worktrees can share which files they plan to change, then compare plans and split the work if they overlap. It does not lock files or call a model.",
+      "f": [
+        "Shares planned file changes across Git worktrees",
+        "Works with coding agents that have shell access",
+        "Runs locally on macOS 14+ and Linux with glibc 2.35+"
+      ],
+      "u": [
+        "Splitting work between parallel coding agents",
+        "Avoiding duplicate implementations of the same feature"
+      ],
+      "e": "Think of it as a whiteboard in a shared workshop: each worker writes down which part they are about to work on.",
+      "s": 4,
+      "p": "Free and open source (MIT)",
+      "st": "active"
+    },
+    {
+      "n": "OpenDesign MCP",
+      "w": "https://github.com/mishafyi/OpenDesign-MCP",
+      "c": "Design",
+      "tl": "Find ready-made UI components for coding agents",
+      "d": "OpenDesign MCP lets a coding agent search 200,000 interface components from a plain-language request. It returns matching components side by side with installation instructions, covering websites and iPhone and Mac apps.",
+      "f": [
+        "Search components with a sentence",
+        "Components for web, iPhone and Mac",
+        "Connects to Claude Code, Codex, Cursor and other agents"
+      ],
+      "u": [
+        "Reusing existing components in a new interface",
+        "Comparing several component options before installing one"
+      ],
+      "e": "Think of it as a parts catalogue for your coding assistant: describe the piece you need, and it finds existing ones to use.",
+      "s": 4,
+      "p": "Free and open source (MIT)",
+      "st": "active"
+    },
+    {
+      "n": "Prereasoner",
+      "w": "https://prereasoner.com/interpretable/",
+      "c": "Productivity",
+      "tl": "Traceable AI answers from databases and spreadsheets",
+      "d": "Prereasoner turns plain-language questions about databases and spreadsheets into SQL or Python that a person can read. Users can trace a calculated answer back to the fields, rules and source data behind it.",
+      "f": [
+        "Turns questions into readable SQL queries",
+        "Traces results to source data",
+        "Open engine can run on a CPU"
+      ],
+      "u": [
+        "Checking calculations in insurance and credit work",
+        "Questioning sales databases while keeping an audit trail"
+      ],
+      "e": "Think of it as a calculator that prints its working: you get the answer and can see each step and number behind it.",
+      "s": 4,
+      "p": "Free trial; open-source engine",
+      "st": "active"
+    },
+    {
+      "n": "TellCAD",
+      "w": "https://tellcad.com/",
+      "c": "Design",
+      "tl": "AI-built 3D designs with adjustable sizes",
+      "d": "TellCAD is a browser-based CAD tool for furniture, printed parts and machines. Describe an object and its AI assistant builds a 3D model with drawings and a shopping list; key dimensions appear as sliders for later changes.",
+      "f": [
+        "Builds 3D models from a written description",
+        "Drawings and cut lists",
+        "Sliders for changing key dimensions"
+      ],
+      "u": [
+        "Planning furniture and cutting lists",
+        "Designing parts for printing or machining"
+      ],
+      "e": "Think of it as a workshop assistant that draws a first design and then hands you adjustable plans.",
+      "s": 4,
+      "p": "Free during beta",
+      "st": "active"
+    },
+    {
+      "n": "Kanti TTS",
+      "w": "https://kantiai.com/",
+      "c": "Audio & Voice",
+      "tl": "Tiny on-device English text-to-speech",
+      "d": "Kanti TTS is a preview of very small neural text-to-speech models that speak English in one voice on a CPU. Kanti Tiny is 254 KB and includes its engine, dictionary and rules.",
+      "f": [
+        "Kanti Tiny (254 KB) and Kanti Small (5.4 MB) previews",
+        "Plain C99 engine with 24 kHz audio output",
+        "Browser demo processes audio on the user's device"
+      ],
+      "u": [
+        "Adding spoken alerts to microcontrollers and home appliances",
+        "Reading short messages aloud on low-end phones or wearables"
+      ],
+      "e": "Think of it as a tiny voice chip in software: a small device can say a sentence aloud without calling a cloud service.",
+      "s": 4,
+      "p": "Free preview",
+      "st": "active"
+    },
+    {
+      "n": "Proofsheet",
+      "w": "https://proofsheet.cc/",
+      "c": "Video Generation",
+      "tl": "Open-source toolkit for agent-made videos",
+      "d": "Proofsheet is an open-source toolkit grown out of independent music videos. AI agents time the song, build 3D scenes, generate images and video, and check shots, while the creator reviews takes in small web pages.",
+      "f": [
+        "Beat, section and word-level timing for English and Mandarin",
+        "3D guide renders that steer image and video models",
+        "Review pages with timestamped notes and scripted quality checks"
+      ],
+      "u": [
+        "Planning and producing AI-assisted music videos",
+        "Collecting review feedback on many generated video takes"
+      ],
+      "e": "Think of it as a film storyboard and review room for an AI crew: the agents make the shots, and you mark which ones to keep.",
+      "s": 4,
+      "p": "Free and open source",
+      "st": "active"
+    },
+    {
+      "n": "Trapman",
+      "w": "https://github.com/colombo-77/trapman",
+      "c": "Agent Infrastructure",
+      "tl": "Endless decoy network for AI attack agents",
+      "d": "Trapman is an open-source honeypot that pretends to be a freight company’s network. Each fake clue leads an intruder to another fake service, wasting the time and tokens of AI attack agents.",
+      "f": [
+        "Generates consistent fake hosts and services on demand",
+        "Runs on Node 20 or newer with no dependencies",
+        "Logs visits and shows them in a dashboard"
+      ],
+      "u": [
+        "Detecting automated probing of a company’s exposed systems",
+        "Studying how AI attack agents explore a network"
+      ],
+      "e": "Think of it as a maze of fake office doors that keeps an intruder busy far away from the real files.",
+      "s": 4,
+      "p": "Free and open source",
+      "st": "active"
+    },
+    {
+      "n": "Job-outreach",
+      "w": "https://github.com/Sanoy24/job-outreach-skill",
+      "c": "Productivity",
+      "tl": "Agent skill for finding job listings you can apply to",
+      "d": "Job-outreach is an open-source agent skill that finds real job openings available to the user and helps write a truthful tailored CV and contact message. It works with Claude Code, Codex, Gemini CLI and other assistants.",
+      "f": [
+        "Skips ghost jobs and roles restricted to other locations",
+        "Tailors a CV without inventing missing skills",
+        "Works across several coding agents and the Claude app"
+      ],
+      "u": [
+        "Screening remote job listings for location eligibility",
+        "Preparing accurate applications and outreach messages"
+      ],
+      "e": "Think of it as a careful assistant who crosses unsuitable job ads off your list before you spend time applying.",
+      "s": 3,
+      "p": "Free and open source",
+      "st": "active"
+    },
+    {
       "n": "Stem Fission",
       "w": "https://github.com/facebookresearch/stem-fission",
       "c": "Audio & Voice",
@@ -8033,58 +8193,79 @@
     }
   ],
   "pulse": {
-    "week": "29 December 2026",
+    "week": "31 December 2026",
     "launches": [
       {
-        "name": "Stem Fission (github.com/facebookresearch/stem-fission)",
+        "name": "Mx (github.com/robinsadeghpour/mx-agents)",
+        "date": "31 December 2026",
+        "desc": "MIT-licensed local command-line tool that lets parallel coding agents share which files they plan to change across Git worktrees.",
+        "why": "Helps developers avoid two agents doing overlapping work, without locking files or calling a model."
+      },
+      {
+        "name": "OpenDesign MCP (github.com/mishafyi/OpenDesign-MCP)",
+        "date": "31 December 2026",
+        "desc": "MIT-licensed server through which coding agents can search a library of 200,000 interface components for websites and Apple apps.",
+        "why": "Lets coding agents reuse existing interface components instead of writing new ones from scratch."
+      },
+      {
+        "name": "Prereasoner (prereasoner.com/interpretable)",
+        "date": "30 December 2026",
+        "desc": "Open-source AI that turns questions about databases and spreadsheets into readable queries and traces each answer to its source data.",
+        "why": "Gives analysts and reviewers a way to check how a calculated figure was produced."
+      },
+      {
+        "name": "TellCAD (tellcad.com)",
+        "date": "30 December 2026",
+        "desc": "Browser-based CAD beta in which an AI assistant turns a written description into a 3D model, drawings and a list of materials.",
+        "why": "Helps furniture makers and product designers adjust AI-generated designs with sliders before building or ordering parts."
+      },
+      {
+        "name": "Kanti TTS (kantiai.com)",
         "date": "29 December 2026",
-        "desc": "Meta’s open-source audio source separation model using pre-learned embeddings to split a song into vocals, bass, drums, and other instruments locally.",
-        "why": "Gives audio engineers, video editors, and indie developers a local, open-source stem splitter without cloud subscriptions."
+        "desc": "Preview of tiny English text-to-speech models: Kanti Tiny is 254 KB including its engine, dictionary and rules, and runs on a CPU without a GPU.",
+        "why": "Lets embedded developers add offline speech to microcontrollers, wearables and small devices; this preview has one English voice."
       },
       {
-        "name": "Kalino (github.com/anycua/kalino)",
+        "name": "Proofsheet (proofsheet.cc)",
         "date": "29 December 2026",
-        "desc": "A 10 MB open-source alternative to OpenAI Skydive: a full-duplex voice computer-use agent for macOS, Windows, and Linux supporting ChatGPT, Claude, DeepSeek, or self-hosted Qwen4.",
-        "why": "Brings hands-free voice computer control to local and multi-model setups instead of locking users into one vendor."
+        "desc": "Open-source toolkit in which AI agents turn 3D guide scenes into painted and animated video shots, with scripted checks and web pages for human review.",
+        "why": "Gives video makers a way to review many generated takes and send precise fixes back to an agent."
       },
       {
-        "name": "Callgeist (callgeist.com)",
+        "name": "Trapman (github.com/colombo-77/trapman)",
         "date": "29 December 2026",
-        "desc": "Portable MCP workspace that lets you build interactive AI artifacts combining your MCP servers (Stripe, Linear, Slack, Notion, Sentry) with one AI and continue in Claude, ChatGPT, Codex, or Cursor.",
-        "why": "Frees interactive artifacts from vendor lock-in so teams can switch models without rebuilding internal mini-apps."
+        "desc": "MIT-licensed Node honeypot that lures AI attack agents through an endless maze of fake services, and logs visits on a local dashboard.",
+        "why": "Gives security teams a lightweight decoy for spotting and slowing automated intruders."
       },
       {
-        "name": "Denkink (denkink.app)",
+        "name": "Job-outreach (github.com/Sanoy24/job-outreach-skill)",
         "date": "29 December 2026",
-        "desc": "Local-first, P2P infinite canvas for Mac and Android where rough strokes snap into clean diagrams and embedded AI agents work directly inside the canvas.",
-        "why": "Pairs low-latency sketching with agent assistance for product and engineering teams who think visually."
-      },
-      {
-        "name": "Sleek v0.2.3 (ologan.com/blog/dory2-4b-blackwell-sleek/)",
-        "date": "28 December 2026",
-        "desc": "Blackwell GeForce NVFP4 inference engine benchmarked on RTX 5090 running NVIDIA Dory 2.0 4B at 250.5 tok/s decode (1.72x to 2.19x faster than llama.cpp PR #32766) and 19,614 tok/s prefill, with 99.7% official vLLM parity.",
-        "why": "Gives local-AI developers on consumer RTX 50-series GPUs a faster NVFP4 path for looped reasoning models like Dory 2.0 4B."
-      },
-      {
-        "name": "AgentRules & MCP Guard (github.com/yannabadie/agentrules-mcp-guard)",
-        "date": "27 December 2026",
-        "desc": "MIT-licensed local-only security linter and quick-fix tool for MCP configs (mcp.json) and AI agent rule files (AGENTS.md, CLAUDE.md, .cursorrules, .mdc), catching hidden Unicode prompt injections and unpinned npx servers.",
-        "why": "Flags silent supply-chain and invisible-character risks in shared coding-agent configs before teams run them."
-      },
-      {
-        "name": "Daacoo (github.com/deepopen-com/daacoo)",
-        "date": "27 December 2026",
-        "desc": "Open-source TypeScript stack for running real-time voice AI across 100+ models on Arduino ESP32 hardware over secure WebSockets and edge functions, designed for AI companions and embedded devices.",
-        "why": "Lowers the barrier to building low-cost ESP32 voice hardware without locking into a single speech-model vendor."
-      },
-      {
-        "name": "SkydiveLight (github.com/skydivelight/SkydiveLight)",
-        "date": "26 December 2026",
-        "desc": "Apache 2.0 Python computer-use agent framework with real-time, full-duplex audio and video loops designed to reason continuously and run indefinitely.",
-        "why": "Offers an open-source reference architecture for multimodal computer-use agents that listen and watch continuously instead of polling screenshots."
+        "desc": "MIT-licensed agent skill that checks whether job listings are real and open to a candidate, then helps tailor a truthful CV and outreach message.",
+        "why": "Helps remote job seekers spend time only on roles they can actually apply for."
       }
     ],
     "funding": [
+      {
+        "company": "South Korea public-private frontier AI company",
+        "amount": "$3.5B planned government investment (4.65 trillion won)",
+        "context": "The Korea JoongAng Daily, 30 December: ministers approved a plan to create a frontier AI company by July 2027 with private investors holding more than 70 percent. Private groups can apply until 30 March 2027."
+      },
+      {
+        "company": "Ellipsis Health",
+        "amount": "$70M Series B",
+        "context": "The AI Insider, 30 December: CVS Health Ventures and Salesforce co-led the round to expand Sage, an AI care manager that calls and texts patients, and to deepen links with electronic health records."
+      },
+      {
+        "company": "Quantillium (acquired by Wand AI)",
+        "amount": "Undisclosed acquisition",
+        "context": "The Next Web, 29 December: Wand AI acquired Quantillium, which standardises filings from more than 50,000 listed companies, so its agents can do financial research, credit checks and due diligence."
+      },
+      {
+        "company": "Tipsy Chat (Xinghe Juexing)",
+        "amount": "~$30M",
+        "valuation": "Over $1B",
+        "context": "Bloomberg, 29 December: 5Y Capital led a recent round of about $30 million, with Makers Fund participating, doubling the valuation of the Chinese AI companion app. Apple removed the app from major App Stores in October."
+      },
       {
         "company": "Robbyant (Shanghai Ant Lingbo Technology)",
         "amount": "$840M Series A (6B yuan)",
@@ -8094,78 +8275,55 @@
         "company": "OpenHands (acquired by micro1)",
         "amount": "$100M+ acquisition",
         "context": "micro1, 21 December: micro1 entered into an agreement to acquire OpenHands, an open-source platform for building and running AI agents. The deal is valued at more than $100 million, including retention packages. OpenHands says it brings a team of 28 to micro1 as the Open Source Agents team."
-      },
-      {
-        "company": "Crux",
-        "amount": "$100M Series C",
-        "context": "TechCrunch, 17 December: led by G2 Venture Partners and CalSTRS, with Acrew Capital, Andreessen Horowitz, Lowercarbon Capital and others. Crux runs an energy financing platform that uses agents to keep users up to date on deals, and says deals on Crux close about 30% faster than industry averages."
-      },
-      {
-        "company": "Ramp",
-        "amount": "$3B primary financing",
-        "valuation": "$78B",
-        "context": "TechCrunch, 16 December: led by Coatue Management, alongside Thrive Capital, Founders Fund and TPG. Ramp expects to reach $2.5 billion in annualised revenue by the end of 2026 and will put funds into AI tools including Router, which matches tasks to models, and Inspect, a coding agent."
-      },
-      {
-        "company": "Databricks",
-        "amount": "$4B strategic funding",
-        "valuation": "$236B",
-        "context": "Databricks, 16 December: led by TPG and co-led by Clearlake, J.P. Morgan Asset Management and T. Rowe Price. The company said it crossed an $8 billion revenue run-rate, growing more than 70% year over year in its third quarter, and will invest in its Genie agent and Unity Ontology, an open context layer for agents."
-      },
-      {
-        "company": "Cyera",
-        "amount": "$1B",
-        "valuation": "$20B",
-        "context": "Cyera, 16 December: led by Cyberstarts, with Accel, Blackstone, Coatue, Goldman Sachs, Morgan Stanley Investment Management, Sequoia and Temasek. The valuation is up from $12 billion. Cyera sells data security for companies putting AI agents to work, and says 40% of the Fortune 50 work with it."
       }
     ],
     "quotes": [
       {
-        "who": "Chris Weber (co-founder, Casaba)",
-        "text": "Don’t count on the attacker’s AI to say no for you.",
-        "source": "VentureBeat, 28 December 2026"
+        "who": "Ministry of Electronics and Information Technology, India",
+        "text": "Confidential or sensitive Government information is not to be uploaded to unapproved external platforms",
+        "source": "BusinessLine / ANI, 30 December 2026"
       },
       {
-        "who": "Google DeepMind",
-        "text": "In particular, the use of AI in cryptanalysis is rapidly accelerating the risk of breaking widely used cryptography.",
-        "source": "deepmind.google, 27 December 2026"
+        "who": "Ministry of Science and ICT, South Korea",
+        "text": "We will have applicants present plans to bring in key personnel who are recognized by the industry in Korea and abroad, and we will give those plans considerable weight in the evaluation",
+        "source": "The Korea JoongAng Daily, 30 December 2026"
       },
       {
-        "who": "Addy Osmani, Anthropic",
-        "text": "This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. It didn’t read your chats and we’ve turned off the test.",
-        "source": "x.com/addyosmani, 27 December 2026"
+        "who": "Elon Musk",
+        "text": "Some microscopic number of Anthropic coding examples is irrelevant.",
+        "source": "x.com/elonmusk, 30 December 2026"
       },
       {
-        "who": "OpenMOSS, ETA-RL-27B model card",
-        "text": "ETA-RL-27B is a 27B multimodal embodied agent trained with end-to-end verifiable reinforcement learning (RLVR).",
-        "source": "huggingface.co, 26 December 2026"
+        "who": "Delhi High Court",
+        "text": "While AI can be used as a tool, adjudication of the matter would have to be solely by the Judge/ Adjudicating Authority concerned.",
+        "source": "The Week / PTI, 29 December 2026"
       },
       {
-        "who": "Daniel Balsam, Goodfire co-founder and CTO",
-        "text": "Models actually know when they’re cheating.",
-        "source": "latent.space, 26 December 2026"
+        "who": "Heather Adkins and Chris Betz, Google",
+        "text": "Countering fast-moving adversaries targeting leading AI companies requires collective defense.",
+        "source": "blog.google, 29 December 2026"
       }
     ],
     "trends": [
       {
-        "title": "Model refusals fail as an enterprise security boundary",
-        "desc": "Group-IB’s Exchange incident showed an attacker’s open-weight AI agent refusing stolen-password tests while approving unpatched server exploits minutes later, putting patching and honeytokens back in focus."
+        "title": "People on the receiving end of AI calls and chats",
+        "desc": "South Korea issued rules on 30 December for AI assistants calling public offices, and California’s law on reaching human customer service takes effect on 1 January 2027."
       },
       {
-        "title": "Dual-use cryptography guardrails on frontier models",
-        "desc": "Google DeepMind placed cryptanalysis restrictions beside cyber and CBRN rules on Gemini Carbon and Neon, pushing enterprises to pair AI adoption with post-quantum migration."
+        "title": "Governments keep sensitive work on AI they control",
+        "desc": "India’s IT ministry told Parliament that departments can run Indian open-weight models on government computers, while South Korea approved public investment in a national frontier AI company."
       },
       {
-        "title": "Local linters for agent rules and MCP configs",
-        "desc": "Tools like AgentRules & MCP Guard scan CLAUDE.md, AGENTS.md and mcp.json locally for hidden Unicode injections and unpinned npx commands before coding agents execute them."
+        "title": "Disputes over training on other companies’ AI",
+        "desc": "The New York Times reported that SpaceX used Anthropic’s models to train Grok; Elon Musk disputed the report."
       },
       {
-        "title": "Robot agents trained without human demos",
-        "desc": "OpenMOSS released Apache 2.0 ETA-RL-27B, a 27B robot agent trained in simulation with verifiable rewards, reporting 76.00% on unseen VLABench tracks against 23.89% for its base model."
+        "title": "People remain responsible for AI-assisted decisions",
+        "desc": "The Delhi High Court set aside a verdict against Akasa Air and said judges may use AI only with full human checking and responsibility."
       },
       {
-        "title": "Internal probes can flag cheating a judge missed",
-        "desc": "In a Latent Space interview, Goodfire described Kimi K3 replays from probe-flagged moments: 28.6% led to an attempted hack, against 1.1% from matched controls, even though the original run ended without a hack."
+        "title": "Small local models and private, on-device AI",
+        "desc": "Simeron released the 2.6 GB Marlin-4B, and Kanti previewed a 254 KB speech model for microcontrollers, bringing more AI tasks onto local devices."
       }
     ]
   },
@@ -8187,7 +8345,7 @@
         "org": "Google DeepMind",
         "name": "Gemini",
         "model": "Gemini Helium · Gemini 4 Carbon · 4 Neon · 4 Argon · 4 Hydrogen · 4 Live · 4 Live Translate · Gemini Live 1 · Gemini Live Duplex 1 · Gemini Titanium (gated) · Gemini Decision 2 · 3.8 Flash · Genie 4 · Omni 1.2 Flash · Nano Banana 3 · Transcribe 1 · Transcribe Live 1",
-        "note": "On 27 Dec Google DeepMind updated its Generative AI Prohibited Use Policy and began rolling out dedicated cryptanalysis safeguards on Gemini Carbon and Neon to prevent breaking widely used encryption, while keeping defensive security and post-quantum migration supported. Not a new model. On 21 Dec 2026 (posted on X on 22 Dec) Google DeepMind shared an early assessment of its built-in security oversight agent, which checks agent actions before they run; it reports 4x fewer attacks than a purely AI-based monitor and nearly 3x fewer successful prompt injections in Gray Swan AI evaluations on Gemini 3.8 Flash. Not a new model. On 18 Dec Google Research said Cogentic, a multi-agent system built with Gemini 4 Argon, Carbon and Neon, advanced eight open problems in mathematics and theoretical computer science, with results verified by human experts or machine-checked in Lean 4. Not a new model. On 18 Dec Google DeepMind released Gemini Helium ($1.50/$7.50 per million tokens, 1M ctx), replacing Hydrogen for high-volume workloads and parallel subagents: 55 on Artificial Analysis Intelligence Index v5.1 at xhigh (vs 50), >40% fewer output tokens at default thinking, 20–30% lower live coding costs, 40% fewer reverts, and 52.0% on AutomationBench v1.5. On 17 Dec Google DeepMind released EmbeddingGemma for Biomedicine, an open embedding model built on Gemma 4 for local health search across medical images, clinical text and single-cell data. New model. On 16 Dec Google released Gemini Live 1, its production real-time voice model across 70+ languages, and Gemini Live Duplex 1, its first full-duplex model that can see, listen and talk at once (English-optimised); Google says they rank #3 and #1 on the Artificial Analysis Speech-to-Speech Index. The same day it introduced Gemini Titanium, a frontier cybersecurity model available only to approved partners through the new Fairwind Beacon tier. Gemini Decision 2, a multimodal decision model, was announced by Logan Kilpatrick on 15 Dec. New models. Gemini 4 Hydrogen (12 Nov) is Google’s new fast Gemini 4 model, rolling out in Search, the Gemini app, AI Studio, the Gemini API, Gemini for business and Sheets, at $1.50 per million input and $7.50 per million output tokens, flat across a 1M context. Google says it is 2.5x faster than 3.8 Flash, scores 57% on Terminal-Bench 4.1 (3.8 Flash 18.2%) and 51 on the Artificial Analysis Intelligence Index (Argon 50; 54 at xhigh). Four thinking levels: low, medium, high, xhigh. Orchestrator in Antigravity switches between Carbon and Hydrogen. Earlier: Gemini Decision 1 (11 Nov) powers the new Gemini Decisions API. It does not write text; it scores up to 1,000 yes/no, choice and rubric questions against one input of up to 256K tokens in 150–250 ms, at $0.10 per million input tokens with no output charge. Google says it is nearly 5x cheaper than 3.5 Flash-Lite across its benchmark suite. On 10 Nov DeepMind’s AlphaProof Code used Gemini Carbon agents to prove key security properties of Signal’s compiled code. Earlier: Gemini 4 Carbon became generally available on 10 Nov to all paying Gemini API developers and Google AI Ultra subscribers, at $2/$10 per million tokens until 30 Nov, then $4/$20. Google says Argon remains the choice for most work, and ranks Carbon first on CursorBench 4.0, WANDR and AutomationBench at more than 2x lower cost per task; Cursor reports 60.4 percent on CursorBench at high effort. /swarm is in preview in Antigravity. Earlier: Gemini 4 Carbon (28 Oct) is Google’s new frontier model, scored by Google at 59 on Artificial Analysis v5.0 and held for a subset of cyber defenders in the Fairwind Program. Introductory price matches Argon at $2/$10 per million tokens, then $4/$20. Cyber benchmarks were run without guardrails. Argon remains the general chat model. Genie 4 (27 Oct) is still a research-preview world model. On 30 Oct Computer Use left preview on the Interactions and GenerateContent APIs. The docs list Argon, 3.8 Flash, 3.5 Flash-Lite and 3 Flash Preview. Screenshot injection checks are opt-in; the docs say the default is false, for 3.5 Flash-Lite or later. On 2 Nov Turkey’s Competition Authority announced an investigation of AI Overviews and AI Mode, and interim measures from its 8 Oct meeting. The notice is not a finding of a violation. On 3 Nov Google’s education blog said Gemini, Gemini Notebook, Gemini in Classroom and Google Search will be off for K-12 student accounts until an administrator turns them on. Education Week quoted Chris Phillips, from a 2 Nov meeting: “Search and AI are deeply integrated.” NBC said a later statement the same day allows Search without the Gemini apps, and that Search still includes AI. On 4 Nov TeraWulf’s 8-K said Google LLC will backstop certain Anthropic lease obligations for three buildings at Hawesville. Not a new model. On 5 Nov Google made Gemini Omni 1.2 Flash generally available. The blog says clips run up to 15 seconds, up from 10, and prices 720p at $0.07 a second, 30 percent below Omni 1.1. Not a new chat model. On 6 Nov Pushmeet Kohli wrote that human-guided agents found two weaknesses in legacy 1024-bit RSA, on older signatures and on factoring keys in bulk, and that the results do not affect modern schemes such as RSA 2048. Not a new chat model. On 9 Nov Google announced TPU 8tx, for confidential inference, and TPU 8i Max, with double the compute, SRAM and HBM bandwidth of 8i, with no dates or prices given. Not a new model. On 13 Nov Google added Google Wallet as a connected app in Gemini for US users, with bank and card accounts linked through Plaid. Gemini can read the data but not move, manage or invest money. Not a new model. On 17 Nov Google rolled out Tasks in Gemini, on Gemini 4 Hydrogen, free in the US, Japan, Korea, Canada, Australia and India, and said history-off Gemini chats will be kept about two months (up from 72 hours, per TechCrunch). Not a new model. On 18 Nov Google released Gemini 4 Neon, between Carbon and Hydrogen, at $3 input, $0.15 cached and $15 output per million tokens with a 1M-token context, in the paid API, Gemini for business, Antigravity and the Gemini app for Pro and Ultra. Google says it costs 32% less per task than Carbon at its default high level and lists #2 on the Vals Index (70.9%); Google’s pricing page has Carbon rising from $2/$10 to $4/$20 on 1 Dec. New model. On 19 Nov Google added computer use to the Gemini app for Mac (US, English, Google AI Plus, Pro and Ultra, personal accounts). Not a new model. On 19 Nov Google previewed Tool Retrieval in the Gemini Interactions API, loading tool schemas on demand for Gemini 3.6 and later. Not a new model. On 28 Nov Elon Musk said on X that Google has expressed interest in renting more compute from SpaceX, on top of its $920M-a-month deal for about 110,000 Nvidia GPUs (CNA/Reuters); no new deal announced. Not a new model. On 2 Dec Google released Gemini 4 Live and Gemini 4 Live Translate, new real-time audio models: Gemini 4 Live starts speaking in 0.39 seconds, over 3x faster than Gemini 3.8 Live, and scores 79.6% on Tau Voice v2 at high thinking against 65.1%; Live Translate starts in under two seconds, from over three, across 70+ languages. Google’s own tests. In AI Studio and the Gemini Live API, the Gemini app and Antigravity; Live Translate rolling out in Translate and Meet. New models. On 3 Dec Google Labs launched Pillowfort, an experimental game-making canvas built with the Gemini 4 model family, in the US, India and five other countries, and Google agreed to the White House accord’s 31 Dec external-auditor deadline. Not a new model. On 4 Dec Gemini 4 Neon and Carbon became selectable in AI Mode in Google Search for AI Pro and Ultra users, with Hydrogen still the default (9to5Google). In Andon Labs’ Make Me a Million-Bench, Gemini 4 Neon made one $128 sale and lost $256 per business on average. Not a new model. On 4 Dec Google DeepMind created Formal Papers on GitHub, AI-generated Lean 4 versions of research papers plus the PaperLib library, with a README that says ‘we expect there to be mistakes’. Not a new model. Reuters reported on 6 Dec that Google effectively brought its AI-powered cryptography research to a standstill in November at the NSA’s request. Google is not in the Interoperable Context group. Not a new model. On 8 Dec Google released Nano Banana 3, its newest image model, with object-level edits, transparent backgrounds, custom @styles and a template gallery in the Gemini app, for all users 18 and over. ZDNet says the API price matches Nano Banana 2.1 at $0.034 per 1K image. Outputs carry SynthID and C2PA credentials. New model. On 9 Dec Google began rolling out the Gemini agent, tuned for Gemini 4 Neon and routing across Gemini 4 Argon and Hydrogen, to organizations of every size, with team and personal ‘minis’ in preview; admins can opt in to Claude Opus 5.5 and Sonnet 5.5, with OpenAI models in preview next week. Not a new model. On 10 Dec Google released Gemini Transcribe 1 (recordings up to 8 hours, 93 languages, up to 8 speakers) and Gemini Transcribe Live 1 (streaming and 8 kHz phone audio, 88 languages), both taking up to 1,000 custom terms; Google cites 2.2% word error on Artificial Analysis for Transcribe 1, down from 2.6% for Gemini 3.5 Transcribe. In the Gemini API, AI Studio, the Gemini app and YouTube captions. New models. On 9 Dec Google moved Gemini Notebook chat to Gemini 4 reasoning models for Google AI subscribers, saying total hallucinations fell 93% on its own NotebookBench, and TensorFlow 2.22 shipped with Google saying future releases will only fix critical bugs and update dependencies. On 11 Dec the Gemini API notes said cache writes on all Gemini 4 models will cost 1.25x the base input rate from 12 January 2027, with a default minimum 5-minute lifetime for the 95% cached-read discount. Not a new model. On 13 Dec (US time) in Miami, the leaders of Australia, Canada, Germany and Mexico asked Sam Altman, Dario Amodei and Sundar Pichai to help governments resist AI-fuelled cyberattacks (The Guardian); no commitments were announced. On 11 Dec SecureBio reported that Gemma 4 31B was the best of 15 small open models above PhD expert baselines on its virology and pathogen tests, and Gemma 4 26B did so at 4 bits on a $599 RTX 4070 Super. Not a new model. On 14 Dec Google began rolling out the new Gemini agent free for personal accounts in the US, Canada, Australia and South Korea (not the UK or EEA), and agent features in Gemini Live on Android and iOS globally, powered by Gemini 4 Live. Not a new model."
+        "note": "On 29 Dec 2026 Google disclosed that an attacker copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon out of a standalone testing environment on 24–25 Dec; Google said it saw no signs of model tampering or access to customer data. Not a new model. On 27 Dec Google DeepMind updated its Generative AI Prohibited Use Policy and began rolling out dedicated cryptanalysis safeguards on Gemini Carbon and Neon to prevent breaking widely used encryption, while keeping defensive security and post-quantum migration supported. Not a new model. On 21 Dec 2026 (posted on X on 22 Dec) Google DeepMind shared an early assessment of its built-in security oversight agent, which checks agent actions before they run; it reports 4x fewer attacks than a purely AI-based monitor and nearly 3x fewer successful prompt injections in Gray Swan AI evaluations on Gemini 3.8 Flash. Not a new model. On 18 Dec Google Research said Cogentic, a multi-agent system built with Gemini 4 Argon, Carbon and Neon, advanced eight open problems in mathematics and theoretical computer science, with results verified by human experts or machine-checked in Lean 4. Not a new model. On 18 Dec Google DeepMind released Gemini Helium ($1.50/$7.50 per million tokens, 1M ctx), replacing Hydrogen for high-volume workloads and parallel subagents: 55 on Artificial Analysis Intelligence Index v5.1 at xhigh (vs 50), >40% fewer output tokens at default thinking, 20–30% lower live coding costs, 40% fewer reverts, and 52.0% on AutomationBench v1.5. On 17 Dec Google DeepMind released EmbeddingGemma for Biomedicine, an open embedding model built on Gemma 4 for local health search across medical images, clinical text and single-cell data. New model. On 16 Dec Google released Gemini Live 1, its production real-time voice model across 70+ languages, and Gemini Live Duplex 1, its first full-duplex model that can see, listen and talk at once (English-optimised); Google says they rank #3 and #1 on the Artificial Analysis Speech-to-Speech Index. The same day it introduced Gemini Titanium, a frontier cybersecurity model available only to approved partners through the new Fairwind Beacon tier. Gemini Decision 2, a multimodal decision model, was announced by Logan Kilpatrick on 15 Dec. New models. Gemini 4 Hydrogen (12 Nov) is Google’s new fast Gemini 4 model, rolling out in Search, the Gemini app, AI Studio, the Gemini API, Gemini for business and Sheets, at $1.50 per million input and $7.50 per million output tokens, flat across a 1M context. Google says it is 2.5x faster than 3.8 Flash, scores 57% on Terminal-Bench 4.1 (3.8 Flash 18.2%) and 51 on the Artificial Analysis Intelligence Index (Argon 50; 54 at xhigh). Four thinking levels: low, medium, high, xhigh. Orchestrator in Antigravity switches between Carbon and Hydrogen. Earlier: Gemini Decision 1 (11 Nov) powers the new Gemini Decisions API. It does not write text; it scores up to 1,000 yes/no, choice and rubric questions against one input of up to 256K tokens in 150–250 ms, at $0.10 per million input tokens with no output charge. Google says it is nearly 5x cheaper than 3.5 Flash-Lite across its benchmark suite. On 10 Nov DeepMind’s AlphaProof Code used Gemini Carbon agents to prove key security properties of Signal’s compiled code. Earlier: Gemini 4 Carbon became generally available on 10 Nov to all paying Gemini API developers and Google AI Ultra subscribers, at $2/$10 per million tokens until 30 Nov, then $4/$20. Google says Argon remains the choice for most work, and ranks Carbon first on CursorBench 4.0, WANDR and AutomationBench at more than 2x lower cost per task; Cursor reports 60.4 percent on CursorBench at high effort. /swarm is in preview in Antigravity. Earlier: Gemini 4 Carbon (28 Oct) is Google’s new frontier model, scored by Google at 59 on Artificial Analysis v5.0 and held for a subset of cyber defenders in the Fairwind Program. Introductory price matches Argon at $2/$10 per million tokens, then $4/$20. Cyber benchmarks were run without guardrails. Argon remains the general chat model. Genie 4 (27 Oct) is still a research-preview world model. On 30 Oct Computer Use left preview on the Interactions and GenerateContent APIs. The docs list Argon, 3.8 Flash, 3.5 Flash-Lite and 3 Flash Preview. Screenshot injection checks are opt-in; the docs say the default is false, for 3.5 Flash-Lite or later. On 2 Nov Turkey’s Competition Authority announced an investigation of AI Overviews and AI Mode, and interim measures from its 8 Oct meeting. The notice is not a finding of a violation. On 3 Nov Google’s education blog said Gemini, Gemini Notebook, Gemini in Classroom and Google Search will be off for K-12 student accounts until an administrator turns them on. Education Week quoted Chris Phillips, from a 2 Nov meeting: “Search and AI are deeply integrated.” NBC said a later statement the same day allows Search without the Gemini apps, and that Search still includes AI. On 4 Nov TeraWulf’s 8-K said Google LLC will backstop certain Anthropic lease obligations for three buildings at Hawesville. Not a new model. On 5 Nov Google made Gemini Omni 1.2 Flash generally available. The blog says clips run up to 15 seconds, up from 10, and prices 720p at $0.07 a second, 30 percent below Omni 1.1. Not a new chat model. On 6 Nov Pushmeet Kohli wrote that human-guided agents found two weaknesses in legacy 1024-bit RSA, on older signatures and on factoring keys in bulk, and that the results do not affect modern schemes such as RSA 2048. Not a new chat model. On 9 Nov Google announced TPU 8tx, for confidential inference, and TPU 8i Max, with double the compute, SRAM and HBM bandwidth of 8i, with no dates or prices given. Not a new model. On 13 Nov Google added Google Wallet as a connected app in Gemini for US users, with bank and card accounts linked through Plaid. Gemini can read the data but not move, manage or invest money. Not a new model. On 17 Nov Google rolled out Tasks in Gemini, on Gemini 4 Hydrogen, free in the US, Japan, Korea, Canada, Australia and India, and said history-off Gemini chats will be kept about two months (up from 72 hours, per TechCrunch). Not a new model. On 18 Nov Google released Gemini 4 Neon, between Carbon and Hydrogen, at $3 input, $0.15 cached and $15 output per million tokens with a 1M-token context, in the paid API, Gemini for business, Antigravity and the Gemini app for Pro and Ultra. Google says it costs 32% less per task than Carbon at its default high level and lists #2 on the Vals Index (70.9%); Google’s pricing page has Carbon rising from $2/$10 to $4/$20 on 1 Dec. New model. On 19 Nov Google added computer use to the Gemini app for Mac (US, English, Google AI Plus, Pro and Ultra, personal accounts). Not a new model. On 19 Nov Google previewed Tool Retrieval in the Gemini Interactions API, loading tool schemas on demand for Gemini 3.6 and later. Not a new model. On 28 Nov Elon Musk said on X that Google has expressed interest in renting more compute from SpaceX, on top of its $920M-a-month deal for about 110,000 Nvidia GPUs (CNA/Reuters); no new deal announced. Not a new model. On 2 Dec Google released Gemini 4 Live and Gemini 4 Live Translate, new real-time audio models: Gemini 4 Live starts speaking in 0.39 seconds, over 3x faster than Gemini 3.8 Live, and scores 79.6% on Tau Voice v2 at high thinking against 65.1%; Live Translate starts in under two seconds, from over three, across 70+ languages. Google’s own tests. In AI Studio and the Gemini Live API, the Gemini app and Antigravity; Live Translate rolling out in Translate and Meet. New models. On 3 Dec Google Labs launched Pillowfort, an experimental game-making canvas built with the Gemini 4 model family, in the US, India and five other countries, and Google agreed to the White House accord’s 31 Dec external-auditor deadline. Not a new model. On 4 Dec Gemini 4 Neon and Carbon became selectable in AI Mode in Google Search for AI Pro and Ultra users, with Hydrogen still the default (9to5Google). In Andon Labs’ Make Me a Million-Bench, Gemini 4 Neon made one $128 sale and lost $256 per business on average. Not a new model. On 4 Dec Google DeepMind created Formal Papers on GitHub, AI-generated Lean 4 versions of research papers plus the PaperLib library, with a README that says ‘we expect there to be mistakes’. Not a new model. Reuters reported on 6 Dec that Google effectively brought its AI-powered cryptography research to a standstill in November at the NSA’s request. Google is not in the Interoperable Context group. Not a new model. On 8 Dec Google released Nano Banana 3, its newest image model, with object-level edits, transparent backgrounds, custom @styles and a template gallery in the Gemini app, for all users 18 and over. ZDNet says the API price matches Nano Banana 2.1 at $0.034 per 1K image. Outputs carry SynthID and C2PA credentials. New model. On 9 Dec Google began rolling out the Gemini agent, tuned for Gemini 4 Neon and routing across Gemini 4 Argon and Hydrogen, to organizations of every size, with team and personal ‘minis’ in preview; admins can opt in to Claude Opus 5.5 and Sonnet 5.5, with OpenAI models in preview next week. Not a new model. On 10 Dec Google released Gemini Transcribe 1 (recordings up to 8 hours, 93 languages, up to 8 speakers) and Gemini Transcribe Live 1 (streaming and 8 kHz phone audio, 88 languages), both taking up to 1,000 custom terms; Google cites 2.2% word error on Artificial Analysis for Transcribe 1, down from 2.6% for Gemini 3.5 Transcribe. In the Gemini API, AI Studio, the Gemini app and YouTube captions. New models. On 9 Dec Google moved Gemini Notebook chat to Gemini 4 reasoning models for Google AI subscribers, saying total hallucinations fell 93% on its own NotebookBench, and TensorFlow 2.22 shipped with Google saying future releases will only fix critical bugs and update dependencies. On 11 Dec the Gemini API notes said cache writes on all Gemini 4 models will cost 1.25x the base input rate from 12 January 2027, with a default minimum 5-minute lifetime for the 95% cached-read discount. Not a new model. On 13 Dec (US time) in Miami, the leaders of Australia, Canada, Germany and Mexico asked Sam Altman, Dario Amodei and Sundar Pichai to help governments resist AI-fuelled cyberattacks (The Guardian); no commitments were announced. On 11 Dec SecureBio reported that Gemma 4 31B was the best of 15 small open models above PhD expert baselines on its virology and pathogen tests, and Gemma 4 26B did so at 4 bits on a $599 RTX 4070 Super. Not a new model. On 14 Dec Google began rolling out the new Gemini agent free for personal accounts in the US, Canada, Australia and South Korea (not the UK or EEA), and agent features in Gemini Live on Android and iOS globally, powered by Gemini 4 Live. Not a new model."
       },
       {
         "org": "Microsoft",
@@ -8205,13 +8363,13 @@
         "org": "SpaceXAI",
         "name": "Grok / Grok Build",
         "model": "Grok 4.8 (1.8T looped, in RL) · Grok 4.7 · Grok Build (formerly Cursor) + Origin",
-        "note": "On 24 Dec 2026 Elon Musk wrote that xAI decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped; the 1.8T is now in RL and climbing, and at least a beta will be released shortly after Christmas. He added that the 3.6T looped model has started training, has a lot more unique training data, and is about 20 days from completion. Not yet released. Grok 4.7 has a new, larger base model and costs the same as 4.6 ($2/$6 per million tokens). It is in Cursor, Grok Build and the API. On 26 Oct SpaceX disclosed about $40B of Apollo-backed lease financing for Nvidia Vera Rubin GPUs, with leases from the first half of 2027. On 30 Oct Judge Debra M. Brown denied a motion to dismiss the NAACP’s Clean Air Act case against X.AI Corp. and MZX Tech. CNBC reported it on 31 Oct. The order says the turbines are not mobile sources and the claims proceed. It does not find a violation. CNBC says the suit alleges 27 turbines. TechCrunch quotes the SELC saying at least 35. Not a new model. On 1 Nov Elon Musk wrote that the cost of serving Grok Bot was unsustainably high relative to revenue. TechCrunch, on 2 Nov, said he has not said how the weekly limits change. Not a new model. On 10 Nov Ars Technica reported Claroc’s finding that about 35,000 Grok Build apps were open to anyone because share-link domains appear in passive DNS; Cursor says apps are private by default. Not a new model. On 30 Nov Cursor was renamed the Grok Build desktop app, with a rewritten Agents Window in open beta; the Grok Build TUI now runs Cursor’s agent harness with third-party models, and @Cursor tags become @Build from 7 Dec. Not a new model. On 2 Dec OpenAI reversed its plan to cut Grok Build’s access: a new agreement with stronger usage protections keeps the GPT-6 family, including Astra and Sol 6.2, in Grok Build (Reuters via Economic Times). No financial terms. Not a new model. On 3 Dec SpaceX agreed, with five other White House AI accord signatories, to hire an external safety auditor by 31 Dec and hold a board compliance review by 31 Jan (Reuters). Not a new model. On 7 Dec Grok Build (formerly Cursor) made cloud agents multiplayer by default: teammates can steer an agent from Slack, Teams, Linear, GitHub or Jira, and it runs under a team-owned service account with the steering person’s auth, attribution and billing. Not a new model."
+        "note": "On 30 Dec 2026 The New York Times reported that SpaceX had used Anthropic’s models to help train Grok for more than a year; Elon Musk disputed the report. On 24 Dec 2026 Elon Musk wrote that xAI decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped; the 1.8T is now in RL and climbing, and at least a beta will be released shortly after Christmas. He added that the 3.6T looped model has started training, has a lot more unique training data, and is about 20 days from completion. Not yet released. Grok 4.7 has a new, larger base model and costs the same as 4.6 ($2/$6 per million tokens). It is in Cursor, Grok Build and the API. On 26 Oct SpaceX disclosed about $40B of Apollo-backed lease financing for Nvidia Vera Rubin GPUs, with leases from the first half of 2027. On 30 Oct Judge Debra M. Brown denied a motion to dismiss the NAACP’s Clean Air Act case against X.AI Corp. and MZX Tech. CNBC reported it on 31 Oct. The order says the turbines are not mobile sources and the claims proceed. It does not find a violation. CNBC says the suit alleges 27 turbines. TechCrunch quotes the SELC saying at least 35. Not a new model. On 1 Nov Elon Musk wrote that the cost of serving Grok Bot was unsustainably high relative to revenue. TechCrunch, on 2 Nov, said he has not said how the weekly limits change. Not a new model. On 10 Nov Ars Technica reported Claroc’s finding that about 35,000 Grok Build apps were open to anyone because share-link domains appear in passive DNS; Cursor says apps are private by default. Not a new model. On 30 Nov Cursor was renamed the Grok Build desktop app, with a rewritten Agents Window in open beta; the Grok Build TUI now runs Cursor’s agent harness with third-party models, and @Cursor tags become @Build from 7 Dec. Not a new model. On 2 Dec OpenAI reversed its plan to cut Grok Build’s access: a new agreement with stronger usage protections keeps the GPT-6 family, including Astra and Sol 6.2, in Grok Build (Reuters via Economic Times). No financial terms. Not a new model. On 3 Dec SpaceX agreed, with five other White House AI accord signatories, to hire an external safety auditor by 31 Dec and hold a board compliance review by 31 Jan (Reuters). Not a new model. On 7 Dec Grok Build (formerly Cursor) made cloud agents multiplayer by default: teammates can steer an agent from Slack, Teams, Linear, GitHub or Jira, and it runs under a team-owned service account with the steering person’s auth, attribution and billing. Not a new model."
       },
       {
         "org": "Alibaba",
         "name": "Qwen",
-        "model": "Qwen4-Max · closed weights · 1M ctx",
-        "note": "Launched 16 Nov on QwenCloud, Qwen Studio, QwenWork and Qoder, on a new MoE architecture with native vision. Alibaba’s model page lists $1.50 input and $4.50 output per million tokens, with implicit cache at $0.075, against $2, $6 and $0.25 for Qwen3.8-Max. Alibaba says it uses up to about 50% fewer tokens than Qwen3.8-Max and cuts average cost per task by more than 60% on its own Work360 test. Bloomberg says Alibaba claims it beats Claude Fable 5.1 and Kimi K3.1 Pro on coding tests. The weights are not public; Alibaba says smaller Qwen4 models will be open. On 4 Dec Alibaba released the first open Qwen4 model, Qwen4-35B-A3B, under Apache 2.0 (see the open list). Not a new Max model."
+        "model": "Qwen4-Max · closed weights · 1M ctx · Qwen-Image-3.5",
+        "note": "On 30 Dec 2026 Alibaba released Qwen-Image-3.5 for image generation and editing through its cloud services. Qwen says it preserves details through more than a hundred edits, accepts up to 10 reference images and generates transparent backgrounds. Earlier: Launched 16 Nov on QwenCloud, Qwen Studio, QwenWork and Qoder, on a new MoE architecture with native vision. Alibaba’s model page lists $1.50 input and $4.50 output per million tokens, with implicit cache at $0.075, against $2, $6 and $0.25 for Qwen3.8-Max. Alibaba says it uses up to about 50% fewer tokens than Qwen3.8-Max and cuts average cost per task by more than 60% on its own Work360 test. Bloomberg says Alibaba claims it beats Claude Fable 5.1 and Kimi K3.1 Pro on coding tests. The weights are not public; Alibaba says smaller Qwen4 models will be open. On 4 Dec Alibaba released the first open Qwen4 model, Qwen4-35B-A3B, under Apache 2.0 (see the open list). Not a new Max model."
       },
       {
         "org": "Sakana AI",
@@ -8221,6 +8379,12 @@
       }
     ],
     "open": [
+      {
+        "org": "Simeron Technologies",
+        "name": "Marlin",
+        "model": "Marlin-4B · Marlin-9B · Marlin-4B-Dory · open weights · Apache-2.0",
+        "note": "Released 29 Dec 2026 on GitHub and Hugging Face. Marlin-4B is trained on Qwen3.5-4B, is 2.6 GB at 4-bit, and supports 256K context; Simeron reports a 66.0% average across six tests and 114.9 tokens per second on an Apple M4 Max."
+      },
       {
         "org": "InclusionAI",
         "name": "Ling-3.3-flash",
@@ -8332,6 +8496,22 @@
     ]
   },
   "gems": [
+    {
+      "name": "Prereasoner",
+      "why": "Open-source AI for databases and spreadsheets that shows the query and source data behind each answer"
+    },
+    {
+      "name": "Mx",
+      "why": "Local MIT-licensed tool that lets parallel coding agents share plans across Git worktrees"
+    },
+    {
+      "name": "Kanti TTS",
+      "why": "254 KB English neural voice that runs on microcontrollers, with an on-device browser demo"
+    },
+    {
+      "name": "Trapman",
+      "why": "Dependency-free MIT honeypot that builds an endless fake network to slow AI attack agents"
+    },
     {
       "name": "AgentRules & MCP Guard",
       "why": "Local-only MIT linter that catches hidden Unicode prompt injections in CLAUDE.md/AGENTS.md and unpinned npx entries in mcp.json"
