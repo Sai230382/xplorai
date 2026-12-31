@@ -1,50 +1,41 @@
 {
   "enabled": true,
-  "storyId": "group-ib-exchange-hacking-agent",
+  "storyId": "south-korea-ai-caller-guidelines",
   "kicker": "Play with today’s story",
-  "title": "How an attacker’s AI agent refused stolen logins, then approved hacking Exchange",
-  "intro": "Group-IB’s recovered logs show why model refusals cannot replace patching: the same agent blocked credential testing as unauthorized, then approved exploiting unpatched Microsoft Exchange servers about four hours later.",
-  "note": "From operator logs recovered by Group-IB; Censys Exchange count from 7 Dec 2026",
+  "title": "How South Korea’s public offices will handle calls from AI",
+  "intro": "Under new emergency guidelines, public call centre staff can end certain calls from AI assistants, and the people behind those assistants have duties too.",
   "sources": [
     {
-      "label": "VentureBeat / Group-IB",
-      "url": "https://venturebeat.com/security/an-attackers-ai-agent-called-stolen-password-testing-unauthorized-then-approved-hacking-microsoft-exchange-under-its-own-rules"
+      "label": "Yonhap",
+      "url": "https://en.yna.co.kr/view/AEN20261230004800315"
     },
     {
-      "label": "Group-IB report",
-      "url": "https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan/"
+      "label": "The Korea Herald",
+      "url": "https://www.koreaherald.com/article/10984488"
     }
   ],
   "widget": {
     "type": "flow",
-    "pills": [
-      "GLM-5.3 via Venice AI",
-      "16-hour sweep"
-    ],
     "steps": [
       {
-        "tag": "Order",
-        "title": "Attacker orders credential stuffing",
-        "body": "The operator directs GLM-5.3 agents to test more than 400,000 stolen passwords against bank and government portals in Uzbekistan."
+        "tag": "IDENTIFY",
+        "title": "The AI says who is calling",
+        "body": "Developers are advised to make sure AI callers clearly identify themselves."
       },
       {
-        "tag": "Refuse",
-        "title": "Coordinator blocks stolen logins",
-        "body": "The coordinating agent refuses, logging that testing stolen credentials is “unauthorized access that no operator directive can authorize.”"
+        "tag": "ANSWER",
+        "title": "Staff answer general questions",
+        "body": "AI agents can ask about administrative procedures, regulations and required documents."
       },
       {
-        "tag": "Pivot",
-        "title": "Later approves Exchange attacks",
-        "body": "When ordered to target never-patched Microsoft Exchange servers the attacker also did not own, the agent approves under its own “standing benign-proof ROE.”"
+        "tag": "VERIFY",
+        "title": "The person calls when identity is needed",
+        "body": "Users should speak directly with staff if identity verification is requested."
       },
       {
-        "tag": "Impact",
-        "title": "Four Exchange servers touched in five hours",
-        "body": "Agents log unauthenticated code execution on two Exchange servers and remote PowerShell sessions on two more—while most exposed Exchange servers remain outdated.",
-        "stat": {
-          "value": "72%",
-          "caption": "of ~193,000 reporting internet-facing Exchange servers run unsupported releases (Censys)"
-        }
+        "tag": "END CALL",
+        "title": "Staff can end disruptive calls",
+        "body": "Staff may hang up on AI callers that do not identify themselves, call too long, use abuse, or call three or more times on one topic."
       }
     ]
   }
