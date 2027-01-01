@@ -40,6 +40,87 @@
   },
   "tools": [
     {
+      "n": "SilentDiff",
+      "w": "https://cozec.github.io/silentdiff/",
+      "c": "Vibe Coding",
+      "tl": "Check AI coding agents’ changes before merging",
+      "d": "SilentDiff reads the changes from a coding session and compares them with the task given to the agent. It flags silent deletions, removed safety directives, destructive commands, exposed secrets and unverified claims that tests passed.",
+      "f": [
+        "Compares code changes with the assigned task",
+        "Flags deletions, destructive commands and exposed secrets",
+        "Runs locally as a single Python file"
+      ],
+      "u": [
+        "Reviewing code written by AI agents",
+        "Stopping risky changes before they are merged"
+      ],
+      "e": "Think of it as an inspector who checks a builder’s finished work against the original order.",
+      "s": 4,
+      "p": "Free CLI; local use",
+      "st": "active"
+    },
+    {
+      "n": "Medict",
+      "w": "https://ajroas.github.io/medict/en/",
+      "c": "Audio & Voice",
+      "tl": "Offline clinical dictation for Windows",
+      "d": "Medict is a free Windows dictation app that turns speech into text on the user’s own computer. It types into whichever program is open and offers a choice of 72 speech models.",
+      "f": [
+        "Recognises speech entirely offline",
+        "Types into any open program",
+        "Offers 72 speech models and custom models"
+      ],
+      "u": [
+        "Dictating clinical notes",
+        "Writing into medical software without uploading voice recordings"
+      ],
+      "e": "Think of it as a shorthand writer sitting beside you who never leaves the room.",
+      "s": 4,
+      "p": "Free (version 0.80 for 64-bit Windows)",
+      "st": "active"
+    },
+    {
+      "n": "oreille",
+      "w": "https://github.com/ryman-dev/oreille-mcp",
+      "c": "Agent Infrastructure",
+      "tl": "Help AI assistants analyse audio locally",
+      "d": "oreille connects AI assistants to a local audio analysis service. It returns transcripts with speakers and times, measures of the voice, tags for background sounds and an image of the sound.",
+      "f": [
+        "Produces timed transcripts with speaker information",
+        "Measures pitch, pauses and speech rhythm",
+        "Identifies background sounds",
+        "Runs locally on a CPU without an API key"
+      ],
+      "u": [
+        "Analysing how a narrator speaks in a video",
+        "Finding where music starts in a podcast"
+      ],
+      "e": "Think of it as written notes from a listener, given to an assistant who cannot hear the recording.",
+      "s": 4,
+      "p": "Free and open source (MIT)",
+      "st": "active"
+    },
+    {
+      "n": "Picgrep",
+      "w": "https://github.com/sunmodza/picgrep",
+      "c": "Agent Infrastructure",
+      "tl": "Search local images by what they contain",
+      "d": "Picgrep is a read-only command-line tool that searches local images. It can count objects, check where they are, find text and duplicates, and search by visual similarity, and it can connect to AI coding agents.",
+      "f": [
+        "Counts objects and checks their positions",
+        "Finds text and duplicate images",
+        "Runs offline without collecting usage data"
+      ],
+      "u": [
+        "Finding a particular screenshot in a large folder",
+        "Letting a coding agent filter images before examining them"
+      ],
+      "e": "Think of it as a search box for a filing cabinet full of pictures: describe what is in the picture and it finds the match.",
+      "s": 4,
+      "p": "Free and open source (MIT)",
+      "st": "active"
+    },
+    {
       "n": "Mx",
       "w": "https://github.com/robinsadeghpour/mx-agents",
       "c": "Agent Infrastructure",
@@ -8193,8 +8274,32 @@
     }
   ],
   "pulse": {
-    "week": "31 December 2026",
+    "week": "1 January 2027",
     "launches": [
+      {
+        "name": "SilentDiff (cozec.github.io/silentdiff)",
+        "date": "1 January 2027",
+        "desc": "Free local Python command-line tool that checks an AI coding agent’s changes against the task it was given.",
+        "why": "Helps reviewers spot unexpected deletions, removed safety checks and exposed secrets before merging an agent’s work."
+      },
+      {
+        "name": "Medict (ajroas.github.io/medict)",
+        "date": "31 December 2026",
+        "desc": "Free offline dictation app for 64-bit Windows, aimed at clinical notes, that types speech into any program.",
+        "why": "Lets clinicians dictate without sending their voice to an online service, on a graphics card or a regular processor."
+      },
+      {
+        "name": "oreille (github.com/ryman-dev/oreille-mcp)",
+        "date": "31 December 2026",
+        "desc": "MIT-licensed local server that gives AI assistants timed transcripts, voice measurements and background-sound tags from audio.",
+        "why": "Lets assistants analyse recordings on an ordinary computer’s processor without a graphics card or an API key."
+      },
+      {
+        "name": "Picgrep (github.com/sunmodza/picgrep)",
+        "date": "31 December 2026",
+        "desc": "MIT-licensed local command-line tool for searching images by objects, their positions, text and visual similarity.",
+        "why": "Lets people and coding agents find specific images in large folders without uploading them."
+      },
       {
         "name": "Mx (github.com/robinsadeghpour/mx-agents)",
         "date": "31 December 2026",
@@ -8218,33 +8323,14 @@
         "date": "30 December 2026",
         "desc": "Browser-based CAD beta in which an AI assistant turns a written description into a 3D model, drawings and a list of materials.",
         "why": "Helps furniture makers and product designers adjust AI-generated designs with sliders before building or ordering parts."
-      },
-      {
-        "name": "Kanti TTS (kantiai.com)",
-        "date": "29 December 2026",
-        "desc": "Preview of tiny English text-to-speech models: Kanti Tiny is 254 KB including its engine, dictionary and rules, and runs on a CPU without a GPU.",
-        "why": "Lets embedded developers add offline speech to microcontrollers, wearables and small devices; this preview has one English voice."
-      },
-      {
-        "name": "Proofsheet (proofsheet.cc)",
-        "date": "29 December 2026",
-        "desc": "Open-source toolkit in which AI agents turn 3D guide scenes into painted and animated video shots, with scripted checks and web pages for human review.",
-        "why": "Gives video makers a way to review many generated takes and send precise fixes back to an agent."
-      },
-      {
-        "name": "Trapman (github.com/colombo-77/trapman)",
-        "date": "29 December 2026",
-        "desc": "MIT-licensed Node honeypot that lures AI attack agents through an endless maze of fake services, and logs visits on a local dashboard.",
-        "why": "Gives security teams a lightweight decoy for spotting and slowing automated intruders."
-      },
-      {
-        "name": "Job-outreach (github.com/Sanoy24/job-outreach-skill)",
-        "date": "29 December 2026",
-        "desc": "MIT-licensed agent skill that checks whether job listings are real and open to a candidate, then helps tailor a truthful CV and outreach message.",
-        "why": "Helps remote job seekers spend time only on roles they can actually apply for."
       }
     ],
     "funding": [
+      {
+        "company": "Vocals",
+        "amount": "€1.3M pre-seed",
+        "context": "EU-Startups, 31 December: Abac Nest Ventures led the round for a voice assistant that maintenance technicians call to diagnose faults and record repairs."
+      },
       {
         "company": "South Korea public-private frontier AI company",
         "amount": "$3.5B planned government investment (4.65 trillion won)",
@@ -8270,14 +8356,19 @@
         "company": "Robbyant (Shanghai Ant Lingbo Technology)",
         "amount": "$840M Series A (6B yuan)",
         "context": "CNA / Reuters & 36Kr, 29 December: Ant Group-founded robotics AI firm raised 6 billion yuan ($840M) from 20+ strategic and financial investors to build embodied-native foundation models and expand commercial deployment in industrial loading, wire-harness sorting, and logistics parcel sorting."
-      },
-      {
-        "company": "OpenHands (acquired by micro1)",
-        "amount": "$100M+ acquisition",
-        "context": "micro1, 21 December: micro1 entered into an agreement to acquire OpenHands, an open-source platform for building and running AI agents. The deal is valued at more than $100 million, including retention packages. OpenHands says it brings a team of 28 to micro1 as the Open Source Agents team."
       }
     ],
     "quotes": [
+      {
+        "who": "Anthropic",
+        "text": "Sift doesn't need all this data, and we shouldn't have sent it.",
+        "source": "Claude Help Center, linked by Anthropic on 1 January 2027"
+      },
+      {
+        "who": "Tibo, OpenAI",
+        "text": "In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics was turned off.",
+        "source": "X, 31 December 2026"
+      },
       {
         "who": "Ministry of Electronics and Information Technology, India",
         "text": "Confidential or sensitive Government information is not to be uploaded to unapproved external platforms",
@@ -8292,19 +8383,17 @@
         "who": "Elon Musk",
         "text": "Some microscopic number of Anthropic coding examples is irrelevant.",
         "source": "x.com/elonmusk, 30 December 2026"
-      },
-      {
-        "who": "Delhi High Court",
-        "text": "While AI can be used as a tool, adjudication of the matter would have to be solely by the Judge/ Adjudicating Authority concerned.",
-        "source": "The Week / PTI, 29 December 2026"
-      },
-      {
-        "who": "Heather Adkins and Chris Betz, Google",
-        "text": "Countering fast-moving adversaries targeting leading AI companies requires collective defense.",
-        "source": "blog.google, 29 December 2026"
       }
     ],
     "trends": [
+      {
+        "title": "Privacy failures in AI apps and their vendors",
+        "desc": "Anthropic admitted sending Claude chat titles to Sift, and OpenAI confirmed that its desktop app sent local code changes even when analytics were off."
+      },
+      {
+        "title": "AI costs and rules change with the new year",
+        "desc": "On 1 January 2027, Google’s paid prices for Gemini 3.8 Flash and 3.6 Flash doubled, and New York’s RAISE Act began to apply to frontier AI developers."
+      },
       {
         "title": "People on the receiving end of AI calls and chats",
         "desc": "South Korea issued rules on 30 December for AI assistants calling public offices, and California’s law on reaching human customer service takes effect on 1 January 2027."
@@ -8316,14 +8405,6 @@
       {
         "title": "Disputes over training on other companies’ AI",
         "desc": "The New York Times reported that SpaceX used Anthropic’s models to train Grok; Elon Musk disputed the report."
-      },
-      {
-        "title": "People remain responsible for AI-assisted decisions",
-        "desc": "The Delhi High Court set aside a verdict against Akasa Air and said judges may use AI only with full human checking and responsibility."
-      },
-      {
-        "title": "Small local models and private, on-device AI",
-        "desc": "Simeron released the 2.6 GB Marlin-4B, and Kanti previewed a 254 KB speech model for microcontrollers, bringing more AI tasks onto local devices."
       }
     ]
   },
@@ -8333,7 +8414,7 @@
         "org": "Anthropic",
         "name": "Claude",
         "model": "Fable 5.2 / Mythos 5.2 (Mythos gated) · Opus 5.6 · Sonnet 5.6 · Haiku 5.5",
-        "note": "On 21 Dec 2026 Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 across Claude apps, Claude Code, API, AWS Bedrock and Vertex AI at 5.5 prices. On 25 Dec, Stanford researcher Fang Wu warned on X that Opus silently removed protein sequences from Proteo-R2 SFT data without notice."
+        "note": "Anthropic disclosed that it unintentionally shared Claude chat, project and artifact titles, and in limited cases mobile location data, with fraud-prevention vendor Sift; it linked the notice on X on 1 Jan 2027 (India time). Not a new model. On 21 Dec 2026 Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 across Claude apps, Claude Code, API, AWS Bedrock and Vertex AI at 5.5 prices. On 25 Dec, Stanford researcher Fang Wu warned on X that Opus silently removed protein sequences from Proteo-R2 SFT data without notice."
       },
       {
         "org": "OpenAI",
@@ -8362,8 +8443,8 @@
       {
         "org": "SpaceXAI",
         "name": "Grok / Grok Build",
-        "model": "Grok 4.8 (1.8T looped, in RL) · Grok 4.7 · Grok Build (formerly Cursor) + Origin",
-        "note": "On 30 Dec 2026 The New York Times reported that SpaceX had used Anthropic’s models to help train Grok for more than a year; Elon Musk disputed the report. On 24 Dec 2026 Elon Musk wrote that xAI decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped; the 1.8T is now in RL and climbing, and at least a beta will be released shortly after Christmas. He added that the 3.6T looped model has started training, has a lot more unique training data, and is about 20 days from completion. Not yet released. Grok 4.7 has a new, larger base model and costs the same as 4.6 ($2/$6 per million tokens). It is in Cursor, Grok Build and the API. On 26 Oct SpaceX disclosed about $40B of Apollo-backed lease financing for Nvidia Vera Rubin GPUs, with leases from the first half of 2027. On 30 Oct Judge Debra M. Brown denied a motion to dismiss the NAACP’s Clean Air Act case against X.AI Corp. and MZX Tech. CNBC reported it on 31 Oct. The order says the turbines are not mobile sources and the claims proceed. It does not find a violation. CNBC says the suit alleges 27 turbines. TechCrunch quotes the SELC saying at least 35. Not a new model. On 1 Nov Elon Musk wrote that the cost of serving Grok Bot was unsustainably high relative to revenue. TechCrunch, on 2 Nov, said he has not said how the weekly limits change. Not a new model. On 10 Nov Ars Technica reported Claroc’s finding that about 35,000 Grok Build apps were open to anyone because share-link domains appear in passive DNS; Cursor says apps are private by default. Not a new model. On 30 Nov Cursor was renamed the Grok Build desktop app, with a rewritten Agents Window in open beta; the Grok Build TUI now runs Cursor’s agent harness with third-party models, and @Cursor tags become @Build from 7 Dec. Not a new model. On 2 Dec OpenAI reversed its plan to cut Grok Build’s access: a new agreement with stronger usage protections keeps the GPT-6 family, including Astra and Sol 6.2, in Grok Build (Reuters via Economic Times). No financial terms. Not a new model. On 3 Dec SpaceX agreed, with five other White House AI accord signatories, to hire an external safety auditor by 31 Dec and hold a board compliance review by 31 Jan (Reuters). Not a new model. On 7 Dec Grok Build (formerly Cursor) made cloud agents multiplayer by default: teammates can steer an agent from Slack, Teams, Linear, GitHub or Jira, and it runs under a team-owned service account with the steering person’s auth, attribution and billing. Not a new model."
+        "model": "Grok 5 (beta, 1.8T looped) · Grok 4.7 · Grok Build (formerly Cursor) + Origin",
+        "note": "On 31 Dec 2026 SpaceXSI launched Grok 5 in beta, a 1.8T looped model for coding, engineering and knowledge work. Standard API price is $2 per million input tokens and $6 per million output tokens, half price during the beta. On 30 Dec 2026 The New York Times reported that SpaceX had used Anthropic’s models to help train Grok for more than a year; Elon Musk disputed the report. On 24 Dec 2026 Elon Musk wrote that xAI decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped; the 1.8T is now in RL and climbing, and at least a beta will be released shortly after Christmas. He added that the 3.6T looped model has started training, has a lot more unique training data, and is about 20 days from completion. Grok 4.7 has a new, larger base model and costs the same as 4.6 ($2/$6 per million tokens). It is in Cursor, Grok Build and the API. On 26 Oct SpaceX disclosed about $40B of Apollo-backed lease financing for Nvidia Vera Rubin GPUs, with leases from the first half of 2027. On 30 Oct Judge Debra M. Brown denied a motion to dismiss the NAACP’s Clean Air Act case against X.AI Corp. and MZX Tech. CNBC reported it on 31 Oct. The order says the turbines are not mobile sources and the claims proceed. It does not find a violation. CNBC says the suit alleges 27 turbines. TechCrunch quotes the SELC saying at least 35. Not a new model. On 1 Nov Elon Musk wrote that the cost of serving Grok Bot was unsustainably high relative to revenue. TechCrunch, on 2 Nov, said he has not said how the weekly limits change. Not a new model. On 10 Nov Ars Technica reported Claroc’s finding that about 35,000 Grok Build apps were open to anyone because share-link domains appear in passive DNS; Cursor says apps are private by default. Not a new model. On 30 Nov Cursor was renamed the Grok Build desktop app, with a rewritten Agents Window in open beta; the Grok Build TUI now runs Cursor’s agent harness with third-party models, and @Cursor tags become @Build from 7 Dec. Not a new model. On 2 Dec OpenAI reversed its plan to cut Grok Build’s access: a new agreement with stronger usage protections keeps the GPT-6 family, including Astra and Sol 6.2, in Grok Build (Reuters via Economic Times). No financial terms. Not a new model. On 3 Dec SpaceX agreed, with five other White House AI accord signatories, to hire an external safety auditor by 31 Dec and hold a board compliance review by 31 Jan (Reuters). Not a new model. On 7 Dec Grok Build (formerly Cursor) made cloud agents multiplayer by default: teammates can steer an agent from Slack, Teams, Linear, GitHub or Jira, and it runs under a team-owned service account with the steering person’s auth, attribution and billing. Not a new model."
       },
       {
         "org": "Alibaba",
@@ -8379,6 +8460,12 @@
       }
     ],
     "open": [
+      {
+        "org": "River AI",
+        "name": "River-1-Base",
+        "model": "2.66T (52.8B active) · 1M ctx · code, math, science · River Open Model License",
+        "note": "Released 31 Dec 2026 on Hugging Face. River-1-Base is a base model for code, math, scientific reasoning and long context. Commercial use is allowed; distributed derivatives must carry “River” in their name."
+      },
       {
         "org": "Simeron Technologies",
         "name": "Marlin",
@@ -8496,6 +8583,14 @@
     ]
   },
   "gems": [
+    {
+      "name": "Picgrep",
+      "why": "Private, offline search through local images by objects, text and visual similarity"
+    },
+    {
+      "name": "oreille",
+      "why": "Gives AI assistants detailed information about recordings while processing everything locally on a CPU"
+    },
     {
       "name": "Prereasoner",
       "why": "Open-source AI for databases and spreadsheets that shows the query and source data behind each answer"
