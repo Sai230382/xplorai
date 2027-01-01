@@ -1,42 +1,63 @@
 {
   "enabled": true,
-  "storyId": "south-korea-ai-caller-guidelines",
+  "storyId": "grok-5-beta-launch",
   "kicker": "Play with today’s story",
-  "title": "How South Korea’s public offices will handle calls from AI",
-  "intro": "Under new emergency guidelines, public call centre staff can end certain calls from AI assistants, and the people behind those assistants have duties too.",
+  "title": "Grok 5 and Claude Opus 5.6 lead on different tests",
+  "intro": "In SpaceXSI’s published results, Grok 5 scores higher on some coding and engineering tests, while Claude Opus 5.6 scores higher on others.",
   "sources": [
     {
-      "label": "Yonhap",
-      "url": "https://en.yna.co.kr/view/AEN20261230004800315"
-    },
-    {
-      "label": "The Korea Herald",
-      "url": "https://www.koreaherald.com/article/10984488"
+      "label": "SpaceXSI",
+      "url": "https://spacexsi.com/news/grok-5"
     }
   ],
   "widget": {
-    "type": "flow",
-    "steps": [
+    "type": "bars",
+    "baseName": "Claude Opus 5.6",
+    "newName": "Grok 5 Beta",
+    "toggle": false,
+    "gainCaption": "higher score",
+    "pills": [
+      "Available in beta",
+      "API half price during beta"
+    ],
+    "rows": [
       {
-        "tag": "IDENTIFY",
-        "title": "The AI says who is calling",
-        "body": "Developers are advised to make sure AI callers clearly identify themselves."
+        "label": "TeslaBench",
+        "sublabel": "Engineering tasks",
+        "baseValue": 82.7,
+        "newValue": 85.3,
+        "baseLabel": "82.7%",
+        "newLabel": "85.3%",
+        "gainLabel": "Grok 5"
       },
       {
-        "tag": "ANSWER",
-        "title": "Staff answer general questions",
-        "body": "AI agents can ask about administrative procedures, regulations and required documents."
+        "label": "CodeBench 4.1",
+        "sublabel": "Coding",
+        "baseValue": 63.9,
+        "newValue": 67.5,
+        "baseLabel": "63.9%",
+        "newLabel": "67.5%",
+        "gainLabel": "Grok 5"
       },
       {
-        "tag": "VERIFY",
-        "title": "The person calls when identity is needed",
-        "body": "Users should speak directly with staff if identity verification is requested."
+        "label": "Terminal-Bench 4.1",
+        "sublabel": "Terminal tasks",
+        "baseValue": 73.7,
+        "newValue": 67.7,
+        "baseLabel": "73.7%",
+        "newLabel": "67.7%",
+        "gainLabel": "Opus 5.6"
       },
       {
-        "tag": "END CALL",
-        "title": "Staff can end disruptive calls",
-        "body": "Staff may hang up on AI callers that do not identify themselves, call too long, use abuse, or call three or more times on one topic."
+        "label": "HLE-Diamond",
+        "sublabel": "Reasoning",
+        "baseValue": 75.9,
+        "newValue": 60.2,
+        "baseLabel": "75.9%",
+        "newLabel": "60.2%",
+        "gainLabel": "Opus 5.6"
       }
     ]
-  }
+  },
+  "note": "Published by SpaceXSI"
 }
