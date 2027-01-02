@@ -40,6 +40,86 @@
   },
   "tools": [
     {
+      "n": "reasonBoard",
+      "w": "https://github.com/karin210/reasonboard",
+      "c": "Vibe Coding",
+      "tl": "Compare software decisions from coding agents visually",
+      "d": "reasonBoard is a local server that shows a coding agent’s advice as an interactive page. Developers can compare options, discuss them with the agent and send their choice back to it.",
+      "f": [
+        "Shows option cards, benefits and drawbacks",
+        "Lets developers discuss and choose an option",
+        "Records the reason for a decision"
+      ],
+      "u": [
+        "Choosing between two software designs",
+        "Keeping a record of engineering decisions"
+      ],
+      "e": "Think of it as a meeting board where each proposal gets its own card and you make the final choice.",
+      "s": 4,
+      "p": "Free and open source (ISC); beta",
+      "st": "active"
+    },
+    {
+      "n": "umberwatch",
+      "w": "https://github.com/zerotrustiq/umberwatch",
+      "c": "Agent Infrastructure",
+      "tl": "See what AI desktop apps sent from your computer",
+      "d": "umberwatch is a local command-line tool for macOS, Windows and Linux. It reads files left by the Claude, ChatGPT and Cursor desktop apps, or records their activity, to show what was sent, where and when.",
+      "f": [
+        "Scans local records left by AI desktop apps",
+        "Can record an app’s network activity",
+        "Creates a report with sensitive details removed for sharing"
+      ],
+      "u": [
+        "Checking your own computer after an AI privacy incident",
+        "Seeing which services an AI desktop app contacts"
+      ],
+      "e": "Think of it as your own copy of the outgoing mail log, kept on your computer.",
+      "s": 4,
+      "p": "Free for noncommercial use (PolyForm Noncommercial 1.0.0)",
+      "st": "active"
+    },
+    {
+      "n": "steuern",
+      "w": "https://github.com/hecker/steuer",
+      "c": "Productivity",
+      "tl": "Prepare German tax filings with an AI agent",
+      "d": "steuern helps freelancers and small businesses in Germany prepare tax filings. An AI agent reads receipts, while tested code does the calculations. Nothing is submitted to the tax office automatically.",
+      "f": [
+        "Reads receipts with an AI agent",
+        "Calculates taxes with tested code",
+        "Prepares VAT, income and company tax documents"
+      ],
+      "u": [
+        "Preparing German VAT returns",
+        "Preparing annual accounts for a small company"
+      ],
+      "e": "Think of it as an assistant who sorts your receipts and a separate calculator that checks the sums.",
+      "s": 4,
+      "p": "Source-available (PolyForm Shield 1.0.0); German interface",
+      "st": "active"
+    },
+    {
+      "n": "TinyASR",
+      "w": "https://tinyasr.io/",
+      "c": "Audio & Voice",
+      "tl": "Transcribe audio and video privately in a browser",
+      "d": "TinyASR turns audio, video and live speech into editable text and subtitles inside the browser. Local transcription needs no sign-up and does not upload recordings by default.",
+      "f": [
+        "Transcribes audio, video and live speech",
+        "Runs locally in the browser by default",
+        "Exports text and several subtitle formats"
+      ],
+      "u": [
+        "Creating subtitles for a training video",
+        "Transcribing an interview without uploading it"
+      ],
+      "e": "Think of it as a typist working inside your browser who keeps the recording there.",
+      "s": 4,
+      "p": "Free local transcription; no sign-up",
+      "st": "active"
+    },
+    {
       "n": "SilentDiff",
       "w": "https://cozec.github.io/silentdiff/",
       "c": "Vibe Coding",
@@ -8274,8 +8354,32 @@
     }
   ],
   "pulse": {
-    "week": "1 January 2027",
+    "week": "2 January 2027",
     "launches": [
+      {
+        "name": "reasonBoard (github.com/karin210/reasonboard)",
+        "date": "2 January 2027",
+        "desc": "Local open-source beta that turns a coding agent’s advice into an interactive page comparing software options.",
+        "why": "Helps developers choose between designs and keep a record of why they chose one."
+      },
+      {
+        "name": "umberwatch (github.com/zerotrustiq/umberwatch)",
+        "date": "1 January 2027",
+        "desc": "Local command-line tool, free for noncommercial use, that shows what the Claude, ChatGPT and Cursor desktop apps sent from a computer.",
+        "why": "Helps people check their own computers after reports of unexpected data sharing by AI apps."
+      },
+      {
+        "name": "steuern (github.com/hecker/steuer)",
+        "date": "1 January 2027",
+        "desc": "Tool for German freelancers and small businesses in which an AI agent reads receipts and tested code calculates taxes.",
+        "why": "Separates reading documents from tax calculations, and leaves the final submission to the user."
+      },
+      {
+        "name": "TinyASR (tinyasr.io)",
+        "date": "1 January 2027",
+        "desc": "Free browser transcription tool for audio, video and live speech that processes recordings locally by default.",
+        "why": "Lets people create transcripts and subtitles without uploading recordings or signing up."
+      },
       {
         "name": "SilentDiff (cozec.github.io/silentdiff)",
         "date": "1 January 2027",
@@ -8299,33 +8403,14 @@
         "date": "31 December 2026",
         "desc": "MIT-licensed local command-line tool for searching images by objects, their positions, text and visual similarity.",
         "why": "Lets people and coding agents find specific images in large folders without uploading them."
-      },
-      {
-        "name": "Mx (github.com/robinsadeghpour/mx-agents)",
-        "date": "31 December 2026",
-        "desc": "MIT-licensed local command-line tool that lets parallel coding agents share which files they plan to change across Git worktrees.",
-        "why": "Helps developers avoid two agents doing overlapping work, without locking files or calling a model."
-      },
-      {
-        "name": "OpenDesign MCP (github.com/mishafyi/OpenDesign-MCP)",
-        "date": "31 December 2026",
-        "desc": "MIT-licensed server through which coding agents can search a library of 200,000 interface components for websites and Apple apps.",
-        "why": "Lets coding agents reuse existing interface components instead of writing new ones from scratch."
-      },
-      {
-        "name": "Prereasoner (prereasoner.com/interpretable)",
-        "date": "30 December 2026",
-        "desc": "Open-source AI that turns questions about databases and spreadsheets into readable queries and traces each answer to its source data.",
-        "why": "Gives analysts and reviewers a way to check how a calculated figure was produced."
-      },
-      {
-        "name": "TellCAD (tellcad.com)",
-        "date": "30 December 2026",
-        "desc": "Browser-based CAD beta in which an AI assistant turns a written description into a 3D model, drawings and a list of materials.",
-        "why": "Helps furniture makers and product designers adjust AI-generated designs with sliders before building or ordering parts."
       }
     ],
     "funding": [
+      {
+        "company": "US startups (PitchBook estimate)",
+        "amount": "$618.5B in 2026",
+        "context": "The Next Web, 1 January: PitchBook’s early estimate is that US startups raised a record $618.5 billion in 2026, with AI companies receiving 80%. AI’s share was 63% in the fourth quarter."
+      },
       {
         "company": "Vocals",
         "amount": "€1.3M pre-seed",
@@ -8351,14 +8436,24 @@
         "amount": "~$30M",
         "valuation": "Over $1B",
         "context": "Bloomberg, 29 December: 5Y Capital led a recent round of about $30 million, with Makers Fund participating, doubling the valuation of the Chinese AI companion app. Apple removed the app from major App Stores in October."
-      },
-      {
-        "company": "Robbyant (Shanghai Ant Lingbo Technology)",
-        "amount": "$840M Series A (6B yuan)",
-        "context": "CNA / Reuters & 36Kr, 29 December: Ant Group-founded robotics AI firm raised 6 billion yuan ($840M) from 20+ strategic and financial investors to build embodied-native foundation models and expand commercial deployment in industrial loading, wire-harness sorting, and logistics parcel sorting."
       }
     ],
     "quotes": [
+      {
+        "who": "SpaceX Super Intelligence",
+        "text": "You’ll be able to use Grok models in the Grok app, Grok Build, and the API to build your own AI models and products.",
+        "source": "X, 2 January 2027"
+      },
+      {
+        "who": "Telangana High Court",
+        "text": "Every order passed by the competent authority shall reflect independent application of mind",
+        "source": "The Hindu, 1 January 2027"
+      },
+      {
+        "who": "Plaud",
+        "text": "To date, we have no evidence that the affected data has been misused in any way.",
+        "source": "Plaud security notice, 31 December 2026"
+      },
       {
         "who": "Anthropic",
         "text": "Sift doesn't need all this data, and we shouldn't have sent it.",
@@ -8368,24 +8463,17 @@
         "who": "Tibo, OpenAI",
         "text": "In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics was turned off.",
         "source": "X, 31 December 2026"
-      },
-      {
-        "who": "Ministry of Electronics and Information Technology, India",
-        "text": "Confidential or sensitive Government information is not to be uploaded to unapproved external platforms",
-        "source": "BusinessLine / ANI, 30 December 2026"
-      },
-      {
-        "who": "Ministry of Science and ICT, South Korea",
-        "text": "We will have applicants present plans to bring in key personnel who are recognized by the industry in Korea and abroad, and we will give those plans considerable weight in the evaluation",
-        "source": "The Korea JoongAng Daily, 30 December 2026"
-      },
-      {
-        "who": "Elon Musk",
-        "text": "Some microscopic number of Anthropic coding examples is irrelevant.",
-        "source": "x.com/elonmusk, 30 December 2026"
       }
     ],
     "trends": [
+      {
+        "title": "People remain responsible for AI-assisted decisions",
+        "desc": "The Telangana High Court made officials responsible for AI-assisted orders, and Delaware gave some job applicants a right to human review of decisions based on automated reports."
+      },
+      {
+        "title": "Cloud storage holds sensitive AI meeting data",
+        "desc": "Plaud confirmed that an intruder accessed some customers’ recordings, transcriptions and AI summaries stored in its cloud account."
+      },
       {
         "title": "Privacy failures in AI apps and their vendors",
         "desc": "Anthropic admitted sending Claude chat titles to Sift, and OpenAI confirmed that its desktop app sent local code changes even when analytics were off."
@@ -8397,14 +8485,6 @@
       {
         "title": "People on the receiving end of AI calls and chats",
         "desc": "South Korea issued rules on 30 December for AI assistants calling public offices, and California’s law on reaching human customer service takes effect on 1 January 2027."
-      },
-      {
-        "title": "Governments keep sensitive work on AI they control",
-        "desc": "India’s IT ministry told Parliament that departments can run Indian open-weight models on government computers, while South Korea approved public investment in a national frontier AI company."
-      },
-      {
-        "title": "Disputes over training on other companies’ AI",
-        "desc": "The New York Times reported that SpaceX used Anthropic’s models to train Grok; Elon Musk disputed the report."
       }
     ]
   },
@@ -8444,7 +8524,7 @@
         "org": "SpaceXAI",
         "name": "Grok / Grok Build",
         "model": "Grok 5 (beta, 1.8T looped) · Grok 4.7 · Grok Build (formerly Cursor) + Origin",
-        "note": "On 31 Dec 2026 SpaceXSI launched Grok 5 in beta, a 1.8T looped model for coding, engineering and knowledge work. Standard API price is $2 per million input tokens and $6 per million output tokens, half price during the beta. On 30 Dec 2026 The New York Times reported that SpaceX had used Anthropic’s models to help train Grok for more than a year; Elon Musk disputed the report. On 24 Dec 2026 Elon Musk wrote that xAI decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped; the 1.8T is now in RL and climbing, and at least a beta will be released shortly after Christmas. He added that the 3.6T looped model has started training, has a lot more unique training data, and is about 20 days from completion. Grok 4.7 has a new, larger base model and costs the same as 4.6 ($2/$6 per million tokens). It is in Cursor, Grok Build and the API. On 26 Oct SpaceX disclosed about $40B of Apollo-backed lease financing for Nvidia Vera Rubin GPUs, with leases from the first half of 2027. On 30 Oct Judge Debra M. Brown denied a motion to dismiss the NAACP’s Clean Air Act case against X.AI Corp. and MZX Tech. CNBC reported it on 31 Oct. The order says the turbines are not mobile sources and the claims proceed. It does not find a violation. CNBC says the suit alleges 27 turbines. TechCrunch quotes the SELC saying at least 35. Not a new model. On 1 Nov Elon Musk wrote that the cost of serving Grok Bot was unsustainably high relative to revenue. TechCrunch, on 2 Nov, said he has not said how the weekly limits change. Not a new model. On 10 Nov Ars Technica reported Claroc’s finding that about 35,000 Grok Build apps were open to anyone because share-link domains appear in passive DNS; Cursor says apps are private by default. Not a new model. On 30 Nov Cursor was renamed the Grok Build desktop app, with a rewritten Agents Window in open beta; the Grok Build TUI now runs Cursor’s agent harness with third-party models, and @Cursor tags become @Build from 7 Dec. Not a new model. On 2 Dec OpenAI reversed its plan to cut Grok Build’s access: a new agreement with stronger usage protections keeps the GPT-6 family, including Astra and Sol 6.2, in Grok Build (Reuters via Economic Times). No financial terms. Not a new model. On 3 Dec SpaceX agreed, with five other White House AI accord signatories, to hire an external safety auditor by 31 Dec and hold a board compliance review by 31 Jan (Reuters). Not a new model. On 7 Dec Grok Build (formerly Cursor) made cloud agents multiplayer by default: teammates can steer an agent from Slack, Teams, Linear, GitHub or Jira, and it runs under a team-owned service account with the steering person’s auth, attribution and billing. Not a new model."
+        "note": "On 2 Jan 2027 (India time) SpaceXSI said it would change its terms to allow Grok models in the Grok app, Grok Build and the API to be used to build users’ own AI models and products, while still prohibiting distillation; the updated terms are not yet live. Not a new model. On 31 Dec 2026 SpaceXSI launched Grok 5 in beta, a 1.8T looped model for coding, engineering and knowledge work. Standard API price is $2 per million input tokens and $6 per million output tokens, half price during the beta. On 30 Dec 2026 The New York Times reported that SpaceX had used Anthropic’s models to help train Grok for more than a year; Elon Musk disputed the report. On 24 Dec 2026 Elon Musk wrote that xAI decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped; the 1.8T is now in RL and climbing, and at least a beta will be released shortly after Christmas. He added that the 3.6T looped model has started training, has a lot more unique training data, and is about 20 days from completion. Grok 4.7 has a new, larger base model and costs the same as 4.6 ($2/$6 per million tokens). It is in Cursor, Grok Build and the API. On 26 Oct SpaceX disclosed about $40B of Apollo-backed lease financing for Nvidia Vera Rubin GPUs, with leases from the first half of 2027. On 30 Oct Judge Debra M. Brown denied a motion to dismiss the NAACP’s Clean Air Act case against X.AI Corp. and MZX Tech. CNBC reported it on 31 Oct. The order says the turbines are not mobile sources and the claims proceed. It does not find a violation. CNBC says the suit alleges 27 turbines. TechCrunch quotes the SELC saying at least 35. Not a new model. On 1 Nov Elon Musk wrote that the cost of serving Grok Bot was unsustainably high relative to revenue. TechCrunch, on 2 Nov, said he has not said how the weekly limits change. Not a new model. On 10 Nov Ars Technica reported Claroc’s finding that about 35,000 Grok Build apps were open to anyone because share-link domains appear in passive DNS; Cursor says apps are private by default. Not a new model. On 30 Nov Cursor was renamed the Grok Build desktop app, with a rewritten Agents Window in open beta; the Grok Build TUI now runs Cursor’s agent harness with third-party models, and @Cursor tags become @Build from 7 Dec. Not a new model. On 2 Dec OpenAI reversed its plan to cut Grok Build’s access: a new agreement with stronger usage protections keeps the GPT-6 family, including Astra and Sol 6.2, in Grok Build (Reuters via Economic Times). No financial terms. Not a new model. On 3 Dec SpaceX agreed, with five other White House AI accord signatories, to hire an external safety auditor by 31 Dec and hold a board compliance review by 31 Jan (Reuters). Not a new model. On 7 Dec Grok Build (formerly Cursor) made cloud agents multiplayer by default: teammates can steer an agent from Slack, Teams, Linear, GitHub or Jira, and it runs under a team-owned service account with the steering person’s auth, attribution and billing. Not a new model."
       },
       {
         "org": "Alibaba",
@@ -8460,6 +8540,12 @@
       }
     ],
     "open": [
+      {
+        "org": "Arcee AI",
+        "name": "Neo-Flash-Base · Neo-Lite-Base",
+        "model": "Flash: 426B (13.19B weight activations with looping) · Lite: 206B (4.07B active) · 512K ctx · OpenMDW 1.1",
+        "note": "Released 1 Jan 2027 on Hugging Face. Both are base models for further training; Arcee plans to release post-trained Neo models soon."
+      },
       {
         "org": "River AI",
         "name": "River-1-Base",
@@ -8583,6 +8669,14 @@
     ]
   },
   "gems": [
+    {
+      "name": "steuern",
+      "why": "Prepares German tax filings with an AI agent while leaving calculations to tested code"
+    },
+    {
+      "name": "TinyASR",
+      "why": "Free transcription and subtitles that stay in the browser by default, with no sign-up"
+    },
     {
       "name": "Picgrep",
       "why": "Private, offline search through local images by objects, text and visual similarity"

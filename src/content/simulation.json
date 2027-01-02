@@ -1,63 +1,38 @@
 {
   "enabled": true,
-  "storyId": "grok-5-beta-launch",
+  "storyId": "plaud-recordings-transcripts-breach",
   "kicker": "Play with today’s story",
-  "title": "Grok 5 and Claude Opus 5.6 lead on different tests",
-  "intro": "In SpaceXSI’s published results, Grok 5 scores higher on some coding and engineering tests, while Claude Opus 5.6 scores higher on others.",
+  "title": "How Plaud’s cloud storage breach unfolded",
+  "intro": "Plaud discovered possible unauthorised activity in December 2026 and later confirmed that an intruder had accessed some customers’ files.",
   "sources": [
     {
-      "label": "SpaceXSI",
-      "url": "https://spacexsi.com/news/grok-5"
+      "label": "Plaud notice",
+      "url": "https://security.plaud.ai/notice"
     }
   ],
   "widget": {
-    "type": "bars",
-    "baseName": "Claude Opus 5.6",
-    "newName": "Grok 5 Beta",
-    "toggle": false,
-    "gainCaption": "higher score",
+    "type": "flow",
     "pills": [
-      "Available in beta",
-      "API half price during beta"
+      "Some customer workspaces",
+      "Access stopped"
     ],
-    "rows": [
+    "steps": [
       {
-        "label": "TeslaBench",
-        "sublabel": "Engineering tasks",
-        "baseValue": 82.7,
-        "newValue": 85.3,
-        "baseLabel": "82.7%",
-        "newLabel": "85.3%",
-        "gainLabel": "Grok 5"
+        "tag": "DISCOVER",
+        "title": "Plaud finds unauthorised activity",
+        "body": "On 15 December 2026, Plaud discovered possible unauthorised activity in part of its Amazon cloud storage, stopped it and notified law enforcement."
       },
       {
-        "label": "CodeBench 4.1",
-        "sublabel": "Coding",
-        "baseValue": 63.9,
-        "newValue": 67.5,
-        "baseLabel": "63.9%",
-        "newLabel": "67.5%",
-        "gainLabel": "Grok 5"
+        "tag": "CONFIRM",
+        "title": "Recordings and summaries were accessed",
+        "body": "On 31 December 2026, Plaud determined that some customers’ recordings, transcriptions and AI summaries had been accessed."
       },
       {
-        "label": "Terminal-Bench 4.1",
-        "sublabel": "Terminal tasks",
-        "baseValue": 73.7,
-        "newValue": 67.7,
-        "baseLabel": "73.7%",
-        "newLabel": "67.7%",
-        "gainLabel": "Opus 5.6"
-      },
-      {
-        "label": "HLE-Diamond",
-        "sublabel": "Reasoning",
-        "baseValue": 75.9,
-        "newValue": 60.2,
-        "baseLabel": "75.9%",
-        "newLabel": "60.2%",
-        "gainLabel": "Opus 5.6"
+        "tag": "NOTIFY",
+        "title": "Plaud contacts affected customers",
+        "body": "Plaud is emailing customers in stages and has directly notified team workspace administrators or main contacts."
       }
     ]
   },
-  "note": "Published by SpaceXSI"
+  "note": "Reported by Plaud"
 }
